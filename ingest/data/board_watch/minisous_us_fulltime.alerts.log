@@ -1105,3 +1105,6 @@ GONE Temporary Part-Time Sales Associate (first seen 2026-10-11)
 GONE Part-Time Sales Associate (first seen 2026-10-11)
 (2026-11-27T19:42:19)
 
+board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-11-28T18:26:56)
+
