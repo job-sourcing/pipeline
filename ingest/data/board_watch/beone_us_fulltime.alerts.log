@@ -1269,3 +1269,9 @@ REPOSTED Senior EUC Engineer - Endpoint Management (label reset 10d→4d)
 REPOSTED Associate Medical Director, Biotech Unit (label reset 30+d→5d)
 (2026-11-29T02:45:51)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-11-29T15:55:03)
+
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-11-29T15:58:31)
+
