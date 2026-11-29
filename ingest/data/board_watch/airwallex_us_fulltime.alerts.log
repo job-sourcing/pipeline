@@ -1258,3 +1258,7 @@ board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration 
 board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-28T18:24:55)
 
+Airwallex board-watch 2026-11-29: +1 new, -0 gone (474 active [airwallex_us_fulltime])
+NEW Inbound Sales Representative, SME & Growth, EMEA | IN - Bangalore | Posted Today | https://jobs.ashbyhq.com/airwallex/cb8a7542-450b-4f2c-8721-9e48c0406c77
+(2026-11-29T18:52:13)
+
