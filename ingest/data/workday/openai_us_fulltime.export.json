@@ -1,8 +1,8 @@
 {
  "label": "openai_us_fulltime",
  "rows": 671,
- "kept": 670,
- "new": 1,
+ "kept": 671,
+ "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -14,5 +14,5 @@
  "state_rows": 671,
  "banded": 203,
  "lca_pools": 83,
- "snapshot": "2026-11-28"
+ "snapshot": "2026-11-29"
 }

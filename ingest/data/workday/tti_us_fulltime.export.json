@@ -3,7 +3,7 @@
  "rows": 914,
  "kept": 914,
  "new": 0,
- "ghosts_dropped": 1,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -14,5 +14,5 @@
  "state_rows": 914,
  "banded": 19,
  "lca_pools": 14,
- "snapshot": "2026-11-28"
+ "snapshot": "2026-11-29"
 }
