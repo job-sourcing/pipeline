@@ -64,3 +64,9 @@ board-watch visionnav_us_fulltime UNREACHABLE: list fetch network-failed (undecl
 board-watch visionnav_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='www.visionnav.com', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 4/14
 (2026-11-28T15:53:19)
 
+board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Server Error: Bad Gateway for url: https://www.visionnav.com/about/data.php)
+(2026-11-29T02:37:27)
+
+board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Server Error: Bad Gateway for url: https://www.visionnav.com/about/data.php)
+(2026-11-29T02:39:37)
+
