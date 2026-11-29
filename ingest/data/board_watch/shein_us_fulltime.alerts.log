@@ -232,3 +232,9 @@ board-watch shein_us_fulltime FAILED: list fetch crashed (HTTPError: 404 Client 
 board-watch shein_us_fulltime FAILED: list fetch crashed (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true)
 (2026-11-29T15:58:32)
 
+board-watch shein_us_fulltime FAILED: list fetch crashed (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true)
+(2026-11-29T18:54:10)
+
+board-watch shein_us_fulltime FAILED: list fetch crashed (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true)
+(2026-11-29T18:56:26)
+
