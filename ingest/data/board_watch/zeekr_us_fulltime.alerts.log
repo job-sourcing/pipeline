@@ -170,3 +170,12 @@ board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration inde
 board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-29T15:55:25)
 
+Zeekr board-watch 2026-11-30: +4 new, -2 gone (34 active [zeekr_us_fulltime])
+NEW Delivery Advisor | Frankfurt, Germany | 2026-11-30 | https://zeekreu.teamtailor.com/jobs/8812097-delivery-advisor
+NEW Aftersales Operations Manager | Frankfurt, Germany | 2026-11-30 | https://zeekreu.teamtailor.com/jobs/8811997-aftersales-operations-manager
+NEW General Ledger Accounting Internship | Amsterdam, Netherlands | 2025-11-28 | https://zeekreu.teamtailor.com/jobs/6855488-general-ledger-accounting-internship
+NEW Finance Internship | Amsterdam, Netherlands | 2025-11-27 | https://zeekreu.teamtailor.com/jobs/6849518-finance-internship
+GONE Marketing & PR Praktikant/in – (m/w/d) (first seen 2026-10-15)
+GONE Network Development Project Manager​ (6-months contract/freelance) (first seen 2026-10-11)
+(2026-11-30T19:49:59)
+
