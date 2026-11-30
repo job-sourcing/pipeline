@@ -1550,3 +1550,38 @@ GONE Single Store Representative (first seen 2026-09-30)
 board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-28T15:52:48)
 
+Techtronic Industries board-watch 2026-11-30: +11 new, -203 gone (722 active [tti_us_fulltime])
+NEW Battery Quality Engineer | Anderson, SC | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Battery-Quality-Engineer_R79985
+NEW Design Engineer II | Brookfield, WI | 2026-11-30 — 25 applicants | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Design-Engineer-II_R79848-1
+NEW Field Sales and Marketing Representative- Hampton, VA | Hampton, VA | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Hampton-VA/Field-Sales-and-Marketing-Representative--Hampton--VA_R80100
+NEW Field Sales and Marketing Representative- Maryville, TN | Maryville, TN | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Maryville-TN/Field-Sales-and-Marketing-Representative--Maryville--TN_R80097
+NEW Field Sales and Marketing Representative- Roanoke, VA | Roanoke, VA | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Roanoke-VA/Field-Sales-and-Marketing-Representative--Roanoke--VA_R80099
+NEW Jackson Machine Operator 2 - 3rd Shift | Jackson, MS | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Jackson-MS/Jackson-Machine-Operator-2---3rd-Shift_R80108
+NEW Principal Software Architects – Oracle Integration Cloud | Menomonee Falls, WI | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Menomonee-Falls-WI/Principal-Software-Architects---Oracle-Integration-Cloud_R80104
+NEW Reliability Engineer | Anderson, SC | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Reliability-Engineer_R79988-1
+NEW Sr. Advanced Quality Engineers - Hand Tools | Milwaukee, WI | 2026-11-30 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Milwaukee-WI/Sr-Advanced-Quality-Engineers---Hand-Tools_R80106
+NEW Firmware Engineer II - Motor Control | Brookfield, WI | 2026-10-26 — 25 applicants | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Firmware-Engineer-II---Motor-Control_R78921
+NEW Desktop Support Technician | Anderson, SC | 2026-08-27 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Desktop-Support-Technician_R77071
+GONE Maintenance Tech I (first seen 2026-11-24)
+GONE Jackson Assembler 2 (first seen 2026-11-19)
+GONE Jackson Machine Operator 2 - 3rd Shift (first seen 2026-11-18)
+GONE OB Dock Assoc (first seen 2026-11-17)
+GONE OB Gatekeeper (first seen 2026-11-12)
+GONE Prototype Machinist (first seen 2026-11-12)
+GONE Team Lead I (first seen 2026-11-11)
+GONE Repair Tech 1 (first seen 2026-11-07)
+GONE Distribution Administrator I (first seen 2026-10-08)
+GONE Forklift Operator - Manufacturing (first seen 2026-09-30)
+GONE Field Sales & Marketing Representative - Kerrville, TX (first seen 2026-09-30)
+GONE Field Sales & Marketing Representative - Waco, TX (MKE) (first seen 2026-09-30)
+GONE Quality Engineer II (first seen 2026-09-30)
+GONE DC Clerk (first seen 2026-09-30)
+GONE Senior Systems Engineer - Electrical Engineering (first seen 2026-09-30)
+GONE Field Sales and Marketing Representative - Palm Beach Gardens, FL (first seen 2026-09-30)
+GONE Prototype Machinist A (first seen 2026-09-30)
+GONE Team Lead - Distribution (first seen 2026-09-30)
+GONE Design Engineer II (first seen 2026-09-30)
+GONE Design Engineer II (first seen 2026-09-30)
+GONE … and 183 more (state file)
+(2026-11-30T19:49:16)
+
