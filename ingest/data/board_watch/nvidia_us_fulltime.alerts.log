@@ -3534,3 +3534,19 @@ REPOSTED Principal Firmware Engineer – Server Manageability and Observability 
 REPOSTED Manager, Systems Software (label reset 4d→1d)
 (2026-11-30T19:56:16)
 
+board-watch nvidia_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NVIDIA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-11-30T23:41:43)
+
+NVIDIA board-watch 2026-11-30: +7 new, -0 gone (20 active [nvidia_us_fulltime])
+NEW Senior Business Intelligence Analyst - Corporate Finance | US, CA, Santa Clara | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Business-Intelligence-Analyst---Corporate-Finance_JR2026577
+NEW Senior Platform Engineer, Network Infrastructure - DGX Cloud | 6 Locations | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Platform-Engineer--Network-Infrastructure---DGX-Cloud_JR2021436
+NEW Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120
+NEW Senior SoC Architect, RAS | 3 Locations | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-SoC-Architect--RAS_JR2024446
+NEW IT Advisory Engineer | US, CA, Santa Clara | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007
+NEW Senior Platform Engineer, AI Platform Security | 6 Locations | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Platform-Engineer--AI-Platform-Security_JR2030762
+NEW Senior Account Manager - Financial Services | 3 Locations | Posted Today | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-NY-Remote/Senior-Account-Manager---Financial-Services_JR2030348
+REPOSTED (2)
+REPOSTED Emulation Front-End Infrastructure Engineer (label reset 16d→0d)
+REPOSTED Senior Storage Infrastructure Software Engineer - EDA Infrastructure (label reset 1d→0d)
+(2026-11-30T23:41:43)
+
