@@ -1,8 +1,8 @@
 {
  "label": "beone_us_fulltime",
  "rows": 214,
- "kept": 205,
- "new": 9,
+ "kept": 214,
+ "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 15,
@@ -14,5 +14,5 @@
  "state_rows": 337,
  "banded": 1,
  "lca_pools": 56,
- "snapshot": "2026-11-29"
+ "snapshot": "2026-11-30"
 }
