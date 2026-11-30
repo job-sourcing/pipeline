@@ -496,3 +496,10 @@ GONE Staff Software Engineer - Unpublished R&D Product (Australia-Based; Relocat
 board-watch riotgames_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Riot+Games&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-28T15:54:37)
 
+Riot Games board-watch 2026-11-30: +1 new, -3 gone (134 active [riotgames_us_fulltime])
+NEW Principal Product Data Scientist | Los Angeles, USA | Posted Today | https://www.riotgames.com/en/work-with-us/job/8415160?gh_jid=8415160
+GONE Director, Machine Learning Engineering - AI Foundations (first seen 2026-11-10)
+GONE Software Engineer - League of Legends (first seen 2026-11-03)
+GONE Software Engineer - Riot Operations Center (SRE) (first seen 2026-11-23)
+(2026-11-30T19:50:22)
+

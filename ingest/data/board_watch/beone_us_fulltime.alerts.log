@@ -1287,3 +1287,13 @@ board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client 
 board-watch beone_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=BeOne+Medicines&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-30T03:00:31)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-11-30T19:47:13)
+
+BeOne Medicines board-watch 2026-11-30: +0 new, -0 gone (240 active [beone_us_fulltime])
+REPOSTED (3)
+REPOSTED Sr. Principal Software and AI Engineer (label reset 30+d→0d, startDate +45d)
+REPOSTED Franchise Head Solid Tumors (label reset 30+d→0d, startDate +47d)
+REPOSTED Associate Director, Regulatory Affairs, Japan (label reset 15d→0d, startDate +41d)
+(2026-11-30T19:55:02)
+

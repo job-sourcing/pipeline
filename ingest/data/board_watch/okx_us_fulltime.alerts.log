@@ -885,3 +885,14 @@ REPOSTED Director, Global Treasury Services (label reset 199d→58d)
 REPOSTED Senior Product Designer, Fiat/Earn (label reset 40d→34d)
 (2026-11-29T15:55:59)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-11-30T19:48:40)
+
+OKX board-watch 2026-11-30: +1 new, -1 gone (269 active [okx_us_fulltime])
+NEW Senior/Staff Software Engineer, Liquidity Platform | Hong Kong, Hong Kong SAR; Singapore, Singapore; Singapore  | Posted 167 Days Ago | https://job-boards.greenhouse.io/okx/jobs/7774178003
+GONE Specialist, Legal Response  (first seen 2026-10-27)
+REPOSTED (2)
+REPOSTED Senior Product Designer, Global Exchange (label reset 1084d→80d)
+REPOSTED Staff Software Engineer, Mobile Security (label reset 147d→94d)
+(2026-11-30T19:48:40)
+
