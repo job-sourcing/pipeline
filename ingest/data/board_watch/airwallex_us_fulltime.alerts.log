@@ -1281,3 +1281,17 @@ REPOSTED Manager, FCC Monitoring & Testing, Americas (label reset 34d→0d)
 board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-30T23:38:17)
 
+Airwallex board-watch 2026-12-01: +9 new, -2 gone (481 active [airwallex_us_fulltime])
+NEW Staff Product Designer, Design Systems | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/9e3fe3e8-0300-4b82-b351-a2620f294b74
+NEW Staff Product Designer, Design Systems | US - San Francisco | Posted Today | https://jobs.ashbyhq.com/airwallex/876be0a8-7dfc-4498-a0a2-514e367ca574
+NEW Senior Manager, Payment Optimization | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/ab1ed29e-88d2-4357-9fe6-d98224770ab8
+NEW Senior Manager, Payment Optimization | US - San Francisco; {'location': 'US - Seattle', 'address': {'postalAddress': {'addressRegion': 'Washington', 'addressCountry': 'United States', 'addressLocality': 'Seattle'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/0fdb7e5b-907b-4ced-a89d-e91b961df353
+NEW GTM Partnerships Manager, SME & Growth (Based in Singapore) | TH - Bangkok | Posted Today | https://jobs.ashbyhq.com/airwallex/179abee7-f187-46cf-8861-9fc3ee661786
+NEW GTM Partnerships Manager, SME & Growth (Based in Singapore) | PH - Manila | Posted Today | https://jobs.ashbyhq.com/airwallex/233ecf0e-2f8b-4626-a1fc-b8e902625028
+NEW Senior Manager, Payment Optimization | UK - London | Posted Today | https://jobs.ashbyhq.com/airwallex/42f43787-0a4e-4254-a184-8b2bf5fe2d54
+NEW Senior Manager, Payment Optimization | NL - Amsterdam | Posted Today | https://jobs.ashbyhq.com/airwallex/40bff5c4-c46a-41bf-85a9-45314f30436e
+NEW Inbound Sales Representative, SME & Growth | VN - Ho Chi Minh City; {'location': 'VN - Hanoi', 'address': {'postalAddress': {'addressCountry': 'Vietnam', 'addressLocality': 'Hanoi'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/1836997b-490c-4d0d-9fe8-3818bacc9175
+GONE GTM Partnerships Manager, SME & Growth (first seen 2026-10-07)
+GONE Sales Development (Lead Generation) - SME & Growth, Hong Kong (first seen 2026-10-28)
+(2026-12-01T10:11:12)
+
