@@ -612,3 +612,11 @@ Fuyao Glass America board-watch 2026-11-30: +0 new, -1 gone (178 active [fuyao_u
 GONE Container Management Specialist - Logistics-Transportation Dept (first seen 2026-11-30)
 (2026-11-30T23:39:18)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-01T10:11:18)
+
+Fuyao Glass America board-watch 2026-12-01: +0 new, -2 gone (176 active [fuyao_us_fulltime])
+GONE Continuous Improvement Specialist (first seen 2026-09-27)
+GONE Allocation Forklift (first seen 2026-09-27)
+(2026-12-01T10:11:18)
+
