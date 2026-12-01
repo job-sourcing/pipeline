@@ -729,3 +729,12 @@ NEW Senior Manager, Retail Marketing | Culver City, CA | 2026-11-30 | https://po
 GONE Retail Area Manager - Philadelphia (first seen 2026-10-23)
 (2026-11-30T23:39:36)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-01T10:13:03)
+
+Pop Mart board-watch 2026-12-01: +0 new, -3 gone (179 active [popmart_us_fulltime])
+GONE  (first seen 2026-10-02)
+GONE Store Manager (Bondi Junction) (first seen 2026-11-18)
+GONE Sales Associate (SM Nuvali) (first seen 2026-11-16)
+(2026-12-01T10:13:03)
+

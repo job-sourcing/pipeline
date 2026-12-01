@@ -760,3 +760,17 @@ board-watch tencent_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Clien
 board-watch tencent_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs)
 (2026-11-30T23:44:11)
 
+board-watch tencent_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Tencent&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-01T10:14:51)
+
+Tencent board-watch 2026-12-01: +6 new, -0 gone (39 active [tencent_us_fulltime])
+NEW Backend Engineer Intern (AI Agent) | Singapore-CapitaSky | Posted Today | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Backend-Engineer-Intern--AI-Agent-_R108442
+NEW Media Services Solution Architect Intern — Korea | S.Korea-Seoul | Posted Yesterday | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Media-Services-Solution-Architect-Intern---Korea_R108444
+NEW Tencent Cloud –  Senior Channel Sales Executive (Malaysia) | Malaysia-Kuala Lumpur | Posted Yesterday | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/Tencent-Cloud---Senior-Strategic-Sales-Executive--Malaysia-_R106745
+NEW Channel Sales Manager, Cloud & AI | France-Paris | Posted Yesterday | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/France-Paris/Channel-Sales-Manager--Cloud---AI_R108410
+NEW AI Compute Intern | Singapore-CapitaSky | Posted Yesterday | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/AI-Compute-Intern_R108149
+NEW Senior Associate / Associate, Global Communications | Singapore-CapitaSky | Posted Yesterday | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Senior-Associate---Associate--Global-Communications_R108424-1
+REPOSTED (1)
+REPOSTED Tencent Cloud – Senior Solution Architect, Big Data & AI (label reset 3d→1d)
+(2026-12-01T10:14:51)
+
