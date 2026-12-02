@@ -1091,3 +1091,27 @@ board-watch jd_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Err
 board-watch jd_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs)
 (2026-12-01T10:13:40)
 
+board-watch jd_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=JD.com&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:42:50)
+
+JD.com board-watch 2026-12-02: +11 new, -0 gone (40 active [jd_us_fulltime])
+NEW Account Manager | 2 Locations | Posted Today — 25 applicants | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/USA-California-Fontana/Account-Manager_JR104429
+NEW Transfer Pricing Tax Senior Manager | GBR-London | Posted Today | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-London/Transfer-Pricing-Tax-Senior-Manager_JR104717-1
+NEW Finance Business Partner | DEU-North Rhine-Westphalia-Düsseldorf | Posted Today | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/DEU-North-Rhine-Westphalia-Dsseldorf/Finance-Business-Partner_JR104815
+NEW Logistics Sales 物流销售 | KOR-Seoul Special City-Seoul | Posted Today | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/KOR-Seoul-Special-City-Seoul/Logistics-Sales-_JR104735
+NEW Outbound Team Leader | JPN-Chiba Prefecture-Urayasu City | 2026-12-01 — 25 applicants | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/JPN-Chiba-Prefecture-Urayasu-City/Outbound-Team-Leader_JR104227
+NEW Delivery Station Team leader | BEL-Flemish Brabant-Willebroek | 2026-11-30 | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/BEL-Flemish-Brabant-Willebroek/Delivery-Station-Team-leader_JR104796
+NEW Outbound Team Leader (PM shift) | GBR-England-Bedfordshire-Bedford | Posted Yesterday | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-England-Bedfordshire-Bedford/Outbound-Team-Leader--PM-shift-_JR104804
+NEW Health & Safety Trainer | GBR-England-Buckinghamshire-Milton Keynes; GBR-England-Bedfordshire-Luton | 2026-11-30 | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-England-Buckinghamshire-Milton-Keynes/Health---Safety-Trainer_JR104801
+NEW Health and Safety Coordinator | 2 Locations | Posted Yesterday | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-England-Buckinghamshire-Milton-Keynes/Health-and-Safety-Coordinator_JR104802
+NEW Lean Improvement - Cost & Efficiency | GBR-England-Buckinghamshire-Milton Keynes | Posted Yesterday | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-England-Buckinghamshire-Milton-Keynes/Lean-Improvement---Cost---Efficiency_JR104803
+NEW Trust & Safety Operations Specialist – IP & Infringement (Brand Gating) | GBR-London | Posted Yesterday | https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/GBR-London/Trust---Safety-Operations-Specialist---IP---Infringement--Brand-Gating-_JR104687
+REPOSTED (6)
+REPOSTED Chef d'équipe logistique température dirigée (label reset 30+d→0d, startDate +69d)
+REPOSTED Data Analysis (label reset 10d→0d, startDate +26d)
+REPOSTED Sales (label reset 30+d→0d, startDate +250d)
+REPOSTED Sales Manager (label reset 6d→0d)
+REPOSTED Channel Marketing Manager - UK (label reset 3d→1d)
+REPOSTED Teamleider Distributiecentrum (Grootgoed) (label reset 9d→1d)
+(2026-12-02T03:42:50)
+

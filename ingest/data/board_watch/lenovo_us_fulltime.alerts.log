@@ -1107,3 +1107,28 @@ GONE Continuous improvement manager (first seen 2026-09-27)
 board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-01T10:11:21)
 
+board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:44:20)
+
+Lenovo board-watch 2026-12-02: +9 new, -10 gone (260 active [lenovo_us_fulltime])
+NEW Product Management Intern - Summer 2027 | Chicago, Illinois, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554
+NEW Executive Administrative Partner | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Executive-Administrative-Partner/84564
+NEW ISG Strategic Sales | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/ISG-Strategic-Sales-Chicago/82427
+NEW PMO Governance Lead | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/PMO-Governance-Lead/84244
+NEW Sr. Technical Product Manager, Serviceability & Problem Determination | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Technical-Product-Manager-Serviceability-Problem-Determination/84373
+NEW Advisory Engineer, AI Cybersecurity | Morrisville, North Carolina, United States of America | 2026-10-29 — 27 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/Advisory-Engineer-AI-Cybersecurity/83084
+NEW Platform Test Engineer | Whitsett, North Carolina, United States of America | 2026-06-29 | https://jobs.lenovo.com/en_US/careers/JobDetail/Platform-Test-Engineer/79234
+NEW Director, Hardware Technology & Engineering — Tech Incubation | Morrisville, North Carolina, United States of America | 2026-12-01 — 25 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/Director-Hardware-Technology-Engineering-Tech-Incubation/84565
+NEW Strategic Program Management | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Strategic-Program-Management/84184
+GONE Express Marketing Program Manager (first seen 2026-11-11)
+GONE NA Senior Marketing Manager of Infrastructure Solutions Group (first seen 2026-11-11)
+GONE Travel Manager, US (first seen 2026-09-27)
+GONE Sr. Product Manager – Option and Sustaining Portfolio Planner (first seen 2026-10-28)
+GONE Sr. Channel Manager, CDW Public Sector & Small Business (first seen 2026-11-06)
+GONE Segment Product Manager (first seen 2026-09-27)
+GONE IT Services Sales -Manufacturing Vertical Global Leader (first seen 2026-09-27)
+GONE Investment Analyst (first seen 2026-10-01)
+GONE Software Multi-Modal UX Input Designer (first seen 2026-09-27)
+GONE Customer Insights Analyst (first seen 2026-11-23)
+(2026-12-02T03:44:20)
+
