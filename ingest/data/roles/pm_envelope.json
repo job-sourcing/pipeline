@@ -7,7 +7,7 @@
   "careerjet": "error:product mana:HTTPError",
   "jooble": "ok",
   "indeed": "ok",
-  "li_keyword": "blocked:429:product owne",
+  "li_keyword": "ok",
   "yc": "ok",
   "wellfound": "ok",
   "hn": "ok",
@@ -17,16 +17,16 @@
   "muse": "error:HTTPError",
   "usajobs": "ok:relay",
   "himalayas": "ok",
-  "seed_envelope": "ok:12059/13221"
+  "seed_envelope": "ok:12081/13150"
  },
  "layers": {
-  "l0": 234,
-  "l1.5": 7399,
+  "l0": 233,
+  "l1.5": 7404,
   "?": 0,
-  "l1": 60,
-  "l2": 1147
+  "l1": 70,
+  "l2": 1074
  },
- "ran_at": "2026-12-01T00:34:45Z",
+ "ran_at": "2026-12-02T09:40:59Z",
  "queries": [
   "product manager",
   "senior product manager",
@@ -36,50 +36,50 @@
   "head of product",
   "product owner"
  ],
- "rows_kept": 13150,
- "rows_dropped": 555,
+ "rows_kept": 13176,
+ "rows_dropped": 659,
  "counters": {
-  "family_other": 2852,
-  "nontech_gate": 512,
-  "dedup_merge": 4320,
-  "usgate_non_us": 22,
-  "pending_sector": 6188,
-  "staffing_repost": 2082,
-  "employer_anonymized": 460,
-  "dedup_dateless": 145,
-  "residual_dup_est": 6716,
+  "family_other": 2774,
+  "nontech_gate": 610,
+  "dedup_merge": 4219,
+  "usgate_non_us": 34,
+  "pending_sector": 5994,
+  "staffing_repost": 2011,
+  "employer_anonymized": 332,
+  "dedup_dateless": 147,
+  "residual_dup_est": 6715,
   "g1b_title": 31,
-  "screening_post": 12,
-  "seed_rows_in": 12059,
-  "seed_dup_absorbed": 2023,
-  "seed_dup_residual": 10034,
-  "roster_kept": 2777,
-  "agency_pending": 1427,
-  "res7_merge": 344,
-  "cross_src_merge": 83,
-  "jd_cache_hits": 1393,
-  "jd_seed_admitted": 1323,
-  "url_identity_merge": 555
+  "screening_post": 18,
+  "seed_rows_in": 12081,
+  "seed_dup_absorbed": 1676,
+  "seed_dup_residual": 10401,
+  "roster_kept": 2862,
+  "agency_pending": 1353,
+  "res7_merge": 476,
+  "cross_src_merge": 68,
+  "jd_cache_hits": 1363,
+  "jd_seed_admitted": 1313,
+  "url_identity_merge": 534
  },
- "seniority_conflicts": 1,
- "title_conflicts": 4,
+ "seniority_conflicts": 0,
+ "title_conflicts": 7,
  "day_delta_histogram": {
-  "re7": 344,
-  "xs1": 35,
-  "xs2": 44,
-  "xs3": 4,
-  "1": 7,
-  "0": 69
+  "re7": 476,
+  "xs1": 34,
+  "xs2": 32,
+  "0": 66,
+  "1": 8,
+  "xs3": 2
  },
- "dedup_merges": 4320,
+ "dedup_merges": 4219,
  "family_histogram": {
   "adjacent": 1096,
-  "pm": 12054
+  "pm": 12080
  },
  "seniority_histogram": {
-  "mid": 5505,
-  "senior": 4735,
-  "director+": 2580,
-  "junior": 330
+  "mid": 5509,
+  "senior": 4740,
+  "director+": 2596,
+  "junior": 331
  }
 }
