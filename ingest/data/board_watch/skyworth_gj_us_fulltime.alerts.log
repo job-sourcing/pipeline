@@ -12,3 +12,9 @@ board-watch skyworth_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gj
 board-watch skyworth_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:skyworth: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-11-01T16:58:48)
 
+board-watch skyworth_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:skyworth: firecrawl scrape failed (http402) — failing loudly, state untouched)
+(2026-12-02T08:20:11)
+
+board-watch skyworth_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:skyworth: firecrawl scrape failed (http402) — failing loudly, state untouched)
+(2026-12-02T08:22:18)
+
