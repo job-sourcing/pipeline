@@ -113,3 +113,6 @@ Mattson Technology board-watch 2026-12-02: +0 new, -1 gone (31 active [mattson_u
 GONE Field Service Engineer 3 (first seen 2026-10-20)
 (2026-12-02T03:41:20)
 
+board-watch mattson_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Mattson+Technology&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T08:14:42)
+
