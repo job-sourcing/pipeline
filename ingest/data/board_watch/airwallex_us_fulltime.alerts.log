@@ -1333,3 +1333,13 @@ GONE Senior Software Engineer, Growth (first seen 2026-10-19)
 board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-02T08:24:58)
 
+Airwallex board-watch 2026-12-02: +5 new, -2 gone (482 active [airwallex_us_fulltime])
+NEW Sales Development Representative, SME & Growth | LT - Vilnius | Posted Today | https://jobs.ashbyhq.com/airwallex/9db703cc-e135-4760-ad3a-d1e11d9b4723
+NEW Senior Manager, Sales, SME & Growth, US | US - San Francisco; {'location': 'US - New York', 'address': {'postalAddress': {'postalCode': '10003', 'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today — 25 applicants | https://jobs.ashbyhq.com/airwallex/a823e80c-0a23-4abb-93e6-e59e72365bcc
+NEW Senior Manager, Sales, SME & Growth, US | US - Remote | Posted Today — 25 applicants | https://jobs.ashbyhq.com/airwallex/3d3674e2-3139-4728-ba1a-ee340ba066b0
+NEW Account Executive, SME & Growth (Italy) | ES - Barcelona | Posted Today | https://jobs.ashbyhq.com/airwallex/d2724bb0-8141-4174-ad33-2b0120ee4c7e
+NEW Growth Account Manager, SME & Growth | ES - Barcelona | Posted Today | https://jobs.ashbyhq.com/airwallex/41020872-6e0d-4a50-a122-af066c6fee7d
+GONE Manager, Growth Strategy & Operations (Funnel & Analytics) (first seen 2026-11-17)
+GONE Senior Manager, Growth Strategy & Operations  (first seen 2026-10-23)
+(2026-12-02T17:02:39)
+
