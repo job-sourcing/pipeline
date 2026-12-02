@@ -118,3 +118,12 @@ NEW Corporate FP&A Manager | El Segundo, California, United States | Posted 107 
 board-watch faradayfuture_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Faraday+Future&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-11-20T18:48:52)
 
+board-watch faradayfuture_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Faraday+Future&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:42:21)
+
+Faraday Future board-watch 2026-12-02: +3 new, -0 gone (68 active [faradayfuture_us_fulltime])
+NEW Deputy Head, B2B Sales | El Segundo, California, United States | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/faradayfuture/jobs/8221597003
+NEW Lead Generation and Management Specialist | El Segundo, California, United States | Posted 1 Days Ago | https://job-boards.greenhouse.io/faradayfuture/jobs/8221605003
+NEW Senior Manager, Super Retail Channel | El Segundo, California, United States | Posted 1 Days Ago | https://job-boards.greenhouse.io/faradayfuture/jobs/8221562003
+(2026-12-02T03:42:21)
+

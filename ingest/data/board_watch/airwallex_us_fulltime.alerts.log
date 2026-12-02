@@ -1295,3 +1295,33 @@ GONE GTM Partnerships Manager, SME & Growth (first seen 2026-10-07)
 GONE Sales Development (Lead Generation) - SME & Growth, Hong Kong (first seen 2026-10-28)
 (2026-12-01T10:11:12)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:39:12)
+
+Airwallex board-watch 2026-12-02: +10 new, -10 gone (481 active [airwallex_us_fulltime])
+NEW Senior GTM Partnerships Manager, SME & Growth, ES | ES - Barcelona | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/6f9ab4ab-925d-45be-87eb-705d48db232e
+NEW Account Executive, Commercial | CA - Toronto | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/d37aa184-6702-4ce3-b901-4fd3b801557c
+NEW Account Executive, Commercial | CA - Ottawa | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/f9cf2cf8-6c3b-4376-a3c8-c5510bc6ded2
+NEW Account Executive, SME & Growth | CA - Toronto | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/865c3692-ef72-4694-85cc-7c32ef3e1cb4
+NEW Manager, FCC Monitoring & Testing, Americas | US - Remote | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/b29a724e-3c44-4c4b-a4d5-e9869fd315a7
+NEW Head of SME & Growth, Canada | CA - Toronto | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/51373fb2-c2b9-44ea-822e-8587c722de5e
+NEW Bilingual Account Executive, SME & Growth, Ottawa | CA - Ottawa | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/5d0d003e-6ce3-4735-afd8-4d9f8c7e0612
+NEW Manager, Revenue Strategy & Operations, Canada | CA - Toronto | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/de4dd643-e827-45c8-8573-7ff6caa2f554
+NEW Senior Manager, FX Operations, Brazil | BZ - Sao Paulo | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/2c933369-629a-4b64-9acc-9619b0b8597a
+NEW Bilingual Account Executive, SME & Growth | CA - Toronto | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/bf55106e-44a5-4645-ad3d-f53fab1bce2a
+GONE Head of SME & Growth, Canada (first seen 2026-10-07)
+GONE Engineering Manager, Financial Platform (first seen 2026-10-07)
+GONE Account Executive, SME & Growth (first seen 2026-10-07)
+GONE Bilingual Account Executive, SME & Growth (first seen 2026-10-16)
+GONE Senior Software Engineer, New Products  (first seen 2026-10-07)
+GONE Senior Manager, FCC Monitoring (first seen 2026-10-02)
+GONE Bilingual Account Executive, SME & Growth, Ottawa (first seen 2026-10-22)
+GONE Manager, FCC Monitoring & Testing, Americas (first seen 2026-10-28)
+GONE Account Executive, Commercial (first seen 2026-11-16)
+GONE Account Executive, Commercial (first seen 2026-11-16)
+REPOSTED (3)
+REPOSTED Senior Regulatory Counsel, Americas (label reset 97d→1d)
+REPOSTED Account Executive, Startups (label reset 27d→0d)
+REPOSTED Account Manager, SME & Growth (label reset 64d→0d)
+(2026-12-02T03:39:12)
+

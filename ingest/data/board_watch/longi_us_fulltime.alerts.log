@@ -6,3 +6,6 @@ NEW Sales Manager | Algiers, Algeria | Posted 923 Days Ago | https://www.longi.c
 board-watch longi_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='website-console.longi.com', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
 (2026-11-19T16:07:56)
 
+board-watch longi_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='website-console.longi.com', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-02T03:42:49)
+
