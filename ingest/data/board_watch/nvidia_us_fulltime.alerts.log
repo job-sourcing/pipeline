@@ -3562,3 +3562,47 @@ board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client
 board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs)
 (2026-12-02T03:47:38)
 
+board-watch nvidia_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NVIDIA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T08:21:58)
+
+NVIDIA board-watch 2026-12-02: +40 new, -0 gone (160 active [nvidia_us_fulltime])
+NEW Director, Network Delivery and Security | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Network-Delivery-and-Security_JR2030448
+NEW Senior Machine Learning Engineer, Data Curation - Autonomous Vehicles | 3 Locations | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Machine-Learning-Engineer--Data-Curation---Autonomous-Vehicles_JR2030694
+NEW Senior Hardware System Engineer | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Hardware-System-Engineer_JR2029646
+NEW Senior Software Engineer - AV Platform | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer---AV-Platform_JR2030919
+NEW Demand Planning Analyst | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Demand-Planning-Analyst_JR2030057
+NEW Senior System Software Engineer | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer_JR2030938
+NEW Verification and Validation Engineer - New College Grad 2026 | US, TX, Austin | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676
+NEW Demand Planning Analyst | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Demand-Planning-Analyst_JR2029738
+NEW Sales Operations Solution Analyst | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Sales-Operations-Solution-Analyst_JR2030524
+NEW Senior ATE Test Development Engineer | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-ATE-Test-Development-Engineer_JR2025678
+NEW System Test Engineer | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Test-Engineer_JR2025680-1
+NEW Debug System Engineer, Datacenter | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Debug-System-Engineer--Datacenter_JR2025710
+NEW Product Quality Engineer | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Quality-Engineer_JR2023292
+NEW System Level Test Engineer | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Level-Test-Engineer_JR2026649
+NEW Senior Silicon Failure Analysis Engineer | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Silicon-Failure-Analysis-Engineer_JR2030635
+NEW Senior Structure Test Engineer | 2 Locations | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Structure-Test-Engineer_JR2030542
+NEW Senior Manager, Operations - AI Security, Compliance and Governance | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Manager--Operations---AI-Security--Compliance-and-Governance_JR2029051
+NEW Senior Service Logistics Analyst – Order Fulfillment | US, TX, Remote | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-TX-Remote/Senior-Service-Logistics-Analyst---Order-Fulfillment_JR2030074
+NEW Senior Service Logistics Analyst – Reverse Logistics | US, TX, Remote | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-Service-Logistics-Analyst---Reverse-Logistics_JR2030075
+NEW Director, Refurbished CM Operations | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Director--Refurbished-CM-Operations_JR2030479
+NEW Senior Service Supply Planning Analyst | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Service-Supply-Planning-Analyst_JR2030155
+NEW Strategy and Business Development Manager - NCP and ISV | 2 Locations | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Strategy-and-Business-Development-Manager---NCP-and-ISV_JR2030211-1
+NEW Senior Software Engineer - DGX Cloud Production Engineering | US, CA, Remote; US, NC, Remote; US, TX, Remote; US, CO, Remote; US, WA, Remote; US, Remote | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Production-Engineer---DGX-Cloud_JR2018101
+NEW Manager, Data Operations | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Data-Operations_JR2030206
+NEW Senior Hardware Systems Engineer | US, CA, Santa Clara | 2026-12-01 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Hardware-Systems-Engineer_JR2016589
+NEW … and 15 more (newposts.jsonl)
+REPOSTED (17)
+REPOSTED Senior Circuit Design Engineer (label reset 16d→1d)
+REPOSTED Director, Production Test Operations Engineering (label reset 16d→1d)
+REPOSTED Senior Manager, Network Automation and Intelligence Platforms (label reset 16d→1d)
+REPOSTED Principal Engineer, Security Architecture - DGX Cloud (label reset 1d→1d)
+REPOSTED Distinguished Engineer, Security Architecture  - DGX Cloud (label reset 9d→1d, startDate +71d)
+REPOSTED Senior HPC Storage Engineer - EDA Infrastructure (label reset 1d→1d)
+REPOSTED HPC Operations Engineer - EDA Infrastructure (label reset 1d→1d)
+REPOSTED Senior Software Engineer, Core Infrastructure Services - DGX Cloud (label reset 9d→1d)
+REPOSTED ASIC Verification Engineer (label reset 16d→1d)
+REPOSTED Senior Security Firmware Engineer, Data Center Systems (label reset 3d→1d)
+REPOSTED … and 7 more (reposts.jsonl)
+(2026-12-02T08:21:58)
+

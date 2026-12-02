@@ -902,3 +902,16 @@ board-watch gea_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Er
 board-watch gea_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/GE_Appliances/jobs)
 (2026-12-02T03:47:32)
 
+board-watch gea_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GE+Appliances&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T08:17:32)
+
+GE Appliances board-watch 2026-12-02: +5 new, -0 gone (20 active [gea_us_fulltime])
+NEW HVAC Technician | USA, Decatur, AL | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/HVAC-Technician_REQ-27445-1
+NEW Senior Process Improvement Engineer – 2nd shift | USA, Louisville, KY | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Senior-Process-Improvement-Engineer---2nd-shift_REQ-27441
+NEW Senior Process Improvement Engineer – 2nd shift | USA, Louisville, KY | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Senior-Process-Improvement-Engineer---2nd-shift_REQ-27438
+NEW Senior Manager, Manufacturing Operations | USA, Camden, SC | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Camden-SC/Senior-Manager--Manufacturing-Operations_REQ-27436-1
+NEW Senior Area Sales Manager - Retail (Minneapolis, MN) | USA, Minneapolis, MN | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Minneapolis-MN/Senior-Area-Sales-Manager---Retail--Minneapolis--MN-_REQ-27148-1
+REPOSTED (1)
+REPOSTED Financial Analyst (SS Accounting) (label reset 6d→1d)
+(2026-12-02T08:17:32)
+
