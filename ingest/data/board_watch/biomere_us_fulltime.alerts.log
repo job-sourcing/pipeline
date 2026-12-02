@@ -26,3 +26,9 @@ board-watch biomere_us_fulltime FAILED: list fetch crashed (RuntimeError: jazzhr
 board-watch biomere_us_fulltime FAILED: list fetch crashed (RuntimeError: jazzhr:biomere: 200 but no list-group items and no openings heading — shape anomaly; refusing)
 (2026-12-02T03:45:24)
 
+board-watch biomere_us_fulltime FAILED: list fetch crashed (RuntimeError: jazzhr:biomere: 200 but no list-group items and no openings heading — shape anomaly; refusing)
+(2026-12-02T08:13:15)
+
+board-watch biomere_us_fulltime FAILED: list fetch crashed (RuntimeError: jazzhr:biomere: 200 but no list-group items and no openings heading — shape anomaly; refusing)
+(2026-12-02T08:17:06)
+
