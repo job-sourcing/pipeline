@@ -205,3 +205,6 @@ NEW Talent Acquisition Partner – Life Sciences | USA |  — 70 applicants | ht
 GONE Talent Acquisition Partner – CRO/CDMO (first seen 2026-10-23)
 (2026-12-01T10:12:46)
 
+board-watch pharmaron_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pharmaron&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:40:13)
+

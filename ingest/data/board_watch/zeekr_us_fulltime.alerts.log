@@ -182,3 +182,10 @@ GONE Network Development Project Manager​ (6-months contract/freelance) (first
 board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-01T10:15:35)
 
+board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-02T03:43:16)
+
+Zeekr board-watch 2026-12-02: +1 new, -0 gone (35 active [zeekr_us_fulltime])
+NEW Social Media & Content Specialist | Copenhagen, Denmark | 2026-12-01 | https://zeekreu.teamtailor.com/jobs/8819215-social-media-content-specialist
+(2026-12-02T03:43:16)
+
