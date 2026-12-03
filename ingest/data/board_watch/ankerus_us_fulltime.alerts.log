@@ -111,3 +111,6 @@ Anker (US) board-watch 2026-12-03: +1 new, -0 gone (96 active [ankerus_us_fullti
 NEW Recruiter 1 | Seattle | 2026-10-30 | https://anker-in.jobs.feishu.cn/index/position/7702326688718162186/detail
 (2026-12-03T12:51:33)
 
+board-watch ankerus_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anker+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T21:10:37)
+
