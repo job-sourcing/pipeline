@@ -198,3 +198,12 @@ GONE Sales Operations Specialist (first seen 2026-11-04)
 board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-03T08:24:42)
 
+board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T12:55:40)
+
+Zeekr board-watch 2026-12-03: +0 new, -3 gone (33 active [zeekr_us_fulltime])
+GONE Regional Key Account Manager (South/Southwest) (first seen 2026-10-21)
+GONE After Sales Commercial Revenue Manager (first seen 2026-10-11)
+GONE Marketing Internship (first seen 2026-10-11)
+(2026-12-03T12:55:40)
+
