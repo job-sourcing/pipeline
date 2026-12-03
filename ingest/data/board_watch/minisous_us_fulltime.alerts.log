@@ -1214,3 +1214,16 @@ GONE Seasonal Part-Time Sales Associate (first seen 2026-10-23)
 board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-03T12:53:28)
 
+MINISO (US) board-watch 2026-12-03: +2 new, -8 gone (920 active [minisous_us_fulltime])
+NEW Part-Time Sales Associate | US-GA-Suite 4180 Atlanta |  | https://careers-miniso-us.icims.com/jobs/5002/part-time-sales-associate/job?in_iframe=1
+NEW Seasonal Part-Time Sales Associate | US-VA-Woodbridge |  | https://careers-miniso-us.icims.com/jobs/5001/seasonal-part-time-sales-associate/job?in_iframe=1
+GONE Store Manager (first seen 2026-12-02)
+GONE Part-Time Shift Leader (first seen 2026-11-21)
+GONE Part-Time Sales Associate (first seen 2026-11-21)
+GONE Assistant Store Manager (first seen 2026-11-10)
+GONE Temporary Part-Time Shift Leader (first seen 2026-11-10)
+GONE Temporary Part-Time Sales Associate (first seen 2026-11-10)
+GONE Temporary Part-Time Shift Leader (first seen 2026-10-31)
+GONE Temporary Part-Time Sales Associate (first seen 2026-10-28)
+(2026-12-03T21:17:07)
+

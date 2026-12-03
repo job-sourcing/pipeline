@@ -338,3 +338,9 @@ GONE Customs Trade Compliance Expert (first seen 2026-11-23)
 board-watch genscript_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GenScript&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-03T12:53:12)
 
+GenScript board-watch 2026-12-03: +0 new, -1 gone (73 active [genscript_us_fulltime])
+GONE Logistics Coordinator (Onsite) (first seen 2026-10-07)
+REPOSTED (1)
+REPOSTED Intern - HR Generalist (label reset 37d→16d)
+(2026-12-03T21:15:38)
+
