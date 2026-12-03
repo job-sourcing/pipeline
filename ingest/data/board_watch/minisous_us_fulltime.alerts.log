@@ -1211,3 +1211,6 @@ GONE Part-Time Shift Leader (first seen 2026-10-23)
 GONE Seasonal Part-Time Sales Associate (first seen 2026-10-23)
 (2026-12-03T08:25:19)
 
+board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T12:53:28)
+
