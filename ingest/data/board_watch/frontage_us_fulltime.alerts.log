@@ -163,3 +163,6 @@ Frontage Laboratories board-watch 2026-12-03: +1 new, -0 gone (91 active [fronta
 NEW Animal Research Technician III | Vancouver, BC, Vancouver, BC, CA | 2026-12-03 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0fad767f-f389-40ea-b2d1-d8df05098476&ccId=19000101_000001&jobId=9203190429670_6&lang=en_US
 (2026-12-03T08:21:08)
 
+board-watch frontage_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Frontage+Laboratories&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T21:11:36)
+
