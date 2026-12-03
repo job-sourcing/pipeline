@@ -330,3 +330,8 @@ REPOSTED Intern - HR Generalist (label reset 35d→15d)
 board-watch genscript_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GenScript&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-02T17:03:16)
 
+GenScript board-watch 2026-12-03: +1 new, -1 gone (74 active [genscript_us_fulltime])
+NEW Customs Trade Compliance Expert | Piscataway, New Jersey, United States | Posted 1 Days Ago | https://job-boards.greenhouse.io/genscript/jobs/5314503007
+GONE Customs Trade Compliance Expert (first seen 2026-11-23)
+(2026-12-03T08:24:04)
+

@@ -154,3 +154,10 @@ Supercell board-watch 2026-12-02: +0 new, -1 gone (22 active [supercell_us_fullt
 GONE Senior Automation Engineer (first seen 2026-10-11)
 (2026-12-02T17:07:48)
 
+board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T08:27:55)
+
+Supercell board-watch 2026-12-03: +1 new, -0 gone (23 active [supercell_us_fulltime])
+NEW Community Hub Product Lead, Community Tech | Helsinki | Posted Today | https://jobs.ashbyhq.com/supercell/92d53867-a8fd-454f-a6b1-831740c11947
+(2026-12-03T08:27:55)
+
