@@ -1252,3 +1252,22 @@ NEW Manager, Customer Success | Boston, MA; New York City, NY; San Francisco, CA
 GONE Strategic Pursuits Lead, DACH (first seen 2026-12-02)
 (2026-12-02T17:03:35)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T08:21:32)
+
+Anthropic board-watch 2026-12-03: +8 new, -3 gone (481 active [anthropic_us_fulltime])
+NEW AI Outcomes Manager, Life Sciences | Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5498624008
+NEW EHS Lead, Hardware Research Labs | San Francisco, CA | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5497865008
+NEW External Affairs, US Federal  | Washington, DC | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5498556008
+NEW Global Entity Expansion Lead | San Francisco, CA | New York City, NY | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5498373008
+NEW Offensive Hardware Security Engineer, Platform Security | San Francisco, CA | New York City, NY | Seattle, WA | Posted 146 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5316565008
+NEW Recruiter, Communications | San Francisco, CA | New York City, NY | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5471962008
+NEW State and Local Affairs Lead, Midwest  | Remote-Friendly, United States | Posted 66 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5435343008
+NEW Strategic Account Executive, Media & Entertainment | San Francisco, CA | New York City, NY | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5498552008
+GONE Commercial Counsel, Hardware (first seen 2026-09-26)
+GONE Product Manager, Claude Marketplace (first seen 2026-10-20)
+GONE Threat Intel Manager, CBRN-E & Advanced Weapons (first seen 2026-09-19)
+REPOSTED (1)
+REPOSTED Staff+ Site Reliability Engineer, Fleet & Capacity (label reset 12d→1d)
+(2026-12-03T08:21:32)
+
