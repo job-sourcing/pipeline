@@ -1,18 +1,18 @@
 {
  "label": "okx_us_fulltime",
- "rows": 97,
+ "rows": 103,
  "kept": 96,
- "new": 1,
- "ghosts_dropped": 0,
+ "new": 7,
+ "ghosts_dropped": 1,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 173,
+ "gate_dropped": 177,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 173,
+ "gate_dropped_new": 177,
  "feed_excluded_state": 0,
- "state_rows": 270,
+ "state_rows": 280,
  "banded": 0,
  "lca_pools": 4,
- "snapshot": "2026-12-02"
+ "snapshot": "2026-12-03"
 }

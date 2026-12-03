@@ -1,18 +1,18 @@
 {
  "label": "genscript_us_fulltime",
  "rows": 47,
- "kept": 45,
- "new": 2,
- "ghosts_dropped": 2,
+ "kept": 46,
+ "new": 1,
+ "ghosts_dropped": 1,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 27,
+ "gate_dropped": 26,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 27,
+ "gate_dropped_new": 26,
  "feed_excluded_state": 0,
- "state_rows": 74,
+ "state_rows": 73,
  "banded": 16,
  "lca_pools": 48,
- "snapshot": "2026-12-02"
+ "snapshot": "2026-12-03"
 }

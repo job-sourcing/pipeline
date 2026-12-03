@@ -1,18 +1,18 @@
 {
  "label": "reolink_us_fulltime",
- "rows": 32,
- "kept": 30,
+ "rows": 30,
+ "kept": 28,
  "new": 2,
- "ghosts_dropped": 1,
+ "ghosts_dropped": 4,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 57,
+ "gate_dropped": 58,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 57,
+ "gate_dropped_new": 58,
  "feed_excluded_state": 0,
- "state_rows": 89,
+ "state_rows": 88,
  "banded": 0,
  "lca_pools": 0,
- "snapshot": "2026-12-02"
+ "snapshot": "2026-12-03"
 }

@@ -1,9 +1,9 @@
 {
  "label": "popmart_us_fulltime",
- "rows": 66,
- "kept": 65,
- "new": 1,
- "ghosts_dropped": 1,
+ "rows": 67,
+ "kept": 63,
+ "new": 4,
+ "ghosts_dropped": 3,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 114,
  "feed_excluded_state": 0,
- "state_rows": 180,
+ "state_rows": 181,
  "banded": 0,
  "lca_pools": 6,
- "snapshot": "2026-12-02"
+ "snapshot": "2026-12-03"
 }
