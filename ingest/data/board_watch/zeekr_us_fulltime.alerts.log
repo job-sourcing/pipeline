@@ -195,3 +195,6 @@ NEW International Business Development Intern | Amsterdam, Netherlands | 2026-06
 GONE Sales Operations Specialist (first seen 2026-11-04)
 (2026-12-02T17:06:24)
 
+board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T08:24:42)
+
