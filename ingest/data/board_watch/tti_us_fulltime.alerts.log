@@ -1684,3 +1684,53 @@ GONE AI Manager - Finance (first seen 2026-09-30)
 GONE Field Sales & Marketing Representative - Fergus Falls, MN (first seen 2026-09-30)
 (2026-12-02T17:04:59)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T08:22:24)
+
+Techtronic Industries board-watch 2026-12-03: +23 new, -36 gone (922 active [tti_us_fulltime])
+NEW CX Agent I | Brookfield, WI | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/CX-Agent-I_R80178
+NEW Distribution Administrator - 1st Shift | Anderson, SC | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Distribution-Administrator---1st-Shift_R80225
+NEW Emergency Services Officer I | Anderson, SC | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Emergency-Services-Officer-I_R80247
+NEW Field Sales & Marketing Representative - Beaumont, TX | Beaumont, TX | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Beaumont-TX/Field-Sales---Marketing-Representative---Beaumont--TX_R80207
+NEW Field Sales & Marketing Representative - Chaska, MN | Chaska, MN | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Chaska-MN/Field-Sales---Marketing-Representative---Chaska--MN_R80226
+NEW Field Sales & Marketing Representative - Huntsville, TX | Huntsville, TX | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Huntsville-TX/Field-Sales---Marketing-Representative---Huntsville--TX_R80210
+NEW Field Sales & Marketing Representative - Pin Oak, TX (Houston) | Houston, TX | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Houston-TX/Field-Sales---Marketing-Representative---Pin-Oak--TX--Houston-_R80209
+NEW Field Sales and Marketing Representative - Bennington, VT | Bennington, VT | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Bennington-VT/Field-Sales-and-Marketing-Representative---Bennington--VT_R80240
+NEW Field Sales and Marketing Representative - Manhattan, NY | New York, NY | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/New-York-NY/Field-Sales-and-Marketing-Representative---Manhattan--NY_R80214
+NEW Field Sales and Marketing Representative - Merrillville, IN | Merrillville, IN | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Merrillville-IN/Field-Sales-and-Marketing-Representative---Merrillville--IN_R80201
+NEW Field Sales and Marketing Representative - Riverbank, CA | Riverbank, CA | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Riverbank-CA/Field-Sales-and-Marketing-Representative---Riverbank--CA_R80251
+NEW Field Sales and Marketing Representative - Wentzville, MO | Wentzville, MO | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Wentzville-MO/Field-Sales-and-Marketing-Representative---Wentzville--MO_R80208
+NEW Machine Operator - 2nd Shift | West Bend, WI | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/West-Bend-WI/Machine-Operator---2nd-Shift_R79870
+NEW Machine Operator I (2nd Shift) | Sun Prairie, WI | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Sun-Prairie-WI/Machine-Operator-I--2nd-Shift-_R78635
+NEW Machine Technician - 3rd shift | Grenada, MS | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Grenada-MS/Machine-Technician---3rd-shift_R80166
+NEW Material Handler - B Shift | West Bend, WI | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/West-Bend-WI/Material-Handler---B-Shift_R80143
+NEW Operations Manager | PE-Wellford | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/PE-Wellford/Operations-Manager_R80195-1
+NEW Operations Manager | PE-Wellford | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_Floor_Care/job/PE-Wellford/Operations-Manager_R80202
+NEW Software Engineering Manager | Anderson, SC | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Software-Engineering-Manager_R80216
+NEW Sr. Internal Auditor | Fort Lauderdale, FL | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/HQ1/job/Fort-Lauderdale-FL/Sr-Internal-Auditor_R80187-1
+NEW Sr. Project Engineer | Milwaukee, WI | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Milwaukee-WI/Sr-Project-Engineer_R79778
+NEW Team Lead - Distribution | PE-Wellford | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/PE-Wellford/Team-Lead---Distribution_R80241
+NEW Team Lead - Distribution | Greer, SC | 2026-12-02 | https://tti.wd1.myworkdayjobs.com/TTI_Floor_Care/job/Greer-SC/Team-Lead---Distribution_R80239
+GONE All Equipment Operator - 11PM - 7M - Sun-Thurs (first seen 2026-11-24)
+GONE All Equipment Operator - Weekend Shift 6am-6pm Fri - Sun (first seen 2026-11-24)
+GONE EDI Analyst II- Supplier (first seen 2026-11-24)
+GONE Sr EDI Analyst- Supplier (first seen 2026-11-24)
+GONE General Labor - Service (first seen 2026-11-19)
+GONE Field Sales and Marketing Representative - Woodland, CA (first seen 2026-11-10)
+GONE Repair Tech 1 (first seen 2026-11-07)
+GONE WB Operator I - Y Shift (first seen 2026-11-06)
+GONE Field Sales and Marketing Representative - Portland, OR (first seen 2026-11-05)
+GONE Gatekeeper 6am-6pm (first seen 2026-11-03)
+GONE Electrical Engineer II (first seen 2026-10-29)
+GONE DC Lead E Shift 5p-3a Mon.-Thurs. (first seen 2026-10-21)
+GONE Field Sales and Marketing Representative - Normal, IL (first seen 2026-10-20)
+GONE Field Sales and Marketing Representative- North Myrtle Beach, SC (first seen 2026-10-06)
+GONE Field Sales and Marketing Representative- Myrtle Beach, SC (first seen 2026-10-04)
+GONE Sr. Project Engineer (first seen 2026-09-30)
+GONE Vibration Simulation & FEA Engineer II (first seen 2026-09-30)
+GONE Senior Project Leader (first seen 2026-09-30)
+GONE Field Sales and Marketing Representative - Harriman, NY (first seen 2026-09-30)
+GONE Gatekeeper 1st shift Byhalia (first seen 2026-09-30)
+GONE … and 16 more (state file)
+(2026-12-03T08:22:24)
+
