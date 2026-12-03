@@ -1490,3 +1490,9 @@ board-watch netflix_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Clien
 board-watch netflix_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://netflix.wd108.myworkdayjobs.com/wday/cxs/netflix/Netflix/jobs)
 (2026-12-03T12:55:04)
 
+board-watch netflix_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://netflix.wd108.myworkdayjobs.com/wday/cxs/netflix/Netflix/jobs)
+(2026-12-03T21:12:28)
+
+board-watch netflix_us_fulltime FAILED: LIST FAILED — nothing to diff; state untouched (fail-safe)
+(2026-12-03T21:16:23)
+
