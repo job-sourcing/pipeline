@@ -68,3 +68,6 @@ Structure Therapeutics board-watch 2026-12-01: +1 new, -0 gone (12 active [struc
 NEW Associate Director, Quality Systems | South San Francisco, CA, US | Posted Today | https://careers.structuretx.com/job/24268972/associate-director-quality-systems-south-san-francisco-ca/
 (2026-12-01T10:12:58)
 
+board-watch structuretx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Structure+Therapeutics&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T08:23:18)
+
