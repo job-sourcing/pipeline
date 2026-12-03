@@ -1271,3 +1271,21 @@ REPOSTED (1)
 REPOSTED Staff+ Site Reliability Engineer, Fleet & Capacity (label reset 12d→1d)
 (2026-12-03T08:21:32)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-03T21:12:07)
+
+Anthropic board-watch 2026-12-03: +3 new, -7 gone (477 active [anthropic_us_fulltime])
+NEW Executive Services Program Manager | Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC; New York City, NY; Remote-Friendly US (Travel Required); San Francisco, CA; Seattle, WA | Posted 113 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5385626008
+NEW Internal Mobility Partner | San Francisco, CA | New York City, NY | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5498426008
+NEW Workforce Transformation Program Manager | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5497737008
+GONE Communications Manager, Claude Developer Platform (first seen 2026-10-24)
+GONE Data Engineer, Billing & Payments (first seen 2026-10-13)
+GONE Data Engineer, GTM (first seen 2026-09-19)
+GONE Data Engineer, Product (first seen 2026-10-10)
+GONE Finance & Strategy, Deal Velocity (first seen 2026-09-19)
+GONE Head of Strategic Startups (first seen 2026-09-19)
+GONE Red Team Engineer, Safeguards (first seen 2026-09-24)
+REPOSTED (1)
+REPOSTED Strategic Account Executive, Energy & Resources (label reset 111d→0d)
+(2026-12-03T21:12:07)
+
