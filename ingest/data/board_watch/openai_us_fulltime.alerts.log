@@ -1704,3 +1704,6 @@ GONE Market Research Lead, ChatGPT (first seen 2026-10-10)
 GONE BIM Designer & Coordinator: Civil (first seen 2026-11-06)
 (2026-12-04T10:52:11)
 
+board-watch openai_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OpenAI&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T15:26:32)
+
