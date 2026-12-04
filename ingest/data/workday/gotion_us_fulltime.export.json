@@ -1,9 +1,9 @@
 {
  "label": "gotion_us_fulltime",
  "rows": 119,
- "kept": 114,
- "new": 5,
- "ghosts_dropped": 2,
+ "kept": 119,
+ "new": 0,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -14,5 +14,5 @@
  "state_rows": 127,
  "banded": 14,
  "lca_pools": 40,
- "snapshot": "2026-12-03"
+ "snapshot": "2026-12-04"
 }

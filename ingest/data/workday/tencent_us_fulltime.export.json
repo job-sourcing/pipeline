@@ -1,12 +1,12 @@
 {
  "label": "tencent_us_fulltime",
  "rows": 46,
- "kept": 43,
- "new": 3,
+ "kept": 46,
+ "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 2,
- "terminal_err": 24,
+ "terminal_err": 21,
  "gate_dropped": 242,
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 242,
@@ -14,5 +14,5 @@
  "state_rows": 294,
  "banded": 3,
  "lca_pools": 42,
- "snapshot": "2026-12-03"
+ "snapshot": "2026-12-04"
 }
