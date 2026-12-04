@@ -423,3 +423,6 @@ REPOSTED Alibaba Cloud Intelligence-AI Native Senior Business Development Specia
 REPOSTED Alibaba Cloud Intelligence-AI Native Business Development Expert-Sunnyvale (label reset 8d→0d, startDate +18d)
 (2026-12-04T10:50:09)
 
+board-watch alibaba_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Alibaba+Group&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T19:26:27)
+
