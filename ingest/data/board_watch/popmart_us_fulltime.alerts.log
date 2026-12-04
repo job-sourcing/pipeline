@@ -779,3 +779,11 @@ REPOSTED (1)
 REPOSTED Retail Area Manager (label reset 30+d→0d, startDate +51d)
 (2026-12-04T15:26:31)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T19:27:25)
+
+Pop Mart board-watch 2026-12-04: +2 new, -0 gone (181 active [popmart_us_fulltime])
+NEW Retail Area Manager - Philadelphia | Philadelphia, PA | 2026-12-04 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Philadelphia-PA/Retail-Area-Manager_JR101949
+NEW Assistant Store Manager - Los Cerritos | Cerritos, CA | 2026-12-04 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Cerritos-CA/Assistant-Store-Manager---Los-Cerritos_JR102382
+(2026-12-04T19:27:25)
+

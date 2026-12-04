@@ -247,3 +247,12 @@ WuXi AppTec board-watch 2026-12-04: +1 new, -0 gone (36 active [wuxiapptec_us_fu
 NEW Scientist I | San Diego, CA | 2026-12-04 — 114 applicants | https://www.wuxiappteccareers.com/job/401/scientist-i-research-scientist-us-ca-san-diego-6122-nancy-ridge-dr/
 (2026-12-04T15:28:00)
 
+board-watch wuxiapptec_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=WuXi+AppTec&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T19:28:06)
+
+WuXi AppTec board-watch 2026-12-04: +2 new, -1 gone (37 active [wuxiapptec_us_fulltime])
+NEW Research Associate I | San Diego, CA | 2026-10-09 | https://www.wuxiappteccareers.com/job/353/research-associate-i-research-scientist-us-ca-san-diego-6122-nancy-ridge-dr/
+NEW Scientist I | San Diego, CA | 2026-12-04 — 114 applicants | https://www.wuxiappteccareers.com/job/402/scientist-i-research-scientist-us-ca-san-diego-6122-nancy-ridge-dr/
+GONE Operations Supervisor (first seen 2026-10-01)
+(2026-12-04T19:28:06)
+
