@@ -1385,3 +1385,16 @@ GONE Senior Manager, Global Controls & Obligations Management (first seen 2026-1
 GONE Staff Data Scientist, Growth Analytics  (first seen 2026-11-25)
 (2026-12-04T10:49:25)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T15:24:15)
+
+Airwallex board-watch 2026-12-04: +5 new, -2 gone (486 active [airwallex_us_fulltime])
+NEW Director, Regulatory Compliance, EMEA (excl UK) | NL - Amsterdam | Posted Today | https://jobs.ashbyhq.com/airwallex/421bd5bd-26f2-4b3e-aa95-313611a46a59
+NEW Sales Development Representative, SME & Growth | SE - Stockholm | Posted Today | https://jobs.ashbyhq.com/airwallex/b3ffd330-2f74-4e48-ab47-90f62a3fad39
+NEW Senior Associate, Regulatory Reporting Operations | LT - Vilnius | Posted Today | https://jobs.ashbyhq.com/airwallex/4c9dbf9f-f4f6-45c0-a23c-20333afe2d99
+NEW Account Executive, SME & Growth | DE - Berlin | Posted Today | https://jobs.ashbyhq.com/airwallex/e54498c5-6714-40f0-b503-4da7b5dfc497
+NEW Associate Growth Account Manager (AMER) | IN - Bangalore | Posted 133 Days Ago | https://jobs.ashbyhq.com/airwallex/4c2b2ec8-91ae-4579-bd9d-72dc381a0f2a
+GONE Sales Development Representative, EMEA (first seen 2026-10-07)
+GONE Account Executive, SME & Growth (first seen 2026-10-07)
+(2026-12-04T15:24:15)
+
