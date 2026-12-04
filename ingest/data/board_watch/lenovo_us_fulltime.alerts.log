@@ -1189,3 +1189,19 @@ Lenovo board-watch 2026-12-04: +1 new, -0 gone (272 active [lenovo_us_fulltime])
 NEW Sr. Product Manager, System Management Firmware | Morrisville, North Carolina, United States of America | 2026-12-03 — 25 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Product-Manager-System-Management-Firmware/81386
 (2026-12-04T10:50:05)
 
+board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T19:27:07)
+
+Lenovo board-watch 2026-12-04: +5 new, -5 gone (272 active [lenovo_us_fulltime])
+NEW CI/CD Engineer, Remote | Morrisville, North Carolina, United States of America | 2026-09-18 — 25 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/Advisory-CICD-Engineer/81359
+NEW Sr Order Execution Specialist | Whitsett, North Carolina, United States of America | 2026-12-04 | https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Order-Execution-Specialist/84601
+NEW Account Executive, Intelligent Devices Group | Morrisville, North Carolina, United States of America | 2026-11-12 | https://jobs.lenovo.com/en_US/careers/JobDetail/Account-Executive-Intelligent-Devices-Group/83859
+NEW Global Account Representative  - Wall Street | Morrisville, North Carolina, United States of America | 2026-12-04 | https://jobs.lenovo.com/en_US/careers/JobDetail/Infrastructure-Solutions-Group-GLOBAL-ACCOUNT-REPRESENTATIVE-New-York-Wall-Street/84231
+NEW Field Global Client Partner | Morrisville, North Carolina, United States of America | 2026-12-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Field-Global-Client-Partner/84598
+GONE Business Development Manager - Global Financial Services (West) (first seen 2026-09-27)
+GONE Escalation Manager (first seen 2026-11-12)
+GONE Manufacturing Quality Engineer (first seen 2026-11-06)
+GONE Advisory AI Prototyping Engineer (first seen 2026-09-27)
+GONE AI System Lead Engineer (first seen 2026-09-27)
+(2026-12-04T19:27:07)
+
