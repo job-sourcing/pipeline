@@ -400,3 +400,15 @@ NEW Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) 
 NEW Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | San Jose |  | https://joinbytedance.com/search/7714979794139597109
 (2026-12-03T21:11:34)
 
+board-watch bytedance_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ByteDance&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-04T10:49:38)
+
+ByteDance board-watch 2026-12-04: +5 new, -1 gone (457 active [bytedance_us_fulltime])
+NEW Tech Lead Software Engineer, Key-Value Storage Engine - LavaStore | San Jose |  | https://joinbytedance.com/search/7715004101224253701
+NEW Senior Software Engineer - Inference Infrastructure (AI Compute) | Seattle |  | https://joinbytedance.com/search/7714985293669140789
+NEW Senior Software Engineer - Inference Infrastructure (AI Compute) | San Jose |  | https://joinbytedance.com/search/7714984057029691701
+NEW Software Engineer, Inference Infrastructure (AI Compute) | Seattle |  — 47 applicants | https://joinbytedance.com/search/7714983099612662069
+NEW Supply Chain Manager - Global Logistics (Multiple Positions) | Ashburn |  | https://joinbytedance.com/search/7714925739797317893
+GONE Creator Partnership Senior Associate (Fashion Vertical) - Lemon8 (first seen 2026-09-19)
+(2026-12-04T10:49:38)
+
