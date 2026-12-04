@@ -3651,3 +3651,9 @@ REPOSTED Principal Solutions Architect – Semiconductor Test (label reset 16d�
 REPOSTED Hardware Validation Engineer (label reset 9d→1d)
 (2026-12-03T21:16:49)
 
+board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs)
+(2026-12-04T10:50:48)
+
+board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs)
+(2026-12-04T10:55:07)
+
