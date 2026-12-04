@@ -16,19 +16,17 @@
   "talent": "ok",
   "muse": "error:HTTPError",
   "usajobs": "error:relay-error:fleet:http402",
-  "builtin": "error:technical pr:fleet:http402",
   "himalayas": "ok",
-  "gj_role": "preflight-fail:credits=-4[fleet-exhausted]",
-  "seed_envelope": "ok:13083/13508"
+  "seed_envelope": "ok:13298/14193"
  },
  "layers": {
-  "l0": 233,
-  "l1.5": 7420,
+  "l0": 239,
+  "l1.5": 8105,
   "?": 0,
   "l1": 70,
-  "l2": 993
+  "l2": 1026
  },
- "ran_at": "2026-12-03T14:58:07Z",
+ "ran_at": "2026-12-04T07:28:34Z",
  "queries": [
   "product manager",
   "senior product manager",
@@ -38,50 +36,49 @@
   "head of product",
   "product owner"
  ],
- "rows_kept": 14193,
- "rows_dropped": 582,
+ "rows_kept": 14332,
+ "rows_dropped": 501,
  "counters": {
-  "family_other": 2690,
-  "nontech_gate": 539,
-  "dedup_merge": 4304,
-  "usgate_non_us": 30,
-  "pending_sector": 6480,
-  "staffing_repost": 2073,
-  "employer_anonymized": 317,
-  "dedup_dateless": 165,
-  "residual_dup_est": 7264,
-  "g1b_title": 28,
-  "screening_post": 15,
-  "seed_rows_in": 13083,
-  "seed_dup_absorbed": 1671,
-  "seed_dup_residual": 11407,
-  "roster_kept": 3079,
-  "agency_pending": 1391,
-  "res7_merge": 502,
-  "cross_src_merge": 87,
-  "jd_cache_hits": 1345,
-  "jd_seed_admitted": 1303,
-  "url_identity_merge": 488
+  "family_other": 3350,
+  "nontech_gate": 455,
+  "dedup_merge": 4518,
+  "usgate_non_us": 37,
+  "pending_sector": 6596,
+  "staffing_repost": 2103,
+  "employer_anonymized": 335,
+  "dedup_dateless": 167,
+  "residual_dup_est": 7304,
+  "g1b_title": 30,
+  "screening_post": 16,
+  "seed_rows_in": 13298,
+  "seed_dup_absorbed": 1842,
+  "seed_dup_residual": 11450,
+  "roster_kept": 3151,
+  "agency_pending": 1417,
+  "res7_merge": 515,
+  "cross_src_merge": 55,
+  "jd_cache_hits": 1325,
+  "jd_seed_admitted": 1290,
+  "url_identity_merge": 543
  },
- "seniority_conflicts": 1,
- "title_conflicts": 3,
+ "seniority_conflicts": 0,
+ "title_conflicts": 1,
  "day_delta_histogram": {
-  "re7": 502,
-  "xs1": 34,
-  "xs2": 50,
-  "xs3": 3,
-  "0": 82,
-  "1": 14
+  "re7": 515,
+  "xs1": 25,
+  "xs2": 30,
+  "1": 15,
+  "0": 79
  },
- "dedup_merges": 4304,
+ "dedup_merges": 4518,
  "family_histogram": {
-  "adjacent": 1589,
-  "pm": 12604
+  "adjacent": 1596,
+  "pm": 12736
  },
  "seniority_histogram": {
-  "mid": 5997,
-  "senior": 5068,
-  "director+": 2707,
-  "junior": 421
+  "mid": 6039,
+  "senior": 5113,
+  "director+": 2761,
+  "junior": 419
  }
 }
