@@ -71,3 +71,7 @@ NEW Associate Director, Quality Systems | South San Francisco, CA, US | Posted T
 board-watch structuretx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Structure+Therapeutics&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-03T08:23:18)
 
+Structure Therapeutics board-watch 2026-12-05: +0 new, -1 gone (11 active [structuretx_us_fulltime])
+GONE Director, Technical (CMC) Project Management (first seen 2026-10-11)
+(2026-12-05T16:01:18)
+
