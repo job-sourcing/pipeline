@@ -1383,3 +1383,15 @@ board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client 
 board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
 (2026-12-04T19:32:02)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-05T03:05:02)
+
+board-watch beone_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=BeOne+Medicines&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-05T03:11:00)
+
+BeOne Medicines board-watch 2026-12-05: +1 new, -0 gone (20 active [beone_us_fulltime])
+NEW Account Manager - Hematology, Connecticut | 2 Locations | Posted Today — 25 applicants | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/US-CT-Home-Office/Account-Manager---Hematology--Connecticut_R38297
+REPOSTED (1)
+REPOSTED Senior Manager, Regulatory Affairs - US (label reset 4d→0d)
+(2026-12-05T03:11:00)
+
