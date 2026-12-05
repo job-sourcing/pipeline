@@ -1401,3 +1401,19 @@ board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client 
 board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
 (2026-12-05T16:03:43)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-05T18:56:09)
+
+board-watch beone_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=BeOne+Medicines&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-05T19:01:14)
+
+BeOne Medicines board-watch 2026-12-05: +5 new, -0 gone (80 active [beone_us_fulltime])
+NEW Chief AI Scientist & Head of AI Innovation | Remote (US) | Posted Yesterday | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Chief-AI-Scientist---Head-of-AI-Innovation_R38302
+NEW Vice President, AI Products, Engineering & Transformation | Remote (US) | Posted Yesterday | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Vice-President--AI-Products--Engineering---Transformation_R38303
+NEW Vice President, Strategy, Partnerships & Value | Remote (US) | Posted Yesterday | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Vice-President--Strategy--Partnerships---Value_R38304
+NEW Senior Director, Gastrointestinal (GI) Disease Area Strategy (DAS) and Pipeline | Remote (US) | Posted Yesterday | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Senior-Director--Gastrointestinal--GI--Disease-Area-Strategy--DAS--and-Pipeline_R38296
+NEW Key Account Manager (Salzburg, Tirol, Vorarlberg) | Austria Remote | Posted Yesterday | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Austria-Remote/Key-Account-Manager--Salzburg--Tirol--Vorarlberg-_R38111-1
+REPOSTED (1)
+REPOSTED Manager, Global Procurement Operations (label reset 30+d→1d, startDate +43d)
+(2026-12-05T19:01:14)
+
