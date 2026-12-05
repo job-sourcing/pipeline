@@ -84,3 +84,6 @@ NEW Associate General Counsel, Growth | Remote, USA | Posted Today | https://job
 NEW Total Rewards Manager | San Francisco Bay Area, USA | Posted Today | https://jobs.ashbyhq.com/higgsfieldai/3cc38812-a22d-4e28-a3fd-3d23c4bf38c7
 (2026-12-05T03:07:11)
 
+board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-05T18:56:31)
+
