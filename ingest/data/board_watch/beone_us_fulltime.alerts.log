@@ -1395,3 +1395,9 @@ REPOSTED (1)
 REPOSTED Senior Manager, Regulatory Affairs - US (label reset 4d→0d)
 (2026-12-05T03:11:00)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-05T15:59:29)
+
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-05T16:03:43)
+

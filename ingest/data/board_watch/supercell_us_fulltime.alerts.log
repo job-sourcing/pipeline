@@ -165,3 +165,6 @@ Supercell board-watch 2026-12-03: +1 new, -0 gone (24 active [supercell_us_fullt
 NEW Business Development Manager, North America | Los Angeles | Posted Today | https://jobs.ashbyhq.com/supercell/45152463-8178-4018-9386-edcfc78c921d
 (2026-12-03T21:20:28)
 
+board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-05T16:01:33)
+
