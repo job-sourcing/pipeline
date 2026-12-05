@@ -260,3 +260,6 @@ WuXi AppTec board-watch 2026-12-05: +1 new, -0 gone (38 active [wuxiapptec_us_fu
 NEW Enterprise Applications & SAP Delivery Lead | Middletown, DE | 2026-12-04 — 25 applicants | https://www.wuxiappteccareers.com/job/403/enterprise-applications-sap-delivery-lead-it-us-de-middletown/
 (2026-12-05T03:10:34)
 
+board-watch wuxiapptec_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=WuXi+AppTec&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-05T16:00:35)
+
