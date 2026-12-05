@@ -1772,3 +1772,26 @@ GONE Material Handler (first seen 2026-09-30)
 board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-04T15:26:06)
 
+Techtronic Industries board-watch 2026-12-05: +5 new, -15 gone (923 active [tti_us_fulltime])
+NEW All Equipment Operator - Byhalia - 3PM - 11PM | Byhalia, MS | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/All-Equipment-Operator---Byhalia---3PM---11PM_R79994
+NEW Field Sales and Marketing Representative- Knoxville, TN | Knoxville, TN | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Knoxville-TN/Field-Sales-and-Marketing-Representative--Knoxville--TN_R80291
+NEW Mgr Design Engineering | Brookfield, WI | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Mgr-Design-Engineering_R80150
+NEW OB Fulfillment Assoc II | Olive Branch, MS | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Fulfillment-Assoc-II_R80223
+NEW OB Fulfillment Assoc II | Olive Branch, MS | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Fulfillment-Assoc-II_R80228
+GONE Team Lead - Distribution (first seen 2026-11-20)
+GONE Customer Experience Team Lead Offshore (first seen 2026-11-12)
+GONE Lead DC (first seen 2026-11-12)
+GONE Quality Technician (2nd Shift) (first seen 2026-10-30)
+GONE Manager Design Engineering, Power Tools (first seen 2026-10-29)
+GONE Machine Operator I (first seen 2026-10-28)
+GONE Field Sales and Marketing representative - Fresno, CA (first seen 2026-10-20)
+GONE Field Sales and Marketing Representative (MSR)-Denver, CO (Metro) (first seen 2026-10-14)
+GONE Field Sales and Marketing Representative - Los Banos, CA (first seen 2026-10-14)
+GONE Field Sales and Marketing Representative - Rohnert Park, CA (first seen 2026-09-30)
+GONE Inventory Specialist I - Distribution Cycle Count (first seen 2026-09-30)
+GONE Field Sales and Marketing Representative - N Fresno, CA (first seen 2026-09-30)
+GONE Team Lead - Distribution (first seen 2026-09-30)
+GONE Principal Firmware Engineer (first seen 2026-09-30)
+GONE MKO Set-up Tech C (2nd Shift) (first seen 2026-09-30)
+(2026-12-05T16:00:08)
+
