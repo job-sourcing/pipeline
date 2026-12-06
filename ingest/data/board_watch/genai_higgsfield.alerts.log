@@ -87,3 +87,10 @@ NEW Total Rewards Manager | San Francisco Bay Area, USA | Posted Today | https:/
 board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T18:56:31)
 
+Higgsfield board-watch 2026-12-06: +4 new, -0 gone (33 active [genai_higgsfield])
+NEW Assistant Controller | San Francisco Bay Area, USA; {'location': 'New York, USA', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'USA', 'addressLocality': 'San Francisco / New York'}}} | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/6a50c419-e48b-42f8-96ed-ba2b4529fb79
+NEW Director, Financial Operations | San Francisco Bay Area, USA; {'location': 'New York, USA', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'USA', 'addressLocality': 'San Francisco / New York'}}} | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/449397d4-9694-418d-96f4-5af82f2d8e52
+NEW Director, Policy & Reporting | San Francisco Bay Area, USA; {'location': 'New York, USA', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'USA', 'addressLocality': 'San Francisco / New York'}}} | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/3780e718-6ac9-4274-9d84-b3276921af5d
+NEW Chief Accounting Officer | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/a16223b9-7f53-4486-9dae-e7ff07fc8d04
+(2026-12-06T02:46:37)
+
