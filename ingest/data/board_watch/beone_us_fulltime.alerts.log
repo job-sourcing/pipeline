@@ -1417,3 +1417,6 @@ REPOSTED (1)
 REPOSTED Manager, Global Procurement Operations (label reset 30+d→1d, startDate +43d)
 (2026-12-05T19:01:14)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-06T16:00:26)
+
