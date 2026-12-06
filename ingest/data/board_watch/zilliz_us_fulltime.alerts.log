@@ -45,3 +45,6 @@ Zilliz board-watch 2026-12-03: +0 new, -1 gone (12 active [zilliz_us_fulltime])
 GONE Senior HR Manager, North America & Europe (first seen 2026-10-02)
 (2026-12-03T08:22:28)
 
+board-watch zilliz_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-06T16:01:27)
+

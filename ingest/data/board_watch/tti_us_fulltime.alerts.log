@@ -1795,3 +1795,25 @@ GONE Principal Firmware Engineer (first seen 2026-09-30)
 GONE MKO Set-up Tech C (2nd Shift) (first seen 2026-09-30)
 (2026-12-05T16:00:08)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-06T16:01:07)
+
+Techtronic Industries board-watch 2026-12-06: +3 new, -13 gone (913 active [tti_us_fulltime])
+NEW Field Sales and Marketing Representative- Tempe, AZ. | RNB - West HD Team | 2026-12-05 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/RNB---West-HD-Team/Field-Sales-and-Marketing-Representative--Tempe--AZ_R79665
+NEW Analytics Engineer II | Brookfield, WI | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Analytics-Engineer-II_R80149
+NEW Field Sales & Marketing Representative - Bemidji, MN | Bemidji, MN | 2026-12-04 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Bemidji-MN/Field-Sales---Marketing-Representative---Bemidji--MN_R80336
+GONE PGH - Material Handler (first seen 2026-12-02)
+GONE Assembler -1st shift (first seen 2026-11-25)
+GONE OB Equipment Operator (first seen 2026-11-24)
+GONE Customer Experience Manager: Training (first seen 2026-11-17)
+GONE Equipment Operator (first seen 2026-11-13)
+GONE OB Assembler 1 Indirect (first seen 2026-11-12)
+GONE Team Lead 1 - 1st Shift (first seen 2026-11-11)
+GONE General Labor - 2nd shift (first seen 2026-11-06)
+GONE Machine Operator 2 - 2nd shift (first seen 2026-11-05)
+GONE Machine Technician - 2nd shift (first seen 2026-11-04)
+GONE Material Handler - 1st shift (first seen 2026-10-30)
+GONE Sr Analyst- Supply Chain Functional Process Owner (first seen 2026-10-16)
+GONE Solution Analyst – Digital Asset Management (first seen 2026-09-30)
+(2026-12-06T16:01:07)
+
