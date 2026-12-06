@@ -396,3 +396,15 @@ board-watch greenland_us_fulltime UNREACHABLE: list fetch network-failed (undecl
 board-watch greenland_us_fulltime FAILED: UNREACHABLE STREAK CAP HIT (71 legs) — escalating to failed: the board is persistently network-dead from this egress; check the board URL and the adapter transport
 (2026-12-06T02:46:56)
 
+board-watch greenland_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; SSLError: HTTPSConnectionPool(host='greenlandusa.com', port=443): Max retries exceeded with url: /careers (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))) — UNREACHABLE, state untouched; streak 72/14
+(2026-12-06T15:59:31)
+
+board-watch greenland_us_fulltime FAILED: UNREACHABLE STREAK CAP HIT (72 legs) — escalating to failed: the board is persistently network-dead from this egress; check the board URL and the adapter transport
+(2026-12-06T15:59:31)
+
+board-watch greenland_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; SSLError: HTTPSConnectionPool(host='greenlandusa.com', port=443): Max retries exceeded with url: /careers (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))) — UNREACHABLE, state untouched; streak 73/14
+(2026-12-06T16:02:48)
+
+board-watch greenland_us_fulltime FAILED: UNREACHABLE STREAK CAP HIT (73 legs) — escalating to failed: the board is persistently network-dead from this egress; check the board URL and the adapter transport
+(2026-12-06T16:02:48)
+
