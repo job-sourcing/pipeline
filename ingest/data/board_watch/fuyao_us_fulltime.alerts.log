@@ -701,3 +701,6 @@ GONE Logistics Operator 2nd Shift (first seen 2026-11-03)
 GONE Manufacturing Data Analyst - ARG Lamination Dept (first seen 2026-09-30)
 (2026-12-05T03:05:14)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-06T02:43:36)
+
