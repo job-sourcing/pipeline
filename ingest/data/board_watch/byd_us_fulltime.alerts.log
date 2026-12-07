@@ -62,3 +62,7 @@ NEW BYD Canada - Aftersales Trainer | Toronto, ON, Canada | Posted Today | https
 board-watch byd_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=BYD&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T18:55:02)
 
+BYD board-watch 2026-12-07: +0 new, -1 gone (27 active [byd_us_fulltime])
+GONE BYD Canada - Aftersales Head (first seen 2026-12-05)
+(2026-12-07T20:15:42)
+

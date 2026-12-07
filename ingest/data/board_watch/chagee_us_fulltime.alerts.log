@@ -117,3 +117,11 @@ Chagee board-watch 2026-12-02: +1 new, -0 gone (56 active [chagee_us_fulltime])
 NEW HRBP | Seoul | 2026-12-01 | https://chagee.wd102.myworkdayjobs.com/External/job/Seoul/HRBP_JR669-6
 (2026-12-02T03:39:14)
 
+board-watch chagee_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Chagee&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-07T20:16:02)
+
+Chagee board-watch 2026-12-07: +2 new, -0 gone (58 active [chagee_us_fulltime])
+NEW Manager, New Teahouse Opening | Irvine | 2026-12-07 | https://chagee.wd102.myworkdayjobs.com/External/job/Irvine/Manager--New-Teahouse-Opening_JR677
+NEW PR Intern | Singapore - APAC | 2026-12-07 | https://chagee.wd102.myworkdayjobs.com/External/job/Singapore---APAC/PR-Intern_JR679
+(2026-12-07T20:16:02)
+

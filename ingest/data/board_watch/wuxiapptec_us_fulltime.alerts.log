@@ -263,3 +263,9 @@ NEW Enterprise Applications & SAP Delivery Lead | Middletown, DE | 2026-12-04 â€
 board-watch wuxiapptec_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=WuXi+AppTec&location=United+States&start=0&sortBy=DD) â€” signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T16:00:35)
 
+WuXi AppTec board-watch 2026-12-07: +2 new, -1 gone (39 active [wuxiapptec_us_fulltime])
+NEW Head of Information Technology - US and Europe | Middletown, DE | 2026-12-07 | https://www.wuxiappteccareers.com/job/405/head-of-information-technology-us-and-europe-it-us-de-middletown/
+NEW Quality Specialist - Pharmaceuticals | Middletown, DE | 2026-12-07 | https://www.wuxiappteccareers.com/job/404/quality-specialist-pharmaceuticals-qa-and-qc-us-de-middletown/
+GONE Scientific Fellow, Radioligand Therapy and Imaging Center (first seen 2026-12-02)
+(2026-12-07T20:20:30)
+

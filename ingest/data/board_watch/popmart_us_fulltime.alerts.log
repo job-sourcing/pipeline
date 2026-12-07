@@ -804,3 +804,16 @@ board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration in
 board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-06T18:52:59)
 
+Pop Mart board-watch 2026-12-07: +4 new, -2 gone (184 active [popmart_us_fulltime])
+NEW Retail Sales Lead - Valley Fair | Santa Clara, CA | 2026-12-07 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Santa-Clara-CA/Retail-Sales-Lead---Valley-Fair_JR102400
+NEW Senior Retail Design Manager (Team Lead) | Culver City, CA | 2026-12-07 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Culver-City-CA/Senior-Retail-Design-Manager--Team-Lead-_JR102387
+NEW Accounts Payable Executive (Temporary Maternity Cover) | Singapore city | 2026-12-07 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Singapore-city/Accounts-Payable-Executive--Temporary-Maternity-Cover-_JR102403
+NEW Logistics Operations | Seoul | 2026-12-07 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Seoul/Logistics-Operations_JR102405
+GONE Store Supervisor - Hamburg (first seen 2026-10-19)
+GONE Assistant Store Manager (Bondi Junction) (first seen 2026-10-01)
+REPOSTED (3)
+REPOSTED Retail Assistant Store Manager - Century City (label reset 2d→0d, startDate +3d)
+REPOSTED Procurement Specialist (label reset 4d→0d, startDate +7d)
+REPOSTED Full-Time Sales Associate (World Square) (label reset 12d→0d, startDate +13d)
+(2026-12-07T20:18:22)
+
