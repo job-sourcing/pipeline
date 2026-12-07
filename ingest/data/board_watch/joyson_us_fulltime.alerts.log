@@ -163,3 +163,11 @@ REPOSTED (1)
 REPOSTED Sr. Manager, Sales (label reset 29d→0d, startDate +29d)
 (2026-12-02T08:14:22)
 
+board-watch joyson_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Joyson+Safety+Systems&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-07T20:16:31)
+
+Joyson Safety Systems board-watch 2026-12-07: +2 new, -0 gone (5 active [joyson_us_fulltime])
+NEW Core Engineer | Auburn Hills, US | 2026-12-07 — 25 applicants | https://careers.joysonsafety.com/job/Auburn-Hills-Core-Engineer-DE/1456307900/
+NEW Sr Engineer, Software | Auburn Hills, US | 2026-12-07 — 25 applicants | https://careers.joysonsafety.com/job/Auburn-Hills-Sr-Engineer%2C-Software-DE/1456313700/
+(2026-12-07T20:16:31)
+

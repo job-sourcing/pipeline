@@ -37,3 +37,12 @@ board-watch pingcap_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration in
 board-watch pingcap_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=PingCAP&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-03T08:21:55)
 
+board-watch pingcap_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=PingCAP&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-07T20:17:15)
+
+PingCAP board-watch 2026-12-07: +3 new, -0 gone (9 active [pingcap_us_fulltime])
+NEW Professional Services Engineer | Hybrid - Malaysia | Posted Today | https://job-boards.greenhouse.io/pingcap/jobs/4404752009
+NEW Senior Presales in Korea | Remote - South Korea | Posted Today | https://job-boards.greenhouse.io/pingcap/jobs/4510117009
+NEW Senior Presales Web3 Pod Lead | Hybrid - Singapore | Posted Today | https://job-boards.greenhouse.io/pingcap/jobs/4417468009
+(2026-12-07T20:17:15)
+
