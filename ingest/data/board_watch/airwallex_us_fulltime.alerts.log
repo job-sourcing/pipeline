@@ -1421,3 +1421,17 @@ GONE Account Executive, Commerical (first seen 2026-11-16)
 board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-06T15:59:35)
 
+Airwallex board-watch 2026-12-07: +4 new, -3 gone (490 active [airwallex_us_fulltime])
+NEW Enterprise Risk Manager - Asia | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/b00ea20b-d703-483f-8e7c-2dd322c86fe5
+NEW Senior Manager, Operations Strategy (AI Chatbot/CS System) | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/a1e3ff56-2f05-4482-a826-987f1944c58d
+NEW Founding Account Executive, SME & Growth (Poland) | DE - Berlin | Posted Today | https://jobs.ashbyhq.com/airwallex/0ce02312-5f80-42c9-810c-29eabc83539a
+NEW Senior Counsel, Commercial Legal, Canada | CA - Toronto | Posted Today | https://jobs.ashbyhq.com/airwallex/56221f7f-09a7-4ec4-952a-e7418517e220
+GONE Customer Success Manager, Enterprise (first seen 2026-10-07)
+GONE Team Manager, Inbound Sales, Malaysia (first seen 2026-11-03)
+GONE Account Executive, SME & Growth (first seen 2026-12-04)
+REPOSTED (3)
+REPOSTED Account Executive, SME & Growth, Spain (label reset 11d→0d)
+REPOSTED Senior Manager, Global KYC & Onboarding Operations (label reset 12d→0d)
+REPOSTED Associate Director, Financial Partnerships, Latin America (label reset 3d→0d)
+(2026-12-07T20:16:11)
+

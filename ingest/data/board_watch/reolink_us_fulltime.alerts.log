@@ -394,3 +394,8 @@ board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration in
 board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Reolink&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T18:56:15)
 
+Reolink board-watch 2026-12-07: +0 new, -0 gone (88 active [reolink_us_fulltime])
+REPOSTED (1)
+REPOSTED Senior Copywriter – DACH (label reset 21d→0d)
+(2026-12-07T20:18:00)
+
