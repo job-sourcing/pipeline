@@ -1225,3 +1225,14 @@ board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration ind
 board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-06T18:52:39)
 
+board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-07T20:16:26)
+
+Lenovo board-watch 2026-12-07: +1 new, -4 gone (273 active [lenovo_us_fulltime])
+NEW Field Financial Services Global Account Manager | Morrisville, North Carolina, United States of America | 2026-12-03 | https://jobs.lenovo.com/en_US/careers/JobDetail/Field-Financial-Services-Global-Account-Manager/84652
+GONE Motorola Strategy & Sales Operations Intern - Summer 2027 (first seen 2026-11-24)
+GONE AI/HPC Product Line Manager (first seen 2026-09-27)
+GONE Storage Product Line Manager (first seen 2026-09-27)
+GONE Data Analytics & AI Solutions Intern (first seen 2026-11-23)
+(2026-12-07T20:16:26)
+

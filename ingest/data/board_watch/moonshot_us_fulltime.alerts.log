@@ -14,3 +14,11 @@ NEW Full-Stack Engineer (Mobile) | New York, NY; {'location': 'USA', 'address': 
 board-watch moonshot_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Moonshot+AI&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-04T19:27:17)
 
+Moonshot AI board-watch 2026-12-07: +0 new, -5 gone (1 active [moonshot_us_fulltime])
+GONE Staff Backend & Platform Engineer – FinOps, IAM & Blockchain (first seen 2026-09-24)
+GONE Senior Backend & Platform Engineer – FinOps, IAM & Blockchain (first seen 2026-09-24)
+GONE Growth  Lead (first seen 2026-09-24)
+GONE Staff Mobile Engineer (Consumer App) (first seen 2026-10-06)
+GONE Senior Mobile Engineer (Consumer App) (first seen 2026-10-06)
+(2026-12-07T20:16:29)
+
