@@ -168,3 +168,8 @@ NEW Business Development Manager, North America | Los Angeles | Posted Today | h
 board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T16:01:33)
 
+Supercell board-watch 2026-12-07: +2 new, -0 gone (26 active [supercell_us_fulltime])
+NEW Senior Data Analyst, New Games | Helsinki; {'location': 'London', 'address': {'postalAddress': {'addressRegion': '', 'addressCountry': 'United Kingdom', 'addressLocality': 'London'}}} | Posted Today | https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a
+NEW Senior Automation Engineer, Device Farms | London | Posted Today | https://jobs.ashbyhq.com/supercell/b9c005e5-63ae-4a68-94c6-db2ba6e08a9e
+(2026-12-07T20:20:07)
+
