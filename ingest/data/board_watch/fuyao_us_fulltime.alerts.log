@@ -704,3 +704,12 @@ GONE Manufacturing Data Analyst - ARG Lamination Dept (first seen 2026-09-30)
 board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-06T02:43:36)
 
+Fuyao Glass America board-watch 2026-12-07: +5 new, -1 gone (185 active [fuyao_us_fulltime])
+NEW Product Development Engineer | Moraine, OH, US | 2026-12-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877659_106&lang=en_US
+NEW Project Engineer | Moraine, OH, US | 2026-12-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338526365_104&lang=en_US
+NEW Maintenance Engineer - System Engineer Dept | Moraine, OH, US | 2026-12-07 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877665_234&lang=en_US
+NEW Technical Supervisor | Moraine, OH, US | 2026-12-07 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201324265634_312&lang=en_US
+NEW Maintenance Technician | Moraine, OH, US | 2026-12-07 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201333685231_45&lang=en_US
+GONE Allocation Forklift  1- for 1st / 1 for 2nd  (first seen 2026-11-11)
+(2026-12-07T20:16:34)
+
