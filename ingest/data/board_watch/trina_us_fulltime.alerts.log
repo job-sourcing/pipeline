@@ -108,3 +108,9 @@ board-watch trina_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration inde
 board-watch trina_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Trina+Solar&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-04T19:28:16)
 
+Trina Solar board-watch 2026-12-08: +0 new, -3 gone (13 active [trina_us_fulltime])
+GONE Field Service Engineer (Utility BESS) (first seen 2026-10-11)
+GONE Project Engineer (Utility BESS) (first seen 2026-10-11)
+GONE Project Engineer (Utility BESS) (first seen 2026-10-11)
+(2026-12-08T19:11:02)
+

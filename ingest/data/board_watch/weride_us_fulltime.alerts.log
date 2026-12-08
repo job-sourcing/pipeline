@@ -73,3 +73,6 @@ GONE Senior Software Engineer - Cloud Infrastructure (first seen 2026-09-24)
 GONE Software Engineer - Backend / Infrastructure (first seen 2026-09-24)
 (2026-12-02T03:45:33)
 
+board-watch weride_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-08T19:11:18)
+
