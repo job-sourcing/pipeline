@@ -716,3 +716,14 @@ GONE Allocation Forklift  1- for 1st / 1 for 2nd  (first seen 2026-11-11)
 board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-08T07:17:42)
 
+Fuyao Glass America board-watch 2026-12-08: +3 new, -5 gone (183 active [fuyao_us_fulltime])
+NEW Production planner | ? | 2026-12-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877539_480&lang=en_US
+NEW Allocation Forklift | Moraine, OH, US | 2026-12-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338530232_301&lang=en_US
+NEW Allocation Forklift 2nd shift | Dayton, Moraine, OH, US | 2026-12-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338530232_661&lang=en_US
+GONE Packaging Box Assembler (first seen 2026-11-04)
+GONE Program Management Office Specialist (first seen 2026-12-02)
+GONE Logistics Operator (first seen 2026-11-09)
+GONE Outgoing Quality Control - Quality Dept (first seen 2026-10-01)
+GONE Waste Recycling Technician (first seen 2026-09-27)
+(2026-12-08T19:08:38)
+
