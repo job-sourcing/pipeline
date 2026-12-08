@@ -1,18 +1,18 @@
 {
  "label": "jd_us_fulltime",
- "rows": 80,
+ "rows": 82,
  "kept": 80,
- "new": 0,
+ "new": 2,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 29,
+ "pending": 36,
  "terminal_err": 7,
- "gate_dropped": 653,
+ "gate_dropped": 654,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 653,
+ "gate_dropped_new": 654,
  "feed_excluded_state": 4,
- "state_rows": 766,
+ "state_rows": 776,
  "banded": 0,
  "lca_pools": 3,
- "snapshot": "2026-12-07"
+ "snapshot": "2026-12-08"
 }

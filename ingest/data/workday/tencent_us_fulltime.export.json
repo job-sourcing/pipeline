@@ -5,14 +5,14 @@
  "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 2,
- "terminal_err": 23,
- "gate_dropped": 245,
+ "pending": 1,
+ "terminal_err": 24,
+ "gate_dropped": 247,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 245,
+ "gate_dropped_new": 247,
  "feed_excluded_state": 4,
- "state_rows": 297,
+ "state_rows": 298,
  "banded": 3,
  "lca_pools": 42,
- "snapshot": "2026-12-07"
+ "snapshot": "2026-12-08"
 }
