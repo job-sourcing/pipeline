@@ -419,3 +419,7 @@ NEW Solution Specialist, Insurance - Global Payment - Global Payment | Seattle |
 board-watch bytedance_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ByteDance&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-06T02:43:50)
 
+ByteDance board-watch 2026-12-08: +0 new, -1 gone (457 active [bytedance_us_fulltime])
+GONE Demand Supply Planning Manager - Edge/POP/CDN (first seen 2026-10-21)
+(2026-12-08T00:00:36)
+
