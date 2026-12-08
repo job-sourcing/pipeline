@@ -1397,3 +1397,28 @@ REPOSTED (1)
 REPOSTED Product Manager, Platform Intelligence (label reset 81d→0d)
 (2026-12-08T07:18:09)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T19:09:07)
+
+Anthropic board-watch 2026-12-08: +8 new, -11 gone (500 active [anthropic_us_fulltime])
+NEW Data Center Mechanical Engineer | Remote-Friendly (Travel Required), United States | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5447795008
+NEW Insider Risk Investigator | Boston, MA; New York City, NY; Washington, DC; New York City, NY; Washington, D.C. | Posted Today — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5503126008
+NEW Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration | San Francisco, CA; Seattle, WA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5502282008
+NEW Product Designer | San Francisco, CA | New York City, NY | Seattle, WA; Remote-Friendly US (Travel Required); San Francisco, CA; Seattle, WA | Posted 269 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5152817008
+NEW Product Manager, Safeguards (Account Integrity & Abuse)  | San Francisco, CA | New York City, NY | Posted 80 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5413576008
+NEW Security Technology Consultant | Remote-Friendly (Travel Required), United States | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5501601008
+NEW Structural Engineer, Data Center Infrastructure | Remote-Friendly (Travel Required), United States | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5499889008
+NEW Technical Solutions Specialist, Data Operations  | New York City, NY; San Francisco, CA; San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5504612008
+GONE Accounting Analytics & BI Engineer (first seen 2026-11-04)
+GONE Audio Producer (first seen 2026-12-08)
+GONE Audio Technical Director and Producer (first seen 2026-12-08)
+GONE Data Center Controls Engineer (first seen 2026-09-24)
+GONE Data Center Engineer, Reliability & Infrastructure Management – Compute Supply (first seen 2026-10-06)
+GONE Data Center Power Generation and Microgrids Engineer (first seen 2026-10-30)
+GONE Data Center Strategic Sourcing Lead - Construction (first seen 2026-11-03)
+GONE Field Engineer, Data Center Design and Engineering (first seen 2026-10-29)
+GONE Filmmaker, Editorial Creative (first seen 2026-12-08)
+GONE Product Designer, Design Systems (first seen 2026-09-23)
+GONE Product Designer, Safeguards (first seen 2026-09-26)
+(2026-12-08T19:09:07)
+
