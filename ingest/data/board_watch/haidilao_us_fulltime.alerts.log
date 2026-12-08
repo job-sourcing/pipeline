@@ -144,3 +144,6 @@ Haidilao board-watch 2026-12-07: +1 new, -0 gone (64 active [haidilao_us_fulltim
 NEW Administrative Assistant（Mandarin&amp;English） | 2710 Alton Pkwy, Irvine, CA | 2026-04-02 | https://www.workstream.us/j/fcc54c54/haidilao-hot-pot/irvine-13995/administrative-assistant-mandarin-english-5b7fcfdb?locale=en
 (2026-12-07T02:52:58)
 
+board-watch haidilao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Haidilao&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T00:01:14)
+
