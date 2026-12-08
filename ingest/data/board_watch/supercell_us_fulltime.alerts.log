@@ -176,3 +176,12 @@ NEW Senior Automation Engineer, Device Farms | London | Posted Today | https://j
 board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-08T00:06:16)
 
+board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T19:13:14)
+
+Supercell board-watch 2026-12-08: +0 new, -1 gone (25 active [supercell_us_fulltime])
+GONE Senior Game Programmer, Hay Day (first seen 2026-11-11)
+REPOSTED (1)
+REPOSTED Senior Data Analyst, New Games (label reset 1d→0d)
+(2026-12-08T19:13:14)
+
