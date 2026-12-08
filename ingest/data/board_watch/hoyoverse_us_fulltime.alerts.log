@@ -111,3 +111,11 @@ HoYoverse board-watch 2026-12-03: +1 new, -0 gone (19 active [hoyoverse_us_fullt
 NEW Marketing Specialist, Publishing - Varsapura | Los Angeles | Posted Today — 25 applicants | https://jobs.ashbyhq.com/hoyoverse/78e8e784-30ec-45c6-938c-4f50a65851ad
 (2026-12-03T08:21:37)
 
+board-watch hoyoverse_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=HoYoverse&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T07:17:39)
+
+HoYoverse board-watch 2026-12-08: +1 new, -1 gone (19 active [hoyoverse_us_fulltime])
+NEW 보이스 오버 제작 전담 전문가  Voice Over Production Specialist | Seoul | Posted Today | https://jobs.ashbyhq.com/hoyoverse/f00996e7-f906-4722-b648-e6ef84f952ec
+GONE Associate User Researcher (first seen 2026-09-24)
+(2026-12-08T07:17:39)
+
