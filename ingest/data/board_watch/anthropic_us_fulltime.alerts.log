@@ -1422,3 +1422,19 @@ GONE Product Designer, Design Systems (first seen 2026-09-23)
 GONE Product Designer, Safeguards (first seen 2026-09-26)
 (2026-12-08T19:09:07)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T22:04:39)
+
+Anthropic board-watch 2026-12-08: +5 new, -5 gone (500 active [anthropic_us_fulltime])
+NEW Director, Technical Accounting - Investments | San Francisco, CA; Seattle, WA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5504226008
+NEW GTM Support & Automation Analyst | San Francisco, CA | New York City, NY; Seattle, WA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5448733008
+NEW Head of Training and Curriculum  | San Francisco, CA | New York City, NY | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5505078008
+NEW Manufacturing Engineer | Remote-Friendly, United States | Posted 106 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5399162008
+NEW Public Sector Partner Program Lead | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5487213008
+GONE Discovery Technical Operations Specialist  (first seen 2026-10-07)
+GONE EHS Lead, Hardware Research Labs (first seen 2026-12-03)
+GONE Platform Security Engineering — Robotics Security Researcher (first seen 2026-12-08)
+GONE Research Engineer, Chip Design RL (first seen 2026-10-22)
+GONE Salesforce Developer (first seen 2026-09-19)
+(2026-12-08T22:04:39)
+
