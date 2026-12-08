@@ -1278,3 +1278,49 @@ GONE Seasonal Part-Time Sales Associate (first seen 2026-10-16)
 GONE Part-Time Sales Associate (first seen 2026-10-16)
 (2026-12-08T00:05:49)
 
+board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T07:22:16)
+
+MINISO (US) board-watch 2026-12-08: +19 new, -27 gone (749 active [minisous_us_fulltime])
+NEW Assistant Store Manager | US-TX-Beaumont |  | https://careers-miniso-us.icims.com/jobs/5090/assistant-store-manager/job?in_iframe=1
+NEW Assistant Store Manager | US-TX-Richmond |  | https://careers-miniso-us.icims.com/jobs/5089/assistant-store-manager/job?in_iframe=1
+NEW Part-Time Sales Associate | US-IL-McHenry |  | https://careers-miniso-us.icims.com/jobs/5086/part-time-sales-associate/job?in_iframe=1
+NEW Part-Time Shift Leader | US-IL-McHenry |  | https://careers-miniso-us.icims.com/jobs/5085/part-time-shift-leader/job?in_iframe=1
+NEW Assistant Store Manager | US-IL-McHenry |  | https://careers-miniso-us.icims.com/jobs/5084/assistant-store-manager/job?in_iframe=1
+NEW Store Manager | US-IL-McHenry |  | https://careers-miniso-us.icims.com/jobs/5083/store-manager/job?in_iframe=1
+NEW Part-Time Shift Leader | US-WI-Greendale |  | https://careers-miniso-us.icims.com/jobs/5081/part-time-shift-leader/job?in_iframe=1
+NEW Store Manager | US-OR-Happy Valley |  | https://careers-miniso-us.icims.com/jobs/5078/store-manager/job?in_iframe=1
+NEW District Manager | US-NY-New York |  | https://careers-miniso-us.icims.com/jobs/5077/district-manager/job?in_iframe=1
+NEW Seasonal Part-Time Sales Associate | US-VA-Virginia Beach |  | https://careers-miniso-us.icims.com/jobs/5076/seasonal-part-time-sales-associate/job?in_iframe=1
+NEW Part-Time Shift Leader | US-CO-Denver |  | https://careers-miniso-us.icims.com/jobs/5075/part-time-shift-leader/job?in_iframe=1
+NEW Part-Time Shift Leader | US-CO-Lakewood |  | https://careers-miniso-us.icims.com/jobs/5074/part-time-shift-leader/job?in_iframe=1
+NEW Store Manager | US-MO-Ballwin |  | https://careers-miniso-us.icims.com/jobs/5073/store-manager/job?in_iframe=1
+NEW Assistant Store Manager | US-PA-Greensburg |  | https://careers-miniso-us.icims.com/jobs/5072/assistant-store-manager/job?in_iframe=1
+NEW Assistant Store Manager | US-MD-Rockville |  | https://careers-miniso-us.icims.com/jobs/5070/assistant-store-manager/job?in_iframe=1
+NEW Store Manager | US-IL-Lombard |  | https://careers-miniso-us.icims.com/jobs/5068/store-manager/job?in_iframe=1
+NEW Part-Time Shift Leader | US-FL-Wellington |  | https://careers-miniso-us.icims.com/jobs/5067/part-time-shift-leader/job?in_iframe=1
+NEW Part-Time Shift Leader | US-TX-Allen |  | https://careers-miniso-us.icims.com/jobs/5066/part-time-shift-leader/job?in_iframe=1
+NEW Seasonal Part-Time Sales Associate | US-AL-Mobile |  | https://careers-miniso-us.icims.com/jobs/5064/seasonal-part-time-sales-associate/job?in_iframe=1
+GONE Seasonal Part-Time Shift Leader (first seen 2026-11-18)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-18)
+GONE Part-Time Shift Leader (first seen 2026-11-14)
+GONE Part-Time Shift Leader (first seen 2026-11-12)
+GONE Assistant Store Manager (first seen 2026-11-11)
+GONE Part-Time Shift Leader (first seen 2026-11-10)
+GONE Assistant Store Manager (first seen 2026-11-10)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-04)
+GONE Part-Time Sales Associate (first seen 2026-11-04)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-04)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-04)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-30)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-28)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-28)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-24)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-23)
+GONE Part-Time Shift Leader (first seen 2026-10-22)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-21)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-21)
+GONE Part-Time Shift Leader (first seen 2026-10-20)
+GONE … and 7 more (state file)
+(2026-12-08T07:22:16)
+
