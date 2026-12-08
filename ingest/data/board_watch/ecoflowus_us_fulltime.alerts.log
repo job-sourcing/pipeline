@@ -113,3 +113,10 @@ EcoFlow (US) board-watch 2026-12-02: +1 new, -0 gone (26 active [ecoflowus_us_fu
 NEW Channel Sales Manager - Vietnam | Ho Chi Minh City; Hanoi | 2026-12-01 | https://ecoflow.jobs.feishu.cn/index/position/7714366259039619338/detail
 (2026-12-02T03:39:46)
 
+board-watch ecoflowus_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=EcoFlow+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-08T07:17:53)
+
+EcoFlow (US) board-watch 2026-12-08: +1 new, -0 gone (27 active [ecoflowus_us_fulltime])
+NEW 渠道销售（Homecenter） | Chuo-ku | 2026-12-08 | https://ecoflow.jobs.feishu.cn/index/position/7716806892291229988/detail
+(2026-12-08T07:17:53)
+
