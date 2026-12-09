@@ -1477,3 +1477,21 @@ NEW Senior Analyst, Risk Operations | KR - Seoul | Posted Today | https://jobs.a
 NEW Director, Enterprise Risk  | AU - Sydney; {'location': 'AU - Melbourne', 'address': {'postalAddress': {'addressRegion': 'Victoria', 'addressCountry': 'Australia', 'addressLocality': 'Melbourne'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/314b1ba9-bbf1-4de4-8ba2-3a59b87e8bc2
 (2026-12-09T06:06:34)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-09T21:46:06)
+
+Airwallex board-watch 2026-12-09: +6 new, -2 gone (492 active [airwallex_us_fulltime])
+NEW Lead, Latitude 37 and Social Impact (ANZ) | US - San Francisco | Posted Today | https://jobs.ashbyhq.com/airwallex/c308c13d-5a02-46fc-944f-fb4c1585fcd9
+NEW Manager, Enterprise Strategy & GTM, CN | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/fb6a2666-9759-4d68-b19e-b7d4d864b2e2
+NEW Account Executive, SME & Growth | ID - Jakarta | Posted Today | https://jobs.ashbyhq.com/airwallex/cc05cee9-1498-491f-924a-f231b74520d3
+NEW Talent Acquisition Partner, Tech (SG)  | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/cc6cd481-d4f9-454e-bb2a-9165fa1fb1b2
+NEW Account Executive, Commercial (Pacific Time Zone) | US - Remote; {'location': 'US - Portland', 'address': {'postalAddress': {'addressRegion': 'Oregon', 'addressCountry': 'United States'}}}; {'location': 'US - Sacramento', 'address': {'postalAddress': {'postalCode': '95814', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'Sacramento'}}}; {'location': 'US - Seattle', 'address': {'postalAddress': {'addressRegion': 'Washington', 'addressCountry': 'United States', 'addressLocality': 'Seattle'}}}; {'location': 'US - San Diego', 'address': {'postalAddress': {'postalCode': '92101', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Diego'}}}; {'location': 'US - Irvine', 'address': {'postalAddress': {'postalCode': '92612', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'Irvine'}}}; {'location': 'US - Las Vegas', 'address': {'postalAddress': {'postalCode': '89101', 'addressRegion': 'Nevada', 'addressCountry': 'United States', 'addressLocality': 'Las Vegas'}}}; {'location': 'US - Los Angeles', 'address': {'postalAddress': {'postalCode': '90401', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'Los Angeles'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/93fbdfcd-098c-4beb-b031-ffdf896645a4
+NEW Account Executive, Commerical | US - San Francisco; {'location': 'US - New York', 'address': {'postalAddress': {'postalCode': '10003', 'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/061edb78-3ed2-49e0-9252-38bf5a8c4d9d
+GONE Staff Product Designer, Spend (first seen 2026-10-02)
+GONE Sales Development Representative, SME & Growth, BENELUX (first seen 2026-10-07)
+REPOSTED (3)
+REPOSTED Senior Manager, Merchant Risk Operations, APAC (label reset 22d→0d)
+REPOSTED Account Executive, Commerical (label reset 4d→0d)
+REPOSTED Account Executive, Commercial (Pacific Time Zone) (label reset 4d→0d)
+(2026-12-09T21:46:06)
+
