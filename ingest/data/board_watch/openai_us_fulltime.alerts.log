@@ -1793,3 +1793,15 @@ OpenAI board-watch 2026-12-08: +0 new, -1 gone (668 active [openai_us_fulltime])
 GONE Technical Program Manager, Actuators (first seen 2026-09-19)
 (2026-12-08T22:05:13)
 
+board-watch openai_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OpenAI&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-09T06:07:34)
+
+OpenAI board-watch 2026-12-09: +3 new, -3 gone (668 active [openai_us_fulltime])
+NEW Abuse Investigator (Threat to Life) | New York City; {'location': 'San Francisco', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Francisco'}}} | Posted Today — 25 applicants | https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638
+NEW Strategy & Operations, Program Manager | San Francisco | Posted Today | https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66
+NEW Partner Director, Capgemini AMER | San Francisco; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today — 25 applicants | https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4
+GONE Full Stack Software Engineer, Codex (first seen 2026-09-19)
+GONE Lead Safety Engineer, Robotics (first seen 2026-09-19)
+GONE Lead HRBP, GTM (first seen 2026-11-18)
+(2026-12-09T06:07:34)
+
