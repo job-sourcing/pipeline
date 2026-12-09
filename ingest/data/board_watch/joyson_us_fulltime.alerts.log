@@ -180,3 +180,6 @@ REPOSTED (1)
 REPOSTED CAE Engineer AB (label reset 29d→0d, startDate +29d)
 (2026-12-08T19:09:20)
 
+board-watch joyson_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Joyson+Safety+Systems&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-09T06:07:30)
+
