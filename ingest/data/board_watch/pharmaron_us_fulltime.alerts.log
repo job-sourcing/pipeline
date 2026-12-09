@@ -252,3 +252,7 @@ GONE Scientist, Preclinical Ophthalmology (first seen 2026-10-28)
 board-watch pharmaron_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pharmaron&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-08T07:18:20)
 
+Pharmaron board-watch 2026-12-09: +0 new, -1 gone (35 active [pharmaron_us_fulltime])
+GONE Research Associate II - Small animal Preclinical Research (first seen 2026-10-11)
+(2026-12-09T21:47:47)
+
