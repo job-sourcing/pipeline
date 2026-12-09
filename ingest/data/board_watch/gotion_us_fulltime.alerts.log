@@ -254,3 +254,13 @@ Gotion board-watch 2026-12-08: +1 new, -0 gone (128 active [gotion_us_fulltime])
 NEW Metrology Engineer | Manteno, Illinois | Posted Today | https://job-boards.greenhouse.io/gotion/jobs/8976602002
 (2026-12-08T19:08:26)
 
+board-watch gotion_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Gotion&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-09T06:06:43)
+
+Gotion board-watch 2026-12-09: +3 new, -1 gone (130 active [gotion_us_fulltime])
+NEW Cell Line Production Associate (2nd Shift) | Manteno, Illinois | Posted 1 Days Ago | https://job-boards.greenhouse.io/gotion/jobs/8977309002
+NEW Cell Line Production Associate (3rd Shift) | Manteno, Illinois | Posted 1 Days Ago | https://job-boards.greenhouse.io/gotion/jobs/8977330002
+NEW Staff Mechanical Engineer, Battery System | Irvine, California | Posted 1 Days Ago | https://job-boards.greenhouse.io/gotion/jobs/8975364002
+GONE Cell Line Production Associate (2nd Shift) (first seen 2026-09-24)
+(2026-12-09T06:06:43)
+
