@@ -188,3 +188,7 @@ REPOSTED Senior Data Analyst, New Games (label reset 1d→0d)
 board-watch supercell_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Supercell&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-08T22:10:28)
 
+Supercell board-watch 2026-12-09: +0 new, -1 gone (24 active [supercell_us_fulltime])
+GONE Senior Software Engineer, Supercell ID (Client SDK) (first seen 2026-10-11)
+(2026-12-09T21:52:28)
+
