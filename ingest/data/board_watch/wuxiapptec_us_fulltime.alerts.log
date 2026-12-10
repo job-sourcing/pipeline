@@ -289,3 +289,7 @@ GONE Scientist I (first seen 2026-12-04)
 board-watch wuxiapptec_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=WuXi+AppTec&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-10T01:09:35)
 
+WuXi AppTec board-watch 2026-12-10: +0 new, -1 gone (39 active [wuxiapptec_us_fulltime])
+GONE Business Development Manager, TIDES Development (first seen 2026-10-01)
+(2026-12-10T23:42:07)
+
