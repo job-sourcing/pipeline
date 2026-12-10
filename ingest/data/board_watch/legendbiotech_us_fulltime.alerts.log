@@ -487,3 +487,32 @@ GONE Sr. Manager ServiceNow CMDB & Asset Governance (first seen 2026-09-27)
 board-watch legendbiotech_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Legend+Biotech&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-10T01:07:51)
 
+Legend Biotech board-watch 2026-12-10: +27 new, -0 gone (96 active [legendbiotech_us_fulltime])
+NEW Associate Director, Learning & Development | Bridgewater, New Jersey, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762551005
+NEW Commercial Intern | Bridgewater, New Jersey, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762544005
+NEW Corporate IT Intern | Bridgewater, New Jersey, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762629005
+NEW Data Science, Omics Intern | Somerset, New Jersey, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762567005
+NEW Director, Field Medical Excellence & Training | United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762372005
+NEW Executive Director, Medical Operations | Bridgewater, New Jersey, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762534005
+NEW Field Medical Liaison, Carolinas | North Carolina, United States; South Carolina, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762383005
+NEW Field Medical Liaison, Gulf Coast | Arkansas, USA; Louisiana, USA; Mississippi, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762387005
+NEW Field Medical Liaison, IL | Illinois, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762390005
+NEW Field Medical Liaison, LA Metro | California, USA | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762394005
+NEW Field Medical Liaison,  NJ & DE | Delaware, USA; New Jersey, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762376005
+NEW Field Medical Liaison, North FL | Florida, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762385005
+NEW Field Medical Liaison, Ohio Valley | Ohio, USA | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762381005
+NEW Field Medical Liaison, PA | Pennsylvania, USA | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762379005
+NEW Field Medical Liaison, Red River | New Mexico, USA; Oklahoma, USA; Texas, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762392005
+NEW Field Medical Liaison, Upstate NY | New York, USA | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762374005
+NEW Master Data Management & Governance Intern | Raritan, New Jersey, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762592005
+NEW Novel CAR Design Intern | Philadelphia, Pennsylvania, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762558005
+NEW Process Data Analyst Intern | Somerset, New Jersey, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762662005
+NEW Research Intern | Philadelphia, Pennsylvania, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762659005
+NEW SAP Validation Intern | Bridgewater, New Jersey, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762635005
+NEW Science Intern | Somerset, New Jersey, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762649005
+NEW Security Operations Center (SOC) Intern | Somerset, New Jersey, United States | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762587005
+NEW Sr. Director, Field Medical Affairs, Central | Illinois, USA; Wisconsin, USA | Posted Today | https://job-boards.greenhouse.io/legendcareers/jobs/4762365005
+NEW Sr. Director, Field Medical Affairs, East | New York, USA; Washington, District of Columbia, United States | Posted Today — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4762370005
+NEW … and 2 more (newposts.jsonl)
+(2026-12-10T23:44:27)
+
