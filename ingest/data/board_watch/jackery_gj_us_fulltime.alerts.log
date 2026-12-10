@@ -52,3 +52,9 @@ board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjo
 board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-12-03T12:47:14)
 
+board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed (http402) — failing loudly, state untouched)
+(2026-12-10T01:00:40)
+
+board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed (http402) — failing loudly, state untouched)
+(2026-12-10T01:02:42)
+
