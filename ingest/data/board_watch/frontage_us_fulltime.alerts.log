@@ -169,3 +169,8 @@ board-watch frontage_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration i
 board-watch frontage_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Frontage+Laboratories&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T18:55:16)
 
+Frontage Laboratories board-watch 2026-12-10: +0 new, -0 gone (91 active [frontage_us_fulltime])
+REPOSTED (1)
+REPOSTED Director Business Development-West Coast (label reset 141d→0d, startDate +142d)
+(2026-12-10T01:06:10)
+
