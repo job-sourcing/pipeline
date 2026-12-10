@@ -484,3 +484,6 @@ NEW Senior Director, Biostatistics and Statistical Programming | United States |
 GONE Sr. Manager ServiceNow CMDB & Asset Governance (first seen 2026-09-27)
 (2026-12-09T21:49:16)
 
+board-watch legendbiotech_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Legend+Biotech&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T01:07:51)
+
