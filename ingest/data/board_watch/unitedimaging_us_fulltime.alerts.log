@@ -254,3 +254,6 @@ NEW Junior Order Management Specialist | Houston, TX | 2026-12-09 | https://recr
 GONE Customer Service Engineer (CT/MRI/PET-CT/X-ray/ANGIO) (first seen 2026-09-29)
 (2026-12-09T21:49:55)
 
+board-watch unitedimaging_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=United+Imaging&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:01:46)
+

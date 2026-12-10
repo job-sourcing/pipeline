@@ -1495,3 +1495,16 @@ REPOSTED Account Executive, Commerical (label reset 4d→0d)
 REPOSTED Account Executive, Commercial (Pacific Time Zone) (label reset 4d→0d)
 (2026-12-09T21:46:06)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T09:59:50)
+
+Airwallex board-watch 2026-12-10: +6 new, -1 gone (497 active [airwallex_us_fulltime])
+NEW Senior Analyst, Credit Risk Operations (Lending) | AU - Melbourne; {'location': 'AU - Sydney', 'address': {'postalAddress': {'addressRegion': 'New South Wales', 'addressCountry': 'Australia', 'addressLocality': 'Sydney'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/d93667c5-90c0-4d72-82d7-acdd2ac47a40
+NEW Senior Talent Acquisition Partner, Corporate | US - Remote; {'location': 'US - San Francisco', 'address': {'postalAddress': {'postalCode': '94105', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Francisco'}}}; {'location': 'US - New York', 'address': {'postalAddress': {'postalCode': '10003', 'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today — 25 applicants | https://jobs.ashbyhq.com/airwallex/ed430d74-b440-43f7-90c7-d888d845fb42
+NEW Director, Enterprise Risk  | UK - London | Posted Today | https://jobs.ashbyhq.com/airwallex/a50039d3-c401-4128-b554-aa9e4d0a66ad
+NEW Talent Acquisition Partner | US - Remote; {'location': 'US - San Francisco', 'address': {'postalAddress': {'postalCode': '94105', 'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Francisco'}}}; {'location': 'US - New York', 'address': {'postalAddress': {'postalCode': '10003', 'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/7ba5c1f9-82f0-4ae5-bf20-f199da7a4870
+NEW Total Rewards Partner | SG - Singapore; {'location': 'UK - London', 'address': {'postalAddress': {'addressRegion': 'London', 'addressCountry': 'United Kingdom', 'addressLocality': 'London'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/1a2d1b8c-eef0-4404-85c8-ca3969c6a39b
+NEW Account Executive, AMER Region | IN - Bangalore | Posted Today | https://jobs.ashbyhq.com/airwallex/75e41d12-4ede-4da2-9c75-40fe7712b006
+GONE Manager, Sales, SME & Growth, KR (first seen 2026-11-10)
+(2026-12-10T09:59:50)
+

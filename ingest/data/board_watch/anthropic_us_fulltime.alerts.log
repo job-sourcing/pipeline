@@ -1478,3 +1478,14 @@ GONE Infrastructure Capacity Planner, Demand Planning (first seen 2026-09-19)
 GONE Platform Hardware Security (first seen 2026-09-19)
 (2026-12-10T01:06:20)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:00:11)
+
+Anthropic board-watch 2026-12-10: +5 new, -0 gone (509 active [anthropic_us_fulltime])
+NEW Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design) | San Francisco, CA | New York City, NY | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5506988008
+NEW Copywriter, Enterprise | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5503183008
+NEW Copywriter, Policy | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5503180008
+NEW Copywriter, Web | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5503175008
+NEW Strategy & Operations, Office of the CCO | San Francisco, CA | Posted 77 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5432995008
+(2026-12-10T10:00:11)
+
