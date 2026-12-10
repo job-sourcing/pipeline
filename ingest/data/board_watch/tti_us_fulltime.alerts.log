@@ -1939,3 +1939,18 @@ GONE Operator I (first seen 2026-09-30)
 GONE Design Engineer II (first seen 2026-09-30)
 (2026-12-09T21:49:56)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:00:14)
+
+Techtronic Industries board-watch 2026-12-10: +7 new, -2 gone (936 active [tti_us_fulltime])
+NEW Embedded Controls Engineer | Brookfield, WI | 2026-12-09 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Embedded-Controls-Engineer_R80381
+NEW Manager of Trade Compliance | Anderson, SC | 2026-12-09 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Manager-of-Trade-Compliance_R80480
+NEW OB DC Clerk | Olive Branch, MS | 2026-12-09 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-DC-Clerk_R80424
+NEW OB DC Clerk | Olive Branch, MS | 2026-12-09 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-DC-Clerk_R80425
+NEW Maintenance Tech I | Olive Branch, MS | 2026-11-23 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Maintenance-Tech-I_R79844
+NEW Maintenance Tech I | Olive Branch, MS | 2026-11-23 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Maintenance-Tech-I_R79846
+NEW Maintenance Tech I | Olive Branch, MS | 2026-11-11 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Maintenance-Tech-I_R79410
+GONE Field Sales and Marketing Representative-Albuquerque , NM (first seen 2026-10-13)
+GONE Packaging Engineer II (first seen 2026-10-06)
+(2026-12-10T10:00:14)
+
