@@ -10,9 +10,9 @@
  "gate_dropped": 0,
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
- "feed_excluded_state": 0,
- "state_rows": 8,
+ "feed_excluded_state": 1,
+ "state_rows": 9,
  "banded": 0,
  "lca_pools": 0,
- "snapshot": "2026-12-09"
+ "snapshot": "2026-12-10"
 }

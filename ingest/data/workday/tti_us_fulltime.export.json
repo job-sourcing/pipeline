@@ -1,18 +1,18 @@
 {
  "label": "tti_us_fulltime",
  "rows": 936,
- "kept": 885,
- "new": 51,
+ "kept": 918,
+ "new": 18,
  "ghosts_dropped": 18,
  "ghosts_in_state": 0,
- "pending": 3,
+ "pending": 0,
  "terminal_err": 0,
  "gate_dropped": 0,
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 939,
- "banded": 16,
+ "state_rows": 936,
+ "banded": 15,
  "lca_pools": 14,
- "snapshot": "2026-12-09"
+ "snapshot": "2026-12-10"
 }

@@ -7,12 +7,12 @@
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 11,
+ "gate_dropped": 10,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 11,
+ "gate_dropped_new": 10,
  "feed_excluded_state": 0,
- "state_rows": 13,
+ "state_rows": 12,
  "banded": 0,
  "lca_pools": 7,
- "snapshot": "2026-12-09"
+ "snapshot": "2026-12-10"
 }
