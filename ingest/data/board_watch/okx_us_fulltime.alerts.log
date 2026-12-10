@@ -1060,3 +1060,18 @@ REPOSTED (1)
 REPOSTED Senior Product Manager, Advanced Trading (Onshore) (label reset 153d→42d)
 (2026-12-09T21:50:56)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:01:43)
+
+OKX board-watch 2026-12-10: +3 new, -1 gone (281 active [okx_us_fulltime])
+NEW Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | Kuala Lumpur, Malaysia | Posted 115 Days Ago | https://job-boards.greenhouse.io/okx/jobs/7883324003
+NEW Senior Compliance Analyst, Special Investigations | Singapore, Singapore | Posted 7 Days Ago — 44 applicants | https://job-boards.greenhouse.io/okx/jobs/8223060003
+NEW Staff/Senior Staff Web3 Big Data Engineer  | Hong Kong, Hong Kong SAR; Singapore, Singapore | Posted 157 Days Ago | https://job-boards.greenhouse.io/okx/jobs/7795773003
+GONE Principal/Senior Product Manager, Payment  (first seen 2026-10-02)
+REPOSTED (4)
+REPOSTED Assistant VIP Relationship Manager  (label reset 14d→1d)
+REPOSTED Compliance Analyst (label reset 51d→50d)
+REPOSTED Design System Designer, OKDS (label reset 783d→90d)
+REPOSTED VIP Lead, Northeast Asia  (label reset 345d→0d)
+(2026-12-10T10:01:43)
+

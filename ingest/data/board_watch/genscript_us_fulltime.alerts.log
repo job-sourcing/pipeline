@@ -371,3 +371,6 @@ REPOSTED (1)
 REPOSTED Intern - HR Generalist (label reset 42d→22d)
 (2026-12-09T06:08:29)
 
+board-watch genscript_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GenScript&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:00:35)
+
