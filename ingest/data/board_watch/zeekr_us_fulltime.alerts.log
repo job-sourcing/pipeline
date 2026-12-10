@@ -220,3 +220,10 @@ GONE Sales & Fleet Key Account Manager (first seen 2026-11-13)
 GONE International Business Development Intern (first seen 2026-12-02)
 (2026-12-09T21:50:10)
 
+board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T10:02:19)
+
+Zeekr board-watch 2026-12-10: +0 new, -1 gone (32 active [zeekr_us_fulltime])
+GONE Dealer Marketing Specialist (first seen 2026-11-18)
+(2026-12-10T10:02:19)
+
