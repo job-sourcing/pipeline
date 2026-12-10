@@ -150,3 +150,8 @@ board-watch haidilao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration i
 board-watch haidilao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Haidilao&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-08T07:17:50)
 
+Haidilao board-watch 2026-12-10: +0 new, -2 gone (62 active [haidilao_us_fulltime])
+GONE Host (first seen 2026-10-01)
+GONE Server （experience required） (first seen 2026-10-01)
+(2026-12-10T23:36:52)
+

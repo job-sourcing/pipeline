@@ -749,3 +749,10 @@ GONE Supervisor in Training (first seen 2026-09-27)
 board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-10T01:05:48)
 
+Fuyao Glass America board-watch 2026-12-10: +4 new, -0 gone (188 active [fuyao_us_fulltime])
+NEW Allocation Forklift 3rd Shift | Dayton, Moraine, OH, US | 2026-12-11 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877665_760&lang=en_US
+NEW Outgoing Quality Control | Dayton, Moraine, OH, US | 2026-12-11 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877539_818&lang=en_US
+NEW EHS Assistant | South Carolina, Fountain Inn, SC, US | 2026-12-11 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201342877665_1016&lang=en_US
+NEW Allocation Forklift  1- for 1st / 1 for 2nd  | Moraine, OH, US | 2026-11-11 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201322420091_191&lang=en_US
+(2026-12-10T23:36:49)
+
