@@ -863,3 +863,6 @@ Canadian Solar board-watch 2026-12-09: +1 new, -0 gone (40 active [canadiansolar
 NEW Material Handler | Jeffersonville, IN | 2026-12-09 | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Jeffersonville-IN/Material-Handler_10001629
 (2026-12-09T21:48:08)
 
+board-watch canadiansolar_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs)
+(2026-12-10T01:06:34)
+

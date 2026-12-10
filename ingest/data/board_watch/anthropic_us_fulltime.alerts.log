@@ -1465,3 +1465,16 @@ GONE Strategy & Operations, Office of the CCO (first seen 2026-09-24)
 GONE Supply Chain Delivery Manager, Data Center Power & Cooling OFE (first seen 2026-09-24)
 (2026-12-09T21:46:59)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-10T01:06:20)
+
+Anthropic board-watch 2026-12-10: +3 new, -4 gone (504 active [anthropic_us_fulltime])
+NEW Chip Design Verification Engineer | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5506994008
+NEW Corporate Philanthropy Lead, Public Benefit | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5480623008
+NEW Safeguards Enforcement Analyst, Conventional Weapons | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5503554008
+GONE Data Center Mechanical Engineer (first seen 2026-09-24)
+GONE Engineering Manager, Scheduler and Fleet Efficiency (first seen 2026-09-19)
+GONE Infrastructure Capacity Planner, Demand Planning (first seen 2026-09-19)
+GONE Platform Hardware Security (first seen 2026-09-19)
+(2026-12-10T01:06:20)
+
