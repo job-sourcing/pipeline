@@ -1,48 +1,4 @@
 ﻿reqId,title,company,hiringOrg,timeType,postedOn,startDate,postingAgeDays,primaryLocation,nLocations,locations,remoteFlag,stateCodes,country,questionnaireId,similarJobsCount,description,descriptionLength,url,detailError,linkedinUrl,linkedinPostedDate,numApplicants,applicantLabel,dateDeltaDays,corroborationStatus,matchMethod,firstSeenDate,corroboratedOn,dumpDate,endDate,daysOnMarket,daysOnMarketBasis,censored,repostCount,lastResetDate,applicationDeadline,daysLeftToApply,workerSubType,jobFamilyGroup,earliestEvidenceDate,crossSourceRepostEvidence,applicantCensored,h1bFilings,h1bWageP25,h1bWageP50,h1bWageP75,h1bMatchBasis,h1bMatchTitle
-4467422263,Lead Creative Technologist,OpusClip,OpusClip,,Posted 13 Days Ago,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
-We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
-We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
-Check out our latest coverage by Business Insider featuring our product and funding milestones, and our recognition as one of The Information's 50 Most Promising Startups in 2024.
-Headquartered In Mountain View, We Are a Team Of 100 Passionate And Experienced AI Enthusiasts And Video Experts, Driven By Our Core Values
-Be a Champion Team
-Prioritize Ruthlessly
-Ship fast, Quality Follows
-Obsess over customers
-Be a part of this exciting journey with us!
-We’re hiring a Lead Creative Technologist to build and run the industry’s #1 video preset library.
-A preset is how AI Producer (AIP) edits: the cut rhythm, the hook, the captions, the B-roll, the music, and the motion that turn a raw upload into a video people finish watching. You own two things. Inside the product , the presets AIP ships with and the system taste prompts that decide what “good” looks like. Outside the product , our open preset library: the public collection creators install, star, and share, and our main organic growth channel.
-This is a creator-operator role. You edit video at a high level, you see styles rising before they peak, and you can turn a reference into a preset others reuse. You run the library like a product: ship weekly, measure what lands, cut what doesn’t. You do it with coding agents in the loop, and you build in public as you go.
-What You'll Do
-Own the in-product presets and taste prompts. Define, author, and curate every preset AIP ships and the system prompts behind them. Write the taste rubric: the specific criteria for pacing, hooks, captions, B-roll, and music that separate a good edit from a passable one. Maintain golden and held-out test sets of real footage, evaluate every system prompt change against them, and show measurable progress release over release. Decide what ships and what gets cut.
-Grow the open preset library. Run it as our organic growth channel: publish presets, drive stars, impressions, and installs, and make it the place creators go for editing styles.
-Build in public. Prototype on the newest models and rendering techniques as they land, post what works, and turn every preset launch into reach for OpusClip and for yourself.
-Edit the way top creators edit. Pacing, hooks, B-roll, captions, music, and motion. Direct agents to cut, composite, and render in the browser, then review every frame until it clears the bar.
-Turn references into presets. Spot rising styles on TikTok, Reels, and YouTube, reverse-engineer what makes them work, and encode them as presets. Scale the reference library instead of hand-tuning prompts one at a time.
-Ship on a cadence. Weekly preset output with a review loop. Track usage and conversion for in-product presets; stars, impressions, and installs for the open library. Double down on what performs.
-Own it end-to-end. Scope the work, make the calls, ship without waiting for direction.
-What We're Looking For
-Video editing craft (hard requirement). Pacing, cut timing, B-roll selection, hooks and CTAs, captions, music and SFX. You’ve shipped short-form talking-head edits that performed, and you can explain why. Your portfolio shows those edits, not only motion pieces. Motion design is a plus, not a substitute.
-Trend sense. You watch what’s rising across platforms, you can name the style, and you can break a reference down into the choices that make it work.
-Reference-led thinking. You’d rather build a library of great references and derive from it than hand-tune prompts one at a time.
-Operator instincts. You’ve run something on a cadence with numbers attached: a channel, a template library, a content program, an open-source project. You know your metrics and you move them.
-Build-in-public track record. A social presence or GitHub profile where people can see what you make and how you think.
-AI-native by default. You already work as a manager of agents: writing specs, having one agent review another, and authoring prompts or skills that others build on, not just one-off generations.
-Comfortable in our stack. You can read and own browser code an agent helped write (HTML, GSAP, three.js), and you can open Figma or After Effects when a preset needs it. Editing craft comes first; we can teach the stack.
-Sharp taste. You can tell great from merely functional, and you know when the agent got it wrong.
-Judgment over tool fluency. Models will stay jagged and tools will keep changing. We care less about which stack you know and more about whether you make sound calls with little supervision.
-Experience leading a small creative or technical team, formally or as the person others look to for direction and review.
-Bonus: an audience of your own as a creator; 3D (Blender, Cinema 4D), shaders, creative coding, or generative/procedural effects.
-How To Apply
-Send us three things. Together they tell us most of what we need to know about your taste and how you work with agents.
-Portfolio. Short-form talking-head edits first, then motion work, ideally some of it made with agents. Tell us which pieces performed and why.
-Social or GitHub. Where you build in public: a channel, a profile, a repo. Anything with a history.
-Why Join Us
-Full-time, onsite in Mountain View, flexible, with immediate, visible impact.
-A fast-moving, globally recognized AI company at a pivotal moment.
-Rare creative ownership: build the library, run it, and build the team that does it with you.
-EEO
-OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $195K - $280K",6746,https://www.linkedin.com/jobs/view/4467422263,,,,,,,not_checked,,2026-10-12,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
 4490019292,Creative Community Lead,OpusClip,OpusClip,,Posted 2 Days Ago,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"About the Role
 Somewhere right now, a motion designer is posting a transition so smooth that half the internet will try to copy it by Friday. An AI artist is shipping a caption style nobody has seen before. Most of them do it alone, for likes and the occasional course sale.
 We want them earning from that work every day, with us.
@@ -72,46 +28,7 @@ Your social profile or portfolio, if you have one.
 
 Why Join Us
 Shape a new creative economy for the AI era, from day one.
-Full-time, based in North America, close to the creators you’ll work with. Immediate, visible impact at a fast-moving, globally recognized AI company.",3885,https://www.linkedin.com/jobs/view/4490019292,,,,,,,not_checked,,2026-11-12,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
-4491754240,Creative Community Lead,OpusClip,OpusClip,,Posted 1 Days Ago,,,"California, United States",1,"California, United States",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
-We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
-We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
-Check out our latest coverage by Business Insider featuring our product and funding milestones, and our recognition as one of The Information's 50 Most Promising Startups in 2024.
-Headquartered In Mountain View, We Are a Team Of 100 Passionate And Experienced AI Enthusiasts And Video Experts, Driven By Our Core Values
-Be a Champion Team
-Prioritize Ruthlessly
-Ship fast, Quality Follows
-Obsess over customers
-Be a part of this exciting journey with us!
-About The Role
-Somewhere right now, a motion designer is posting a transition so smooth that half the internet will try to copy it by Friday. An AI artist is shipping a caption style nobody has seen before. Most of them do it alone, for likes and the occasional course sale.
-We want them earning from that work every day, with us.
-You’ll build OpusClip’s creative community: the best creative technologists, motion designers, AI artists, and video editors out there. OpusClip is an AI video editor with 20 million users. Your community’s editing styles and motion ship inside OpusClip and AI Producer and reach every one of those creators, plus the AI agents working for them. Every time someone uses their work, they get paid.
-The work we’re after is hand-crafted, as smooth as After Effects, with no AI look. It’s hard to copy and it goes stale fast, so the people behind it matter more than any single preset. You’ll be their agent: find them, earn their trust, and help them build a real business with us. You’ll also be the one who decides what ships.
-You’ll start as a team of one, close to the work, working directly with our founders.
-What You’ll Do
-Bring in the best. Start invite-only with top independent creatives on X, TikTok, Instagram, and YouTube, beginning with those who already sell courses or templates. Then open the doors to power users already building in AI Producer, the way Notion users sell templates.
-Make it worth their while. Set up revenue share, licensing, and monthly payouts with finance and legal. Run themed challenges around what the product needs next, with a prize pool split by how often each preset gets used. Creatives who also promote OpusClip through our creator partnerships team can earn on both sides.
-Guard the bar. Write the rubric (pacing, hooks, captions, motion, no AI look), run every submission yourself and score it, give feedback people actually use, and decide what ships. Work with engineers and our creative technologists to get it live in the product.
-Keep it fresh. Ship around 50 new presets a month across categories, timed to seasons, holidays, and regions. New presets launch as paid, older ones move to free, and stale ones retire.
-Bring the community to life. Discord, tutorials, and regular sessions with our most active users. Carry what you hear into the roadmap, from submission and preview tools to usage tracking, and match creatives with brands that want work in their own style.
-Own the numbers. Creatives signed, presets live, usage, revenue, and what our creatives earn. Share them weekly and double down on what works.
-What We’re Looking For
-Taste in video and motion. You can tell great from merely good in seconds, and say why. You’re hands-on enough with AI tools to run any preset yourself and score it.
-A creative community or marketplace you’ve grown, at a place like TikTok Effect House, CapCut, Canva, Motion Array, or Envato, a creator fund, or a talent network. Supply went up and quality held.
-Roots in the AI creative scene. You know who’s making the most exciting AI video and motion work right now, and plenty of them would answer your DM.
-Deal-making with a long memory. You’ve signed independent creatives and kept them happy long after the contract.
-An AI-native operator. Agents handle your outreach, review, and reporting, so you can run a big network on your own.
-Bonus: hands-on editing or motion experience; an audience of your own; experience with licensing or creator payouts; fluency in Chinese or another major creative market.
-How To Apply
-A community or marketplace you grew, and the numbers behind it.
-Your social profile or portfolio, if you have one.
-Why Join Us
-Shape a new creative economy for the AI era, from day one.
-Full-time, based in North America, close to the creators you’ll work with. Immediate, visible impact at a fast-moving, globally recognized AI company.
-EEO
-OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $195K - $280K",5713,https://www.linkedin.com/jobs/view/4491754240,,,,,,,not_checked,,2026-11-18,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
+Full-time, based in North America, close to the creators you’ll work with. Immediate, visible impact at a fast-moving, globally recognized AI company.",3885,https://www.linkedin.com/jobs/view/4490019292,,,,,,,not_checked,,2026-11-12,,2026-12-11,,,,true,0,,,,,,,,,,,,,,
 4492775524,AI Research Intern,OpusClip,OpusClip,,Posted Today,,,"California, United States",1,"California, United States",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -164,7 +81,7 @@ Collaborate closely with experienced AI researchers and engineers in a fast-movi
 Opportunity to publish research while solving real-world AI problems with meaningful product impact.
 Flexible remote/on-site internship (3 days/week required, 4+ days/week preferred).
 EEO
-OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5741,https://www.linkedin.com/jobs/view/4492775524,,,,,,,not_checked,,2026-11-20,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
+OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5741,https://www.linkedin.com/jobs/view/4492775524,,,,,,,not_checked,,2026-11-20,,2026-12-11,,,,true,0,,,,,,,,,,,,,,
 4493276146,AI Product Manager,OpusClip,OpusClip,,Posted Today,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -209,7 +126,7 @@ Compensation
 We offer competitive base range of $220,000 – $280,000, a performance bonus ranging from $18,333 – $70,000, and equity with great upside.
 EEO
 OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $220,000 - $280,000",8437,https://www.linkedin.com/jobs/view/4493276146,,,,,,,not_checked,,2026-11-21,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
+Compensation Range: $220,000 - $280,000",8437,https://www.linkedin.com/jobs/view/4493276146,,,,,,,not_checked,,2026-11-21,,2026-12-11,,,,true,0,,,,,,,,,,,,,,
 4494472437,Staff / Senior Growth Product Manager,OpusClip,OpusClip,,Posted Today,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -251,4 +168,4 @@ You'd rather build features than move metrics
 You prefer to keep marketing at arm's length
 EEO
 OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $200,000 - $270,000",5037,https://www.linkedin.com/jobs/view/4494472437,,,,,,,not_checked,,2026-11-25,,2026-12-10,,,,true,0,,,,,,,,,,,,,,
+Compensation Range: $200,000 - $270,000",5037,https://www.linkedin.com/jobs/view/4494472437,,,,,,,not_checked,,2026-11-25,,2026-12-11,,,,true,0,,,,,,,,,,,,,,

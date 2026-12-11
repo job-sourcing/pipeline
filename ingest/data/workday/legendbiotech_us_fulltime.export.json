@@ -1,9 +1,9 @@
 {
  "label": "legendbiotech_us_fulltime",
- "rows": 69,
- "kept": 67,
- "new": 2,
- "ghosts_dropped": 1,
+ "rows": 97,
+ "kept": 69,
+ "new": 28,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 69,
+ "state_rows": 97,
  "banded": 1,
  "lca_pools": 39,
- "snapshot": "2026-12-10"
+ "snapshot": "2026-12-11"
 }
