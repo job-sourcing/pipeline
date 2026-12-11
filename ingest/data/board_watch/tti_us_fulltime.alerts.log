@@ -1973,3 +1973,23 @@ GONE Senior Industrial Designer (first seen 2026-09-30)
 board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-11T03:50:09)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-11T11:10:31)
+
+Techtronic Industries board-watch 2026-12-11: +4 new, -10 gone (927 active [tti_us_fulltime])
+NEW Field Sales and Marketing Representative-SSR - MKE-Parker, CO. | RNB - West HD Team | 2026-12-11 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/RNB---West-HD-Team/Field-Sales-and-Marketing-Representative-SSR---MKE-Parker--CO_R80098
+NEW Material Handler - X Shift | West Bend, WI | 2026-12-10 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/West-Bend-WI/Material-Handler---X-Shift_R80410
+NEW OB Gatekeeper Warehouse | Byhalia, MS | 2026-11-11 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/OB-Gatekeeper-Warehouse_R76286
+NEW OB Quality Auditor | Olive Branch, MS | 2026-11-11 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Quality-Auditor_R76285
+GONE Sales Operations Manager (first seen 2026-12-09)
+GONE Sales Operations Manager (first seen 2026-12-09)
+GONE Material Handler - B Shift (first seen 2026-12-03)
+GONE Mold Setter (first seen 2026-12-02)
+GONE Field Sales and Marketing Representative - Arden Arcade, CA (first seen 2026-11-10)
+GONE Field Sales and Marketing Representative - N. Las Vegas (first seen 2026-11-10)
+GONE Sr. Simulation & Analysis Engineers – Battery & Charger Development (first seen 2026-11-10)
+GONE Transportation Analyst (first seen 2026-11-09)
+GONE Material Handler (first seen 2026-11-04)
+GONE Field Sales and Marketing Representative - Bakersfield, CA (first seen 2026-09-30)
+(2026-12-11T11:10:31)
+
