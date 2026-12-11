@@ -175,3 +175,9 @@ board-watch polestar_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration i
 board-watch polestar_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Polestar&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-10T10:01:51)
 
+Polestar board-watch 2026-12-11: +2 new, -1 gone (14 active [polestar_us_fulltime])
+NEW Network & Retailor Performance Lead | Denmark | Copenhagen, Nordics & UK | 2026-11-30 | https://polestar.teamtailor.com/jobs/8811983-network-retailor-performance-lead-denmark
+NEW Engagement Performance Lead | Sweden | Göteborg, Nordics & UK | 2026-09-28 | https://polestar.teamtailor.com/jobs/8461573-engagement-performance-lead-sweden
+GONE Aftersales Lead | Norway (first seen 2026-10-11)
+(2026-12-11T11:12:08)
+
