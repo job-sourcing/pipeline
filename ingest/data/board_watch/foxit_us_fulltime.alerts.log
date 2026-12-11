@@ -57,3 +57,6 @@ Foxit board-watch 2026-11-26: +0 new, -1 gone (5 active [foxit_us_fulltime])
 GONE Enterprise Account Executive, Benelux & France (first seen 2026-10-09)
 (2026-11-26T17:21:50)
 
+board-watch foxit_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-11T11:08:23)
+
