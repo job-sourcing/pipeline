@@ -1323,3 +1323,6 @@ GONE Sr. Manager, NA Sales Operations - NA Corp (first seen 2026-10-08)
 GONE Technical Sales Learning and Enablement Consultant (first seen 2026-10-24)
 (2026-12-10T23:38:15)
 
+board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-11T03:48:11)
+
