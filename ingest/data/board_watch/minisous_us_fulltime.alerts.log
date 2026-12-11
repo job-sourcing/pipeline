@@ -1405,3 +1405,20 @@ GONE Seasonal Part-Time Sales Associate (first seen 2026-10-11)
 GONE … and 10 more (state file)
 (2026-12-10T23:45:42)
 
+board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-11T03:53:13)
+
+MINISO (US) board-watch 2026-12-11: +2 new, -9 gone (723 active [minisous_us_fulltime])
+NEW Assistant Store Manager | US-CA-Corona |  | https://careers-miniso-us.icims.com/jobs/5171/assistant-store-manager/job?in_iframe=1
+NEW Temporary Part-Time Shift Leader | US-NY-New York |  | https://careers-miniso-us.icims.com/jobs/5170/temporary-part-time-shift-leader/job?in_iframe=1
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-12)
+GONE Part-Time Shift Leader (first seen 2026-10-30)
+GONE Assistant Store Manager (first seen 2026-10-28)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-23)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-10-23)
+GONE Part-Time Sales Associate (first seen 2026-10-11)
+GONE Part-Time Shift Leader (first seen 2026-10-11)
+GONE Assistant Store Manager (first seen 2026-10-11)
+GONE Store Manager (first seen 2026-10-11)
+(2026-12-11T03:53:13)
+
