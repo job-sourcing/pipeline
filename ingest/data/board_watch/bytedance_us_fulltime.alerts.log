@@ -453,3 +453,25 @@ NEW Regional Marketing Manager, US | San Jose |  | https://joinbytedance.com/sea
 NEW Regional Marketing Manager, US | San Jose |  | https://joinbytedance.com/search/7717344458719250741
 (2026-12-11T03:48:17)
 
+board-watch bytedance_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ByteDance&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-11T23:58:22)
+
+ByteDance board-watch 2026-12-11: +1 new, -15 gone (449 active [bytedance_us_fulltime])
+NEW Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD) | San Jose |  | https://joinbytedance.com/search/7709968441256888629
+GONE Senior Software Engineer / Researcher, AI-Native database systems (first seen 2026-09-19)
+GONE Software Development Engineer, Distributed NoSQL Database Systems (first seen 2026-09-19)
+GONE Senior Software Development Engineer - Distributed NoSQL Database Systems (first seen 2026-09-19)
+GONE Software Engineer - Data Agent & Agentic Search (first seen 2026-09-19)
+GONE Senior Software Engineer - Data Agent & Agentic Search (first seen 2026-09-19)
+GONE Software Engineer / Researcher, AI-Native database systems (first seen 2026-09-19)
+GONE Senior Software Development Engineer - Cloud Native Databases (first seen 2026-09-19)
+GONE Software Engineer / Researcher, AI-Native database systems (first seen 2026-09-19)
+GONE Software Development Engineer - Cloud Native Databases (first seen 2026-09-19)
+GONE Software Development Engineer - Cloud Native Databases (first seen 2026-09-19)
+GONE Senior Software Development Engineer, Relational Database Service(RDS) (first seen 2026-09-19)
+GONE Senior Software Development Engineer -  Cloud Native Databases (first seen 2026-09-19)
+GONE Principal Product Manager - IaaS AI Infra (first seen 2026-09-19)
+GONE Principal Product Manager - Compute AI Infra (first seen 2026-09-19)
+GONE Software Development Engineer, Relational Database Service(RDS) (first seen 2026-09-19)
+(2026-12-11T23:58:22)
+
