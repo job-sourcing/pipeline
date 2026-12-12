@@ -872,3 +872,15 @@ GONE Retail Sales Associate -  Stonebriar Mall (first seen 2026-12-10)
 GONE Store Manager- Mall in Columbia (first seen 2026-11-20)
 (2026-12-11T23:59:51)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:43:11)
+
+Pop Mart board-watch 2026-12-12: +3 new, -3 gone (175 active [popmart_us_fulltime])
+NEW Retail Assistant Manager - Mall of America | Bloomington, MN | 2026-12-11 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Bloomington-MN/Retail-Assistant-Manager---Mall-of-America_JR102278
+NEW Retail Assistant Manager - Mall of America | Bloomington, MN | 2026-12-11 — 25 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Bloomington-MN/Retail-Assistant-Manager---Mall-of-America_JR102461
+NEW Retail Store Manager - Mall in Columbia | Columbia, MD | 2026-12-11 — 38 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Columbia-MD/Retail-Store-Manager---Mall-in-Columbia_JR102460
+GONE Retail Sales Lead- Altamonte Mall (first seen 2026-10-02)
+GONE Retail Assistant Store Manager - Galleria at Tyler (first seen 2026-10-01)
+GONE Retail Sales Lead - 200 Powell Street (first seen 2026-09-30)
+(2026-12-12T03:43:11)
+
