@@ -57,3 +57,4 @@
 {"ts": "2026-12-08T22:44:01Z", "family": "pm", "verdict": "complete", "rows": 13983, "sources_dead": ["muse"]}
 {"ts": "2026-12-10T02:51:12Z", "family": "pm", "verdict": "complete", "rows": 13921, "sources_dead": ["muse", "builtin"]}
 {"ts": "2026-12-11T04:57:43Z", "family": "pm", "verdict": "complete", "rows": 14112, "sources_dead": ["muse"]}
+{"ts": "2026-12-12T04:42:53Z", "family": "pm", "verdict": "complete", "rows": 14130, "sources_dead": ["muse"]}
