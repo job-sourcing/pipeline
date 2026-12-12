@@ -1,9 +1,9 @@
 {
  "label": "lenovo_us_fulltime",
- "rows": 262,
- "kept": 260,
- "new": 2,
- "ghosts_dropped": 11,
+ "rows": 256,
+ "kept": 255,
+ "new": 1,
+ "ghosts_dropped": 7,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 262,
+ "state_rows": 256,
  "banded": 5,
  "lca_pools": 156,
- "snapshot": "2026-12-11"
+ "snapshot": "2026-12-12"
 }

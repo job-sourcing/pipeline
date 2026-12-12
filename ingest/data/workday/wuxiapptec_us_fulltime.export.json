@@ -1,7 +1,7 @@
 {
  "label": "wuxiapptec_us_fulltime",
- "rows": 39,
- "kept": 39,
+ "rows": 38,
+ "kept": 38,
  "new": 0,
  "ghosts_dropped": 1,
  "ghosts_in_state": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 39,
- "banded": 3,
+ "state_rows": 38,
+ "banded": 2,
  "lca_pools": 10,
- "snapshot": "2026-12-11"
+ "snapshot": "2026-12-12"
 }

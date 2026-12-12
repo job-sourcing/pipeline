@@ -1,9 +1,9 @@
 {
  "label": "bytedance_us_fulltime",
- "rows": 463,
- "kept": 461,
- "new": 2,
- "ghosts_dropped": 0,
+ "rows": 449,
+ "kept": 448,
+ "new": 1,
+ "ghosts_dropped": 15,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 463,
- "banded": 324,
+ "state_rows": 449,
+ "banded": 310,
  "lca_pools": 1493,
- "snapshot": "2026-12-11"
+ "snapshot": "2026-12-12"
 }

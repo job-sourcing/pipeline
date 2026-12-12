@@ -1,18 +1,18 @@
 {
  "label": "beone_us_fulltime",
- "rows": 233,
- "kept": 232,
- "new": 1,
+ "rows": 242,
+ "kept": 233,
+ "new": 9,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 15,
- "terminal_err": 8,
- "gate_dropped": 118,
+ "pending": 13,
+ "terminal_err": 11,
+ "gate_dropped": 120,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 118,
+ "gate_dropped_new": 120,
  "feed_excluded_state": 0,
- "state_rows": 366,
+ "state_rows": 375,
  "banded": 1,
  "lca_pools": 56,
- "snapshot": "2026-12-11"
+ "snapshot": "2026-12-12"
 }
