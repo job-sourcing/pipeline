@@ -1896,3 +1896,10 @@ REPOSTED Commercial Intelligence, Scaled - Ads Solutions (label reset 10d→0d)
 REPOSTED Technical Investigator, Misalignment (label reset 2d→0d)
 (2026-12-12T00:00:28)
 
+board-watch openai_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OpenAI&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:41:27)
+
+OpenAI board-watch 2026-12-12: +0 new, -1 gone (684 active [openai_us_fulltime])
+GONE Lead Counsel, Commercial (Energy - Infrastructure) (first seen 2026-10-31)
+(2026-12-12T03:41:27)
+
