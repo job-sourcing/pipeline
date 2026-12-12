@@ -54,3 +54,6 @@ GONE Sr. Infrastructure Engineer (first seen 2026-09-30)
 GONE Sr. Product Engineer (first seen 2026-09-30)
 (2026-12-10T23:39:02)
 
+board-watch omnivision_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OmniVision&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:42:25)
+

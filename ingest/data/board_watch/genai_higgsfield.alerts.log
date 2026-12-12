@@ -110,3 +110,6 @@ GONE Head of Entertainment GTM (first seen 2026-10-31)
 GONE Forward Deployed Creative (first seen 2026-11-11)
 (2026-12-11T03:49:16)
 
+board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:42:46)
+
