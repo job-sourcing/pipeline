@@ -1329,3 +1329,14 @@ board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration ind
 board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-11T11:09:22)
 
+Lenovo board-watch 2026-12-11: +1 new, -7 gone (256 active [lenovo_us_fulltime])
+NEW Cloud Services Ops Program Manager I | Morrisville, North Carolina, United States of America | 2026-12-02 | https://jobs.lenovo.com/en_US/careers/JobDetail/Cloud-Services-Ops-Program-Manager-I/84437
+GONE ISG Strategic Sales (first seen 2026-10-13)
+GONE ISG Strategic Sales Director (first seen 2026-10-13)
+GONE Backend Engineer - AI Platform and Cloud Native Services (first seen 2026-10-05)
+GONE Product Manager, Storage Architecture & Ecosystem Strategy (first seen 2026-10-06)
+GONE ISG Acquisition Sales (first seen 2026-10-13)
+GONE Client Relationship Manager- NJ (first seen 2026-09-29)
+GONE Storage Technical Support Specialist (first seen 2026-11-05)
+(2026-12-11T23:59:49)
+
