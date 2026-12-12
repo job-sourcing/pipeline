@@ -1,6 +1,6 @@
 # Home services / construction × SF Bay Area — industry sweep report
 
-- ran: 2026-12-04T22:00:54Z | raw rows: 6900 | kept: 3031 | **head-lined raw: 1249 | unique roles (company×title rollup): 717 | staffing-brand: 248**
+- ran: 2026-12-12T07:05:29Z | raw rows: 8534 | kept: 2997 | **head-lined raw: 1221 | unique roles (company×title rollup): 721 | staffing-brand: 244**
 - region: San Francisco Bay Area, CA (gate: bay_area | adzuna geo: San Francisco, CA)
 
 ## Sources (the exhaustion measurement)
@@ -9,150 +9,152 @@
 - talent: skipped:pm-hardcoded
 - himalayas: skipped:pm-hardcoded
 - wwr: skipped:pm-hardcoded
-- adzuna: ok (raw 1579, kept 1691)
-- jooble: error:page1:construction:HTTPError (raw 0, kept 2)
-- indeed: ok (raw 879, kept 886)
+- adzuna: ok (raw 1566, kept 1642)
+- jooble: error:page1:construction:HTTPError (raw 1213, kept 2)
+- indeed: ok (raw 872, kept 874)
 - careerjet: error:construction:HTTPError (raw 0, kept 0)
 - ziprecruiter: blocked:x1 (raw 0, kept 73)
-- glassdoor: ok (raw 330, kept 354)
-- li_keyword: ok (raw 270, kept 17)
+- glassdoor: ok (raw 803, kept 380)
+- li_keyword: ok (raw 270, kept 18)
 - dice: no-joblist:construction (raw 240, kept 1)
 - usajobs: error:relay-error:fleet:http402 (raw 0, kept 0)
-- findwork: ok (raw 141, kept 1)
-- trio: ok (raw 500, kept 2)
-- yc: ok (raw 198, kept 2)
-- wellfound: ok (raw 47, kept 0)
-- hn: ok (raw 93, kept 0)
-- gj: preflight-fail:credits=-4[fleet-exhausted] (raw 0, kept 0)
+- findwork: ok (raw 184, kept 1)
+- trio: ok (raw 500, kept 3)
+- yc: ok (raw 204, kept 2)
+- wellfound: ok (raw 49, kept 0)
+- hn: ok (raw 122, kept 0)
+- gj: preflight-fail:credits=0[fleet-exhausted] (raw 0, kept 0)
 - builtin: error:construction:fleet:http402 (raw 0, kept 0)
-- seed_envelope: ok:2623
-- jd_cache consult: ok:31001entries (1 desc upgrades (pre-gate) — S47-B §6.5, W2b-12)
-- adzuna category: 1309 stamped, 0 filtered (stamp-don't-filter — DESIGN-S47 §6.7)
-- per-query yield: 141 source×query cells persisted (artifact per_query; columns — raw: fresh fetch yield only, kept: all kept rows incl. seed carries, seed: the kept portion re-entering from the prior artifact — [W2b-6] kept > raw is the carry, not an anomaly)
+- seed_envelope: ok:2511
+- jd_cache consult: ok:31001entries (0 desc upgrades (pre-gate) — S47-B §6.5, W2b-12)
+- adzuna category: 1411 stamped, 0 filtered (stamp-don't-filter — DESIGN-S47 §6.7)
+- per-query yield: 151 source×query cells persisted (artifact per_query; columns — raw: fresh fetch yield only, kept: all kept rows incl. seed carries, seed: the kept portion re-entering from the prior artifact — [W2b-6] kept > raw is the carry, not an anomaly)
 
 ## Gate counters
 
-- drop:dup_url: 861
-- drop:industry_no_affirm: 1097
-- drop:level_licensed_professional: 20
-- drop:level_pure_labor: 21
+- drop:dup_url: 1350
+- drop:industry_no_affirm: 1541
+- drop:level_licensed_professional: 27
+- drop:level_pure_labor: 29
 - drop:level_retail_service: 1
-- drop:region_other: 1842
-- drop:stale_dice: 27
-- kept:corp_office: 1687
-- kept:field_mgmt: 291
-- kept:region_bay_area: 3005
-- kept:region_remote: 26
-- kept:unclassified: 1053
+- drop:region_other: 2561
+- drop:stale_dice: 28
+- kept:corp_office: 1678
+- kept:field_mgmt: 296
+- kept:region_bay_area: 2977
+- kept:region_remote: 20
+- kept:unclassified: 1023
 
-## Head-lined roles (717 unique of 1249 raw — n_rows × n_locations per role) — rollup keys suffix-stripped (trailing city/state + salary tails — DESIGN-S47 §6.2/F19; the rows' raw titles are unchanged)
+## Head-lined roles (721 unique of 1221 raw — n_rows × n_locations per role) — rollup keys suffix-stripped (trailing city/state + salary tails — DESIGN-S47 §6.2/F19; the rows' raw titles are unchanged)
 
-- **HVAC Inside Sales Lead Generator** — Atlas Trillo Heating&Air Conditioning | Sunnyvale, Santa Clara County · 54 rows ×14 locations | bay_area | adzuna | posted 2026-10-08
-- **Electrical Project Manager/Estimator** — Gpac [staffing] | Redwood City, San Mateo County · 29 rows ×9 locations | bay_area | adzuna | posted 2026-11-25
 - **Project Manager - Commercial Construction** — Jobot [staffing] | San Jose, Santa Clara County · 28 rows ×2 locations | bay_area | adzuna | posted 2026-11-09
-- **Electrical Project Manager** — Gpac [staffing] | Daly City, San Mateo County · 21 rows ×6 locations | bay_area | adzuna | posted 2026-11-25
-- **Senior Electrical Estimator** — Gpac [staffing] | Daly City, San Mateo County · 20 rows ×6 locations | bay_area | adzuna | posted 2026-11-25
+- **Electrical Project Manager/Estimator** — Gpac [staffing] | Palo Alto, Santa Clara County · 20 rows ×7 locations | bay_area | adzuna | posted 2026-11-25
 - **Construction Project Coordinator/Project Engineer** — EMCOR Group | Campbell, Santa Clara County · 19 rows | bay_area | adzuna | posted 2026-10-14
+- **Electrical Project Manager** — Gpac [staffing] | San Jose, Santa Clara County · 19 rows ×6 locations | bay_area | adzuna | posted 2026-11-25
+- **Senior Electrical Estimator** — Gpac [staffing] | San Jose, Santa Clara County · 18 rows ×6 locations | bay_area | adzuna | posted 2026-11-25
 - **Compact Construction Equipment Territory Manager** — Pape' Machinery Inc | Fremont, CA, USA · 18 rows ×10 locations | bay_area | indeed | posted 2026-11-11
+- **Construction Project Manager - Commercial TI  TECH  Healthcare** — Jobot [staffing] | San Jose, Santa Clara County · 15 rows ×3 locations | bay_area | adzuna | posted 2026-11-19
+- **Assistant Project Manager - Public Infrastructure** — Cupertino Electric | SoMa, San Francisco · 14 rows ×2 locations | bay_area | adzuna | posted 2026-11-19
+- **Construction Project Manager** — Insight Global [staffing] | Menlo Park, San Mateo County · 13 rows | bay_area | adzuna | posted 2026-10-30
 - **Manager, Constructability - Modular - Data Center** — Cupertino Electric | Campbell, Santa Clara County · 12 rows ×2 locations | bay_area | adzuna | posted 2026-10-15
-- **Construction Project Manager - Commercial TI  TECH  Healthcare** — Jobot [staffing] | Cupertino, Santa Clara County · 12 rows ×3 locations | bay_area | adzuna | posted 2026-11-19
 - **Construction Project Manager** — Jobot [staffing] | Los Altos, Santa Clara County · 12 rows ×3 locations | bay_area | adzuna | posted 2026-11-08
-- **Construction Project Manager** — Insight Global [staffing] | Menlo Park, San Mateo County · 11 rows | bay_area | adzuna | posted 2026-10-30
-- **Assistant Project Manager - Public Infrastructure** — Cupertino Electric | SoMa, San Francisco · 10 rows ×2 locations | bay_area | adzuna | posted 2026-11-19
-- **Project Manager - Residential Construction** — Jobot [staffing] | Belmont, San Mateo County · 10 rows ×4 locations | bay_area | adzuna | posted 2026-11-27
-- **Senior Scheduler (Construction- Primavera P6)** — CUPERTINO ELECTRIC | San Jose, CA, USA · 8 rows ×3 locations | bay_area | indeed | posted 2026-11-05
+- **Project Manager - Residential Construction** — Jobot [staffing] | Belmont, San Mateo County · 11 rows ×4 locations | bay_area | adzuna | posted 2026-11-27
+- **Senior Scheduler (Construction- Primavera P6)** — CUPERTINO ELECTRIC | San Jose, CA, USA · 9 rows ×3 locations | bay_area | indeed | posted 2026-11-05
+- **Residential HVAC Sales Consultant** — Atlas Trillo Heating&Air Conditioning | Santa Clara, Santa Clara County · 8 rows | bay_area | adzuna | posted 2026-12-02
 - **Systems / MEPF Preconstruction Manager** — Clark Construction Group, LLC | SoMa, San Francisco · 8 rows | bay_area | adzuna | posted 2026-10-16
 - **Project Manager | Residential Construction** — Jobot [staffing] | Los Altos, Santa Clara County · 8 rows ×2 locations | bay_area | adzuna | posted 2026-11-08
-- **Landscape Estimate and Project Manager** — Pazmany Bros. Landscaping | Sunnyvale, Santa Clara County · 8 rows ×2 locations | bay_area | adzuna | posted 2026-11-07
 - **Plumbing Estimator - Commercial & Industrial Plumbing** — AlphaX | San Jose, Santa Clara County · 7 rows ×2 locations | bay_area | adzuna | posted 2026-11-03
-- **Residential HVAC Sales Consultant** — Atlas Trillo Heating&Air Conditioning | Santa Clara, Santa Clara County · 7 rows | bay_area | adzuna | posted 2026-12-02
 - **Assurance Director - NorCal Construction** — Baker Tilly Advisory Group, LP | Redwood City, San Mateo County · 7 rows ×4 locations | bay_area | adzuna | posted 2026-12-03
 - **Project Manager - Commercial** — Cupertino Electric | Campbell, Santa Clara County · 7 rows ×2 locations | bay_area | adzuna | posted 2026-10-15
 - **Forensic Accounting Senior Associate (Construction)** — Grant Thornton | SoMa, San Francisco · 7 rows ×2 locations | bay_area | adzuna | posted 2026-10-14
-- **Director, Technical Construction** — JLL | San Francisco, California · 6 rows | bay_area | adzuna | posted 2026-10-11
-- **Project Manager – Electrical Construction (Multifamily & Affordable Housing)** — Jobot [staffing] | Sunnyvale, Santa Clara County · 6 rows | bay_area | adzuna | posted 2026-11-06
-- **Electrical Construction Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 6 rows | bay_area | adzuna | posted 2026-11-08
-- **Assistant Project Manager - Construction** — Jobot [staffing] | Saratoga, Santa Clara County · 6 rows | bay_area | adzuna | posted 2026-11-14
+- **Electrical Construction Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 7 rows | bay_area | adzuna | posted 2026-12-05
+- **Mechanical (HVAC) Project Manager** — Jobot [staffing] | San Jose, Santa Clara County · 7 rows | bay_area | adzuna | posted 2026-11-26
+- **Assistant Project Manager - Construction** — Jobot [staffing] | Saratoga, Santa Clara County · 7 rows | bay_area | adzuna | posted 2026-12-11
+- **Landscape Maintenance Account Manager** —  | San Francisco Bay Area, CA · 6 rows | bay_area | glassdoor | posted 
 - **Project Accountant - Construction** — Jobot [staffing] | Los Altos, Santa Clara County · 6 rows ×2 locations | bay_area | adzuna | posted 2026-10-31
-- **Territory Sales Manager, Construction Equipment-San Jose, CA** — John Deere | Campbell, Santa Clara County · 6 rows ×2 locations | bay_area | adzuna | posted 2026-10-11
 - **Construction Office Manager** —  | San Francisco Bay Area, CA · 5 rows | bay_area | glassdoor | posted 
+- **Territory Sales Representative – Home Improvement (Warm Leads Provided)** —  | San Francisco Bay Area, CA · 5 rows | bay_area | glassdoor | posted 
+- **Electrical Estimator** —  | San Francisco Bay Area, CA · 5 rows | bay_area | glassdoor | posted 
 - **Director of Construction and Real Estate** — COHERENT | Holy, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-10-16
 - **Facilities Project Manager - Real Estate & Construction** — COHERENT | Holy, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-10-16
+- **Civil Estimator III - Energy** — CUPERTINO ELECTRIC | San Jose, CA, USA · 5 rows ×2 locations | bay_area | indeed | posted 2026-12-03
 - **Preconstruction Manager** — Clark Construction Group, LLC | SoMa, San Francisco · 5 rows | bay_area | adzuna | posted 2026-10-16
 - **Estimator** — Clark Construction Group, LLC | SoMa, San Francisco · 5 rows | bay_area | adzuna | posted 2026-10-16
 - **Project Scheduler** — Clark Construction Group, LLC | SoMa, San Francisco · 5 rows | bay_area | adzuna | posted 2026-10-16
 - **Project Controls Manager** — Clark Construction Group, LLC | SoMa, San Francisco · 5 rows | bay_area | adzuna | posted 2026-10-16
+- **Commercial Construction Assistant Project Manager - Mission Critical** — HITT Contracting, Inc | Santa Clara, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-12-07
+- **Construction Estimator** — Jobot [staffing] | Sunnyvale, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-11-21
+- **Senior Construction Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-11-24
+- **Electrical Construction Project Manager/Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-11-26
 - **Accountant | Residential Construction** — Jobot [staffing] | Los Altos, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-10-31
+- **Project Manager 1 - Facilities/Construction** — SLAC National Accelerator Laboratory | Menlo Park, San Mateo County · 5 rows | bay_area | adzuna | posted 2026-11-02
 - **Senior Director, Global Design, Construction & Space Standards** — SanDisk | Milpitas, Santa Clara County · 5 rows | bay_area | adzuna | posted 2026-10-23
+- **Roofing Sales Representative** —  | San Francisco Bay Area, CA · 4 rows | bay_area | glassdoor | posted 
 - **Construction Project Coordinator** —  | San Francisco Bay Area, CA · 4 rows | bay_area | glassdoor | posted 
-- **Landscape Maintenance Account Manager** —  | San Francisco Bay Area, CA · 4 rows | bay_area | glassdoor | posted 
+- **Construction Estimator** —  | San Francisco Bay Area, CA · 4 rows | bay_area | glassdoor | posted 
+- **Landscape Account Manager** —  | San Francisco Bay Area, CA · 4 rows | bay_area | glassdoor | posted 
 - **Facilities Program & Construction Support Manager with Security Clearance** — Building People LLC/The | Alviso, San Jose · 4 rows | bay_area | adzuna | posted 2026-10-15
 - **Electrical Regional Chief Estimator** — CDM Smith | Campbell, Santa Clara County · 4 rows ×2 locations | bay_area | adzuna | posted 2026-10-16
-- **Account Manager - Landscape Maintenance** — Gothic Landscape | San Jose, Santa Clara County · 4 rows ×4 locations | bay_area | adzuna | posted 2026-10-24
-- **Commercial Construction Assistant Project Manager - Mission Critical** — HITT Contracting, Inc | Santa Clara, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-21
-- **Construction Project Manager - MEP** — Insight Global [staffing] | Palo Alto, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-10-05
+- **(Primavera P6) - Construction Scheduler Analyst** — Cupertino Electric | Campbell, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-15
+- **Project Manager - Public Infrastructure** — Cupertino Electric | SoMa, San Francisco · 4 rows ×2 locations | bay_area | adzuna | posted 2026-11-19
+- **Project Manager – Electrical Construction (Multifamily & Affordable Housing)** — Jobot [staffing] | Sunnyvale, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-12-05
 - **Junior Project Coordinator - Construction** — Jobot [staffing] | Los Altos, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-19
-- **Construction Estimator** — Jobot [staffing] | Sunnyvale, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-21
-- **Senior Construction Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-24
-- **Electrical Construction Project Manager/Estimator** — Jobot [staffing] | Santa Clara, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-26
-- **Mechanical (HVAC) Project Manager** — Jobot [staffing] | San Jose, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-11-26
 - **Project Manager - Commercial HVAC** — Jobot [staffing] | San Jose, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-10-30
 - **Construction Project Coordinator** — Kelly Services [staffing] | Campbell, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-10-22
 - **Electrical Project Director- Data Center** — Lemartec Corporation | Campbell, Santa Clara County · 4 rows | bay_area | adzuna | posted 2026-10-15
-- **Concrete Estimator** — RIMEPRO INC | Santa Clara, CA, USA · 4 rows ×4 locations | bay_area | indeed | posted 2026-11-19
+- **Landscape Estimate and Project Manager** — Pazmany Bros. Landscaping | Sunnyvale, Santa Clara County · 4 rows ×2 locations | bay_area | adzuna | posted 2026-11-07
+- **Concrete Estimator** — RIMEPRO INC | South San Francisco, CA, USA · 4 rows ×4 locations | bay_area | indeed | posted 2026-11-19
 - **Construction Estimator** — RIMEPRO INC | San Francisco, CA, USA · 4 rows ×3 locations | bay_area | indeed | posted 2026-10-14
 - **Construction / Real Estate Project Coordinator** — Robert Half [staffing] | San Mateo, San Mateo County · 4 rows | bay_area | adzuna | posted 2026-11-01
+- **Senior Estimator / Preconstruction Manager** — Skanska | SoMa, San Francisco · 4 rows ×2 locations | bay_area | adzuna | posted 2026-11-16
 - **Project Administrator** — XL Construction | Milpitas, Santa Clara County · 4 rows ×4 locations | bay_area | adzuna | posted 2026-10-25
-- **Construction Administrative Assistant** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
-- **Territory Sales Representative – Home Improvement (Warm Leads Provided)** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
-- **Electrical Estimator** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
-- **Assistant Construction Project Manager** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
-- **Landscape Account Manager** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
+- **HVAC Dispatcher | Weymouth, MA | $62,000–$73,000/year** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
+- **Plumbing Assistant** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
+- **In-Home Window & Home Improvement Sales Representative Premier Home Pros** —  | San Francisco Bay Area, CA · 3 rows | bay_area | glassdoor | posted 
 - **Plumbing Estimator - Commercial &amp; Industrial Plumbing** — AlphaGov | San Jose, CA · 3 rows | bay_area | li | posted 2026-11-03
+- **In Home Sales Rep (HVAC) - San Jose, CA** — Atlas Trillo Heating & Air Conditioning | Campbell, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-12-04
 - **Outside Residential Plumbing Sales Representative** — Atlas Trillo Heating&Air Conditioning | San Jose, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-10-14
-- **Civil Estimator III - Energy** — CUPERTINO ELECTRIC | San Jose, CA, USA · 3 rows ×2 locations | bay_area | indeed | posted 2026-12-03
-- **(Primavera P6) - Construction Scheduler Analyst** — Cupertino Electric | Campbell, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-15
 - **Project Manager - Energy** — Cupertino Electric | Campbell, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-10-25
 - **Construction Project Manager** — GetRFQ | Sunnyvale, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-18
+- **Account Manager - Landscape Maintenance** — Gothic Landscape | San Jose, Santa Clara County · 3 rows ×3 locations | bay_area | adzuna | posted 2026-10-24
 - **Commercial Construction Assistant Project Manager** — HITT Contracting | Santa Clara, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-12
 - **Commercial Construction Project Manager - Corporate Interiors** — HITT Contracting | Santa Clara, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-12-04
 - **Construction Assistant** — HITT Contracting, Inc | Santa Clara, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-19
+- **Semiconductor Tool Install Construction Coordinator** — IPS | Santa Clara, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-21
 - **Construction Project Manager - Tech** — Jobot [staffing] | San Francisco, California · 3 rows | bay_area | adzuna | posted 2026-10-14
 - **Senior Staff Accountant (Construction)** — Jobot [staffing] | San Jose, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-10-20
-- **Senior Project Manager - Luxury Residential Construction** — Jobot [staffing] | San Francisco, California · 3 rows | bay_area | adzuna | posted 2026-10-10
 - **Electrical Project Director- Data Center Construction project** — Lemartec Corporation | Campbell, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-10-20
-- **Construction Project Coordinator** — Power Plus | Sunnyvale, Santa Clara County · 3 rows ×2 locations | bay_area | adzuna | posted 2026-11-04
 - **Senior Program Manager - Residential Construction** — Rise Technical Recruitment [staffing] | San Jose, Santa Clara County · 3 rows | bay_area | adzuna | posted 2026-11-27
-- **Project Manager 1 - Facilities/Construction** — SLAC National Accelerator Laboratory | Menlo Park, San Mateo County · 3 rows | bay_area | adzuna | posted 2026-11-02
-- **Senior Estimator / Preconstruction Manager** — Skanska | SoMa, San Francisco · 3 rows ×2 locations | bay_area | adzuna | posted 2026-11-16
-- **Plumbing Assistant** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Experienced Door-to-Door Sales Representative** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Construction Sales Representative** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Territory Sales Manager, Compact Construction Equipment - San Antonio, TX** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **MEP Estimator** — XL Construction | Milpitas, Santa Clara County · 3 rows ×3 locations | bay_area | adzuna | posted 2026-11-21
+- **Construction Office Administrator** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Construction Administrative Assistant** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
 - **Plumbing Customer Service Rep** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Construction Estimator** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Construction Assistant Project Manager** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Account Manager, Commercial Landscape Services** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Commercial Landscape Account Manager** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
-- **Construction Bookkeeper / Accountant** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Outside Sales Representative - Home Improvement** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **In-Home Sales Representative – Home Remodeling** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Project Coordinator - Construction** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Construction Coordinator** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Commercial Landscape Maintenance Account Manager** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
+- **Construction Scheduler** —  | San Francisco Bay Area, CA · 2 rows | bay_area | glassdoor | posted 
 - **Commercial Plumbing Estimator - Industrial & Process Piping (San Jose)** — AlphaX | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-30
 - **Plumbing Estimator - Commercial & Industrial Process Piping** — AlphaX | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-17
 - **Estimator - Commercial Plumbing & Process Piping** — AlphaX | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-10
 - **MEP Project Manager - Commercial Plumbing** — AlphaX | San Jose, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-03
-- **In Home Sales Rep (HVAC) - San Jose, CA** — Atlas Trillo Heating & Air Conditioning | Campbell, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-12-04
+- **In-Home HVAC Sales Representative** — Atlas Trillo Heating&Air Conditioning | Campbell, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-12-04
+- **HVAC Inside Sales Lead Generator** — Atlas Trillo Heating&Air Conditioning | Cupertino, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-14
 - **Lead HVAC Counter Sales Specialist** — Atlas Trillo Heating&Air Conditioning | Cupertino, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-14
 - **Account Manager in Landscape Maintenance** — BAY PRO | San Jose, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-12-04
+- **Project Manager III - Data Center Design and Construction** — BCforward | Hayes Valley, San Francisco · 2 rows | bay_area | adzuna | posted 2026-12-04
+- **Senior Civil Estimator** — BRIXCO Construction Inc | Milpitas, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-12-10
 - **Assurance Director - NorCal Construction** — Baker Tilly Canada | Redwood City, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-18
 - **Shop & Facilities Manager** — Blach Construction | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-22
 - **Strategic Account Executive, Engineering and Construction** — Bloom Energy | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-12
-- **Assistant Project Manager (Design and Construction)** — Brailsford and Dunlavey | South San Francisco, San Mateo County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-10-24
 - **Account Manager - Landscaping** — Cagwin & Dorward | Petaluma, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-09
-- **Project Scheduler** — Clune Construction | San Francisco, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-10-21
+- **Assistant Construction Project Manager** — Consor | Oakland, CA, USA · 2 rows | bay_area | indeed | posted 2026-11-18
 - **Data Center Construction Scheduler** — CoreWeave | San Francisco, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-11
 - **Construction Project Coordinator** — Cumming Group | San Francisco, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-19
-- **Project Manager - Public Infrastructure** — Cupertino Electric | SoMa, San Francisco · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-19
+- **Senior Project Manager - Modular - Data Center** — Cupertino Electric | Campbell, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-12-03
+- **Estimator III - Modular - Data Center** — Cupertino Electric | Campbell, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-05
 - **Construction Integration Manager 5** — Experis | Holy, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-05
-- **Installation Coordinator** — Express Flooring | Hayward, CA, USA · 2 rows | bay_area | indeed | posted 2026-11-18
 - **Assistant Project Manager** — FORMA CONSTRUCTION | San Francisco, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-20
 - **Construction Coordinator** — FST Technical Services | Santa Clara, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-10
 - **Technical Program Manager, Data Center Development Planning and Pre-Construction** — Google | Sunnyvale, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-18
@@ -160,84 +162,225 @@
 - **Dispatcher II** — Granite Construction | Santa Clara, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-10-29
 - **Manager - Design & Construction** — Hines | Hayes Valley, San Francisco · 2 rows | bay_area | adzuna | posted 2026-11-12
 - **Construction Project Manager** — Hoxton Circle | Mountain View, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-05
-- **Semiconductor Tool Install Construction Coordinator** — IPS | Santa Clara, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-21
+- **Electrical Estimator** — Innovation Consulting [staffing] | San Francisco, California · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-09
 - **Project Manager (Multi-Family Construction)** — Ironcore Construction | Mountain View, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-16
 - **HVAC Inside Sales Representative** — Keller Supply | Oakland, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-10-19
 - **Construction Project Manager** — Kelly Services [staffing] | Campbell, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-22
 - **Project Manager** — Layton Construction Company | Mountain View, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-06
 - **Estimator** — Layton Construction Company | Mountain View, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-06
 - **Senior Construction Project Manager** — ManpowerGroup [staffing] | Sunnyvale, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-22
+- **Project Coordinator** — Nima Construction Company | San Rafael, CA, USA · 2 rows | bay_area | indeed | posted 2026-12-07
+- **Roofing Estimator / Sales Consultant** — NorCal Roofing & Gutters | Hayward, CA, USA · 2 rows | bay_area | indeed | posted 2026-12-04
 - **Project Manager** — Novo Construction | Menlo Park, San Mateo County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-10-24
 - **Corporate Security Program Manager, Office Technology & Design and Construction** — OpenAI | San Francisco, California · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-04
+- **Construction Solutions New Business Development Sales Executive** — Pivot Interiors | SoMa, San Francisco · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-10
 - **Scheduler** — Plant Construction Company | Hayes Valley, San Francisco · 2 rows | bay_area | adzuna | posted 2026-11-12
+- **Construction Project Coordinator** — Power Plus | Sunnyvale, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-04
+- **Assistant Project Manager, Data Center** — Prime Electric | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-10
 - **HVAC Project Manager (Sheet Metal)** — Raya Workforce | Holy, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-30
+- **Preconstruction Estimator** — RimePro Inc | San Mateo, San Mateo County · 2 rows | bay_area | adzuna | posted 2026-12-11
 - **Program Manager - Residential Construction** — Rise Technical Recruitment [staffing] | San Jose, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-27
 - **Construction Project Coordinator** — Robert Half [staffing] | Holy, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-06
 - **Senior Electrical Estimator** — Rosendin Electric | San Francisco, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-13
+- **Assistant Project Manager** — Rosendin Electric | San Jose, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-12-03
 - **Project Manager 1 - Facilities/Construction** — SLAC | Menlo Park, San Mateo County · 2 rows | bay_area | adzuna | posted 2026-11-12
 - **Construction Office Manager** — Servpro Industries | Vacaville, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-12
-- **Roofing Sales Representative – Leads Provided** — Shadowfax Roofing & Solar | San Jose, CA, USA · 2 rows | bay_area | indeed | posted 2026-10-26
 - **Semiconductor Tool Install Construction Coordinator** — Springtide Project Services | Santa Clara, CA, USA · 2 rows | bay_area | indeed | posted 2026-11-21
 - **Senior Director - Construction** — Stanford Health Care | Stanford, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-10-22
 - **Kitchen and bathroom showroom manager** — Step Up Construction inc | San Jose, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-09
 - **Estimator / Preconstruction Manager** — Suffolk Construction | Financial District, San Francisco · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-12
 - **Senior Estimator/ Senior Preconstruction Manager, Healthcare** — Suffolk Construction | Financial District, San Francisco · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-14
+- **Senior Project Manager, Healthcare** — Suffolk Construction | Hayes Valley, San Francisco · 2 rows | bay_area | adzuna | posted 2026-11-30
 - **Senior Estimator** — Suffolk Construction | Financial District, San Francisco · 2 rows ×2 locations | bay_area | adzuna | posted 2026-10-14
 - **Director of Construction** — SummerHill Apartment Communities | Stanford, Santa Clara County · 2 rows | bay_area | adzuna | posted 2026-11-12
 - **Plumbing Service Project Manager** — Therma | San Jose, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-06
-- **Office Manager** — Towery Electric | Novato, CA, USA · 2 rows ×2 locations | bay_area | indeed | posted 2026-11-26
 - **Senior Electrical Cost Estimator - Data Center Construction** — Turner & Townsend | San Francisco, California · 2 rows | bay_area | adzuna | posted 2026-11-17
-- **Cost Manager / Quantity Surveyor - Data Center Construction** — Turner & Townsend | San Francisco, California · 2 rows | bay_area | adzuna | posted 2026-11-08
-- **MEP Estimator** — XL Construction | Milpitas, Santa Clara County · 2 rows ×2 locations | bay_area | adzuna | posted 2026-11-21
+- **Senior Cost Manager / Quantity Surveyor - Construction Management** — Turner & Townsend | San Francisco, California · 2 rows ×2 locations | bay_area | adzuna | posted 2026-12-10
+- **Administrative Assistant/Construction Industry** — leessheetmetalhvac@gmail.com | Vallejo, CA, USA · 2 rows | bay_area | indeed | posted 2026-12-10
+- **Office Manager (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Office Manager – Commercial Flooring & Project Operations** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Office Manager - Heavy Civil Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Office Manager – Bookkeeping & Job Costing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Project Coordinator (In Office)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Office Operations, Interior Design & Project Coordinator for General Contractor - Res Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Office Administrator - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Bilingual Office Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Technical Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Accountant - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Administrative Coordinator - Facilities Operations & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Administrative Assistant - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Administrative Assistant (Heavy Civil Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Recordkeeper / Administrative Assistant - Yoakum Area Office** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Administrative Assistant I - Construction, Architecture & Trades** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Dispatcher/Construction Administrator (Doors and Docks)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Concrete/Materials Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Dispatcher roofing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Commercial Electrician - $28-$34- JOB DISPATCH – FORT WORTH, TX R Long-Term Project - Fort Worth, TX** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Dispatcher Assistant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Dispatch Coordinator - Roofing & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **DISPATCH COORDINATOR, PLUMBING SERVICE** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Plumbing Estimator-Part Time** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Inside Sales Representative - HVAC & Plumbing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Account Coordinator - Plumbing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Licensed Plumbers, Drain Technicians, Apprentices, CSRs & Dispatchers – Join Bee's Plumbing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Administrative Assistant – Entry Level Industry: Plumbing, Sprinkler & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Plumbing Office Administrator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Receptionist - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Entry-Level Home Improvement Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Roofing Sales Representative – Experienced – Appointments Provided** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Experienced Exterior Remodeling Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Roofing Sales Representative-Storm Restoration (Lead Sales Opportunity)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Sales Rep – Concrete & Paving - Quality Leads - Company Vehicle - High Commission** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Remodeling Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Home Improvement Appointment Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Design and Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Roofing Sales Representative – Daily Appointments Provided** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Equipment Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Roofing Sales Representative- Commission Only** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Inside Sales & Estimator – Building Materials** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Territory Sales Rep – Solar & Roofing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Senior Account Executive - Commercial HVAC** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Storm Roofing Sales Manager (1099) | Kansas City | $1,200/Week + 2% Team Override + 5% Personal** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Outside Sales Representative - Commercial Roofing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Flooring Sales and Design (Account Manager)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Account Manager Roofing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **CONSTRUCTION BUSINESS DEVELOPMENT MANAGER** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC/Plumbing Service Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC Bilingual Customer Service Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Dispatcher (Home Services/Plumbing)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Customer Service Representative-Construction Products** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Customer Service Representative for Window Treatments** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Customer Service Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Residential Construction Customer Care Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Customer Support Specialist – Solar & Home Improvement** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Customer Success Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC & Plumbing Sales Director** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC Sales Rep (2 Years HVAC SALES REQUIRED)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Territory Sales Representative - Plumbing/HVAC** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Home Improvement Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC Sales Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Territory Sales Manager - HVAC** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator, Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Project Operations Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator- Construction Project** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Jr. Construction Operations Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator (Construction) - Orlando** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Travel Construction Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator II (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Integrated Construction Coordinator I** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Integrated Construction Coordinator - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Coordinator II - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Nuclear Project Construction Coordinator - Surry (SURRY, VA, US, 23883)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Estimator / Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Cost Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Electrical Estimator – Commercial & Industrial** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **ELECTRICAL Estimator (3+YRS REQUIRED)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Plumbing / HVAC Estimator & Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Commercial Mechanical & Plumbing Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Estimator, Electrical** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Mechanical Estimator - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Keystone Electric - Project Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Manager / Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Chief Mechanicaol Estimator - Commercial HVAC Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Concrete Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Construction Project Manager - AECOM Tishman** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Non-Capital Construction Assistant Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Construction Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Project Manager - Mechanical Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Assistant Project Manager Public Works** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Project Manager, Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator- Residential Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Project Coordinator - Residential Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator — Residential Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Exterior Remodeling Project Manager & Repair Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Coordinator – Exterior Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Bilingual Showroom & Remodeling Project Coordinator.** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Account Manager(Santa Maria)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscaping Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Products Account Executive** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Landscape Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Manager Account** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Products Account Executive - Eastern Kentucky** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Management Account Director - For Commercial Properties** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Commercial Landscape Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Account Manager - Landscape Maintenance** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Residential Landscape Account Manager (3 years of experience required)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Account Manager - Residential Landscape (Competitive Base + Commission)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Account Manager - High End Estate / Residential** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Associate Landscape Maintenance Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Landscape Account/ Maintenance Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Senior Construction Scheduler** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Scheduler, Data Center** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Scheduler (OH)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Preconstruction Scheduler** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Master Scheduler, Knowledge of Smart Sheets** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Planning and Scheduling Manager II - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Senior Construction P6 Scheduler** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Procurement Coordinator- Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Procurement Specialist** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Procurement Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Preconstruction Procurement Specialist** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Supply Chain Manager, Supercharger Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Purchasing Agent / Material Buyer (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Buyer** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Assistant Director - Construction Procurement** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Residential Construction Estimator/Purchaser** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Estimator / Purchasing Agent - 5 + Years** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Pre-Construction Coordinator/ Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Bookkeeper - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Staff Accountant/Bookkeeper - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Lead Bookkeeper** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Accountant / Bookkeeper - QuickBooks** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Bookkeeper** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Senior Construction Accountant / Full-Charge Bookkeeper** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Senior Bookkeeper - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Business Manager / Bookkeeper(Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Full-Time Construction Accounting Administrator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Accountant - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Project Accountant - Commercial Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Accountant Need Form Construction Project** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Accounting Manager (Full Charge Bookkeeping) - Commercial Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Residential Siding and Roofing Operations Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **HVAC Install Operations Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Estimator I, Mechanical-New Mechanical Eng or Construction Mgmt graduate** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Petroleum Construction Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Millwork / Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **In-Home Bathroom Remodeling Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Production Manager – Residential Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Part Time Construction Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office Manager (Heavy Civil Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Office Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Office Administrator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office Manager – Construction Operations** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Accounting/Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Office Manager (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Accounting & Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Office Manager - Heavy Civil Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office Manager - Construction Experience Preferred** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Office Operations Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office and Accounting Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Bookkeeper / Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Project Coordinator / Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction bookkeeper and Office manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Administrative Assistant - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Administrative Assistant (Heavy Civil Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Administrative Assistant/Construction Administrator (Part-Time)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Administrative Assistant – Construction Accounting** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Accounting & Administrative Assistant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Administrative Coordinator - Facilities Operations & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Dispatcher/Construction Administrator (Doors and Docks)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Equipment Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Licensed Plumbers, Drain Technicians, Apprentices, CSRs & Dispatchers – Join Bee's Plumbing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **HVAC Service Dispatch - Customer Service** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Office Coordinator & Dispatcher (Part Time)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Customer Service Representative / Dispatcher - Plumbing, HVAC, Construction Dispatching Preferred** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Equipment Rental Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Residential New Construction Dispatch Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing Office Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Plumbing Estimator-Part Time** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **PLUMBING PURCHASING COORDINATOR** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Office Manager – Plumbing Company** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **HVAC & Plumbing Office Assistant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing Service Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Administrative Assistant – Construction Operations** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Receptionist - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Recordkeeper / Administrative Assistant - Yoakum Area Office** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Administrative Assistant - Construction Site** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Outside Sales Representative - Home Improvement** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Roofing Sales Representative – Experienced – Appointments Provided** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **In-Home Sales Representative – Home Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Roofing Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Experienced Door-to-Door Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **In-Home Sales Representative - Home Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **NOW HIRING: HOME REMODELING SALES REPRESENTATIVES!** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **In-Home Window & Home Improvement Sales Representative Premier Home Pros** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Experienced Exterior Remodeling Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Roofing Canvasser | Experienced Door-to-Door Sales | Paid Fridays** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Sales Consultant - Roofing & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Outside Sales Representative-Construction Staffing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
@@ -246,162 +389,33 @@
 - **Sales Specialist, Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Account Executive – Construction Tech Experience REQUIRED!** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Regional Business Manager (Construction Sales)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Construction Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Trade Sales Representative – Cabinets & Flooring** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Founding Account Executive - Construction Technology** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
+- **Territory Sales Manager, Compact Construction Equipment - San Antonio, TX** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Territory Sales Manager- Construction Equipment -Los Angeles** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Equipment Territory Sales Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Customer Service Representative - Plumbing & HVAC** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing Customer Service Rep/Dispatcher/Admin** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing/HVAC Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Customer Service Representative / Dispatcher – Plumbing Service Department** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **HVAC Scheduling Specialist - Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing Dispatcher / Customer Service Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **R: Customer Service / Sales Representative (Manufactured Housing / Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Warranty & Customer Service Representative, AZ** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Customer Service Representative-Construction Products** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Construction Sales Associate and Customer Service Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Customer Service Representative (Solar)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Bilingual Customer Service Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Project Sales Representative I - HVAC** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **HVAC Sales Representative / Comfort Advisor** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **HVAC Controls/Service Sales Representative, Iowa** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Commercial HVAC Business Development & Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Solar Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Sales Rep (2 Years HVAC SALES REQUIRED)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Bilingual Office Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Administrative Services Manager I - Project Design & Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Administrative Assistant - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Administrative Reconstruction Project Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Inside Sales Representative - HVAC & Plumbing** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Field Office Admin** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **CRS (Construction and Restoration Systems) Territory Sales Rep - PA/OH** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Home Improvement Marketing Specialists Needed** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sales Manager – B2C Home Improvement** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Home Improvement Canvasser - Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Remodeling Sales Rep- AZ** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Remodel Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Remodeling Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Home Improvement Sales Associate** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Lead Closer / Sales Manager Track In-Home Exterior Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **In-Home Sales Representative – $100K+ | Pre-Set Leads | Home Improvement** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sales Representative - Kitchen Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Consultant - Remodeling Sales Rep** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Residential Remodeling Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **In-Home Bathroom, Kitchen & Flooring Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Residential Remodeling Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sales Representative - HOME IMPROVEMENT** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Remodeling Lead Generator/ Marketing Specialist** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Residential Home Improvement Outside Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sales Representative – Roofing, Remodeling & Outdoor Living (Commission Only)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Sales Specialist** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Territory Sales Manager, Construction Equipment-Las Vegas, NV** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sales Account Manager- Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Outside Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Business Development Manager (Construction Restoration)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Roofing Insurance Restoration Sales Representative - VA** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC and Plumbing Service Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Customer Service Representative / Outbound Scheduling & Permitting** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Plumbing Customer Care Specialist - Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Plumbing HVAC Customer Service Representative/Dispatcher** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Customer Success Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Estimator/Inside Sales Support** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Commercial HVAC Solutions Sales Representative - Chicago IL** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Regional Manager (HVAC/TAB Sales and Management)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Inside Sales Representative** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Sales Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Inside Sales Representative – HVAC (Mission Critical Environments)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Commercial Construction Project Coordinator (Morin by Kingspan)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **HVAC Installation/ Project Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Pre-Construction Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sr. Construction Project Coordinator (BSME or BSEE)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Coordinator- Commercial Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Coordinator (Greenfield)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Coordinator/Estimator (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Coordinator - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Commercial Construction Estimator (3-7 years exp req)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Estimator - Commercial Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Estimator - Commercial Plumbing and Mechanical** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Residential Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Jr. Electrical Estimator/Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Electrical Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Electrical Project Manager / Construction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Rebuild Restoration Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Keystone Electric - Project Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Reconstruction Estimator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **COMMERCIAL ELECTRICAL ESTIMATOR** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Estimator/Preconstruction Services** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Assistant Construction Project Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Construction Project Manager - RCB** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager ( Must have at least 1 year in Construction )** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager – General Contractor** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Project Manager Assistant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager - Aviation Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager - Construction - Manhattan** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager (Electrical Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager / Estimator – Pipeline Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager - Data Center Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager- Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Project Manager - Federal construction buildings** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Assistant Construction Project Manager Multi Family** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Project Coordinator - Residential Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Coordinator - Reconstruction & Remodeling** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Commercial Landscape Maintenance Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Account Manager (Commercial Landscaping)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Commercial Landscape Field and Accounts Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Landscape Construction Account Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Account Manager (Commercial Landscape)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Landscape Maintenance Account Managers** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Scheduler - Multifamily** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **(Primavera P6) - Construction Scheduler Analyst** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Construction Scheduler** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Scheduler (Construction Projects)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Scheduler** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Accenture Construct â€“ Construction Junior Scheduler, ANS** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Program Scheduler (Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Scheduler I and II - Solar** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Scheduler I and II - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Category Manager, Construction, Global Procurement Organization (GPO)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sr. Category Manager, NA Construction, Global Procurement Organization** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Procurement Lead** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Procurement Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Procurement Manager - Real Estate, Construction & Maintenance** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Contracts Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Director, Construction and Facilities Supply Chain (CFSC)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Sourcing Manager - Engineering, Construction & Equipment** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Lead Construction Procurement Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction & Engineering Sourcing Manager** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Buyer - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Lead Buyer - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Accountant / Bookkeeper** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Accounting Assistant – QuickBooks / Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Bookkeeper / Office Manager – Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Bookkeeper & Office Manager (Payroll & HR)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Part-Time Construction Bookkeeper / Office Administrator – Sage 100 Contractor** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Accounting Manager (Full Charge Bookkeeping) - Commercial Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Accounting Manager - Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Accounting Specialist** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Accountant (Construction Focus)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Accounting Manager / Controller** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Construction Accounting & Compliance Coordinator** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Senior Accountant - Heavy Civil/Construction** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Regional Operations Manager (HVAC/TAB Sales and Management)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **BIM/ Virtual Design & Construction Director** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Manager (Utility Construction)** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Project Manager Commercial Construction with Commercial Experience** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
-- **Home Improvement Sales Consultant** —  | San Francisco Bay Area, CA | bay_area | glassdoor | posted 
 - **Plumbing Customer Service Rep, Water Heaters (Remote, Part Time)** —  | San Francisco Bay Area, CA | remote | glassdoor | posted 
 - **HVAC Sales Consultant & CSM (Remote)** —  | San Francisco Bay Area, CA | remote | glassdoor | posted 
 - **Business Development Manager - HVAC - Remote** —  | San Francisco Bay Area, CA | remote | glassdoor | posted 
-- **Remote Office Administrator – C.A.P.P.S. Plumbing** —  | San Francisco Bay Area, CA | remote | glassdoor | posted 
 - **Project Controls Manager - Facilities and Construction** — 1X | San Carlos, San Mateo County | bay_area | adzuna | posted 2026-12-03
 - **Infrastructure Manager- Design & Construction** — 1X | San Carlos, San Mateo County | bay_area | adzuna | posted 2026-11-13
 - **Customer Service Representative (CSR) / Customer Experience Specialist** — A 1 Heating & Cooling | San Jose, CA, USA | bay_area | indeed | posted 2026-11-11
-- **Hate Losing? So Do We! - Experienced Roofing Sales Representative** — A BETTER ROOFING COMPANY | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-10-09
-- **Experienced Construction Project Manager** — ADORE Homes Inc. | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-10-12
 - **Senior Construction Project Manager (Capital Projects)** — AECOM | San Francisco, California | bay_area | adzuna | posted 2026-11-24
 - **Window & Door Sales Representative** — AMG Doors & Windows | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-10-19
 - **HVAC Sales Manager - San Jose, CA** — ARS | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-01
@@ -419,25 +433,26 @@
 - **Branch Manager** — Allied Landscape | San Jose, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Entry-Level Office Manager** — Alligator Plumbing | Castro Valley, CA, USA | bay_area | indeed | posted 2026-11-04
 - **Data Entry & Customer Service Rep** — Allstar Plumbing | San Jose, CA, USA | bay_area | indeed | posted 2026-11-20
+- **Plumbing Estimator** — AlphaGov | San Jose, CA | bay_area | li | posted 2026-12-08
 - **Commercial Plumbing Estimator - Industrial &amp; Process Piping (San Jose)** — AlphaGov | San Jose, CA | bay_area | li | posted 2026-11-30
 - **Plumbing Estimator - Commercial &amp; Industrial Process Piping** — AlphaGov | San Jose, CA | bay_area | li | posted 2026-11-17
 - **Estimator - Commercial Plumbing &amp; Process Piping** — AlphaGov | San Jose, CA | bay_area | li | posted 2026-11-10
+- **Plumbing Estimator** — AlphaX | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-08
 - **Electrical Estimator/Project Manager** — Altos Electric Inc | San Francisco, CA | bay_area | ziprecruiter | posted 
 - **Senior Construction and Project Manager** — Arup | San Francisco, California | bay_area | adzuna | posted 2026-11-22
 - **Construction Sales Representative – Commission Based** — Astare construction llc | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-11-28
-- **In-Home HVAC Sales Representative** — Atlas Trillo Heating&Air Conditioning | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-12-04
 - **In-Home Sales Representative – HVAC & Insulation | Hot Leads Provided** — Attic Star | Hayward, CA, USA | bay_area | indeed | posted 2026-11-06
 - **Regional Business Manager (Construction Sales)** — Autocar, LLC | San Francisco, CA | bay_area | ziprecruiter | posted 
 - **Building Materials Sales Associate** — BAY HOME CENTER | Burlingame, CA, USA | bay_area | indeed | posted 2026-11-16
-- **Project Manager III - Data Center Design and Construction** — BCforward | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-12-04
 - **Accounting Assistant** — BEI Construction | Alameda, CA | bay_area | ziprecruiter | posted 
-- **Payroll Manager** — BEI Construction | Alameda, CA, USA | bay_area | indeed | posted 2026-10-12
+- **Construction Project Administrator** — Barron Builders | Santa Clara, CA, USA | bay_area | indeed | posted 2026-12-09
 - **Senior Civil Earthwork Estimator** — Bay Area Excavating and Grading Inc. | San Jose, CA, USA | bay_area | indeed | posted 2026-11-02
 - **Flooring Sales** — Bay Area Tile & Hardwood Supply | Walnut Creek, CA | bay_area | ziprecruiter | posted 
 - **Sales Representative** — Bay Area Window | Burlingame, CA, USA | bay_area | indeed | posted 2026-11-24
 - **Project Manager (Sales Department)** — Bay Harbor Remodeling and Construction | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-12-01
 - **Project Coordinator** — Bay Home & Window | Pleasanton, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Paint Center - Customer Service Rep** — Bee Green Recycling & Supply | Oakland, CA | bay_area | ziprecruiter | posted 
+- **Plumbing Sales Specialist** — Bell Brothers Heating and Air Conditioning | Oakland, CA, USA | bay_area | indeed | posted 2026-12-10
 - **Service & Sales Manager - Home Services** — Bellows Plumbing, Heating & Air | Novato, CA | bay_area | ziprecruiter | posted 
 - **Dispatcher - Home Services (7AM Start)** — Bellows Plumbing, Heating, Cooling & Electrical | Novato, CA | bay_area | ziprecruiter | posted 
 - **Call Center Manager** — Benjamin Franklin Plumbing | Novato, CA, USA | bay_area | indeed | posted 2026-10-19
@@ -457,12 +472,12 @@
 - **Project Coordinator (Design and Construction)** — Brailsford and Dunlavey | Tenderloin, San Francisco | bay_area | adzuna | posted 2026-11-08
 - **Senior Project Manager- Electrical (Design and Construction)** — Brailsford and Dunlavey | South San Francisco, San Mateo County | bay_area | adzuna | posted 2026-11-13
 - **Senior Project Manager (Design and Construction)** — Brailsford and Dunlavey | South San Francisco, San Mateo County | bay_area | adzuna | posted 2026-11-08
+- **Assistant Project Manager (Design and Construction)** — Brailsford and Dunlavey | South San Francisco, San Mateo County | bay_area | adzuna | posted 2026-10-24
 - **Account Manager** — BrightView Landscapes | Hayward, CA | bay_area | ziprecruiter | posted 
 - **Manager, Electrical Engineering – Power Generation** — Brunel | Redwood City, San Mateo County | bay_area | adzuna | posted 2026-10-14
 - **Preconstruction Estimator** — Build Group | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-11-20
 - **Payroll Manager +3 Years Experience Required** — Burdick Painting, Inc | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-04
 - **Construction Coordinator - (Walnut Creek)** — Burns & McDonnell | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-10-19
-- **Residential Construction Project Manager** — Burton Design and Construction, LLC | Los Gatos, Santa Clara County | bay_area | adzuna | posted 2026-10-05
 - **Experienced Roofing Estimator / Sales Representative** — C F Y Construction Inc. | Daly City, CA, USA | bay_area | indeed | posted 2026-10-13
 - **Accounts Payable & Accounts Receivable Accounting Clerk** — C&A painting | San Jose, CA, USA | bay_area | indeed | posted 2026-11-16
 - **Multi-Family Construction Estimator** — CAMP ROOFING Ltd Limited Partnership | San Francisco, CA | bay_area | ziprecruiter | posted 
@@ -476,33 +491,32 @@
 - **Construction & Design Manager** — Cb Management Group Inc | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-10-13
 - **AI Construction Scheduler** — Celena Recruiting [staffing] | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-23
 - **Roofing Service Sales Representative** — Centimark Corporation | Livermore, CA, USA | bay_area | indeed | posted 2026-10-15
-- **Office Coordinator** — Centro A Construction Inc | Union City, CA, USA | bay_area | indeed | posted 2026-10-12
-- **Electrical Sales Associate** — Century Build Group, Inc. | Burlingame, CA, USA | bay_area | indeed | posted 2026-10-07
 - **Bookkeeper / Office Coordinator** — Cheng Design & Construction, Inc. | Berkeley, CA, USA | bay_area | indeed | posted 2026-10-26
 - **Construction Contracts & Procurement Analyst - Port of San Francisco (1823)** — City and County of San Francisco | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-21
 - **Senior Safety Manager** — Clark Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-04
 - **Senior Project Manager** — Clark Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-27
 - **WDO Sales Representative** — Clark Pest Control | San Leandro, CA, USA | bay_area | indeed | posted 2026-12-02
+- **Project Scheduler** — Clune Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-21
 - **Construction Project Manager - Mission Critical** — Clune Construction Company | San Francisco, California | bay_area | adzuna | posted 2026-11-01
 - **Construction Project Manager** — Community Playgrounds, Inc. | Vallejo, CA, USA | bay_area | indeed | posted 2026-12-03
 - **Safety Manager San Francisco International Airport** — Confidential-Construction Management | South San Francisco, CA, USA | bay_area | indeed | posted 2026-11-20
-- **Assistant Construction Project Manager** — Consor | Oakland, CA, USA | bay_area | indeed | posted 2026-11-18
 - **Purchasing Agent** — Contra Costa Electric, Inc. | Martinez, CA | bay_area | ziprecruiter | posted 
 - **Office Assistant** — Corcus Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-25
 - **Senior Construction Scheduler, Data Center** — Crusoe | San Francisco, California | bay_area | adzuna | posted 2026-11-11
 - **Director of Construction** — Crusoe | San Francisco, California | bay_area | adzuna | posted 2026-10-15
 - **Construction Project Coordinator** — Cumming Management Group | San Francisco, California | bay_area | adzuna | posted 2026-11-20
 - **Director of Estimating (Life Sciences / Pharma Construction)** — Cumming Management Group | San Francisco, California | bay_area | adzuna | posted 2026-11-20
-- **Senior Project Manager - Modular - Data Center** — Cupertino Electric | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-12-03
+- **Project Manager - Modular - Data Center** — Cupertino Electric | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-12-04
 - **Senior HVAC/ MEP Project Manager - MEP, HVAC** — CyberCoders | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-11-12
-- **Senior Estimator - Industrial Construction Services at D2 Industrial Services** — D2 Industrial Services | Vallejo, CA, USA | bay_area | indeed | posted 2026-10-08
+- **Electrical Estimator (Public Works)** — DC2 | Novato, CA, USA | bay_area | indeed | posted 2026-12-04
 - **Roofing Estimator (Commercial or Residential)** — DE Group | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-10-22
+- **Cost Estimator** — DPR Construction | Santa Clara, CA, USA | bay_area | indeed | posted 2026-12-08
+- **Asst Project Manager** — DPR Construction | Santa Clara, CA, USA | bay_area | indeed | posted 2026-12-05
 - **Sr Planner & Scheduler** — DPR Construction | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-04
 - **Project Manager** — DPR Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-04
 - **Project Manager/Estimator – Commercial Landscape** — Daco Construction General Engineering Contractor | Campbell, CA, USA | bay_area | indeed | posted 2026-11-30
 - **construction estimator** — Davis Home Pros | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-11-19
 - **Payroll Specialist** — DeSilva Gates Construction | Dublin, CA, USA | bay_area | indeed | posted 2026-10-22
-- **Project Manager** — Del Monte Electric | Dublin, CA, USA | bay_area | indeed | posted 2026-10-08
 - **Assistant Project Manager** — Design Line Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-15
 - **Assistant Project Manager (APM)** — Design Line Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-14
 - **Director of Business Development: Construction Tech** — Different Technologies Pty Ltd. | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-11-12
@@ -512,12 +526,11 @@
 - **Senior Scheduler** — Dome Construction | San Francisco, California | bay_area | adzuna | posted 2026-10-22
 - **Senior Construction Project Manager** — Dowbuilt | San Francisco, California | bay_area | adzuna | posted 2026-10-19
 - **Construction Project Coordinator/Project Engineer** — EMCOR | San Jose, CA, USA | bay_area | indeed | posted 2026-10-13
-- **Electrical Estimator** — EMCOR | San Leandro, CA, USA | bay_area | indeed | posted 2026-10-07
-- **Assistant Project Manager for Commercial Projects (Restaurants, Hospitality)** — Echo Summit Construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-06
 - **Social Media & Content Manager** — Edri construction | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-20
 - **HVAC Sales Representative** — Electrify My Home | Vacaville, CA, USA | bay_area | indeed | posted 2026-10-30
 - **Plumbing Shop Manager** — Eligius Manufacturing | San Jose, CA, USA | bay_area | indeed | posted 2026-11-18
 - **Construction Project Manager** — Essel | San Francisco, CA | bay_area | ziprecruiter | posted 
+- **Installation Coordinator** — Express Flooring | Hayward, CA, USA | bay_area | indeed | posted 2026-11-18
 - **Sales Rep** — FRSTeam Restoration | Hayward, CA | bay_area | ziprecruiter | posted 
 - **Facilities Construction Coordinator** — FaciliCorp | San Jose, CA, USA | bay_area | indeed | posted 2026-10-29
 - **Bathroom Remodeling Production Manager** — Five Star Bath Solutions of East Bay | Concord, CA, USA | bay_area | indeed | posted 2026-10-28
@@ -526,7 +539,6 @@
 - **Sales Specialist - Full Time - Sonoma** — Friedman's Home Improvement | Sonoma, CA, USA | bay_area | indeed | posted 2026-10-23
 - **Contracts Administrator** — GSE CONSTRUCTION | Livermore, CA, USA | bay_area | indeed | posted 2026-11-19
 - **Senior Project Manager/Estimator (Construction)** — Gallaherco | San Jose, CA, USA | bay_area | indeed | posted 2026-11-18
-- **Plumbing Project Manager** — Gallaherco | San Jose, CA, USA | bay_area | indeed | posted 2026-10-12
 - **Construction Project Coordinator** — Gidel & Kocal Construction Company | Campbell, CA, USA | bay_area | indeed | posted 2026-11-03
 - **Commercial Construction Project Manager/Estimator** — Gidel & Kocal Construction Company | Campbell, CA, USA | bay_area | indeed | posted 2026-11-03
 - **Commercial Electrical Estimator** — Golden Wave Electric LLC | San Carlos, CA, USA | bay_area | indeed | posted 2026-11-26
@@ -539,29 +551,32 @@
 - **Design Manager** — HDR Remodeling | Emeryville, CA, USA | bay_area | indeed | posted 2026-10-28
 - **Assistant Project Manager, Residential & Condo Exterior Construction** — HIGHER STAFFING [staffing] | Daly City, CA, USA | bay_area | indeed | posted 2026-11-09
 - **Construction Project Manage & Estimator** — HYPER Pro Equipment Resource INC | Santa Rosa, CA, USA | bay_area | indeed | posted 2026-11-06
-- **Home Preservation Construction Project Administrator** — Habitat for Humanity Greater San Francisco | San Francisco, California | bay_area | adzuna | posted 2026-10-08
-- **Construction Programs Manager** — Habitat for Humanity Greater San Francisco | Financial District, San Francisco | bay_area | adzuna | posted 2026-10-09
 - **Home Improvement Sales Representative - Custom Homes & ADUS (Hybrid, Bay Area)** — Hamilton Exteriors | Castro Valley, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Office Administrator** — Handy Plumbing Man | San Carlos, CA, USA | bay_area | indeed | posted 2026-11-16
+- **Sr Business Strategy & Operations Manager, Home Improvement** — Happen Bank | San Francisco, CA, USA | bay_area | indeed | posted 2026-12-08
 - **Counter Sales Associate** — Heating and Cooling Supply LLC | Dublin, CA, USA | bay_area | indeed | posted 2026-10-21
 - **Inside Sales Representative** — Heating and Cooling Supply LLC | Dublin, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Assistant Project Manager** — Helix Electric, Inc. | Oakland, CA | bay_area | ziprecruiter | posted 
 - **Construction Dispatcher & Office Coordinator** — Hilltop Builders | Pleasant Hill, CA, USA | bay_area | indeed | posted 2026-10-21
 - **Full-Charge Bookkeeper / Payroll** — Hometown Heating and Air Conditioning | Concord, CA, USA | bay_area | indeed | posted 2026-10-26
+- **Residential Construction Operations Manager** — Hummingbird Development | Pleasant Hill, CA, USA | bay_area | indeed | posted 2026-12-11
 - **Construction Sales Representative** — ICO Construction | San Jose, CA, USA | bay_area | indeed | posted 2026-11-17
 - **Project Manager (Mitigation/Remediation)** — Ideal Restoration | San Francisco, CA | bay_area | ziprecruiter | posted 
 - **Construction Project Estimator & Manager** — Imperial Construction CRC, Inc. | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-12-03
 - **Estimator - Environmental** — Innovative Construction Solutions | Concord, CA, USA | bay_area | indeed | posted 2026-10-27
+- **Electrical Procurement/Purchasing Agent** — Insight Global [staffing] | Campbell, Santa Clara County | bay_area | adzuna | posted 2026-12-05
 - **Director of Business Development: Construction Tech (Remote)** — Intellus Build | San Francisco, CA | remote | ziprecruiter | posted 
 - **Outside Sales Representative** — International Window | Oakland, CA | bay_area | ziprecruiter | posted 
+- **Director, Technical Construction** — JLL | San Francisco, California | bay_area | adzuna | posted 2026-12-10
 - **Associate Construction Project Manager** — JLL | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-20
-- **Project Coordinator - Construction** — Jobot [staffing] | Los Altos, Santa Clara County | bay_area | adzuna | posted 2026-11-20
 - **Civil Highway Construction Estimator** — Jobot [staffing] | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-11-25
+- **Senior Project Manager - Luxury Residential Construction** — Jobot [staffing] | Castro District, San Francisco | bay_area | adzuna | posted 2026-12-05
+- **Project Coordinator - Construction** — Jobot [staffing] | Los Altos, Santa Clara County | bay_area | adzuna | posted 2026-11-20
 - **Landscape Project Coordinator: PT with Room for Advancement** — John | Alameda, CA, USA | bay_area | indeed | posted 2026-11-13
-- **Territory Sales Manager, Compact Construction Equipment-Oakland, CA** — John Deere | Oakland, CA, USA | bay_area | indeed | posted 2026-10-07
+- **Fire Construction Sales Manager** — Johnson Controls | Livermore, CA, USA | bay_area | indeed | posted 2026-12-09
+- **Construction Small Tools Dispatcher** — Joseph J. Albanese | Santa Clara, Santa Clara County | bay_area | adzuna | posted 2026-12-08
 - **Sr. Project Manager - Capital Construction** — KLA | Milpitas, Santa Clara County | bay_area | adzuna | posted 2026-10-17
 - **Sr. Project Manager - Capital Construction** — KLA-Tencor | Milpitas, Santa Clara County | bay_area | adzuna | posted 2026-10-18
-- **Manager, Construction Management, Cost Estimating** — Kaiser Permanente | Pleasanton, CA, USA | bay_area | indeed | posted 2026-10-05
 - **Landscape Designer & Project Manager** — Kalman Varga Design | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-24
 - **Roofing Sales Team Lead / Senior Estimator** — Keith Roofing | San Jose, CA, USA | bay_area | indeed | posted 2026-10-19
 - **Inside Sales Representative - HVAC** — Keller Supply | Oakland, CA, USA | bay_area | indeed | posted 2026-12-02
@@ -585,23 +600,19 @@
 - **Procurement Manager, Construction** — Mariana Minerals | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-10
 - **Remodeling Sales Representative** — Mars Construction and Remodeling | Pleasant Hill, CA, USA | bay_area | indeed | posted 2026-10-22
 - **Field Coordinator / Electrical Service manager** — Max Electric  | Brisbane, CA, USA | bay_area | indeed | posted 2026-11-11
+- **HVAC Field Sales Representative** — Merino Energy | San Francisco, CA, USA | bay_area | indeed | posted 2026-12-11
 - **Office Administrator** — Mid Peninsula Electric | San Mateo, CA, USA | bay_area | indeed | posted 2026-11-16
-- **Dispatcher** — Mike Counsil Plumbing | San Jose, CA, USA | bay_area | indeed | posted 2026-12-04
+- **Plumbing Dispatcher** — Mike Counsil Plumbing | San Jose, CA, USA | bay_area | indeed | posted 2026-12-04
 - **Project Manager - Euclid Construction (Job Site)** — Mill Creek Residential | East Palo Alto, Santa Clara County | bay_area | adzuna | posted 2026-11-11
 - **Senior Project Manager - Silicon Valley Construction (Job Site)** — Mill Creek Residential | East Palo Alto, Santa Clara County | bay_area | adzuna | posted 2026-11-11
-- **Marketing Coordinator** — Monarch Plumbing and Rooter Inc. | Hayward, CA, USA | bay_area | indeed | posted 2026-10-05
-- **Weekend Dispatcher / Customer Service Representative** — Mr Rooter Plumbing | Fairfield, CA, USA | bay_area | indeed | posted 2026-10-07
 - **Construction Project Manager, Commercial & Multi-Family Residential \| General Contractor \| Berkeley,** — MyGreat Recruitment [staffing] | Berkeley, CA | bay_area | ziprecruiter | posted 2026-11-13
 - **OUTDOOR REMODELING SALES REPRESENTATIVE / BUSINESS DEVELOPMENT** — NC Marble and Stone Pavers | Pleasanton, CA, USA | bay_area | indeed | posted 2026-11-03
 - **Estimator** — NORTHERN CALIFORNIA ROOFING CO | Vacaville, CA, USA | bay_area | indeed | posted 2026-10-23
 - **Preconstruction Manager** — NOVO Construction | Menlo Park, San Mateo County | bay_area | adzuna | posted 2026-10-24
-- **Construction Project Manager/Estimator** — Newtron L.L.C. | Martinez, CA, USA | bay_area | indeed | posted 2026-10-07
 - **Account Executive - Construction** — Next Level HVAC Energy Management Systems | Redwood City, CA, USA | bay_area | indeed | posted 2026-11-10
-- **Group Operations Manager** — Next Level HVAC Energy Management Systems | Redwood City, CA, USA | bay_area | indeed | posted 2026-10-09
-- **Project Coordinator** — Nima Construction Company | San Rafael, CA, USA | bay_area | indeed | posted 2026-11-06
-- **Roofing Estimator / Sales Consultant** — NorCal Roofing & Gutters | Hayward, CA, USA | bay_area | indeed | posted 2026-11-27
 - **Commercial Landscape Maintenance Sales Representative** — North Bay Landscape Management, Inc. | Petaluma, CA, USA | bay_area | indeed | posted 2026-11-20
 - **Construction Administrator** — Northern Impact | Berkeley, CA | bay_area | ziprecruiter | posted 
+- **Recruiting Coordinator** — Novo Construction Inc | Menlo Park, CA, USA | bay_area | indeed | posted 2026-12-09
 - **Project Manager- Home Remodeling** — OT Bay Builders | San Jose, CA, USA | bay_area | indeed | posted 2026-10-22
 - **Sales Representative- Cars, Solar, Construction Sales** — OT Bay Builders | San Jose, CA, USA | bay_area | indeed | posted 2026-10-13
 - **Window Glass Estimator** — Olwin | San Jose, CA, USA | bay_area | indeed | posted 2026-11-19
@@ -611,27 +622,29 @@
 - **Account Manager- Landscape Maintenance Peninsula and SF** — Oxbow Pool & Landscape Contractors | Napa, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Accounting Biller** — Oxbow Pool & Landscape Contractors | Napa, CA, USA | bay_area | indeed | posted 2026-11-05
 - **Accounting Project Accountant** — Oxbow Pool & Landscape Contractors | Napa, CA, USA | bay_area | indeed | posted 2026-11-05
-- **Landscape Construction Estimator ( REMOTE AVAILABLE FOR QUALIFIED CANDIDATES)** — Oxbow Pool & Landscape Contractors | Napa, CA, USA | remote | indeed | posted 2026-10-12
 - **Commercial Plumbing Estimator** — PACIFIC PLUMBING SYSTSEMS, INC. | San Leandro, CA, USA | bay_area | indeed | posted 2026-11-12
 - **Public Works Electrical Estimator** — Pacific Edge Solutions | Novato, CA, USA | bay_area | indeed | posted 2026-11-18
 - **Project Manager** — Pacific Gas and Electric | Pleasanton, CA, USA | bay_area | indeed | posted 2026-11-21
 - **Estimator/Project Manager- Heavy Civil Construction** — Pacific States Environmental Contractors | Dublin, CA, USA | bay_area | indeed | posted 2026-11-16
 - **Sales Manager – Home Improvement** — Palm construction | Pleasanton, CA, USA | bay_area | indeed | posted 2026-10-30
 - **Roofing Sales Representative – Experienced – Appointments Provided** — Paragon Roofing & Remodeling, Inc. | Concord, CA, USA | bay_area | indeed | posted 2026-11-11
+- **Construction Project Manager - Commercial Office Interiors** — ParkerBeth, LLC | San Francisco, California | bay_area | adzuna | posted 2026-12-11
 - **Project Coordinator Property Restoration** — Paul Davis Restoration of San Francisco and the SF Peninsula CA | South San Francisco, CA | bay_area | ziprecruiter | posted 
+- **Construction Project Manager** — Peak Energy | Burlingame, San Mateo County | bay_area | adzuna | posted 2026-12-11
 - **Landscaping Maintenance Manager at Heritage Landscapes** — People Solutions Center | Novato, CA | bay_area | ziprecruiter | posted 
 - **Plumbing Service Manager** — Peter Levi Plumbing | Novato, CA, USA | bay_area | indeed | posted 2026-11-12
 - **HVAC Service Manager** — Peter Levi Plumbing | Novato, CA, USA | bay_area | indeed | posted 2026-11-12
 - **Construction Driver/Expeditor** — Peterson Mechanical | Sonoma, CA, USA | bay_area | indeed | posted 2026-11-26
 - **Accounting & Union Payroll Specialist** — Pleasanton Ready Mix Concrete Inc. | Pleasanton, CA, USA | bay_area | indeed | posted 2026-11-10
 - **Electrical Estimation Manager I Remote or In Office** — Powerstaff | San Francisco, CA | remote | ziprecruiter | posted 
+- **Garage Door Estimator (Bay Area)** — Precision Door Service | Hayward, CA, USA | bay_area | indeed | posted 2026-11-19
 - **Construction Project Coordinator** — Precision General Commercial Contractors, Inc. | Novato, CA, USA | bay_area | indeed | posted 2026-10-20
-- **Sales Associate** — Premier Plumbing Supply | Emeryville, CA, USA | bay_area | indeed | posted 2026-10-07
 - **Roofing Sales Representative** — Premier Roofing | Santa Clara, CA, USA | bay_area | indeed | posted 2026-10-23
 - **Construction Scheduler** — Prime Data Centers | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-11-08
+- **Senior Project Manager, Data Center** — Prime Electric | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-10
 - **Project Manager** — Prime Electric | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-11-18
+- **Project Manager, Data Center** — Prime Electric | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-10
 - **Safety Manager** — Prime Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-29
-- **Fleet & Equipment Director** — Prime Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-08
 - **Project Accountant - Estimating | Union Commercial Construction** — QLM-Inc | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-11-15
 - **Senior Construction Estimator** — Quanta Services | Vacaville, CA, USA | bay_area | indeed | posted 2026-11-03
 - **Electrical Construction Estimator** — Quanta Services | Vacaville, CA, USA | bay_area | indeed | posted 2026-11-03
@@ -639,10 +652,9 @@
 - **Electrical Procurement / Project Coordinator** — RC Power, Inc. | San Jose, CA, USA | bay_area | indeed | posted 2026-11-12
 - **Assistant Project Manager – Multifamily Construction** — RIMEPRO INC | San Francisco, CA, USA | bay_area | indeed | posted 2026-12-02
 - **Construction Project Manager** — RIMEPRO INC | San Francisco, CA, USA | bay_area | indeed | posted 2026-12-02
-- **Preconstruction Estimator** — RIMEPRO INC | San Mateo, CA, USA | bay_area | indeed | posted 2026-10-06
-- **Estimator - Structural Concrete** — RIMEPRO INC | Daly City, CA, USA | bay_area | indeed | posted 2026-10-06
 - **Multifamily Construction Project Manager: Budget & Schedule** — RIMEPRO Inc | South San Francisco, San Mateo County | bay_area | adzuna | posted 2026-11-12
-- **Accounts Payable Specialist** — RK Electric | Fremont, CA, USA | bay_area | indeed | posted 2026-10-06
+- **Estimator** — ReConstruction Services | Concord, CA, USA | bay_area | indeed | posted 2026-12-09
+- **Staff Global Supply Manager, Construction** — Redwood Materials | San Francisco, CA, USA | bay_area | indeed | posted 2026-12-09
 - **Assistant Project Manager - Electrical Construction** — Regent5 | San Carlos, CA, USA | bay_area | indeed | posted 2026-10-19
 - **Head of Procurement and Strategic Sourcing - Indirect and Construction** — Remanie AI Incorporated | Palo Alto, CA, USA | bay_area | indeed | posted 2026-11-24
 - **Residential Construction Estimator** — Renowned Recruitment Group [staffing] | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-02
@@ -655,14 +667,12 @@
 - **Project Manager III, Electrical Construction** — Rosendin | San Francisco, California | bay_area | adzuna | posted 2026-10-22
 - **Director of Business Development** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-11-05
 - **Estimator II** — Rosendin Electric | Concord, CA, USA | bay_area | indeed | posted 2026-11-10
-- **Assistant Project Manager** — Rosendin Electric | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-13
 - **Estimator III (Semi-Conductor)** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-11-02
 - **Project Manager 1** — Rosendin Electric | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-25
 - **Senior Project Manager** — Rosendin Electric | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-20
 - **Estimating Manager** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-14
 - **IT Support Specialist** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-11-07
 - **Project Assistant** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-28
-- **Field Payroll Manager** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-07
 - **Procurement Specialist** — Rosendin Electric | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-23
 - **HSE Manager** — Rosendin Electric | Concord, CA, USA | bay_area | indeed | posted 2026-10-29
 - **HSE Manager I** — Rosendin Electric | San Jose, CA, USA | bay_area | indeed | posted 2026-10-15
@@ -678,26 +688,26 @@
 - **CPM scheduler** — Salimi Construction Management | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-21
 - **Jr. Construction Project Manager** — San Francisco Community Land Trust | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-19
 - **Program Analyst - Facilities & Construction/Purchasing** — San Jose Unified School District | San Jose, CA, USA | bay_area | indeed | posted 2026-11-17
-- **Manager of Construction** — San Mateo County Transit District | Millbrae, San Mateo County | bay_area | adzuna | posted 2026-10-05
+- **Estimator/Project Manager** — Sequoia Construction Services | Pleasant Hill, CA, USA | bay_area | indeed | posted 2026-12-08
 - **Outside Sales Representative** — Service Champions Heating & Air Conditioning | Livermore, CA, USA | bay_area | indeed | posted 2026-11-11
 - **Construction Administrative Assistant** — Servpro Industries | Vacaville, CA, USA | bay_area | indeed | posted 2026-11-02
 - **Senior Construction Project Manager, Grocery** — Sevan Multi-Site Solutions | Oakland, CA, USA | bay_area | indeed | posted 2026-10-22
+- **Roofing Sales Representative – Leads Provided** — Shadowfax Roofing & Solar | San Jose, CA, USA | bay_area | indeed | posted 2026-10-26
 - **Accounts Payable Specialist** — Silvermark Construction Services | Fairfield, CA, USA | bay_area | indeed | posted 2026-12-01
 - **Sales Account Manager** — Simon Roofing | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-10-28
 - **Sales Manager** — Simply Solar | Petaluma, CA, USA | bay_area | indeed | posted 2026-11-19
+- **Sr Construction Estimator** — Smart Building Inc. | Concord, CA, USA | bay_area | indeed | posted 2026-12-09
 - **Field Sales Representative (San Jose, CA)** — SolarSesame Inc. | San Jose, CA, USA | bay_area | indeed | posted 2026-10-13
 - **Concrete Estimator/Project Manager** — Spaulding Concrete | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-11-30
 - **Executive Director, Healthcare Construction & Capital Programs** — Stanford Health Care | Stanford, Santa Clara County | bay_area | adzuna | posted 2026-10-22
-- **Customer Service Operations Coordinator** — Statewide Roofing, Inc. | San Jose, CA, USA | bay_area | indeed | posted 2026-10-12
 - **Office Assistant – Construction** — Stealth Construction | Concord, CA, USA | bay_area | indeed | posted 2026-10-14
 - **Receptionist/Administrative Assistant** — Straight Line Construction | Concord, CA, USA | bay_area | indeed | posted 2026-10-27
 - **Senior Design Manager, Architecture** — Suffolk Construction | Financial District, San Francisco | bay_area | adzuna | posted 2026-11-03
-- **Senior Project Manager, Healthcare** — Suffolk Construction | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-11-30
 - **Construction Project Manager – Luxury Custom Homes** — Supple Homes Inc | Menlo Park, San Mateo County | bay_area | adzuna | posted 2026-11-21
-- **Project Manager (Custom Residential Construction)** — Supple Homes Inc | Menlo Park, San Mateo County | bay_area | adzuna | posted 2026-10-07
 - **Office Manager** — Symplify Roofing | Walnut Creek, CA, USA | bay_area | indeed | posted 2026-10-14
 - **Construction Project Manager** — TD Thornton | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-19
 - **Staff Accountant (Mandarin-Speaking)** — Team Metric Construction | San Jose, CA, USA | bay_area | indeed | posted 2026-11-27
+- **Project Coordinator- Construction** — Technipower | South San Francisco, San Mateo County | bay_area | adzuna | posted 2026-12-10
 - **Restoration Project Assistant** — Teichert Construction | Pleasanton, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Property Management Administrative Assistant** — Tenderloin Housing Clinic | San Francisco, CA | bay_area | ziprecruiter | posted 
 - **Global Supply Manager, Infrastructure Development Construction** — Tesla | Fremont, CA, USA | bay_area | indeed | posted 2026-11-18
@@ -709,10 +719,10 @@
 - **Finance & Compliance Manager - Construction Industry** — Thiessen Construction & Engineering LLC | Pleasanton, CA, USA | bay_area | indeed | posted 2026-10-15
 - **Construction Project Manager** — ThinkingAhead | San Francisco, CA | bay_area | ziprecruiter | posted 
 - **Office Manager – Operations & Scheduling** — Timberline Roofing | Pleasanton, CA, USA | bay_area | indeed | posted 2026-11-19
-- **Sales & Project Manager - Residential Construction** — Together Home Remodeling | San Francisco Bay Area, CA, USA | bay_area | indeed | posted 2026-10-08
 - **Construction SW Sales Account Manager** — Topcon | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-16
-- **Construction Office Assistant** — Total Underground Construction | Hayward, CA, USA | bay_area | indeed | posted 2026-10-09
+- **Office Manager/Bookkeeper** — Towery Electric | Novato, CA, USA | bay_area | indeed | posted 2026-11-26
 - **Office Manager – Electrical Contractor** — Towery Electric | Novato, CA | bay_area | li | posted 2026-11-27
+- **Office Manager** — Towery Electric | Novato, CA | bay_area | ziprecruiter | posted 2026-11-25
 - **Accounting Assistant** — Truebeck Construction | San Mateo, CA, USA | bay_area | indeed | posted 2026-10-28
 - **Assistant Project Manager** — Truebeck Construction | San Mateo, CA, USA | bay_area | indeed | posted 2026-10-20
 - **Senior Project Manager** — Truebeck Construction | San Mateo, CA, USA | bay_area | indeed | posted 2026-10-20
@@ -720,15 +730,14 @@
 - **Program Management Office (PMO Manager) - Construction Management** — Turner & Townsend | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-12-01
 - **Senior Cost Estimator – Retail Construction** — Turner & Townsend | Cupertino, Santa Clara County | bay_area | adzuna | posted 2026-11-20
 - **Estimator / Cost Manager - EV Construction** — Turner & Townsend | San Francisco, California | bay_area | adzuna | posted 2026-12-04
+- **Cost Manager / Quantity Surveyor - Data Center Construction** — Turner & Townsend | San Francisco, California | bay_area | adzuna | posted 2026-11-08
 - **Senior Estimator / Cost Manager - EV Construction** — Turner & Townsend | San Francisco, California | bay_area | adzuna | posted 2026-11-17
 - **Project Manager - Life Sciences Construction** — Turner & Townsend | San Francisco, CA | bay_area | ziprecruiter | posted 2026-11-13
-- **Senior Construction Scheduler - Data Centers** — Turner & Townsend | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-10-09
 - **Senior Cost Estimator – Retail Construction** — Turner & Townsend Pty Limited | Cupertino, CA, USA | bay_area | indeed | posted 2026-11-20
 - **Assistant Project Manager - TI/Fit Out Construction** — Turner & Townsend Pty Limited | San Jose, CA, USA | bay_area | indeed | posted 2026-11-11
 - **Senior Estimator / Cost Manager - EV Construction** — Turner & Townsend Pty Limited | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-11-13
-- **Senior Construction Scheduler - Data Centers** — Turner & Townsend Pty Limited | San Jose, CA, USA | bay_area | indeed | posted 2026-10-09
+- **Senior Scheduler - Life Sciences Construction** — Turner &amp; Townsend | San Francisco, CA | bay_area | li | posted 2026-12-11
 - **Senior Construction Scheduler - Data Centers** — Turner &amp; Townsend | San Jose, CA | bay_area | li | posted 2026-11-22
-- **Senior Scheduler - Life Sciences Construction** — Turner &amp; Townsend | San Francisco, CA | bay_area | li | posted 2026-10-29
 - **Scheduling Manager (Bay Area)** — Turner Construction Company | San Mateo, CA, USA | bay_area | indeed | posted 2026-10-15
 - **Senior Construction Scheduler (Scheduler III)** — Tutor Perini | San Francisco, California | bay_area | adzuna | posted 2026-11-19
 - **HVAC Sales Manager** — United HVAC, Plumbing & Electrical | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-17
@@ -736,10 +745,9 @@
 - **Project Manager - Commercial HVAC and/or Plumbing** — United Mechanical | San Jose, Santa Clara County | bay_area | adzuna | posted 2026-10-15
 - **Account Manager - Commercial HVAC/Plumbing** — United Mechanical | San Jose, CA, USA | bay_area | indeed | posted 2026-10-21
 - **Outside Sales Rep- Power & HVAC** — United Rentals | Concord, CA, USA | bay_area | indeed | posted 2026-10-14
-- **VDC Assistant Project Manager/Electrical** — VEC | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-12
 - **Bookkeeper and Office Admin** — Valley Home Builders Inc | Santa Clara, CA, USA | bay_area | indeed | posted 2026-11-23
+- **Senior Project Manager** — Vanir Construction Management, Inc. | Financial District, San Francisco | bay_area | adzuna | posted 2026-12-09
 - **Sr. Security Estimator** — W. Bradley Electric, Inc. | Fairfield, CA, USA | bay_area | indeed | posted 2026-12-02
-- **Traffic Estimator** — W. Bradley Electric, Inc. | Fairfield, CA, USA | bay_area | indeed | posted 2026-10-05
 - **Construction Estimator** — WRIGHT CONTRACTING | Santa Rosa, CA, USA | bay_area | indeed | posted 2026-10-31
 - **VP, Construction Scheduler — Rail & Transit Programs (Bay Area)** — WSP Global Inc. | Hayes Valley, San Francisco | bay_area | adzuna | posted 2026-11-11
 - **Client Manager - Construction** — WTW | San Francisco, CA, USA | bay_area | indeed | posted 2026-11-05
@@ -747,20 +755,16 @@
 - **Sales Representative** — Window Pros | Burlingame, CA, USA | bay_area | indeed | posted 2026-10-16
 - **Sr Project Manager** — XL Construction | Milpitas, Santa Clara County | bay_area | adzuna | posted 2026-11-07
 - **Project Manager** — XL Construction | Milpitas, Santa Clara County | bay_area | adzuna | posted 2026-11-07
+- **MEP Manager** — XL Construction | Milpitas, Santa Clara County | bay_area | adzuna | posted 2026-12-05
 - **Electrical Estimator** — Young Electric Co. | San Francisco, CA, USA | bay_area | indeed | posted 2026-10-13
 - **Plumbing Project Manager** — Zarrellco | Sunnyvale, Santa Clara County | bay_area | adzuna | posted 2026-10-24
 - **Strategic Sourcing Senior Manager - Capital Construction** — amgen | Remote | remote | glassdoor | posted 
 - **Facilities & Construction Purchasing Specialist** — capgemini | Remote | remote | glassdoor | posted 
-- **Construction Project Coordinator - Residential Construction** — dd home remodeling | San Jose, CA | bay_area | glassdoor | posted 
 - **Buyer** — flatiron construction | Concord, CA | bay_area | glassdoor | posted 
 - **Marketing Manager** — friedmans home improvement | Petaluma, CA | bay_area | glassdoor | posted 
 - **Underwriting Manager - Construction - Remote (San Francisco Bay Area)** — jobgether | Bay County, FL | remote | jooble | posted 
-- **Administrative Assistant/Construction Industry** — leessheetmetalhvac@gmail.com | Vallejo, CA, USA | bay_area | indeed | posted 2026-10-23
-- **Services Project Coordinator (Remote) EST** — lowe s home improvement | Wilkesboro, NC | remote | glassdoor | posted 
 - **Key Account Manager** — mike mccall landscaping dba tree west | Antioch, CA | bay_area | glassdoor | posted 
 - **Principal Construction Scheduler** — ntt global data centers americas inc | Remote | remote | glassdoor | posted 
-- **Bookkeeper - Construction** — rea services | Remote | remote | glassdoor | posted 
 - **Office Administrator** — roberts electric | Oakland, CA, USA | bay_area | indeed | posted 2026-11-11
 - **Senior Scheduler (Data Center Due Diligence and Preconstruction)** — turner and townsend | San Francisco, CA | bay_area | glassdoor | posted 
-- **Preconstruction Procurement Specialist** — unitek global services | Remote | remote | glassdoor | posted 
 - **Remote Customer Service Representative** — zhumas construction inc | Remote | remote | glassdoor | posted 
