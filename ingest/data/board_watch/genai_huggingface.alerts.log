@@ -15,3 +15,7 @@ board-watch genai_huggingface FAILED: list fetch crashed (HTTPError: 429 Client 
 board-watch genai_huggingface FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v1/widget/accounts/huggingface?details=true)
 (2026-11-22T01:39:08)
 
+Hugging Face board-watch 2026-12-12: +0 new, -1 gone (4 active [genai_huggingface])
+GONE Senior Software/Data Engineer, Bot Detection - US Remote (first seen 2026-11-20)
+(2026-12-12T00:04:07)
+
