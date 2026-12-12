@@ -111,3 +111,6 @@ REPOSTED (1)
 REPOSTED Ant International-Antom US Senior Business Development Lead-General Industry (label reset 36d→0d, startDate +39d)
 (2026-12-11T23:59:37)
 
+board-watch antintl_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Ant+International&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:43:11)
+

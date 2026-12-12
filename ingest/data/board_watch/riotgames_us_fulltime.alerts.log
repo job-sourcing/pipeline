@@ -603,3 +603,13 @@ NEW Senior Game Producer – League of Legends, Champion Content | Los Angeles, 
 GONE Principal Insights Analyst - League of Legends (first seen 2026-10-14)
 (2026-12-12T00:03:45)
 
+board-watch riotgames_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Riot+Games&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T03:49:32)
+
+Riot Games board-watch 2026-12-12: +3 new, -1 gone (135 active [riotgames_us_fulltime])
+NEW Manager, Software Engineering - VALORANT, Player Dynamics | Los Angeles, USA | Posted 52 Days Ago — 58 applicants | https://www.riotgames.com/en/work-with-us/job/8302239?gh_jid=8302239
+NEW Staff Software Engineer, Backend - Unpublished R&D Product | Los Angeles, USA; Mercer Island, USA | Posted Today | https://www.riotgames.com/en/work-with-us/job/8440571?gh_jid=8440571
+NEW Staff Software Engineer, Full Stack - Unpublished R&D Product | Los Angeles, USA; Mercer Island, USA | Posted Today | https://www.riotgames.com/en/work-with-us/job/8440605?gh_jid=8440605
+GONE Senior Technical Producer — Teamfight Tactics,  Core Tech (first seen 2026-10-02)
+(2026-12-12T03:49:32)
+
