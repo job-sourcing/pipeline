@@ -896,3 +896,18 @@ board-watch canadiansolar_us_fulltime FAILED: list fetch crashed (HTTPError: 429
 board-watch canadiansolar_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs)
 (2026-12-12T03:44:42)
 
+board-watch canadiansolar_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Canadian+Solar&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-12T11:31:35)
+
+Canadian Solar board-watch 2026-12-12: +5 new, -0 gone (120 active [canadiansolar_us_fulltime])
+NEW Sales Manager C&I Storage & PV Turnkey Solutions - Aussendienst (f/m/d) | Germany - Remote | Posted Yesterday | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Germany---Remote/Sales-Manager-C-I-Storage---PV-Turnkey-Solutions---Aussendienst--f-m-d-_10001636
+NEW Sales Operations Associate, Energy Storage, Europe (m/f/d) | 2 Locations | Posted Yesterday | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Italy----Remote/Sales-Operations-Associate--Energy-Storage--Europe--m-f-d-_10001635
+NEW Quality Technician | 2 Locations | Posted 2 Days Ago | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Jeffersonville-IN/Quality-Technician_10001496
+NEW EHS Manager - Manufacturing | Jeffersonville, IN | Posted 2 Days Ago | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Jeffersonville-IN/EHS-Manager---Manufacturing_10001628
+NEW EHS Project Manager | Jeffersonville, IN | Posted 2 Days Ago | https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Jeffersonville-IN/EHS-Project-Manager_10001626
+REPOSTED (3)
+REPOSTED Sr. Electrical Engineer (label reset 30+d→1d)
+REPOSTED Sr. Sourcing Specialist (Bilingual Mandarin) (label reset 16d→2d)
+REPOSTED Logistics Specialist (label reset 30+d→2d)
+(2026-12-12T11:31:35)
+
