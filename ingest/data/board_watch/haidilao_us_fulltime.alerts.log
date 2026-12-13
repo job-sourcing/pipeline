@@ -155,3 +155,6 @@ GONE Host (first seen 2026-10-01)
 GONE Server （experience required） (first seen 2026-10-01)
 (2026-12-10T23:36:52)
 
+board-watch haidilao_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='www.workstream.us', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-13T22:20:27)
+
