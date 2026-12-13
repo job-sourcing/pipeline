@@ -2011,3 +2011,25 @@ board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index 
 board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-12T11:31:34)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-13T09:20:06)
+
+Techtronic Industries board-watch 2026-12-13: +6 new, -10 gone (920 active [tti_us_fulltime])
+NEW Corporate Communications and Public Relations Manager | Anderson, SC | 2026-12-11 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Corporate-Communications-and-Public-Relations-Manager_R80524
+NEW Facilities Manager | Grenada, MS | 2026-12-11 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Grenada-MS/Facilities-Manager_R80510
+NEW Field Sales and Marketing Representative - North Hampton, NH | North Hampton, NH | 2026-12-11 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/North-Hampton-NH/Field-Sales-and-Marketing-Representative---North-Hampton--NH_R80525
+NEW Operator II | Anderson, SC | 2026-12-11 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Operator-II_R80526
+NEW Training Specialist - Marketing | Brookfield, WI | 2026-12-11 — 25 applicants | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Training-Specialist---Marketing_R79732
+NEW Principal Motor Engineer | Brookfield, WI | 2026-09-21 — 25 applicants | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Principal-Motor-Engineer_R77582
+GONE Field Sales and Marketing Representative- Tempe, AZ. (first seen 2026-12-06)
+GONE OB Equipment Operator (first seen 2026-12-02)
+GONE OB Fulfillment Assoc I (first seen 2026-11-24)
+GONE Sourcing Analyst II - Print Production (first seen 2026-11-05)
+GONE Design Engineer (first seen 2026-10-15)
+GONE Sr Regulatory Engineer (first seen 2026-10-14)
+GONE Machine Learning Engineer II - Operations (first seen 2026-09-30)
+GONE Field Sales Representative - Ocotillo/Payson, AZ (first seen 2026-10-01)
+GONE Principal Firmware Engineer - IoT (first seen 2026-09-30)
+GONE Field Sales and Marketing Representative- Gillette, WY (first seen 2026-09-30)
+(2026-12-13T09:20:06)
+
