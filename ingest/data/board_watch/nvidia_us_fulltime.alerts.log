@@ -3907,3 +3907,47 @@ board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client
 board-watch nvidia_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs)
 (2026-12-13T09:25:03)
 
+board-watch nvidia_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NVIDIA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-13T22:28:51)
+
+NVIDIA board-watch 2026-12-13: +60 new, -0 gone (160 active [nvidia_us_fulltime])
+NEW Senior Systems Performance Engineer  | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Systems-Performance-Engineer-_JR2015731
+NEW Director of Treasury Operations | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director-of-Treasury-Operations_JR2030010
+NEW Lab Planning and Infrastructure Program Manager | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Lab-Planning-and-Infrastructure-Program-Manager_JR2029507
+NEW Senior Capital Project Manager | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Capital-Project-Manager_JR2029336
+NEW Delivery Driver and Material Handler | US, CA, San Jose | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-San-Jose/Delivery-Driver-and-Material-Handler_JR2015211
+NEW PR Specialist | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PR-Specialist_JR2031328
+NEW DSX Delivery Technical Program Manager | 6 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/DSX-Delivery-Technical-Program-Manager_JR2031269
+NEW Electrical Design Engineer, AI Factory Deployment | 6 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Electrical-Design-Engineer--AI-Factory-Deployment_JR2031357
+NEW Senior Cloud Software Engineer, Developer Tools | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Cloud-Software-Engineer--Developer-Tools_JR2031218
+NEW Principal Program Manager – Circuit Solutions Group | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Program-Manager---Circuit-Solutions-Group_JR2031639-1
+NEW Senior Applied Research Scientist – Computational Geometry and Meshing | US, CA, Remote; US, MA, Westford; US, NY, Remote; US, PA, Remote; US, WA, Remote | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Applied-Research-Scientist---Computational-Geometry-and-Meshing_JR2023090
+NEW Senior Hardware Test Engineer | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Hardware-Test-Engineer_JR2031484
+NEW Senior Software Engineer - Physical AI | US, WA, Seattle; US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Senior-Software-Engineer---Physical-AI_JR2031434-1
+NEW Senior Reliability Engineer, DGX Cloud | US, CA, Santa Clara; US, Remote | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Reliability-Engineer--DGX-Cloud_JR2031612
+NEW Manager, Vendor Management | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Vendor-Management_JR2031502
+NEW Vendor Onboarding and Systems Management Specialist | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Vendor-Onboarding-and-Systems-Management-Specialist_JR2031498
+NEW AI Operations Technical Program Management Intern - Summer 2027 | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058
+NEW Senior CPU Performance Architect | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-CPU-Performance-Architect_JR2031493
+NEW Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027 | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055
+NEW Senior Industry Analyst Relations Manager | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Industry-Analyst-Relations-Manager_JR2030241-1
+NEW Senior Vulnerability Management Engineer | 3 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/Senior-Vulnerability-Management-Analyst_JR2028388
+NEW Director, DevOps Engineering | 3 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Director--DevOps-Engineering_JR2031459-1
+NEW Senior Firmware Verification and Bringup Engineer | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Firmware-Verification-and-Bringup-Engineer_JR2031470
+NEW Product Quality Engineer | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Quality-Engineer_JR2023432
+NEW Senior FA Engineer - Supplier Quality | US, CA, Santa Clara | 2026-12-11 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-FA-Engineer---Supplier-Quality_JR2025115
+NEW … and 35 more (newposts.jsonl)
+REPOSTED (37)
+REPOSTED Senior AI Infrastructure Engineer - EDA Infrastructure (label reset 2d→1d)
+REPOSTED Senior Site Reliability Engineer - Kubernetes Platform (label reset 1d→1d)
+REPOSTED Principal Block and File Storage Software Engineer, Linux - DGX Cloud (label reset 2d→2d, startDate +29d)
+REPOSTED Principal Software Engineer, At-Scale Reliability and Fleet Intelligence — CSP Engagements (label reset 6d→2d, startDate +32d)
+REPOSTED Senior Software Architect - Data Center Systems (label reset 8d→2d, startDate +66d)
+REPOSTED Senior System Software Engineer - Factory Bringup (label reset 4d→2d)
+REPOSTED Senior Engineering Manager - Containers, Kubernetes, and Confidential Computing (label reset 4d→2d)
+REPOSTED Senior Staff Software Engineer, Client Platforms - Firmware and Hardware (label reset 1d→2d)
+REPOSTED Senior Production Engineer, Object Store - DGX Cloud (label reset 1d→2d)
+REPOSTED Senior Distributed Software Engineer, Golang - DGX Cloud (label reset 16d→2d)
+REPOSTED … and 27 more (reposts.jsonl)
+(2026-12-13T22:28:51)
+

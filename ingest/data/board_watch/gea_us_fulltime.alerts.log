@@ -1153,3 +1153,20 @@ REPOSTED Director, Microenterprise Residential HVAC (label reset 10d→3d)
 REPOSTED Senior Mechanical Engineer (Fabrication) (label reset 4d→4d)
 (2026-12-13T09:24:57)
 
+board-watch gea_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GE+Appliances&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-13T22:25:07)
+
+GE Appliances board-watch 2026-12-13: +8 new, -0 gone (60 active [gea_us_fulltime])
+NEW Maintenance | USA, Camden, SC | Posted 10 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Camden-SC/Maintenance_REQ-27471
+NEW Appliance Service Technician (Bend/Central, OR) | USA, Portland, OR | Posted 10 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Portland-OR/Appliance-Service-Technician--Bend-Central--OR-_REQ-27469
+NEW Security Access Control Technology Specialist | USA, Louisville, KY; USA, LaFayette, GA; USA, Decatur, AL; USA, Camden, SC; USA, Selmer, TN | 2026-12-03 | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Security-Access-Control-Technology-Specialist_REQ-27453-1
+NEW Director, Sourcing- Plastic Components and Packaging | USA, Louisville, KY | Posted 11 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Director--Sourcing--Plastic-Components-and-Packaging_REQ-27005-1
+NEW Manufacturing Quality Evaluation Analyst | USA, Decatur, AL | Posted 11 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Manufacturing-Quality-Evaluation-Analyst_REQ-27459-1
+NEW Manufacturing Quality Test Equipment Technician I | USA, Decatur, AL | 2026-12-02 | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Manufacturing-Quality-Test-Equipment-Technician-I_REQ-27457-1
+NEW Manufacturing Quality Systems Specialist | USA, Decatur, AL | Posted 11 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Manufacturing-Quality-Systems-Specialist_REQ-27452-1
+NEW Appliance Service Technician (Atlanta, GA) | USA, Atlanta, GA | Posted 11 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Atlanta-GA/Appliance-Service-Technician--Atlanta--GA-_REQ-27450
+REPOSTED (2)
+REPOSTED Senior Applications Coordinator - Recreational Living (label reset 1d→9d)
+REPOSTED Manager, Materials - 3rd Shift (label reset 18d→11d, startDate +35d)
+(2026-12-13T22:25:07)
+
