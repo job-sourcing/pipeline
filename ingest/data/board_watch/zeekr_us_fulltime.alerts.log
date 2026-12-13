@@ -237,3 +237,6 @@ NEW Managing Director, Zeekr Benelux and Country Manager Zeekr Netherlands | Ams
 NEW Chief Commercial Officer - Zeekr France | Paris, France | 2026-12-11 | https://zeekreu.teamtailor.com/jobs/8873467-chief-commercial-officer-zeekr-france
 (2026-12-12T00:01:07)
 
+board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-13T02:16:57)
+
