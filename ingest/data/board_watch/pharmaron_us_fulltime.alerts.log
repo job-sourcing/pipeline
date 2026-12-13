@@ -267,3 +267,13 @@ GONE QC Informatics Specialist (Computer System Validation) (first seen 2026-10-
 GONE Scientist II, Analytical Chemistry (first seen 2026-10-11)
 (2026-12-11T23:58:56)
 
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01M9RQXBJ490VQ0RV8QB68VHK8
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2026-12-13T22:20:57)
+
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01M9RR59SSXYYV82DYJ0P1DH8A
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2026-12-13T22:25:17)
+
