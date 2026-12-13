@@ -1,9 +1,9 @@
 {
  "label": "riotgames_us_fulltime",
  "rows": 94,
- "kept": 90,
- "new": 4,
- "ghosts_dropped": 2,
+ "kept": 94,
+ "new": 0,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -14,5 +14,5 @@
  "state_rows": 135,
  "banded": 25,
  "lca_pools": 29,
- "snapshot": "2026-12-12"
+ "snapshot": "2026-12-13"
 }
