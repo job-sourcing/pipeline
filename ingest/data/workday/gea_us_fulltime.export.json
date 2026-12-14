@@ -1,18 +1,18 @@
 {
  "label": "gea_us_fulltime",
- "rows": 188,
- "kept": 181,
- "new": 7,
+ "rows": 203,
+ "kept": 188,
+ "new": 15,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 28,
- "terminal_err": 1,
+ "pending": 21,
+ "terminal_err": 7,
  "gate_dropped": 6,
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 6,
  "feed_excluded_state": 0,
- "state_rows": 222,
+ "state_rows": 230,
  "banded": 0,
  "lca_pools": 0,
- "snapshot": "2026-12-13"
+ "snapshot": "2026-12-14"
 }

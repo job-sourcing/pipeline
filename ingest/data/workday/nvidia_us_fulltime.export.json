@@ -1,18 +1,18 @@
 {
  "label": "nvidia_us_fulltime",
- "rows": 1578,
+ "rows": 1600,
  "kept": 1578,
- "new": 0,
+ "new": 22,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 140,
+ "pending": 178,
  "terminal_err": 0,
  "gate_dropped": 0,
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 1718,
- "banded": 868,
+ "state_rows": 1778,
+ "banded": 882,
  "lca_pools": 330,
- "snapshot": "2026-12-13"
+ "snapshot": "2026-12-14"
 }
