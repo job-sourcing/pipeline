@@ -888,3 +888,6 @@ Pop Mart board-watch 2026-12-12: +0 new, -1 gone (174 active [popmart_us_fulltim
 GONE Retail Sales Lead - Century City Mall (first seen 2026-11-25)
 (2026-12-12T11:31:05)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-14T02:11:08)
+
