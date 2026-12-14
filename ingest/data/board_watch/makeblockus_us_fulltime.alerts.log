@@ -28,3 +28,6 @@ GONE Event Marketing Manager (first seen 2026-10-02)
 GONE Field Service Engineer（US） (first seen 2026-10-02)
 (2026-11-13T14:59:35)
 
+board-watch makeblockus_us_fulltime FAILED: list fetch crashed (RuntimeError: feishuhire:makeblock: search page at offset 0 failed after retry: HTTPError: HTTP Error 429: Too Many Requests)
+(2026-12-14T09:42:56)
+
