@@ -436,3 +436,18 @@ board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration in
 board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Reolink&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-12T22:47:18)
 
+Reolink board-watch 2026-12-14: +4 new, -6 gone (88 active [reolink_us_fulltime])
+NEW Cost Accounting Analyst | NetSuite & ERP | Tai Seng MRT, Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4550077009
+NEW Costing Controller (BOM & Hardware Manufacturing) | Tai Seng Exchange | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4550078009
+NEW E-Commerce Specialist (Europe Market) | KL Eco City | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4534091009
+NEW Senior Accountant (Manufacturing Finance / Cost Analysis) | Tai Seng Exchange | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4550079009
+GONE Accountant | BOM Cost Modelling (first seen 2026-11-19)
+GONE Cost Controller | Costing Specialist (first seen 2026-11-19)
+GONE Costing Accountant (Cost Control & Analysis) (first seen 2026-11-13)
+GONE Lead SRE Engineer (DevOps & Cloud) (first seen 2026-11-13)
+GONE Site Reliability Engineering (SRE) Manager (first seen 2026-12-03)
+GONE  SRE & Service Delivery Leader | Cloud Deployment (first seen 2026-12-03)
+REPOSTED (1)
+REPOSTED Video Editor(Entry-Level / Fresh Graduates) (label reset 202d→108d)
+(2026-12-14T09:43:46)
+

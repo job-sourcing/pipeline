@@ -28,3 +28,6 @@ Hesai Technology board-watch 2026-12-03: +0 new, -1 gone (16 active [hesai_us_fu
 GONE 仓库主管（泰国） (first seen 2026-10-07)
 (2026-12-03T08:22:36)
 
+board-watch hesai_us_fulltime FAILED: list fetch crashed (HTTPError: HTTP Error 429: Too Many Requests)
+(2026-12-14T09:43:00)
+
