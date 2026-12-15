@@ -132,3 +132,6 @@ GONE Logistics Outbound Analyst (first seen 2026-10-23)
 GONE Logistics Planning & Analytics Manager (first seen 2026-09-30)
 (2026-12-15T02:51:13)
 
+board-watch hisense_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Hisense+USA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T15:43:06)
+
