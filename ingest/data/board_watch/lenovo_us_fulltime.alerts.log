@@ -1363,3 +1363,10 @@ GONE Sr. Engineer, AI Architect (first seen 2026-09-27)
 board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-15T07:56:43)
 
+Lenovo board-watch 2026-12-15: +3 new, -1 gone (265 active [lenovo_us_fulltime])
+NEW Services Sales Specialist - Retail (Central/West Coast) | Morrisville, North Carolina, United States of America | 2026-12-15 | https://jobs.lenovo.com/en_US/careers/JobDetail/Services-Sales-Specialist-Retail-Central-West-Coast/84974
+NEW Sr. Product Manager Professional, Servers | Morrisville, North Carolina, United States of America | 2026-10-01 | https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Product-Manager-Professional-Servers/82148
+NEW AI Product Manager | Morrisville, North Carolina, United States of America | 2026-09-11 — 200 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Product-Manager/81508
+GONE Counsel, Legal, Infrastructure Solutions Group (first seen 2026-11-14)
+(2026-12-15T15:43:10)
+
