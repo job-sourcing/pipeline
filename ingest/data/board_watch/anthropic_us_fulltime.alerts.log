@@ -1572,3 +1572,10 @@ GONE Security Architect, Applied AI (first seen 2026-12-10)
 GONE Tabletop Exercise Lead, The Anthropic Institute (first seen 2026-10-17)
 (2026-12-15T02:49:55)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T07:56:00)
+
+Anthropic board-watch 2026-12-15: +1 new, -0 gone (527 active [anthropic_us_fulltime])
+NEW Workday Business Systems Analyst, PATT | San Francisco, CA | New York City, NY | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5509366008
+(2026-12-15T07:56:00)
+
