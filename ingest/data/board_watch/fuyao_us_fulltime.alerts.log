@@ -765,3 +765,21 @@ REPOSTED Production Associate--ALL SHIFTS (label reset 7d→0d, startDate +77d)
 REPOSTED Production Associate--2nd Shift Only (label reset 7d→0d, startDate +72d)
 (2026-12-11T23:59:07)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T02:49:31)
+
+Fuyao Glass America board-watch 2026-12-15: +4 new, -6 gone (187 active [fuyao_us_fulltime])
+NEW Belts 1st/2nd Allocation Forklift | Moraine, OH, US | 2026-12-15 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338530235_328&lang=en_US
+NEW Data Management Specialist - Tempering Assembly SL B Dept | Moraine, OH, US | 2026-12-14 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347658641_337&lang=en_US
+NEW Maintenance Engineer - System Engineering Dept | Moraine, OH, US | 2026-12-14 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347658641_299&lang=en_US
+NEW Technical Supervisor - ARG Pre-Assembly Dept | Moraine, OH, US | 2026-12-14 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347673436_176&lang=en_US
+GONE Allocation Forklift (first seen 2026-12-08)
+GONE Allocation Forklift 3rd Shift (first seen 2026-12-03)
+GONE Container Keeper (first seen 2026-11-05)
+GONE Facility Maintenance Engineer (first seen 2026-09-27)
+GONE Waste Recycling Technician (first seen 2026-09-27)
+GONE Maintenance Engineer (first seen 2026-09-27)
+REPOSTED (1)
+REPOSTED Production Associate (label reset 59d→1d, startDate +258d)
+(2026-12-15T02:49:32)
+

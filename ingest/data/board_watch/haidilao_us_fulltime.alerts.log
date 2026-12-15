@@ -158,3 +158,9 @@ GONE Server （experience required） (first seen 2026-10-01)
 board-watch haidilao_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='www.workstream.us', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
 (2026-12-13T22:20:27)
 
+Haidilao board-watch 2026-12-15: +0 new, -3 gone (59 active [haidilao_us_fulltime])
+GONE Administrative Assistant (first seen 2026-10-01)
+GONE Busser (first seen 2026-10-01)
+GONE Dishwasher (first seen 2026-10-01)
+(2026-12-15T02:49:34)
+
