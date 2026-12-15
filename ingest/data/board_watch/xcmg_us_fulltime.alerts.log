@@ -51,3 +51,6 @@ board-watch xcmg_us_fulltime FAILED: list fetch crashed (HTTPError: 503 Server E
 board-watch xcmg_us_fulltime FAILED: list fetch crashed (HTTPError: 503 Server Error: Service Unavailable for url: https://www.xcmgglobal.com/career/-oceania-region/)
 (2026-12-13T22:21:05)
 
+board-watch xcmg_us_fulltime FAILED: list fetch crashed (HTTPError: 503 Server Error: Service Unavailable for url: https://www.xcmgglobal.com/career/south-asia-region/)
+(2026-12-15T07:57:43)
+

@@ -783,3 +783,6 @@ REPOSTED (1)
 REPOSTED Production Associate (label reset 59d→1d, startDate +258d)
 (2026-12-15T02:49:32)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T07:55:51)
+
