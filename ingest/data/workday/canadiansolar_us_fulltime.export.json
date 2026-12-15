@@ -1,18 +1,18 @@
 {
  "label": "canadiansolar_us_fulltime",
- "rows": 159,
- "kept": 158,
- "new": 1,
- "ghosts_dropped": 0,
+ "rows": 157,
+ "kept": 152,
+ "new": 5,
+ "ghosts_dropped": 7,
  "ghosts_in_state": 0,
- "pending": 4,
- "terminal_err": 3,
- "gate_dropped": 32,
+ "pending": 1,
+ "terminal_err": 4,
+ "gate_dropped": 31,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 32,
+ "gate_dropped_new": 31,
  "feed_excluded_state": 0,
- "state_rows": 195,
+ "state_rows": 189,
  "banded": 0,
  "lca_pools": 10,
- "snapshot": "2026-12-14"
+ "snapshot": "2026-12-15"
 }
