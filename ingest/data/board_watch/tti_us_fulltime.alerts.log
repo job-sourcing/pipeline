@@ -2036,3 +2036,51 @@ GONE Field Sales and Marketing Representative- Gillette, WY (first seen 2026-09-
 board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-14T02:11:10)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T02:51:31)
+
+Techtronic Industries board-watch 2026-12-15: +21 new, -41 gone (900 active [tti_us_fulltime])
+NEW Electrical Engineer II - PCB | Brookfield, WI | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Electrical-Engineer-II---PCB_R80378
+NEW Electrical Engineer II - Precision Fastening Systems | Brookfield, WI | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Electrical-Engineer-II---Precision-Fastening-Systems_R80256
+NEW Electrical Engineer II - VE/PSE | Brookfield, WI | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Electrical-Engineer-II---VE-PSE_R80224
+NEW Engineering Tech II | Brookfield, WI | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Engineering-Tech-II_R80383
+NEW Field Sales and Marketing Representative - Homer Glen, IL | Homer Glen, IL | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Homer-Glen-IL/Field-Sales-and-Marketing-Representative---Homer-Glen--IL_R80537
+NEW Field Sales and Marketing Representative - Memphis, TN | Memphis, TN | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Memphis-TN/Field-Sales-and-Marketing-Representative---Memphis--TN_R80550
+NEW Field Sales and Marketing Representative - Orange, CA | Orange, CA | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Orange-CA/Field-Sales-and-Marketing-Representative---Orange--CA_R80557
+NEW Field Sales and Marketing Representative - Seabrook, NH | Seabrook, NH | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Seabrook-NH/Field-Sales-and-Marketing-Representative---Seabrook--NH_R80532
+NEW Field Sales and Marketing Representative- Anderson, SC | Anderson, SC | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Anderson-SC/Field-Sales-and-Marketing-Representative--Anderson--SC_R80531
+NEW Field Sales and Marketing Representative- Charlotte, NC | Charlotte, NC | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Charlotte-NC/Field-Sales-and-Marketing-Representative--Charlotte--NC_R80535
+NEW Field Sales and Marketing Representative- Louisville, KY (St Matthews) | Louisville, KY | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Louisville-KY/Field-Sales-and-Marketing-Representative--Louisville--KY--St-Matthews-_R80533
+NEW Field Sales and Marketing Representative-East Flagstaff, AZ | RNB - West HD Team | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/RNB---West-HD-Team/Field-Sales-and-Marketing-Representative-East-Flagstaff--AZ_R80546
+NEW Field Sales and Marketing Representative-Grand Junction, CO | RNB - West HD Team | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/RNB---West-HD-Team/Field-Sales-and-Marketing-Representative-Grand-Junction--CO_R80543
+NEW Field Sales Representative - Olive Branch, MS | Olive Branch, MS | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Olive-Branch-MS/Field-Sales-Representative---Olive-Branch--MS_R80549
+NEW Fulfillment Associate II- EPJ Only - 11pm-7am-Sun-Thurs | Olive Branch, MS | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Fulfillment-Associate-II--EPJ-Only---11pm-7am-Sun-Thurs_R80561
+NEW Hiring Event | Olive Branch, MS | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Hiring-Event_R80547
+NEW Prototype Machinist B | Brookfield, WI | 2026-12-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Prototype-Machinist-B_R80503
+NEW Design Engineer | Brookfield, WI | 2026-10-14 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Design-Engineer_R78538
+NEW Project Engineer I | Anderson, SC | 2026-09-25 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Project-Engineer-I_R78100
+NEW Associate Industrial Designer | Anderson, SC | 2026-06-05 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Associate-Industrial-Designer_R74667
+NEW Associate Industrial Designer | Anderson, SC | 2026-06-05 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Associate-Industrial-Designer_R74666-1
+GONE Equipment Operator (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE Fulfillment Assoc I (first seen 2026-12-09)
+GONE DC Clerk (first seen 2026-12-07)
+GONE Equipment Operator (first seen 2026-12-02)
+GONE Machine Tech 1 - 2nd Shift (first seen 2026-12-02)
+GONE Team Lead 1 - 2nd Shift (first seen 2026-12-02)
+GONE Dock Assoc (first seen 2026-11-25)
+GONE Manager Manufacturing Engineer (first seen 2026-11-25)
+GONE Manufacturing Engineer II (first seen 2026-11-25)
+GONE … and 21 more (state file)
+(2026-12-15T02:51:31)
+
