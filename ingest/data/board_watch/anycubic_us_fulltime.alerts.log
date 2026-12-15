@@ -1,3 +1,6 @@
 board-watch anycubic_us_fulltime FAILED: list fetch crashed (RuntimeError: licompany:anycubic: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly)
 (2026-10-12T02:03:45)
 
+board-watch anycubic_us_fulltime SOURCE-BLOCKED: LinkedIn guest feed walled (licompany:anycubic: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2026-12-15T06:36:46)
+

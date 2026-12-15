@@ -1,3 +1,6 @@
 board-watch sharge_us_fulltime FAILED: list fetch crashed (RuntimeError: licompany:sharge: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly)
 (2026-10-12T19:10:46)
 
+board-watch sharge_us_fulltime SOURCE-BLOCKED: LinkedIn guest feed walled (licompany:sharge: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2026-12-15T07:03:11)
+
