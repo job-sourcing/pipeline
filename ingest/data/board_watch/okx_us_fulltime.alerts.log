@@ -1167,3 +1167,16 @@ REPOSTED Design System Designer, OKDS (label reset 787d→95d)
 REPOSTED Senior Product Designer, Fiat/Earn (label reset 55d→50d)
 (2026-12-15T02:52:28)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T07:58:41)
+
+OKX board-watch 2026-12-15: +1 new, -1 gone (279 active [okx_us_fulltime])
+NEW Talent Acquisition | New York, United States; San Jose, California, United States; United States (US); San Jose, United States (US) | Posted 112 Days Ago | https://job-boards.greenhouse.io/okx/jobs/7977145003
+GONE Senior Business Operations Manager, OKX SG (first seen 2026-11-19)
+REPOSTED (4)
+REPOSTED Principal / Senior Product Manager, Payment (label reset 820d→399d)
+REPOSTED Senior Product Designer, Core (label reset 104d→95d)
+REPOSTED Senior Product Designer, Global Exchange (label reset 1099d→95d)
+REPOSTED (Senior) Product Manager, Web3 Security and Risk Control (label reset 35d→1d)
+(2026-12-15T07:58:41)
+
