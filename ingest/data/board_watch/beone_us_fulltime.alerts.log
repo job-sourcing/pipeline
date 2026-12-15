@@ -1577,3 +1577,22 @@ board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client 
 board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
 (2026-12-14T09:47:59)
 
+board-watch beone_us_fulltime FAILED: list fetch crashed (HTTPError: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs)
+(2026-12-15T02:50:06)
+
+board-watch beone_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=BeOne+Medicines&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T02:58:28)
+
+BeOne Medicines board-watch 2026-12-15: +7 new, -0 gone (180 active [beone_us_fulltime])
+NEW Scientist | San Carlos | 2026-12-14 | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/San-Carlos/Scientist_R38522
+NEW Senior Technician, Cell Culture Operations | Hopewell | Posted Today — 25 applicants | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Hopewell/Senior-Technician--Cell-Culture-Operations_R38492
+NEW Key Account Manager - Public Markets | Brazil Remote | Posted Today | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Brazil-Remote/Key-Account-Manager---Public-Markets_R38520
+NEW Executive Director, Corporate FP&A | 2 Locations | Posted Today — 25 applicants | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Hopewell/Executive-Director--Corporate-FP-A_R38521
+NEW Key Account Manager - South Region | Brazil Remote | Posted Today | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Brazil-Remote/Key-Account-Manager---South-Region_R38519
+NEW Medical Affairs Manager, Solid Tumor, Vietnam | Vietnam | Posted Today | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Vietnam/Medical-Affairs-Manager--Solid-Tumor--Vietnam_R38510
+NEW (Senior) Scientist | Taipei Neihu | Posted Today | https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Taipei-Neihu/XMLNAME--Senior--Scientist_R38509-1
+REPOSTED (2)
+REPOSTED Marketing Lead Solid Tumors, Benelux (label reset 30+d→0d, startDate +88d)
+REPOSTED Event Management & Commercial Operations Senior Manager, Customer Excellence, Japan (label reset 1d→0d)
+(2026-12-15T02:58:28)
+

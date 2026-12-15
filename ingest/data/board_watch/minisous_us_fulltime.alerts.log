@@ -1453,3 +1453,49 @@ GONE … and 30 more (state file)
 board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-12T11:32:07)
 
+board-watch minisous_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MINISO+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T02:51:53)
+
+MINISO (US) board-watch 2026-12-15: +19 new, -66 gone (630 active [minisous_us_fulltime])
+NEW Part-Time Shift Leader | US-AZ-Mesa |  | https://careers-miniso-us.icims.com/jobs/5244/part-time-shift-leader/job?in_iframe=1
+NEW Assistant Store Manager | US-NJ-South Plainfield |  | https://careers-miniso-us.icims.com/jobs/5242/assistant-store-manager/job?in_iframe=1
+NEW Temporary Part-Time Sales Associate | US-MI-Rochester Hills |  | https://careers-miniso-us.icims.com/jobs/5241/temporary-part-time-sales-associate/job?in_iframe=1
+NEW Part-Time Shift Leader | US-MI-Rochester Hills |  | https://careers-miniso-us.icims.com/jobs/5240/part-time-shift-leader/job?in_iframe=1
+NEW Assistant Store Manager | US-MI-Rochester Hills |  | https://careers-miniso-us.icims.com/jobs/5239/assistant-store-manager/job?in_iframe=1
+NEW Store Manager | US-MI-Rochester Hills |  | https://careers-miniso-us.icims.com/jobs/5238/store-manager/job?in_iframe=1
+NEW Part-Time Sales Associate | US-NV-Henderson |  | https://careers-miniso-us.icims.com/jobs/5237/part-time-sales-associate/job?in_iframe=1
+NEW Part-Time Shift Leader | US-NV-Henderson |  | https://careers-miniso-us.icims.com/jobs/5236/part-time-shift-leader/job?in_iframe=1
+NEW Store Manager | US-HI-Waipahu |  | https://careers-miniso-us.icims.com/jobs/5235/store-manager/job?in_iframe=1
+NEW Assistant Store Manager | US-IL-Lombard |  | https://careers-miniso-us.icims.com/jobs/5234/assistant-store-manager/job?in_iframe=1
+NEW Seasonal Part-Time Sales Associate | US-CA-Escondido |  | https://careers-miniso-us.icims.com/jobs/5233/seasonal-part-time-sales-associate/job?in_iframe=1
+NEW Seasonal Part-Time Shift Leader | US-CA-Escondido |  | https://careers-miniso-us.icims.com/jobs/5232/seasonal-part-time-shift-leader/job?in_iframe=1
+NEW District Manager | US-CT-Danbury |  | https://careers-miniso-us.icims.com/jobs/5231/district-manager/job?in_iframe=1
+NEW Part-Time Sales Associate | US-MA-Burlington |  | https://careers-miniso-us.icims.com/jobs/5230/part-time-sales-associate/job?in_iframe=1
+NEW Part-Time Shift Leader | US-MA-Burlington |  | https://careers-miniso-us.icims.com/jobs/5229/part-time-shift-leader/job?in_iframe=1
+NEW Store Manager | US-CA-Cerritos |  | https://careers-miniso-us.icims.com/jobs/5198/store-manager/job?in_iframe=1
+NEW Store Manager | US-CA-Whittier |  | https://careers-miniso-us.icims.com/jobs/5197/store-manager/job?in_iframe=1
+NEW Part-Time Shift Leader | US-CA-Whittier |  | https://careers-miniso-us.icims.com/jobs/5196/part-time-shift-leader/job?in_iframe=1
+NEW Part-Time Sales Associate | US-CA-Pico Rivera |  | https://careers-miniso-us.icims.com/jobs/5163/part-time-sales-associate/job?in_iframe=1
+GONE Part-Time Shift Leader (first seen 2026-12-02)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-24)
+GONE Part-Time Sales Associate (first seen 2026-11-21)
+GONE Part-Time Shift Leader (first seen 2026-11-21)
+GONE Assistant Store Manager (first seen 2026-11-21)
+GONE Seasonal Part-Time Shift Leader (first seen 2026-11-20)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-20)
+GONE Part-Time Sales Associate (first seen 2026-11-18)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-18)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-19)
+GONE Part-Time Shift Leader (first seen 2026-11-18)
+GONE Seasonal Part-Time Shift Leader (first seen 2026-11-12)
+GONE District Manager (first seen 2026-11-12)
+GONE Part-Time Sales Associate (first seen 2026-11-11)
+GONE Part-Time Shift Leader (first seen 2026-11-10)
+GONE Store Manager (first seen 2026-11-07)
+GONE Part-Time Sales Associate (first seen 2026-11-09)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-04)
+GONE Seasonal Part-Time Sales Associate (first seen 2026-11-04)
+GONE Part-Time Sales Associate (first seen 2026-11-04)
+GONE … and 46 more (state file)
+(2026-12-15T02:51:53)
+
