@@ -1554,3 +1554,21 @@ board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration 
 board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-14T09:42:44)
 
+Anthropic board-watch 2026-12-15: +7 new, -8 gone (526 active [anthropic_us_fulltime])
+NEW GTM Strategy & Ops, Frontier - Market Intelligence | San Francisco, CA | New York City, NY; San Francisco, CA | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5506708008
+NEW Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility) | San Francisco, CA | New York City, NY | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5509053008
+NEW Manager, Strategic Account Executive, Tech | New York City, NY; San Francisco, CA | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5503976008
+NEW Senior Program Lead, People Experience & Enablement | San Francisco, CA | New York City, NY | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5462987008
+NEW Staff+ Research Engineer, RL Data | San Francisco, CA | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5509744008
+NEW Strategic Business Development Lead, Cyber | New York City, NY; San Francisco, CA; Seattle, WA; San Francisco, CA; Seattle, WA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5510787008
+NEW Strategic Operations Manager | San Francisco, CA | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5510744008
+GONE Internal Communications, GTM (first seen 2026-10-14)
+GONE Partner Success Lead (first seen 2026-09-19)
+GONE Performance Engineer, Inference Systems (first seen 2026-09-19)
+GONE Protective Intelligence Analyst  (first seen 2026-09-19)
+GONE Public Policy, Strategic Advisory  (first seen 2026-11-06)
+GONE Sales Lead, Canada Public Sector  (first seen 2026-10-07)
+GONE Security Architect, Applied AI (first seen 2026-12-10)
+GONE Tabletop Exercise Lead, The Anthropic Institute (first seen 2026-10-17)
+(2026-12-15T02:49:55)
+

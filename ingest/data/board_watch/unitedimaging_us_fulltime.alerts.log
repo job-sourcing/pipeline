@@ -286,3 +286,11 @@ REPOSTED Customer Service Engineer (CT/MRI/PET-CT/X-ray/ANGIO) (label reset 24d�
 REPOSTED Account Executive - Arkansas (label reset 24d→0d, startDate +48d)
 (2026-12-13T22:29:22)
 
+board-watch unitedimaging_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=United+Imaging&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-15T02:56:19)
+
+United Imaging board-watch 2026-12-15: +2 new, -0 gone (55 active [unitedimaging_us_fulltime])
+NEW Customer Service Engineer (CT/MRI/PET-CT/X-ray/ANGIO) | Fully Remote • new york, NY | 2026-12-14 | https://recruiting.paylocity.com/Recruiting/Jobs/Details/3819264
+NEW Payroll and Benefits Specialist | Houston, TX | 2026-12-14 | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732237
+(2026-12-15T02:56:19)
+
