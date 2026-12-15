@@ -891,3 +891,13 @@ GONE Retail Sales Lead - Century City Mall (first seen 2026-11-25)
 board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-14T02:11:08)
 
+Pop Mart board-watch 2026-12-15: +2 new, -3 gone (173 active [popmart_us_fulltime])
+NEW Retail Sales Lead - Tangram Mall | Flushing, NY | 2026-12-14 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Flushing-NY/Retail-Sales-Lead--Tangram-Mall_JR101462
+NEW Talent Development Manager | Culver City, CA | 2026-12-14 — 25 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Culver-City-CA/Talent-Development-Manager_JR102463
+GONE Retail Store Manager - Christiana Mall (first seen 2026-12-05)
+GONE Retail Store Manager - Annapolis Mall (first seen 2026-09-30)
+GONE Retail Assistant Manager- Sawgrass Mills Mall (first seen 2026-09-30)
+REPOSTED (1)
+REPOSTED Senior Compliance Specialist (label reset 3d→0d, startDate +3d)
+(2026-12-15T02:50:36)
+
