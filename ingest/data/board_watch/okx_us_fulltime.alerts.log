@@ -1207,3 +1207,13 @@ REPOSTED Principal / Senior Product Manager, Payment (label reset 820d→400d)
 REPOSTED (Senior/Principal) Product Manager, Perp DEX Trading & API (label reset 64d→2d)
 (2026-12-16T02:47:20)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T04:07:05)
+
+OKX board-watch 2026-12-16: +1 new, -0 gone (279 active [okx_us_fulltime])
+NEW Growth Risk Specialist (Senior Manager) | Hong Kong, Hong Kong SAR; Singapore, Singapore; Singapore  | Posted Today | https://job-boards.greenhouse.io/okx/jobs/8236657003
+REPOSTED (2)
+REPOSTED Senior Product Designer, Global Exchange (label reset 1100d→96d)
+REPOSTED Staff Software Engineer, Mobile Security (label reset 163d→110d)
+(2026-12-16T04:07:05)
+
