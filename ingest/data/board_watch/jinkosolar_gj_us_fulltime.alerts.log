@@ -72,3 +72,9 @@ board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: 
 board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jinkosolar: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-12-10T01:02:41)
 
+board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jinkosolar: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:09:36)
+
+board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jinkosolar: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:12:41)
+

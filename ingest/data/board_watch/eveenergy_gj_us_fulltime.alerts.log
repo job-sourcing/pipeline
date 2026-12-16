@@ -61,3 +61,9 @@ board-watch eveenergy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: g
 board-watch eveenergy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:eveenergy: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-12-10T01:02:41)
 
+board-watch eveenergy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:eveenergy: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:10:03)
+
+board-watch eveenergy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:eveenergy: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:12:52)
+
