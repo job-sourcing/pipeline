@@ -46,7 +46,11 @@ concurrency:
 jobs:
   sweep:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # [S54-C] 90 -> 120: the exhaustive cast (114 queries) + the revived
+    # L3 google-jobs layer (firecrawl roundtrips) ran past 90 — run 3 died
+    # at the wall (GitHub marks expiry cancelled, the A17.4 law) and its
+    # ~30 L3 credits were spent without the bundle write.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
