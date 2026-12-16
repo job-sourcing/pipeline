@@ -66,3 +66,6 @@ Sanhua board-watch 2026-12-16: +1 new, -0 gone (20 active [sanhua_us_fulltime])
 NEW Systems Development Engineer | San Jose, CA | 2026-12-16 | https://sanhua.applytojob.com/apply/u7doCQqF93/Systems-Development-Engineer
 (2026-12-16T04:01:10)
 
+board-watch sanhua_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Sanhua&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T17:40:37)
+
