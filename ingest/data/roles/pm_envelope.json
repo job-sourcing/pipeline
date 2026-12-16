@@ -2,12 +2,12 @@
  "sources": {
   "l0_bundle": "ok",
   "findwork": "ok",
-  "adzuna": "error:page1:technical pr:HTTP503",
+  "adzuna": "ok",
   "dice": "ok",
   "careerjet": "error:product mana:HTTPError",
   "jooble": "ok",
   "indeed": "ok",
-  "li_keyword": "blocked:429:technical pr",
+  "li_keyword": "blocked:429:product mana",
   "yc": "ok",
   "wellfound": "ok",
   "hn": "ok",
@@ -17,16 +17,16 @@
   "muse": "error:HTTPError",
   "usajobs": "error:relay-error:relay:bad-json",
   "himalayas": "ok",
-  "seed_envelope": "ok:12483/13711"
+  "seed_envelope": "ok:12488/13591"
  },
  "layers": {
-  "l0": 233,
-  "l1.5": 4346,
+  "l0": 237,
+  "l1.5": 7401,
   "?": 0,
   "l1": 60,
-  "l2": 1115
+  "l2": 1131
  },
- "ran_at": "2026-12-15T09:03:45Z",
+ "ran_at": "2026-12-16T05:21:59Z",
  "queries": [
   "product manager",
   "senior product manager",
@@ -36,50 +36,50 @@
   "head of product",
   "product owner"
  ],
- "rows_kept": 13591,
- "rows_dropped": 267,
+ "rows_kept": 13490,
+ "rows_dropped": 528,
  "counters": {
-  "family_other": 2396,
-  "nontech_gate": 231,
-  "dedup_merge": 1952,
-  "usgate_non_us": 31,
-  "pending_sector": 5702,
-  "staffing_repost": 1663,
-  "employer_anonymized": 252,
-  "dedup_dateless": 33,
-  "residual_dup_est": 6900,
-  "g1b_title": 25,
-  "screening_post": 11,
-  "seed_rows_in": 12483,
-  "seed_dup_absorbed": 1002,
-  "seed_dup_residual": 11478,
-  "roster_kept": 2087,
-  "agency_pending": 1110,
-  "res7_merge": 99,
-  "cross_src_merge": 62,
-  "jd_cache_hits": 1072,
-  "jd_seed_admitted": 1235,
-  "url_identity_merge": 544
+  "family_other": 2750,
+  "nontech_gate": 481,
+  "dedup_merge": 4514,
+  "usgate_non_us": 35,
+  "pending_sector": 6560,
+  "staffing_repost": 1923,
+  "employer_anonymized": 304,
+  "dedup_dateless": 130,
+  "residual_dup_est": 6837,
+  "g1b_title": 29,
+  "screening_post": 18,
+  "seed_rows_in": 12488,
+  "seed_dup_absorbed": 1877,
+  "seed_dup_residual": 10605,
+  "roster_kept": 2563,
+  "agency_pending": 1286,
+  "res7_merge": 330,
+  "cross_src_merge": 199,
+  "jd_cache_hits": 1187,
+  "jd_seed_admitted": 1379,
+  "url_identity_merge": 641
  },
- "seniority_conflicts": 0,
- "title_conflicts": 3,
+ "seniority_conflicts": 1,
+ "title_conflicts": 9,
  "day_delta_histogram": {
-  "re7": 99,
-  "xs1": 37,
-  "xs2": 14,
-  "xs3": 11,
-  "1": 15,
-  "0": 92
+  "re7": 330,
+  "xs1": 108,
+  "xs3": 38,
+  "xs2": 53,
+  "1": 19,
+  "0": 96
  },
- "dedup_merges": 1952,
+ "dedup_merges": 4514,
  "family_histogram": {
-  "adjacent": 1407,
-  "pm": 12184
+  "adjacent": 1364,
+  "pm": 12126
  },
  "seniority_histogram": {
-  "mid": 5642,
-  "senior": 4953,
-  "director+": 2629,
-  "junior": 367
+  "mid": 5593,
+  "senior": 4946,
+  "director+": 2591,
+  "junior": 360
  }
 }
