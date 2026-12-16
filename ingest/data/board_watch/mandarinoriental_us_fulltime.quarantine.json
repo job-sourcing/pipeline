@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "challenge/empty shell on the Miami facet (no 'Displaying' marker \u2014 board throttled or shape changed) \u2014 6 weeks daily red; fix = re-verify the facet, then delete this marker",
+ "label": "mandarinoriental_us_fulltime",
+ "board": "custom:mandarinoriental",
+ "company": "Mandarin Oriental",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

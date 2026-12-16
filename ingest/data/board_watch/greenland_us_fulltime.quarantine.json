@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "unreach_streak 127 legs \u2014 persistently network-dead from the runner egress (the S24 cap is 14); auto-quarantine eligible by the cap rule; delete this marker to re-admit after a transport fix",
+ "label": "greenland_us_fulltime",
+ "board": "custom:greenland",
+ "company": "Greenland USA",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

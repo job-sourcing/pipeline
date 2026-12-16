@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "greenhouse boards-api 404 (board token or route changed) \u2014 6 weeks of daily red (2026-11-03 \u2192 2026-12-16); fix = re-resolve the board token, then delete this marker",
+ "label": "shein_us_fulltime",
+ "board": "ats:greenhouse:shein",
+ "company": "SHEIN",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

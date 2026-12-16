@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "EMPTY-LIST ANOMALY on ats:workable:tp-link-usa-corp (had 29 postings yesterday, then zero \u2014 shape or board move) \u2014 6 weeks daily red; fix = re-resolve the board, then delete this marker",
+ "label": "tplink_us_fulltime",
+ "board": "ats:workable:tp-link-usa-corp",
+ "company": "TP-Link",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

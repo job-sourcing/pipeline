@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "workday CXS LIST FAILED (facet ValueError / CXS shape drift on netflix|wd108|Netflix) \u2014 6 weeks daily red; fix = the facet config, then delete this marker",
+ "label": "netflix_us_fulltime",
+ "board": "netflix|wd108|Netflix",
+ "company": "Netflix",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

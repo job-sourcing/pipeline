@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "custom next.js data-route 404 (site data version bump, /_next/data/9.9.30/us/careers/job-list.json gone) \u2014 6 weeks daily red; fix = re-resolve the route, then delete this marker",
+ "label": "ecovacsus_us_fulltime",
+ "board": "custom:ecovacsus",
+ "company": "Ecovacs Robotics",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}

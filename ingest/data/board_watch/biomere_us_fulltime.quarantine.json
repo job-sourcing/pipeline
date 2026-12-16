@@ -1,0 +1,10 @@
+{
+ "created_at": "2026-12-16T03:51:35Z",
+ "class": "seeded",
+ "reason": "jazzhr 200-but-shape-anomaly (no list-group items, no openings heading \u2014 adapter refuses to trust a silent empty) \u2014 6 weeks daily red; fix = the jazzhr adapter shape, then delete this marker",
+ "label": "biomere_us_fulltime",
+ "board": "ats:jazzhr:biomere",
+ "company": "JOINN (Biomere)",
+ "seeded": true,
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}
