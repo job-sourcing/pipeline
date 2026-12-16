@@ -10,3 +10,9 @@ board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs
 board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-12-02T08:22:13)
 
+board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:09:24)
+
+board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:12:48)
+

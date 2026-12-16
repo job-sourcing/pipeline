@@ -14,3 +14,9 @@ board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError
 board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed (http402) — failing loudly, state untouched)
 (2026-12-02T08:22:16)
 
+board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:10:18)
+
+board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
+(2026-12-16T11:13:14)
+
