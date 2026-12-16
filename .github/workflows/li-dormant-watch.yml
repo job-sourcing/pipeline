@@ -25,7 +25,11 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # [S54-A] 40 → 90: the 39-board LinkedIn-guest dormant probe
+    # legitimately runs ~41+ min (runs 12/13 died AT the timeout —
+    # GitHub marks the expiry "cancelled", two weeks of mystery
+    # cancellations). The daily li lane keeps its own 40 (6 boards).
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
