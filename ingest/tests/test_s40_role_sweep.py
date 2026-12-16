@@ -89,14 +89,14 @@ class TestUkeyIdentityMerge(_Sweep):
                 "title": "Director of Product Management", "company":
                 "Indeed", "companyKey": "indeed", "loc": "Remote, USA",
                 "url": "https://www.indeed.com/viewjob?jk=BBB",
-                "postedOn": "2026-10-11", "desc": "runs the trust team",
+                "postedOn": "2026-12-11", "desc": "runs the trust team",
                 "source": "indeed", "id": "indeed:4e3346a1e1a3",
             }],
         }
         (roles / "prior.json").write_text(json.dumps(prior))
         fresh = _row(title="Director of Product Management",
                      company="Indeed", loc="Remote, USA",
-                     posted="2026-10-12", source="indeed", layer="l1.5",
+                     posted="2026-12-12", source="indeed", layer="l1.5",
                      rid="",
                      url="https://www.indeed.com/viewjob?jk=BBB")
         self._patch_all(monkeypatch, {"indeed": [fresh]})
@@ -155,7 +155,7 @@ class TestSeedDescField(_Sweep):
                 "title": "Senior Product Manager", "company": "Northwind "
                 "Analytics", "companyKey": "northwind-analytics",
                 "loc": "Lincolnshire, IL",
-                "url": "https://cj/1", "postedOn": "2026-10-13",
+                "url": "https://cj/1", "postedOn": "2026-12-11",
                 "desc": "Northwind Analytics senior PM owning the hybrid work "
                         "portfolio end to end, with roadmaps, metrics, "
                         "and stakeholder cadence",
@@ -180,7 +180,7 @@ class TestSeedDescField(_Sweep):
             "jobs": [{
                 "title": "Senior Product Manager", "company": "Acme",
                 "companyKey": "acme", "loc": "Austin, TX",
-                "url": "https://cj/2", "postedOn": "2026-10-13",
+                "url": "https://cj/2", "postedOn": "2026-12-11",
                 "description": "legacy field form still carries text "
                                "for the jd graders",
                 "source": "careerjet", "id": "acme:1",

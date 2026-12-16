@@ -387,10 +387,10 @@ class TestNewMergeRules:
         """F1d: careerjet/adzuna same-feed rows with 0-3d date skew
         merge (the seed union's main dedup path)."""
         a = _row(title="Senior Product Manager", company="Acme Corp",
-                 loc="New York, NY", posted="2026-10-14",
+                 loc="New York, NY", posted="2026-12-14",
                  source="adzuna", layer="l1.5", rid="adz:1")
         b = _row(title="Senior Product Manager", company="Acme Corp",
-                 loc="New York, NY", posted="2026-10-12",
+                 loc="New York, NY", posted="2026-12-12",
                  source="careerjet", layer="l1.5", rid="cj:9")
         self._patch_all(monkeypatch, {"adzuna": [a], "careerjet": [b]})
         rc = rs.sweep(["product manager"])
@@ -401,10 +401,10 @@ class TestNewMergeRules:
     def test_cross_source_4day_skew_does_not_merge(self, sweep_env,
                                                    monkeypatch):
         a = _row(title="Senior Product Manager", company="Acme Corp",
-                 loc="New York, NY", posted="2026-10-14",
+                 loc="New York, NY", posted="2026-12-16",
                  source="adzuna", layer="l1.5", rid="adz:1")
         b = _row(title="Senior Product Manager", company="Acme Corp",
-                 loc="New York, NY", posted="2026-10-10",
+                 loc="New York, NY", posted="2026-12-12",
                  source="careerjet", layer="l1.5", rid="cj:9")
         self._patch_all(monkeypatch, {"adzuna": [a], "careerjet": [b]})
         rc = rs.sweep(["product manager"])
@@ -448,19 +448,19 @@ class TestNewMergeRules:
             "jobs": [{
                 "title": "Senior Product Manager", "company": "Acme Corp",
                 "companyKey": "acme-corp", "loc": "New York, NY",
-                "url": "https://x/y", "postedOn": "2026-10-13",
+                "url": "https://x/y", "postedOn": "2026-12-11",
                 "description": "", "source": "careerjet", "id": "cj:7",
             }, {
                 # stale row (> 60d) must NOT re-enter
                 "title": "Old Product Manager", "company": "Old Corp",
                 "companyKey": "old-corp", "loc": "US",
-                "url": "https://x/o", "postedOn": "2026-08-01",
+                "url": "https://x/o", "postedOn": "2026-10-07",
                 "description": "", "source": "careerjet", "id": "cj:8",
             }],
         }
         (roles / "prior.json").write_text(json.dumps(prior))
         fresh = _row(title="Senior Product Manager", company="Acme Corp",
-                     loc="New York, NY", posted="2026-10-14",
+                     loc="New York, NY", posted="2026-12-12",
                      source="adzuna", layer="l1.5", rid="adz:1")
         self._patch_all(monkeypatch, {"adzuna": [fresh]})
         rc = rs.sweep(["product manager"],

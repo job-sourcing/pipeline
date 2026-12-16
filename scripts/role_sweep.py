@@ -3271,12 +3271,33 @@ def sweep(queries: list[str], skip_gj: bool = False,
             if r.get("salary_max") is not None:
                 row["salaryMax"] = r["salary_max"]
     _sen_order = {"senior": 0, "director+": 1, "mid": 2, "junior": 3}
+    # S52-D (the bundle row cap — the roles-gen 100MB wall): the UI
+    # bundle is a PROJECTION, not the corpus (coverage/inventory files
+    # stay complete). Cap the emitted rows at the NEWEST postedOn N so
+    # the committed file can never grow past ~64MB (28,812 gen rows =
+    # 93.0MB on 2026-12-13 — the wall was ~6 weeks out at +5MB/mo).
+    # pm/dmm never bind today (29/41MB); the envelope carries honest
+    # counters (rowsKept/rowsDroppedOld) for the audit trail.
+    _BUNDLE_ROW_CAP = 20_000
+    dropped_old = 0
+    if len(ui_rows) > _BUNDLE_ROW_CAP:
+        _newest = sorted(ui_rows, key=lambda x: x["postedOn"] or "",
+                         reverse=True)[:_BUNDLE_ROW_CAP]
+        _keep_ids = {r["id"] for r in _newest}
+        dropped_old = len(ui_rows) - _BUNDLE_ROW_CAP
+        ui_rows = [r for r in ui_rows if r["id"] in _keep_ids]
+        print(f"[sweep] bundle cap: kept newest {_BUNDLE_ROW_CAP:,} of "
+              f"{len(ui_rows) + dropped_old:,} rows (dropped "
+              f"{dropped_old:,} oldest by postedOn) — the corpus/coverage "
+              f"files stay complete", flush=True)
     ui_rows.sort(key=lambda x: (_sen_order.get(x["seniority"], 4),
                                 x["postedOn"] or ""))
     _write_atomic(UI_DIR / spec["ui_file"], json.dumps({
         "snapshotDate": today, "rows": len(ui_rows),
-        "envelope": {k: v for k, v in env.items()
-                     if k not in ("queries",)},
+        "envelope": {**{k: v for k, v in env.items()
+                         if k not in ("queries",)},
+                     "rowsKept": len(ui_rows),
+                     "rowsDroppedOld": dropped_old},
         "jobs": ui_rows,
     }, default=str).encode())
 

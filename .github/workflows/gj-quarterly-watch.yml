@@ -59,7 +59,7 @@ jobs:
           set -e
           mkdir -p /tmp/watch_state
           FILES=$(git status --porcelain ingest/data/board_watch/ \
-            | awk '{print $2}' | grep -E '\.(state\.jsonl|newposts\.jsonl|alerts\.log|legs\.json|reposts\.jsonl|runs\.jsonl)$' || true)
+            | awk '{print $2}' | grep -E '\.(state\.jsonl|newposts\.jsonl|alerts\.log|legs\.json|reposts\.jsonl|runs\.jsonl|quarantine\.json)$' || true)
           for f in $FILES; do
             mkdir -p "/tmp/watch_state/$(dirname $f)"
             cp "$f" "/tmp/watch_state/$f" 2>/dev/null || true

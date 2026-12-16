@@ -3766,6 +3766,7 @@
   {
    "label": "genai_recraft",
    "board": "ats:ashby:recraft",
+   "geo_scope": "non_cn",
    "company": "Recraft",
    "country": "United States",
    "li_variants": [
@@ -3775,6 +3776,7 @@
   {
    "label": "genai_krea",
    "board": "ats:ashby:krea",
+   "geo_scope": "non_cn",
    "company": "Krea",
    "country": "United States",
    "li_variants": [
@@ -3784,6 +3786,7 @@
   {
    "label": "genai_higgsfield",
    "board": "ats:ashby:higgsfieldai",
+   "geo_scope": "non_cn",
    "company": "Higgsfield",
    "country": "United States",
    "li_variants": [
@@ -3793,6 +3796,7 @@
   {
    "label": "genai_comfyorg",
    "board": "ats:ashby:comfy-org",
+   "geo_scope": "non_cn",
    "company": "Comfy Org",
    "country": "United States",
    "li_variants": [
@@ -3802,6 +3806,7 @@
   {
    "label": "genai_photoroom",
    "board": "ats:ashby:photoroom",
+   "geo_scope": "non_cn",
    "company": "Photoroom",
    "country": "France",
    "li_variants": [
@@ -3811,6 +3816,7 @@
   {
    "label": "genai_runware",
    "board": "ats:workable:runware",
+   "geo_scope": "non_cn",
    "company": "Runware",
    "country": "United States",
    "li_variants": [
@@ -3820,6 +3826,7 @@
   {
    "label": "genai_speechify",
    "board": "ats:greenhouse:speechify",
+   "geo_scope": "non_cn",
    "company": "Speechify",
    "country": "United States",
    "li_variants": [
@@ -3829,6 +3836,7 @@
   {
    "label": "genai_huggingface",
    "board": "ats:workable:huggingface",
+   "geo_scope": "non_cn",
    "company": "Hugging Face",
    "country": "United States",
    "li_variants": [

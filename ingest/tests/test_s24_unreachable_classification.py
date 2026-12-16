@@ -127,7 +127,11 @@ class TestUnreachableClassification:
             {"date": "2000-01-01", "legs": 99,
              "unreach_streak": watch._UNREACH_STREAK_CAP - 1}))
         result = self._net_fail(wdir, monkeypatch, None)
-        assert result == "failed"
+        # S52-B: the cap-hit now QUARANTINES (network_death) — the watch
+        # freezes (marker + loud summary) instead of returning 'failed'
+        # on every daily leg forever (the greenland class: 127 legs).
+        assert result == "quarantined"
+        assert (wdir / "test_watch.quarantine.json").exists()
         alerts = (wdir / "test_watch.alerts.log").read_text(
             encoding="utf-8")
         assert "STREAK CAP" in alerts

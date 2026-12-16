@@ -88,7 +88,7 @@ jobs:
           # lane's newer state for boards it skipped (the S32 race fix).
           mkdir -p /tmp/watch_state
           FILES=$(git status --porcelain ingest/data/board_watch/ \
-            | awk '{print $2}' | grep -E '\.(state\.jsonl|newposts\.jsonl|alerts\.log|legs\.json|reposts\.jsonl|runs\.jsonl)$' || true)
+            | awk '{print $2}' | grep -E '\.(state\.jsonl|newposts\.jsonl|alerts\.log|legs\.json|reposts\.jsonl|runs\.jsonl|quarantine\.json)$' || true)
           echo "checkpointing: ${FILES:-<none>}"
           for f in $FILES; do
             mkdir -p "/tmp/watch_state/$(dirname $f)"

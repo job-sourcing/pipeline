@@ -194,6 +194,13 @@ def detect(watches: list[dict], baseline: dict) -> list[dict]:
     findings = []
     for w in watches:
         label = w["label"]
+        # S52-B: a QUARANTINED watch is deliberately frozen — its rows/
+        # last_seen/fail-streak are the frozen state, not drift (the
+        # board-fail-streak + stale-board classes would otherwise file
+        # daily issues + recurrence comments against every quarantined
+        # board forever). The marker itself is the durable record.
+        if (WATCH_DIR / f"{label}.quarantine.json").exists():
+            continue
         tags = set(w.get("tags") or [])
         cadence = next((CADENCE_DAYS[t] for t in tags
                         if t in CADENCE_DAYS), DEFAULT_CADENCE)

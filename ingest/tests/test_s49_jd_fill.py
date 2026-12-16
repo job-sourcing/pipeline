@@ -186,7 +186,10 @@ class TestCorpusJoin:
         entries, _ = c2c.join_corpus_to_cache(
             corpus, desc_dir, "now", {})
         ent = next(iter(entries.values()))
-        assert ent["desc_len"] == jr.MAX_FETCH_LEN == 12_000
+        assert ent["desc_len"] == jr.MAX_FETCH_LEN == 4_200
+        # S52-A: the store gate follows the consult's [:4000] read cap —
+        # the 12,000 gate was 3x dead weight that crossed GitHub's
+        # 100MB per-file limit (the Nov 7 jd-refetch lane death).
 
     def test_union_merge_never_clobbers_a_live_ok(self, tmp_path):
         corpus, desc_dir = self._corpus(tmp_path, {

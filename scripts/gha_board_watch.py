@@ -981,7 +981,12 @@ def _legs_bump(label: str) -> int:
         m = {"date": today, "legs": 0,
              "egress_streak": m.get("egress_streak", 0),
              "unreach_streak": m.get("unreach_streak", 0),
-             "source_blocked_streak": m.get("source_blocked_streak", 0)}
+             "source_blocked_streak": m.get("source_blocked_streak", 0),
+             # S52-B (review 2.1 — the S24 midnight-reset class): the
+             # date-keyed hard-fail streak must survive the rollover or
+             # the cap-10 auto-quarantine can never fire.
+             "fail_streak": m.get("fail_streak", 0),
+             "fail_streak_date": m.get("fail_streak_date", "")}
     m["legs"] = int(m.get("legs", 0)) + 1
     _atomic_write(meta, json.dumps(m))
     return m["legs"]
@@ -1160,6 +1165,12 @@ def _egress_blocked(w: dict, exc: Exception) -> bool:
         return False               # declared for the GHA egress only
     if isinstance(exc, urllib.error.HTTPError):
         return False               # server ANSWER, not an egress block
+    # S52-B (review 1.2): requests.HTTPError ⊂ OSError but carries a
+    # .response — a server ANSWER, never an egress block. Without this
+    # guard a declared board's 429/404/500 would mis-classify as
+    # egress_blocked and (at cap) auto-quarantine a rate-walled board.
+    if getattr(exc, "response", None) is not None:
+        return False
     return isinstance(exc, (urllib.error.URLError, TimeoutError,
                             ConnectionError, OSError, ssl.SSLError))
 
@@ -1181,6 +1192,95 @@ def _net_transient(exc: Exception) -> bool:
                             ConnectionError, OSError, ssl.SSLError))
 
 
+def _rate_limited(exc: Exception) -> bool:
+    """S52-B (the 429-degrade, review 1.1 — TYPED checks only): the
+    SOURCE rate-walled the list fetch with HTTP 429 — workday/greenhouse
+    raises requests.exceptions.HTTPError with .response.status_code 429
+    after fetch_json's 2×429/503 backoff; urllib raises urllib.error.
+    HTTPError with .code 429. NO str-contains fallback: a shape-drift
+    RuntimeError mentioning '429' must stay a loud hard-fail (the
+    renamed-board trap). Placed AFTER _net_transient (which correctly
+    declines HTTP-verdict exceptions) and adjacent to the
+    RateWalledError branch — the SAME source_blocked contract."""
+    if isinstance(exc, urllib.error.HTTPError) and exc.code == 429:
+        return True
+    resp = getattr(exc, "response", None)
+    status = getattr(resp, "status_code", None)
+    return status == 429
+
+
+# ── S52-B: the dead-board quarantine (the retirement-review path ───────
+# productized). A persistently-broken watch is FROZEN by a marker file
+# the runner writes ({label}.quarantine.json — data-side state, flows
+# through the checkpoint FILES pattern which gained the extension).
+# main() skips quarantined watches (verdict 'quarantined' — NOT failed:
+# the lane goes green; the loudness lives in the summary + alerts.log).
+# Revive = delete the marker (session-side; the dormant lanes can
+# re-probe later — see PLAN S52-M1). The marker carries the evidence
+# (class/reason/streaks/adapter) so a future session can fix-and-revive.
+# Bind classes: network-death (egress/unreach caps) + hard-fail streak
+# (fail_streak cap). The source_blocked 429 class does NOT auto-quarantine
+# (review 1.4: a walled-but-alive board must keep probing — freezing it
+# would defeat the auto-recovery the degrade exists for).
+_QUARANTINE_CLASSES = ("network_death", "hard_fail", "seeded")
+_FAIL_STREAK_CAP = 10
+
+
+def _quarantine_path(label: str) -> Path:
+    return WATCH_DIR / f"{label}.quarantine.json"
+
+
+def _quarantined(label: str) -> bool:
+    return _quarantine_path(label).exists()
+
+
+def _write_quarantine(label: str, cls: str, reason: str,
+                      w: dict | None = None) -> None:
+    marker = {
+        "created_at": _now_iso(),
+        "class": cls,
+        "reason": reason,
+        "label": label,
+        "board": (w or {}).get("board", ""),
+        "company": (w or {}).get("company", ""),
+        "revive": "delete this file (a healthy probe re-admits the "
+                   "watch; a retirement deletes the config entry)",
+    }
+    _atomic_write(_quarantine_path(label),
+                  json.dumps(marker, indent=1))
+
+
+def _fail_streak_bump(label: str) -> int:
+    """S52-B (review 3.2): DATE-KEYED hard-fail counter — one bump per
+    UTC day per board regardless of leg count (backlog days run up to
+    6 legs; cap-10 must mean 10 DAYS, not 2). Stored in legs.json as
+    fail_streak + fail_streak_date; the midnight rollover preserves
+    BOTH keys (see _legs_bump)."""
+    meta = WATCH_DIR / f"{label}.legs.json"
+    try:
+        m = json.loads(meta.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        m = {}
+    today = date.today().isoformat()
+    if m.get("fail_streak_date") != today:
+        m["fail_streak_date"] = today
+        m["fail_streak"] = int(m.get("fail_streak", 0)) + 1
+        _atomic_write(meta, json.dumps(m))
+    return int(m.get("fail_streak", 0))
+
+
+def _fail_streak_reset(label: str) -> None:
+    meta = WATCH_DIR / f"{label}.legs.json"
+    try:
+        m = json.loads(meta.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return
+    if m.get("fail_streak"):
+        m["fail_streak"] = 0
+        m.pop("fail_streak_date", None)
+        _atomic_write(meta, json.dumps(m))
+
+
 def run_watch(w: dict, cfg: Config) -> str:
     """One watch pass. Returns 'complete' | 'backlog' | 'failed' |
     'egress_blocked' (S18: a DECLARED egeo-restricted board whose
@@ -1190,12 +1290,17 @@ def run_watch(w: dict, cfg: Config) -> str:
     loud-but-not-failed contract, streak-based escalation) |
     'source_blocked' (S37-W1 / D-S37-1 R3b: the SOURCE is rate-walled
     — LinkedInCompanyAdapter raised RateWalledError (429 / 302-
-    authwall) after its ladder. Same degrade contract: alerts.log +
-    streak-capped escalation (a persistently walled source escalates
-    to failed = the retirement-review path), state untouched,
-    auto-recovers when the egress re-serves; the run-level gate maps
-    it to complete — green-but-degraded, the loudness lives in the
-    alerts.log + summary + ledger, NOT a third gate state (A3))."""
+    authwall) after its ladder, or S52-B: ANY source's HTTP 429 on the
+    list fetch — workday/greenhouse rate-walls. Same degrade contract:
+    alerts.log + streak-capped escalation (a persistently walled
+    source escalates to failed = the retirement-review path), state
+    untouched, auto-recovers when the egress re-serves; the run-level
+    gate maps it to complete — green-but-degraded, the loudness lives
+    in the alerts.log + summary + ledger, NOT a third gate state (A3))
+    | 'quarantined' (S52-B: the streak caps HIT — the watch is FROZEN
+    by a marker file; network-death classes cap straight into the
+    marker, hard-fail classes cap at 10 days via main()'s fail_streak;
+    the lane stays green, the marker + summary carry the loudness)."""
     label = w["label"]
     # S12 multi-company: per-company LI matching knowledge from the watch
     # config (card company variants + partitioned-index slice geography).
@@ -1253,16 +1358,23 @@ def run_watch(w: dict, cfg: Config) -> str:
                          f"\n({_now_iso()})\n\n")
             # S18 review SEV-3 1: a domain-level death (NXDOMAIN /
             # connection-refused / TLS) on a declared board must
-            # escalate — after the cap, egress_blocked becomes failed
-            # (a permanently dead board never runs green forever)
+            # escalate — after the cap, egress_blocked becomes
+            # QUARANTINED (S52-B: the retirement-review path
+            # productized — the marker freezes the watch, the lane
+            # goes green, the loudness lives in the marker + summary;
+            # a dead board never runs red forever either)
             if streak >= _EGRESS_STREAK_CAP:
                 _fail_summary(
                     f"EGRESS-BLOCKED STREAK CAP HIT ({streak} legs) — "
-                    f"escalating to failed: the board is likely DEAD "
-                    f"(domain/host-level), not merely egeo-filtered; "
+                    f"QUARANTINED (network_death): the board is likely "
+                    f"DEAD (domain/host-level), not merely egeo-filtered; "
                     f"check the board URL and re-declare or retire the "
-                    f"watch")
-                return "failed"
+                    f"watch (delete the marker to re-admit after a fix)")
+                _write_quarantine(
+                    label, "network_death",
+                    f"egress_streak cap {_EGRESS_STREAK_CAP} hit "
+                    f"({streak} legs): {type(exc).__name__}: {exc}", w)
+                return "quarantined"
             return "egress_blocked"
         if _net_transient(exc):
             # S24: undeclared network transient — loud alert, state
@@ -1280,12 +1392,17 @@ def run_watch(w: dict, cfg: Config) -> str:
             if streak >= _UNREACH_STREAK_CAP:
                 _fail_summary(
                     f"UNREACHABLE STREAK CAP HIT ({streak} legs) — "
-                    f"escalating to failed: the board is persistently "
-                    f"network-dead from this egress; check the board URL "
-                    f"and the adapter transport")
-                return "failed"
+                    f"QUARANTINED (network_death): the board is "
+                    f"persistently network-dead from this egress; check "
+                    f"the board URL and the adapter transport (delete "
+                    f"the marker to re-admit after a fix)")
+                _write_quarantine(
+                    label, "network_death",
+                    f"unreach_streak cap {_UNREACH_STREAK_CAP} hit "
+                    f"({streak} legs): {type(exc).__name__}: {exc}", w)
+                return "quarantined"
             return "unreachable"
-        if isinstance(exc, site_boards.RateWalledError):
+        if isinstance(exc, site_boards.RateWalledError) or _rate_limited(exc):
             # S37-W1 (D-S37-1 R3b / review P1-1, A3): the SOURCE is
             # rate-walled (LinkedIn guest 429 / 302-authwall after the
             # ladder) — a structurally-blocked source, not a broken
@@ -1296,8 +1413,11 @@ def run_watch(w: dict, cfg: Config) -> str:
             # Intermittent walls self-heal: the deferred-retry pass
             # re-runs source_blocked boards (A2), and a healthy pass
             # resets the streak below.
+            # S52-B: _rate_limited widens the class from LinkedIn to
+            # ANY source's HTTP-429 (workday/greenhouse rate-walls the
+            # runner egress) — same contract, typed-only detection.
             streak = _streak_bump(label, "source_blocked_streak")
-            note = (f"LinkedIn guest feed walled ({exc}) — "
+            note = (f"source rate-walled (429: {exc}) — "
                     f"SOURCE-BLOCKED, state untouched; streak "
                     f"{streak}/{_SOURCE_BLOCKED_STREAK_CAP}")
             print(f"[watch:{label}] {note}", file=sys.stderr, flush=True)
@@ -2051,6 +2171,30 @@ def main() -> int:
         if args.seed_from:
             seed_state(w, Path(args.seed_from), args.first_seen or "")
             continue
+        # S52-B: a quarantined watch is FROZEN — skipped at zero fetch
+        # cost, verdict 'quarantined' (NOT failed: the lane stays green;
+        # the loudness lives in the marker + this summary note). The
+        # marker carries class/reason so the skip is auditable.
+        if _quarantined(w["label"]):
+            marker = {}
+            try:
+                marker = json.loads(
+                    _quarantine_path(w["label"]).read_text(
+                        encoding="utf-8"))
+            except (json.JSONDecodeError, OSError):
+                pass
+            note = (f"board-watch {w['label']} QUARANTINED (frozen "
+                    f"{marker.get('class', '?')} @ "
+                    f"{(marker.get('created_at') or '')[:10]}: "
+                    f"{marker.get('reason', '?')[:120]}) — skipped; "
+                    f"delete the marker to re-admit")
+            print(f"[watch:{w['label']}] {note}", flush=True)
+            summary = os.environ.get("GITHUB_STEP_SUMMARY")
+            if summary:
+                with open(summary, "a", encoding="utf-8") as f:
+                    f.write(f"\n**{note}**\n")
+            results[w["label"]] = "quarantined"
+            continue
         try:
             results[w["label"]] = run_watch(w, cfg)
         except Exception as exc:      # fail-safe: one watch never kills all
@@ -2090,13 +2234,48 @@ def main() -> int:
             for w in failed:
                 try:
                     results[w["label"]] = run_watch(w, cfg)
-                    if results[w["label"]] != "failed":
+                    if results[w["label"]] not in ("failed", "quarantined"):
                         print(f"[watch:{w['label']}] RETRY HEALED -> "
                               f"{results[w['label']]}", flush=True)
                 except Exception as exc:
                     print(f"[watch:{w['label']}] retry still failing: "
                           f"{type(exc).__name__}: {exc}", file=sys.stderr)
                     results[w["label"]] = "failed"
+
+    # S52-B (review 3.1 — the POST-RETRY classification point): the
+    # date-keyed hard-fail streak bumps on the FINAL verdict only (the
+    # code's own doctrine: 'the final verdict below is the RETRY's
+    # verdict'). complete/backlog reset it (a healed board starts from
+    # 0); degrade verdicts leave it alone (each has its own cap). At
+    # _FAIL_STREAK_CAP consecutive hard-fail DAYS the watch auto-
+    # quarantines (frozen; the lane goes green) — the loud retirement-
+    # review path without 6 weeks of daily red (the 2026-11-03 class).
+    if not args.seed_from:
+        for w in watches:
+            lbl = w.get("label")
+            if not lbl or lbl not in results:
+                continue
+            verdict = results[lbl]
+            if verdict in ("complete", "backlog"):
+                _fail_streak_reset(lbl)
+            elif verdict == "failed":
+                streak = _fail_streak_bump(lbl)
+                if streak >= _FAIL_STREAK_CAP and not _quarantined(lbl):
+                    # sealed at cap: the marker is the durable record
+                    _write_quarantine(
+                        lbl, "hard_fail",
+                        f"fail_streak cap {_FAIL_STREAK_CAP} days hit "
+                        f"(verdict 'failed' on {streak} consecutive "
+                        f"days)", w)
+                    _fail_summary(
+                        f"board-watch {lbl} QUARANTINED (hard_fail): "
+                        f"failed for {streak} consecutive days — frozen "
+                        f"pending repair or retirement (delete the "
+                        f"marker to re-admit after a fix)")
+                    results[lbl] = "quarantined"
+                    print(f"[watch:{lbl}] hard-fail streak cap hit — "
+                          f"QUARANTINED (frozen; delete the marker to "
+                          f"re-admit)", flush=True)
 
     # D-S35-2: the per-run verdict ledger (durable fail-streak
     # evidence for the drift auditor)

@@ -735,7 +735,16 @@ def main() -> int:
     n_boards = 0
     n_err = 0
     print(f"[export] {len(watches)} watches, snapshot {snapshot}", flush=True)
+    n_frozen = 0
     for w in watches:
+        # S52-B: a QUARANTINED watch is deliberately frozen — skip the
+        # refresh (no churn against its stale state/newposts); its last
+        # CSV stays as the historical snapshot, and drift_alert skips
+        # the stale-board class for marker-carrying labels (the frozen
+        # state is the record, not drift).
+        if (WATCH_DIR / f"{w['label']}.quarantine.json").exists():
+            n_frozen += 1
+            continue
         try:
             st = refresh_one(w["label"], w, snapshot)
         except Exception as exc:      # one board never kills the batch
@@ -755,7 +764,9 @@ def main() -> int:
     print(f"[export] DONE: {n_boards} boards, rows={tot['rows']}, "
           f"+new={tot['new']}, -ghosts={tot['ghosts_dropped']}, "
           f"pending={tot['pending']}, terr={tot['terminal_err']}, "
-          f"banded={tot['banded']}, ERRORS={n_err}", flush=True)
+          f"banded={tot['banded']}, ERRORS={n_err}"
+          + (f", quarantined(frozen)={n_frozen}" if n_frozen else ""),
+          flush=True)
     if n_err:
         # review P2-3: per-board failures must not run green — the
         # checkpoint (if:always) still commits the healthy boards

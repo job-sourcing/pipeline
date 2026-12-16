@@ -29,7 +29,11 @@ allowlist — the lane never burns budget on provably-unfetchable rows:
 
 Quality gates (S41-R1 F3): store-time only —
   * HTML→text strip (bs4 when importable, regex fallback)
-  * min length 200ch, cap 12,000ch
+  * min length 200ch, cap 4,200ch [S52-A: the store-cap law — the
+    consult reads desc[:4000]; 12,000 was 3x dead weight that grew
+    jd_cache.jsonl past GitHub's 100MB per-file hard limit and
+    bricked the lane's checkpoint pushes for 5+ weeks (2026-11-07 →
+    2026-12-16). STORE cap == READ cap, per SKILL §A14.]
   * junk-sweep (cookie-consent/nav-chrome signatures)
   * fetch status recorded per row (403 is an answer, not a retry
     signal — one polite retry on network errors only)
@@ -90,7 +94,15 @@ def _set_family(family: str) -> None:
     Usage: _set_family('dmm') must be called BEFORE any bundle/state
     access (main does it first thing; library callers that never call
     main keep the pm defaults)."""
-    global BUNDLE, STATE, REPORT, _FAMILY
+    global BUNDLE, STATE, REPORT, CACHE, _FAMILY
+    # S52-A hermeticity fix: CACHE is family-SHARED but must follow the
+    # ACTIVE REPO — _set_family rebinding only BUNDLE/STATE/REPORT left
+    # CACHE pinned to the import-time path, so a main() driven against a
+    # stub REPO (the s42 tests) rewrote the REAL repo's 100MB cache
+    # through _write_cache. Previously byte-identical (sorted rewrite)
+    # and thus invisible; the S52 compaction pass made it destructive.
+    # Rebind here: every family shares the same per-REPO cache path.
+    CACHE = REPO / "ingest/data/roles/jd_cache.jsonl"
     _FAMILY = family
     if family == "dmm":
         BUNDLE = REPO / "ingest/data/ui/roles-dmm.json"
@@ -157,7 +169,17 @@ SELECT_RULES: dict[str, tuple[int | None, str]] = {
 }
 PENDING_REASONS = ("no_sector_evidence", "bank_review", "payer_review")
 MIN_FETCH_LEN = 200
-MAX_FETCH_LEN = 12000
+MAX_FETCH_LEN = 4200   # S52-A: the consult consumes desc[:4000]; the
+# 12,000 cap carried 3x dead weight per row and grew the cache past
+# GitHub's 100MB per-file limit (the 2026-11-07 lane death). Consumers:
+# role_sweep._load_jd_cache consult [:4000] + the s49 corpus patcher
+# (imports this constant).
+# S52-A merge-time size guard (SKILL §A14: cap + compaction pass +
+# fail-loudly): soft evict at 85MB → target 80MB; hard refuse at 97MB
+# (GitHub's per-file limit is 100MB — the 2026-11-07 wall).
+_CACHE_SOFT_MB = 85
+_CACHE_TARGET_MB = 80
+_CACHE_HARD_MB = 97
 
 _UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
        "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
@@ -374,12 +396,61 @@ def _load_cache_map() -> dict[str, dict]:
 def _write_cache(m: dict[str, dict]) -> None:
     """S42-R1 A3 (F15): ATOMIC full rewrite — a torn read during the
     mirror's union-merge silently dropped the newest entry. temp +
-    os.replace is the same length-repair contract role_sweep uses."""
+    os.replace is the same length-repair contract role_sweep uses.
+    S52-A (the store-cap law, SKILL §A14): every rewrite is also a
+    compaction pass — descs truncated to MAX_FETCH_LEN (legacy 12k
+    rows normalize as they pass through), and a merge-time size
+    guard: estimated bytes > _CACHE_SOFT_MB evicts oldest-fetched_at
+    rows first until <= _CACHE_TARGET_MB; > _CACHE_HARD_MB after
+    eviction refuses to write (fail loudly — never commit a cache
+    that can't push past GitHub's 100MB per-file limit)."""
     CACHE.parent.mkdir(parents=True, exist_ok=True)
+
+    def _norm(d: dict) -> dict:
+        desc = d.get("desc") or ""
+        if len(desc) > MAX_FETCH_LEN:
+            d = {**d, "desc": desc[:MAX_FETCH_LEN],
+                 "desc_len": min(d.get("desc_len") or 0, MAX_FETCH_LEN)}
+        return d
+
+    m = {k: _norm(v) for k, v in m.items()}
+    rows = sorted(m.values(), key=lambda x: (x.get("source", ""),
+                                              x.get("url", "")))
+    est = sum(len(json.dumps(d, ensure_ascii=False)) + 1 for d in rows)
+    soft = _CACHE_SOFT_MB * 1048576
+    target = _CACHE_TARGET_MB * 1048576
+    if est > soft:
+        # evict oldest-fetched_at first (junk verdicts are tiny; the
+        # big rows are 'ok' descs — age is the honest eviction axis):
+        # walk NEWEST-first, keep while the budget holds, drop the
+        # oldest tail. At least one row always survives (the hard
+        # guard below then catches the pathological case).
+        newest_first = sorted(rows, key=lambda d: d.get("fetched_at", ""),
+                              reverse=True)
+        keep, evicted = [], 0
+        acc = 0
+        for d in newest_first:
+            sz = len(json.dumps(d, ensure_ascii=False)) + 1
+            if keep and acc + sz > target:
+                evicted += 1
+                continue
+            acc += sz
+            keep.append(d)
+        rows = sorted(keep, key=lambda x: (x.get("source", ""),
+                                           x.get("url", "")))
+        est = acc
+        print(f"[jd_refetch] cache compaction: evicted {evicted} oldest "
+              f"rows (est {est/1048576:.1f}MB -> target "
+              f"{_CACHE_TARGET_MB}MB)", flush=True)
+    if est > _CACHE_HARD_MB * 1048576:
+        raise SystemExit(
+            f"[jd_refetch] REFUSING to write jd_cache.jsonl at "
+            f"{est/1048576:.1f}MB — past the {_CACHE_HARD_MB}MB guard "
+            f"(GitHub's 100MB per-file limit). Compaction failed; the "
+            f"lane stays red rather than committing an unpushable cache.")
     tmp = CACHE.with_suffix(".jsonl.tmp")
     with open(tmp, "w") as f:
-        for d in sorted(m.values(), key=lambda x: (x.get("source", ""),
-                                                   x.get("url", ""))):
+        for d in rows:
             f.write(json.dumps(d, ensure_ascii=False) + "\n")
     os.replace(tmp, CACHE)
 

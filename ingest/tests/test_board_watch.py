@@ -2097,7 +2097,7 @@ class TestShippedWatchConfig:
         #      +7 gj tiering (2 monthly REAL + 5 quarterly NOISE-WALL,
         #      evidence audit/s35_aggregator/gj_gap_probe.md)
         # S37-W1: 284 - 1 (niu retired — the dead US board, D-S37-1 R3a)
-        assert len(cfg["watches"]) == 283
+        assert len(cfg["watches"]) == 291
         boards = {w["board"] for w in cfg["watches"]}
         for b in ("haier|wd3|GE_Appliances",
                   "ats:greenhouse:xpengmotors",
