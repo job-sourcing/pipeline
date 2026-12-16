@@ -125,3 +125,10 @@ GONE Member of Technical Staff, Governance, Risk & Compliance (GRC) (first seen 
 board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-15T15:44:20)
 
+Higgsfield board-watch 2026-12-16: +4 new, -0 gone (38 active [genai_higgsfield])
+NEW Compute Strategic Finance, Director | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/bd30c321-10dd-4ff4-a9a0-63e39052d1c8
+NEW Sales Strategic Finance, Director | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/3638cedc-b16e-40d1-a450-df6d09ae2886
+NEW Brand Art Director (Bilingual Russian/English)  | San Francisco Bay Area, USA; {'location': 'Los Angeles, USA', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'USA', 'addressLocality': 'San Francisco / Los Angeles'}}} | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/c56ca8d3-9765-49d7-8a45-faf54f4af5bf
+NEW Corporate Strategic Finance, Director | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/f2a4a998-e46e-4201-a1ef-216f3f12dca2
+(2026-12-16T02:45:10)
+
