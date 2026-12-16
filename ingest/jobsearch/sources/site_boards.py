@@ -12440,12 +12440,16 @@ class GoogleJobsAdapter:
         # shape stays primary; the shrink retry fires ONLY on the
         # truncation verdict.
         last = ""
+        verdicts: list[str] = []       # [S54-A] per-key triage log
         for key in keys:
             d, st = _fc(key, False)
             if d is None and st == "relay:truncated-body":
                 d, st = _fc(key, True)
+                if d is None:
+                    st = f"{st}+shrunk"
             if d is None:               # key-health class — rotate
                 last = st
+                verdicts.append(f"{key[:5]}:{st}")
                 continue
             if not d.get("success"):
                 raise RuntimeError(
@@ -12458,7 +12462,8 @@ class GoogleJobsAdapter:
             return md
         raise RuntimeError(
             f"gjobs:{self.key}: firecrawl scrape failed on all "
-            f"{len(keys)} fleet keys (last: {last}) — failing loudly, "
+            f"{len(keys)} fleet keys (last: {last}) "
+            f"[per-key: {', '.join(verdicts)}] — failing loudly, "
             f"state untouched")
 
     def _md(self) -> str:
