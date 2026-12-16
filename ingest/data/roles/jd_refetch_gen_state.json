@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-16T14:55:24Z",
+ "last_leg": "2026-12-16T22:27:12Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 5151,
+ "remaining": 5001,
  "targets_seen": 6783,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5938834090?utm_medium=api&utm_source=46fd1e82",
