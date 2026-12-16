@@ -1,3 +1,6 @@
 board-watch renogy_us_fulltime FAILED: list fetch crashed (RuntimeError: licompany:renogy: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly)
 (2026-10-12T19:05:19)
 
+board-watch renogy_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:renogy: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2026-12-16T12:23:04)
+
