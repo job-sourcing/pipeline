@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-16T04:21:56Z",
+ "last_leg": "2026-12-16T04:36:52Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 3423,
+ "remaining": 3272,
  "targets_seen": 4597,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5922903526?utm_medium=api&utm_source=46fd1e82",

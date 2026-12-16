@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-16T04:18:03Z",
+ "last_leg": "2026-12-16T04:32:36Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 2909,
+ "remaining": 2759,
  "targets_seen": 3919,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5930160591?utm_medium=api&utm_source=46fd1e82",
