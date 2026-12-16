@@ -1,29 +1,29 @@
 {
  "sources": {
   "locked_endpoints": "none",
-  "l0_bundle": "ok:jd=8623/8742",
+  "l0_bundle": "ok:jd=8623/8745",
   "adzuna:California": "ok",
   "careerjet:California": "error:office manag:HTTPError",
   "jooble:California": "error:page1:office manag:HTTPError",
   "indeed:California": "ok",
-  "seed_envelope": "ok:17826/20000"
+  "seed_envelope": "ok:17823/20000"
  },
  "layers": {
-  "l0": 8742,
+  "l0": 8745,
   "l1.5": 14397,
   "?": 0
  },
  "smb_signal_histogram": {
-  "unknown": 11145,
-  "unknown_local": 6763,
+  "unknown": 11066,
+  "unknown_local": 6721,
   "fbn_new": 306,
-  "national_known": 3256,
-  "harvest_dict": 2960,
-  "dca_match": 1488,
-  "cslb_match": 704,
-  "dre_match": 85
+  "national_known": 3254,
+  "harvest_dict": 3054,
+  "dca_match": 1504,
+  "cslb_match": 702,
+  "dre_match": 81
  },
- "ran_at": "2026-12-16T07:02:49Z",
+ "ran_at": "2026-12-16T08:16:23Z",
  "queries": [
   "office manager",
   "business office manager",
@@ -56,56 +56,56 @@
   "marketing coordinator",
   "sales support coordinator"
  ],
- "rows_kept": 26707,
- "rows_dropped": 423,
+ "rows_kept": 26688,
+ "rows_dropped": 424,
  "counters": {
-  "family_other": 8679,
-  "nontech_gate": 166,
-  "dedup_merge": 5027,
-  "usgate_non_us": 129,
-  "pending_sector": 23253,
-  "staffing_repost": 1806,
+  "family_other": 8677,
+  "nontech_gate": 165,
+  "dedup_merge": 5046,
+  "usgate_non_us": 130,
+  "pending_sector": 23265,
+  "staffing_repost": 1853,
   "employer_anonymized": 15,
   "dedup_dateless": 29,
-  "residual_dup_est": 6252,
-  "g1b_title": 253,
+  "residual_dup_est": 6140,
+  "g1b_title": 255,
   "screening_post": 4,
-  "seed_rows_in": 17826,
-  "seed_dup_absorbed": 1766,
-  "seed_dup_residual": 16057,
+  "seed_rows_in": 17823,
+  "seed_dup_absorbed": 1770,
+  "seed_dup_residual": 16051,
   "roster_kept": 2560,
-  "agency_pending": 1790,
-  "res7_merge": 541,
-  "cross_src_merge": 553,
-  "jd_cache_hits": 1701,
+  "agency_pending": 1838,
+  "res7_merge": 536,
+  "cross_src_merge": 545,
+  "jd_cache_hits": 1692,
   "jd_seed_admitted": 0,
-  "url_identity_merge": 1111,
-  "smb_unknown": 11145,
-  "smb_unknown_local": 6763,
+  "url_identity_merge": 1054,
+  "smb_unknown": 11066,
+  "smb_unknown_local": 6721,
   "smb_fbn_new": 306,
-  "smb_national_known": 3256,
-  "smb_harvest_dict": 2960,
-  "smb_dca_match": 1488,
-  "smb_cslb_match": 704,
-  "smb_dre_match": 85
+  "smb_national_known": 3254,
+  "smb_harvest_dict": 3054,
+  "smb_dca_match": 1504,
+  "smb_cslb_match": 702,
+  "smb_dre_match": 81
  },
  "seniority_conflicts": 0,
  "title_conflicts": 6,
  "day_delta_histogram": {
-  "re7": 540,
+  "re7": 535,
   "xs2": 203,
-  "xs1": 334,
+  "xs1": 326,
   "xs3": 16,
-  "1": 2
+  "1": 1
  },
- "dedup_merges": 5027,
+ "dedup_merges": 5046,
  "family_histogram": {
-  "gen": 26707
+  "gen": 26688
  },
  "seniority_histogram": {
-  "mid": 22059,
-  "senior": 3064,
-  "junior": 1007,
-  "director+": 577
+  "mid": 21937,
+  "senior": 3139,
+  "junior": 1030,
+  "director+": 582
  }
 }
