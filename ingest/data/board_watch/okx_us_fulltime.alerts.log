@@ -1195,3 +1195,15 @@ REPOSTED Staff Software Engineer, Mobile Security (label reset 162d→109d)
 REPOSTED Tax Reporting Senior Manager (label reset 96d→88d)
 (2026-12-15T15:44:15)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T02:47:20)
+
+OKX board-watch 2026-12-16: +1 new, -1 gone (278 active [okx_us_fulltime])
+NEW Sr Data Scientist, Compliance  | San Jose, California, United States | Posted Today | https://job-boards.greenhouse.io/okx/jobs/8236609003
+GONE Compliance Manager (MLRO), El Salvador (first seen 2026-10-07)
+REPOSTED (3)
+REPOSTED Compliance Analyst, Market Surveillance (label reset 56d→6d)
+REPOSTED Principal / Senior Product Manager, Payment (label reset 820d→400d)
+REPOSTED (Senior/Principal) Product Manager, Perp DEX Trading & API (label reset 64d→2d)
+(2026-12-16T02:47:20)
+
