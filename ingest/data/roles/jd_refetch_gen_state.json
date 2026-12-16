@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-16T04:56:46Z",
+ "last_leg": "2026-12-16T05:11:52Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 2706,
+ "remaining": 2556,
  "targets_seen": 4863,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5926860960?utm_medium=api&utm_source=46fd1e82",
