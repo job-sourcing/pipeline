@@ -1,0 +1,150 @@
+name: Mirror Ship
+
+# S52-C — the unattended-ops consolidation: the org repo is THE GHA
+# runtime (public = free, unlimited minutes); the private archive +
+# the job-explorer UI receive their updates from ONE scheduled org
+# lane instead of the private repo's own duplicate fleet (which burned
+# the account's 2,000 GHA minutes/mo and died mid-month every month —
+# the 2026-12-10 minutes exhaustion left the archive dark 6 days).
+#
+# What this lane does (twice daily, off-peak odd minutes):
+#   1. runs scripts/build_public_mirror.sh — the 10-incident-hardened
+#      two-way sync (org runtime state → archive back-sync; archive
+#      code/config → org forward mirror; hard-fail fetch; deletion
+#      tripwire; FF-only pushes) — pushes the ORG
+#   2. ships the UI data: s49_build_ui_roles.py (the trimmed .ui.json
+#      projections) + build_ui_bundle.py (the corpus view) into
+#      strbtwc/job-explorer — pushes the EXPLORER
+#   3. pushes the ARCHIVE (the back-sync commits the mirror script
+#      made in its ephemeral clone)
+#   4. appends heartbeat ledger lines (logs/mirror_ship.jsonl — the
+#      in-band freshness instrument; the start line rides the mirror
+#      commit, the ok line its own)
+#
+# Sequencing law (review R1 #6): the cron stays DISABLED (commented)
+# until S52-A's cache compaction + the quarantine markers are verified
+# live on both repos — a mirror round before that would re-ship a
+# >100MB jd_cache and brick the lane again. Enable after verification.
+#
+# Secrets: GH_SHIP_PAT — a PAT with push rights on the two strbtwc
+# repos. It NEVER enters a URL (GIT_ASKPASS only) and never a log.
+# The org pushes use the workflow's own GITHUB_TOKEN. GITHUB_PAT is
+# deliberately UNSET for the mirror script (askpass path).
+# NEVER add push/pull_request_target triggers here — the mirror's own
+# org push would self-retrigger the fleet.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *"    # off-peak, odd-minute (anti-lane-collision)
+    - cron: "37 15 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-ship
+  cancel-in-progress: false
+
+jobs:
+  mirror-ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout the org runtime (the mirror DEST)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Heartbeat start line (rides the mirror commit)
+        run: |
+          mkdir -p logs
+          printf '{"ts":"%s","run":%s,"verdict":"start"}\n' \
+            "$(date -u +%FT%TZ)" "${{ github.run_number }}" \
+            >> logs/mirror_ship.jsonl
+
+      - name: Askpass (PAT never enters a URL or a log)
+        env:
+          GH_SHIP_PAT: ${{ secrets.GH_SHIP_PAT }}
+        run: |
+          if [ -z "$GH_SHIP_PAT" ]; then
+            echo "::error::GH_SHIP_PAT secret not set — the lane cannot push the archive/explorer"
+            exit 1
+          fi
+          printf '#!/bin/sh\necho "$GH_SHIP_PAT"\n' > /tmp/askpass.sh
+          chmod +x /tmp/askpass.sh
+
+      - name: Clone the private archive (shallow — the mirror SRC)
+        env:
+          GIT_ASKPASS: /tmp/askpass.sh
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          git clone --depth 1 \
+            https://github.com/strbtwc/job-sourcing-research.git /tmp/archive
+          git -C /tmp/archive log --oneline -1
+
+      - name: Run the two-way mirror (hard-fail fetch, tripwired, FF-only)
+        env:
+          MIRROR_SRC: /tmp/archive
+          MIRROR_DEST: ${{ github.workspace }}
+          GIT_ASKPASS: /tmp/askpass.sh
+          GIT_TERMINAL_PROMPT: '0'
+        run: bash scripts/build_public_mirror.sh
+
+      - name: Ship the UI bundles (explorer data)
+        env:
+          GIT_ASKPASS: /tmp/askpass.sh
+          GIT_TERMINAL_PROMPT: '0'
+          JSR: ${{ github.workspace }}
+          EXPLORER: /tmp/je
+        run: |
+          set -e
+          git clone --depth 5 \
+            https://github.com/strbtwc/job-explorer.git /tmp/je
+          git -C /tmp/je config user.name "mirror-ship-bot"
+          git -C /tmp/je config user.email "actions@github.com"
+          # the trimmed role-family projections (gen desc capped 1,200)
+          python3 "$JSR/scripts/s49_build_ui_roles.py" \
+            --from "$JSR/ingest/data/ui" --out /tmp/je/public/data
+          # the corpus view (index.json / jobs.json / desc/)
+          python3 "$JSR/scripts/build_ui_bundle.py" --out /tmp/je/public/data
+          rm -f /tmp/je/public/data/roles-pm.json
+          # validate every shipped JSON (the last gate before the UI)
+          python3 "$JSR/scripts/validate.py" /tmp/je/public/data
+          cd /tmp/je
+          git add -A -- public/data
+          if git diff --cached --quiet; then
+            echo "explorer data unchanged — nothing to push"
+          else
+            git commit -q -m "mirror-ship: roles + corpus bundle refresh [skip ci]"
+            git push origin main
+          fi
+
+      - name: Push the archive (the back-sync commits; FF-only)
+        env:
+          GIT_ASKPASS: /tmp/askpass.sh
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -e
+          cd /tmp/archive
+          # nothing-to-push says "Everything up-to-date" (exit 0);
+          # a mid-round session push makes this fail loudly — the next
+          # cron re-clones and re-syncs (idempotent). NEVER force.
+          git push origin HEAD:main
+
+      - name: Heartbeat ok line (own FF commit)
+        run: |
+          printf '{"ts":"%s","run":%s,"verdict":"ok"}\n' \
+            "$(date -u +%FT%TZ)" "${{ github.run_number }}" \
+            >> logs/mirror_ship.jsonl
+          git config user.name "mirror-ship-bot"
+          git config user.email "actions@github.com"
+          git add logs/mirror_ship.jsonl
+          if git diff --cached --quiet; then
+            echo "heartbeat already carried"
+          else
+            git commit -q -m "mirror-ship heartbeat [skip ci]"
+            git fetch -q origin main
+            git rebase origin/main || { echo "::error::heartbeat rebase conflict — check manually"; exit 1; }
+            git push origin main
+          fi

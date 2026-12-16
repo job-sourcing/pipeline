@@ -15,9 +15,26 @@
 set -euo pipefail
 
 SRC="${MIRROR_SRC:-/home/z/jsr}"
-DEST=/home/z/pipeline-mirror
-PAT="${GITHUB_PAT:?GITHUB_PAT env var required}"
-REMOTE="https://${PAT}@github.com/job-sourcing/pipeline.git"
+# S52-C (review R1 #1): DEST parameterized — the mirror-ship workflow
+# points it at the runner's own org checkout; the session default stays.
+DEST="${MIRROR_DEST:-/home/z/pipeline-mirror}"
+# S52-C (review R1 #5): the PAT rides GIT_ASKPASS when the caller sets
+# it (the runner); the session fallback keeps the classic embedded
+# form. NEVER echo either into logs.
+if [ -n "${GITHUB_PAT:-}" ]; then
+  REMOTE="https://${GITHUB_PAT}@github.com/job-sourcing/pipeline.git"
+elif [ -n "${GIT_ASKPASS:-}" ]; then
+  REMOTE="https://github.com/job-sourcing/pipeline.git"
+else
+  echo "FAIL: set GITHUB_PAT (session) or GIT_ASKPASS (runner)" >&2
+  exit 1
+fi
+
+# S52-C (review R1 #2): SRC commits need an identity — on a fresh
+# runner there is no global git config and every back-sync commit
+# would die at 'Author identity unknown', half-way through the script.
+git -C "$SRC" config user.name "mirror-sync-bot" 2>/dev/null || true
+git -C "$SRC" config user.email "mirror-sync@users.noreply.github.com" 2>/dev/null || true
 
 mkdir -p "$DEST"
 
@@ -29,7 +46,13 @@ if [ ! -d .git ]; then
 fi
 git config user.name "mirror-sync-bot"
 git config user.email "mirror-sync@users.noreply.github.com"
-git fetch origin || true
+# S52-C (review R1 #4): the fetch is HARD-FAIL — a silently-swallowed
+# fetch leaves DEST empty/stale, every back-sync no-ops, and the
+# forward rsync then OVERWRITES the org's live runtime state with the
+# stale archive tree (the 2026-09-19 config-clobber class, amplified
+# from one file to the whole repo, twice a day, unattended).
+BASE_SHA=$(git rev-parse HEAD 2>/dev/null || echo "")
+git fetch origin main || { echo "FAIL: fetch of the org repo failed — aborting rather than risking a repo-wide regression push" >&2; exit 1; }
 if git rev-parse --verify origin/main >/dev/null 2>&1; then
   git reset --hard origin/main   # take the org repo's state (GHA checkpoints)
 fi
@@ -101,6 +124,27 @@ PYMEM
     "$SRC/ingest/data/workday/" 2>/dev/null || \
     rsync -a "$DEST"/ingest/data/workday/*_us_fulltime.csv \
       "$SRC/ingest/data/workday/"
+  # S52 (the 10th S35-class recurrence, caught on the 2026-12-16 round):
+  # the genai boards' CSVs carry NO _us_fulltime suffix (label-named:
+  # genai_higgsfield.csv etc.) — the suffix-glob back-sync missed them
+  # and the forward rsync --delete WIPED 8 org-side CSVs. Label-driven
+  # copy: EVERY config label's {label}.csv + {label}.h1b_lca.csv rides
+  # org→archive regardless of the naming convention.
+  python3 - "$DEST/ingest/data/workday" "$SRC/ingest/data/workday" \
+    "$SRC/ingest/data/board_watch/config.json" <<'PYCSV'
+import json, pathlib, shutil, sys
+dest, src, cfgp = map(pathlib.Path, sys.argv[1:4])
+labels = {w["label"] for w in
+          json.loads(open(cfgp).read())["watches"]}
+n = 0
+for label in sorted(labels):
+    for name in (f"{label}.csv", f"{label}.h1b_lca.csv"):
+        f = dest / name
+        if f.exists():
+            shutil.copy2(f, src / name)
+            n += 1
+print(f"[csv-back-sync] label-driven copy: {n} CSV(s) org->archive")
+PYCSV
   (cd "$SRC" && git add ingest/data/workday 2>/dev/null && \
     git diff --cached --quiet || \
     git commit -q -m "board CSV back-sync from org runtime (chains + csv-export)")
@@ -261,12 +305,39 @@ fi
 # adhoc pattern); per-slug files (each run rewrites only its slug).
 if [ -d "$DEST/ingest/data/industry" ]; then
   mkdir -p "$SRC/ingest/data/industry"
-  # [9th-incident fix] --update: skip files the RECEIVER has newer —
-  # the plain -a was org-wins-ALWAYS (mtime/size differ = copy, never
-  # a newer-check): every mirror round-trip resurrected the org's
-  # stale copy over archive-side redactions (the craigslist phone-
-  # redaction lost twice before this flag landed)
-  rsync -a --update "$DEST"/ingest/data/industry/ "$SRC/ingest/data/industry/"
+  # [9th-incident fix, S52-C hardening (review R1 #7)] — the original
+  # `rsync -a --update` gated on MTIME, which degenerates on fresh
+  # clones (git does not preserve mtimes: every file's mtime = clone
+  # time, the receiver always 'newer', the back-sync silently skips,
+  # and the forward rsync then ships the archive's STALE copy over
+  # the org's fresh one — the exact regression the flag was added to
+  # prevent, inverted). Content-gated copy: ship when the bytes
+  # actually differ; archive-side redactions still win (the source of
+  # truth is the file the private repo carries).
+  python3 - "$DEST/ingest/data/industry" "$SRC/ingest/data/industry" <<'PYIND'
+import json, pathlib, shutil, sys
+dest, src = map(pathlib.Path, sys.argv[1:3])
+def stamp(p):
+    try:
+        return (json.loads(p.read_text(encoding="utf-8"))
+                .get("ran_at", ""))
+    except Exception:
+        return ""
+shipped = kept_archive = 0
+for f in sorted(dest.iterdir()):
+    if not f.is_file():
+        continue
+    dst = src / f.name
+    if dst.exists() and dst.read_bytes() == f.read_bytes():
+        continue
+    if dst.exists() and stamp(dst) >= stamp(f):
+        kept_archive += 1     # archive newer or redacted-at-same-stamp
+        continue
+    shutil.copy2(f, dst)
+    shipped += 1
+print(f"[industry-back-sync] stamp-gated copy: {shipped} shipped, "
+      f"{kept_archive} archive-side (newer/redacted) kept")
+PYIND
   (cd "$SRC" && git add ingest/data/industry && \
     git diff --cached --quiet || \
     git commit -q -m "industry sweep results back-sync from org runtime (S41 Strategy-2, S35 rule)")
@@ -585,7 +656,7 @@ credentials, internal research docs, and scraped third-party HTML stay in the
 private copy.
 EOF
 
-echo "== git init / commit / push =="
+echo "== git init / commit / push (freshness-guarded, tripwired) =="
 cd "$DEST"
 if [ ! -d .git ]; then
   git init -b main
@@ -597,8 +668,32 @@ git add -A
 if git diff --cached --quiet; then
   echo "no changes to sync"
 else
+  # S52-C (review R1 #13): the deletion tripwire — a broken mirror
+  # round (an org-side artifact class missing a back-sync handler)
+  # surfaces as mass DELETIONS in the forward rsync --delete. Refuse
+  # to push when the round deletes > 20 files or any watch-state /
+  # newposts / export-manifest artifact the archive does not carry:
+  # this catches the entire 10-incident S35 class mechanically.
+  DELS=$(git diff --cached --name-status | awk '$1 ~ /^D/' | wc -l)
+  DANGER=$(git diff --cached --name-status | awk '$1 ~ /^D/ {print $2}' \
+    | grep -cE '\.(state\.jsonl|newposts\.jsonl|export\.json|quarantine\.json)$' || true)
+  echo "[tripwire] staged deletions: ${DELS} (protected-class: ${DANGER})"
+  if [ "${DELS}" -gt 20 ] || [ "${DANGER}" -gt 0 ]; then
+    echo "FAIL: mirror round wants to delete ${DELS} file(s) (${DANGER} protected-class) — aborting BEFORE push (see the S35 class: an unhandled org-side artifact class). Inspect with: git -C $DEST diff --cached" >&2
+    exit 1
+  fi
+  # S52-C (review R1 #12): freshness — the push below is FF-ONLY; if a
+  # lane committed mid-round the push fails loudly and the next cron
+  # re-runs the whole script (idempotent). Never force, never rebase a
+  # tree-snapshot commit.
   SRC_SHA=$(cd "$SRC" && git rev-parse --short HEAD)
-  git commit -m "mirror sync from private archive @ ${SRC_SHA}"
+  git commit -q -m "mirror sync from private archive @ ${SRC_SHA} [skip ci]"
 fi
-git push origin main
+# S52-C: non-FF push = the org advanced mid-round → fail the run (the
+# next cron re-runs the whole script idempotently); never force, never
+# rebase a tree-snapshot commit.
+if ! git push origin main; then
+  echo "FAIL: org push non-fast-forward (a lane committed mid-round) — next cron heals; NO force, NO rebase of a tree-snapshot commit" >&2
+  exit 1
+fi
 echo "== DONE: public mirror at $(git rev-parse --short HEAD) =="
