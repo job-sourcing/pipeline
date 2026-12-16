@@ -1,1 +1,45 @@
 ﻿reqId,title,company,hiringOrg,timeType,postedOn,startDate,postingAgeDays,primaryLocation,nLocations,locations,remoteFlag,stateCodes,country,questionnaireId,similarJobsCount,description,descriptionLength,url,detailError,linkedinUrl,linkedinPostedDate,numApplicants,applicantLabel,dateDeltaDays,corroborationStatus,matchMethod,firstSeenDate,corroboratedOn,dumpDate,endDate,daysOnMarket,daysOnMarketBasis,censored,repostCount,lastResetDate,applicationDeadline,daysLeftToApply,workerSubType,jobFamilyGroup,earliestEvidenceDate,crossSourceRepostEvidence,applicantCensored,h1bFilings,h1bWageP25,h1bWageP50,h1bWageP75,h1bMatchBasis,h1bMatchTitle
+133,"Software Engineer, AI Data",Speechify,Speechify,,Posted 57 Days Ago,,,Remote,1,Remote,true,,Remote,,0,"<p><strong>Mission</strong></p>
+<p>The mission of Speechify is to make sure that reading is never a barrier to learning.</p>
+<p>Over 50 million people use Speechify's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity.</p>
+<p>Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google,<br>leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies.</p>
+<p><strong>Overview</strong></p>
+<p>We're looking for a Software Engineer - AI Data to join Speechify's AI team and build the data pipelines that power our model training and next-generation AI products.</p>
+<p>We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable.</p>
+<p><strong>What Yo</strong><strong>u’</strong><strong>ll Do:</strong></p>
+<ul>
+<li>Discover new sources of audio data and build reliable pipelines to bring them into our training datasets.</li>
+<li>Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost.</li>
+<li>Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models.</li>
+<li>Take ownership of engineering projects from problem discovery through implementation and continuous improvement.</li>
+</ul>
+<p><strong>An Ideal Candidate Should Have:</strong></p>
+<ul>
+<li>A degree in Computer Science or a related field, or equivalent practical experience.</li>
+<li>5+ years of professional software engineering experience, with strong backend development fundamentals.</li>
+<li>Proficiency in Python and Bash in Linux environments.</li>
+<li>Experience building and operating production systems, ideally involving data pipelines or large-scale data processing.</li>
+<li>Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Experience with web crawlers, data acquisition, or distributed data-processing systems.</li>
+<li>Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform.</li>
+<li>Familiarity with ML training data, dataset quality, or audio processing.</li>
+</ul>
+<p data-speechify-sentence=""""><strong>What We Offer </strong></p>
+<ul>
+<li data-speechify-sentence="""">A dynamic environment where your contributions shape the company and its products</li>
+<li data-speechify-sentence="""">A team that values innovation, intuition, and drive</li>
+<li data-speechify-sentence="""">Autonomy, fostering focus and creativity</li>
+<li data-speechify-sentence="""">The opportunity to have a significant impact in a revolutionary industry</li>
+<li data-speechify-sentence="""">Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture</li>
+<li data-speechify-sentence="""">The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more</li>
+<li data-speechify-sentence="""">An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain</li>
+</ul>
+<p><strong>Think you’re a good fit for this job? </strong></p>
+<p>Tell us more about yourself and why you're interested in the role when you apply. <br>And don’t forget to include links to your portfolio and LinkedIn.</p>
+<p><strong>Not looking but know someone who would make a great fit? </strong></p>
+<p>Refer them! </p>
+<p><strong>Speechify is committed to a diverse and inclusive workplace. </strong></p>
+<p>Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status.</p>",4512,https://job-boards.greenhouse.io/speechify/jobs/6228378004,,,,,,,not_checked,,2026-12-16,,2026-12-16,,,,true,0,,,,,,,,,,,,,,
