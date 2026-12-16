@@ -267,25 +267,33 @@ def fc_api(path: str, payload: dict, key: str,
 def fc_credit_usage(key: str, *, timeout: float = 45.0) -> int | None:
     """Remaining credits for one key — the FREE usage endpoint, always
     relayed when configured (balance checks ride the relay too: the
-    kit's rule #3). None = unreachable (best-effort per key)."""
-    url = "https://api.firecrawl.dev/v1/team/credit-usage"
+    kit's rule #3). None = unreachable (best-effort per key).
+    [S54-A] the v1 endpoint went 410 GONE (firecrawl retired it — the
+    L3 preflight read credits=0 for every key while the live key sat
+    at 578) AND the v2 body is camelCase remainingCredits — both the
+    URL and the field name are pinned here now."""
+    url = "https://api.firecrawl.dev/v2/team/credit-usage"
+
+    def _parse(text: str) -> int | None:
+        try:
+            d = json.loads(text).get("data") or {}
+            return int(d.get("remainingCredits",
+                             d.get("remaining_credits")))
+        except (json.JSONDecodeError, ValueError, TypeError):
+            return None
+
     if relay_configured() and _fc_mode() != "direct":
         r = relay_fetch(url, method="GET",
                         headers={"Authorization": f"Bearer {key}"},
                         timeout=timeout)
         if r["status"] != 200:
             return None
-        try:
-            return int(((json.loads(r["text"]).get("data") or {})
-                        .get("remaining_credits")))
-        except (json.JSONDecodeError, ValueError, TypeError):
-            return None
+        return _parse(r["text"])
     try:
         req = urllib.request.Request(
             url, headers={"Authorization": f"Bearer {key}"})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            d = json.loads(resp.read().decode("utf-8", "replace"))
-            return int((d.get("data") or {}).get("remaining_credits"))
+            return _parse(resp.read().decode("utf-8", "replace"))
     except Exception:                           # noqa: BLE001
         return None
 

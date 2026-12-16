@@ -206,7 +206,63 @@ class TestEveenergyVariants:
         assert any(v in li for v in g)
 
 
-# ── the fc_api seam sanity (the distinct verdict, end-to-end) ───────────────
+# ── the credit preflight seam (the L3 revival's other half) ─────────────────
+
+class TestFcCreditUsage:
+    """[S54-A] the v1 endpoint went 410 GONE and the v2 body is
+    camelCase — the preflight read credits=0 for every key while the
+    live key sat at 578 (the L3 layer skipped on a phantom zero)."""
+
+    def test_v2_url_and_camel_case_parse(self, monkeypatch):
+        import urllib.request
+        monkeypatch.setenv("FC_RELAY_MODE", "direct")
+        monkeypatch.setattr(vr, "_envfile_vals", lambda: {})
+        body = json.dumps({"success": True, "data": {
+            "remainingCredits": 517, "planCredits": 1000}}).encode()
+
+        class _Resp:
+            status = 200
+            def read(self):
+                return body
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+
+        seen: list = []
+        orig = urllib.request.urlopen
+
+        def fake(req, timeout=None):
+            seen.append(req.full_url)
+            return _Resp()
+
+        monkeypatch.setattr(urllib.request, "urlopen", fake)
+        assert vr.fc_credit_usage("k") == 517
+        assert seen == ["https://api.firecrawl.dev/v2/team/credit-usage"]
+
+    def test_snake_case_fallback(self, monkeypatch):
+        import urllib.request
+        monkeypatch.setenv("FC_RELAY_MODE", "direct")
+        monkeypatch.setattr(vr, "_envfile_vals", lambda: {})
+        body = json.dumps({"data": {"remaining_credits": 42}}).encode()
+
+        class _Resp:
+            status = 200
+            def read(self):
+                return body
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+
+        monkeypatch.setattr(urllib.request, "urlopen",
+                            lambda req, timeout=None: _Resp())
+        assert vr.fc_credit_usage("k") == 42
+
+
+import json  # noqa: E402  (used by the class above)
+
+
 
 class TestFcApiVerdict:
     def test_truncated_prefix_never_parsed_as_answer(self, monkeypatch):
