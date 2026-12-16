@@ -474,3 +474,6 @@ REPOSTED (1)
 REPOSTED E-Commerce Specialist (Website)  (label reset 153d→0d)
 (2026-12-16T02:43:33)
 
+board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Reolink&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T04:05:14)
+

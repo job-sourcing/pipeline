@@ -6,3 +6,10 @@ Speechify board-watch 2026-12-15: +0 new, -1 gone (0 active [genai_speechify])
 GONE Tech Lead, Android Core Product - Albuquerque, NM, USA (first seen 2026-10-31)
 (2026-12-15T02:58:32)
 
+board-watch genai_speechify CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Speechify&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T04:06:23)
+
+Speechify board-watch 2026-12-16: +1 new, -0 gone (1 active [genai_speechify])
+NEW Software Engineer, AI Data | Remote | Posted 57 Days Ago | https://job-boards.greenhouse.io/speechify/jobs/6228378004
+(2026-12-16T04:06:23)
+
