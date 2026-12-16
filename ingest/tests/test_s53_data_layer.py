@@ -419,14 +419,16 @@ def test_jd_refetch_missing_bundle_guard(tmp_path, monkeypatch, capsys):
     """[S53-D] a family leg before the family's first sweep lands its
     bundle reports COMPLETE-with-zero, never crashes (the gtm run-1
     case: the lane's gtm step fired while role-sweep-gtm run 1 was
-    still in flight — the F7 first-run-artifact class)."""
+    still in flight — the F7 first-run-artifact class).
+    [S54 pin refresh] the ORIGINAL form monkeypatched BUNDLE directly —
+    but _set_family() (called first in main()) rebinds BUNDLE from REPO,
+    clobbering it; the test passed only while the archive had NO
+    roles-gtm.json (the guard fired on the real path). Once the bundle
+    landed (back-sync 07:16 Dec-16), the guard passed and main() ran
+    REAL legs — a network hang. The hermetic seam is REPO (the S42
+    pattern): every family path derives from it."""
     import sys as _sys
-    monkeypatch.setattr(jr, "BUNDLE", tmp_path / "roles-gtm.json")
-    monkeypatch.setattr(jr, "STATE",
-                        tmp_path / "jd_refetch_gtm_state.json")
-    monkeypatch.setattr(jr, "REPORT",
-                        tmp_path / "jd_refetch_gtm_report.md")
-    monkeypatch.setattr(jr, "CACHE", tmp_path / "jd_cache.d")
+    monkeypatch.setattr(jr, "REPO", tmp_path)
     saved_argv = _sys.argv
     _sys.argv = ["jd_refetch.py", "--family", "gtm"]
     try:

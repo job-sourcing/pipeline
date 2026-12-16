@@ -246,6 +246,16 @@ def fc_api(path: str, payload: dict, key: str,
                     body=json.dumps(payload), timeout=timeout)
     if r["status"] is None:
         return None, f"relay:{r['err'][:40]}"
+    # [S54-A] the truncated-body wall, told apart from bad JSON: the
+    # relay's inline_body caps at 32KB and the blob retrieval is 401
+    # across the fleet (the 64 sites live on OTHER netlify accounts —
+    # no single PAT reads their blobs; the kit redesign item). A body
+    # that arrived cut mid-string must NEVER be parsed as the target's
+    # answer — previously this fell into json.loads → "relay:bad-json"
+    # (an un-actionable class). The distinct verdict lets the CALLER
+    # shrink its ask (e.g. firecrawl onlyMainContent) and retry.
+    if r["truncated"]:
+        return None, "relay:truncated-body"
     if r["status"] >= 400:
         return None, f"http{r['status']}"
     try:

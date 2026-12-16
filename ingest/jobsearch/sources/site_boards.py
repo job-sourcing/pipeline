@@ -12206,7 +12206,12 @@ LICOMPANY_CONTRACTS: dict[str, dict] = {
     "vava": {"company": "VAVA (Sunvalley Group)", "urn": "89680414",
              "li_variants": ["vava"]},
     "eveenergy": {"company": "EVE Energy", "urn": "3994381",
-                  "li_variants": ["eve energy co,ltd", "eve energy"]},
+                  # [S54-A] LinkedIn serves the punctuated entity name
+                  # ("EVE Energy Co.,Ltd." — the gj lane's g_variants
+                  # already learned this form); the unpunctuated pin
+                  # failed exact-match for 2 dormant runs (Dec-7 red).
+                  "li_variants": ["eve energy co.,ltd.",
+                                  "eve energy co,ltd", "eve energy"]},
     "jinkosolar": {"company": "JinkoSolar", "urn": "81503115",
                    "li_variants": ["jinkosolar co.", "jinkosolar"]},
     "renogy": {"company": "Renogy", "urn": "2039334",
@@ -12399,8 +12404,17 @@ class GoogleJobsAdapter:
         self.cfg = cfg
 
     def _scrape(self) -> str:
-        key = _firecrawl_key()
-        if not key:
+        # [S54-A] the FLEET rotates: a 402/401/429/transport class on
+        # one key falls through to the next (the dead-first-key incident:
+        # gj-board-watch + gj-dormant-watch ran RED for 4 weeks while
+        # the first key sat at 0 credits and a live key (599 left) sat
+        # at fleet index 6 — the old single-key seam never saw it).
+        # Content verdicts (success=false / EMPTY markdown) stay loud on
+        # the FIRST key that answers — a scrape-level answer is not a
+        # key-health signal (no credit is burned rotating past a 402:
+        # the payment check precedes the scrape).
+        keys = _firecrawl_keys()
+        if not keys:
             raise RuntimeError(
                 f"gjobs:{self.key}: FIRECRAWL_API_KEY missing — this "
                 f"tier is firecrawl-only (direct fetches serve a "
@@ -12410,24 +12424,42 @@ class GoogleJobsAdapter:
         # [S51] vendor traffic rides the RELAY when configured (the
         # pooled accounts must never share one direct IP)
         from jobsearch.vendor_relay import fc_api  # noqa: PLC0415
-        d, st = fc_api("/v2/scrape", {
-            "url": url, "formats": ["markdown"],
-            "onlyMainContent": False,
-            "waitFor": int(self.c.get("wait_ms", 4000))}, key,
-            timeout=120)
-        if d is None:
-            raise RuntimeError(
-                f"gjobs:{self.key}: firecrawl scrape failed "
-                f"({st}) — failing loudly, state untouched")
-        if not d.get("success"):
-            raise RuntimeError(
-                f"gjobs:{self.key}: firecrawl success=false "
-                f"({json.dumps(d)[:160]})")
-        md = str((d.get("data") or {}).get("markdown") or "")
-        if not md:
-            raise RuntimeError(
-                f"gjobs:{self.key}: firecrawl returned EMPTY markdown")
-        return md
+
+        def _fc(key: str, only_main: bool) -> tuple[dict | None, str]:
+            return fc_api("/v2/scrape", {
+                "url": url, "formats": ["markdown"],
+                "onlyMainContent": only_main,
+                "waitFor": int(self.c.get("wait_ms", 4000))}, key,
+                timeout=120)
+
+        # [S54-A] the truncated-body shrink ladder: the relay's inline
+        # cap (32KB) cut the full-page google-jobs markdown (43KB live)
+        # and the blob retrieval is account-blocked (401 — the kit
+        # redesign item). onlyMainContent=True keeps the job cards
+        # (10.6KB live-verified: 8 anchors parse) — the pinned False
+        # shape stays primary; the shrink retry fires ONLY on the
+        # truncation verdict.
+        last = ""
+        for key in keys:
+            d, st = _fc(key, False)
+            if d is None and st == "relay:truncated-body":
+                d, st = _fc(key, True)
+            if d is None:               # key-health class — rotate
+                last = st
+                continue
+            if not d.get("success"):
+                raise RuntimeError(
+                    f"gjobs:{self.key}: firecrawl success=false "
+                    f"({json.dumps(d)[:160]})")
+            md = str((d.get("data") or {}).get("markdown") or "")
+            if not md:
+                raise RuntimeError(
+                    f"gjobs:{self.key}: firecrawl returned EMPTY markdown")
+            return md
+        raise RuntimeError(
+            f"gjobs:{self.key}: firecrawl scrape failed on all "
+            f"{len(keys)} fleet keys (last: {last}) — failing loudly, "
+            f"state untouched")
 
     def _md(self) -> str:
         ck = f"gjobs:{self.key}"

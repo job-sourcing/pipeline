@@ -226,11 +226,76 @@ class TestHonestyDoctrine:
             a.list_board()
 
     def test_missing_key_raises(self):
+        # [S54-A] seam moved again: _scrape takes the WHOLE fleet
+        # (rotation) — an empty fleet is the missing-key class
         a = GoogleJobsAdapter("renogy", Config())
-        with patch.object(site_boards, "_firecrawl_key",
-                          return_value=""):
+        with patch.object(site_boards, "_firecrawl_keys",
+                          return_value=[]):
             with pytest.raises(RuntimeError, match="FIRECRAWL_API_KEY"):
                 a._scrape()
+
+    def test_truncated_body_shrinks_then_succeeds(self):
+        # [S54-A] the truncation ladder: the full-page markdown (43KB)
+        # truncates at the relay's 32KB inline cap → the SAME key is
+        # retried with onlyMainContent=True (10.6KB, cards intact) —
+        # the scrape succeeds without burning a fleet rotation
+        a = GoogleJobsAdapter("renogy", Config())
+        from jobsearch import vendor_relay as _vr
+        calls: list = []
+
+        def fake_fc(path, payload, key, timeout=120):
+            calls.append(payload.get("onlyMainContent"))
+            if payload.get("onlyMainContent") is False:
+                return None, "relay:truncated-body"
+            return {"success": True, "data": {"markdown": "# cards"}}, "ok"
+
+        with patch.object(_vr, "fc_api", side_effect=fake_fc), \
+             patch.object(site_boards, "_firecrawl_keys",
+                          return_value=["k-live"]):
+            md = a._scrape()
+        assert md == "# cards"
+        assert calls == [False, True]       # pinned shape first, shrink retry
+
+    def test_truncation_with_no_live_key_still_fails_loudly(self):
+        # [S54-A] the shrink ladder is not a success guarantee: every
+        # key 402s AND truncates → the all-keys raise (last verdict in
+        # the message — the truncation class is visible for triage)
+        a = GoogleJobsAdapter("renogy", Config())
+        from jobsearch import vendor_relay as _vr
+
+        def fake_fc(path, payload, key, timeout=120):
+            if payload.get("onlyMainContent") is False:
+                return None, "relay:truncated-body"
+            return None, "http402"
+
+        with patch.object(_vr, "fc_api", side_effect=fake_fc), \
+             patch.object(site_boards, "_firecrawl_keys",
+                          return_value=["k1"]):
+            with pytest.raises(RuntimeError, match="http402"):
+                a._scrape()
+
+    def test_fleet_rotation_skips_dead_keys(self):
+        # [S54-A] THE dead-first-key incident pin: key[0] 402s (d=None),
+        # key[1] 402s, key[2] serves — the scrape must SUCCEED through
+        # the live key (the 4-week red gj lane was a live key sitting
+        # behind dead ones, invisible to the old single-key seam)
+        a = GoogleJobsAdapter("renogy", Config())
+        from jobsearch import vendor_relay as _vr
+        responses = [(None, "http402"), (None, "http402"),
+                     ({"success": True,
+                       "data": {"markdown": "# jobs"}}, "ok")]
+        calls: list = []
+
+        def fake_fc(path, payload, key, timeout=120):
+            calls.append(key)
+            return responses[len(calls) - 1]
+
+        with patch.object(_vr, "fc_api", side_effect=fake_fc), \
+             patch.object(site_boards, "_firecrawl_keys",
+                          return_value=["k-dead-1", "k-dead-2", "k-live"]):
+            md = a._scrape()
+        assert md == "# jobs"
+        assert calls == ["k-dead-1", "k-dead-2", "k-live"]
 
     def test_firecrawl_success_false_raises(self):
         # [S51] the seam moved: _scrape calls vendor_relay.fc_api (the
@@ -246,12 +311,17 @@ class TestHonestyDoctrine:
     def test_relay_transport_death_raises_loudly(self):
         # [S51] a dead relay must surface as a scrape failure (never a
         # silent direct fallback — the owner IP-hygiene directive)
+        # [S54-A] under rotation: EVERY key's transport death → the
+        # all-keys failure (the loud raise survives the fleet loop)
         a = GoogleJobsAdapter("renogy", Config())
         from jobsearch import vendor_relay as _vr
         with patch.object(_vr, "fc_api", return_value=(None,
-                                                       "relay:wrapper-http401")):
-            with pytest.raises(RuntimeError, match="relay"):
+                                                       "relay:wrapper-http401")), \
+             patch.object(site_boards, "_firecrawl_keys",
+                          return_value=["k1", "k2"]):
+            with pytest.raises(RuntimeError, match="relay") as ei:
                 a._scrape()
+        assert "all 2 fleet keys" in str(ei.value)
 
     def test_empty_markdown_raises(self):
         # [S51] seam-moved twin of the success=false pin

@@ -279,9 +279,21 @@ def _fc_scrape(payload: dict, timeout: int = 120) -> tuple[dict | None, str]:
     if not keys:
         return None, "no-key"
     from jobsearch.vendor_relay import fc_api  # noqa: PLC0415
+    # [S54-A] the truncated-body shrink ladder: the relay's 32KB inline
+    # cap cut the google-jobs L3 markdowns (~43KB) and the blob retrieval
+    # is 401 across the fleet — onlyMainContent=True keeps the job
+    # cards (10.6KB live-verified, anchors parse). Fires ONLY on the
+    # truncation verdict and only for markdown-scrape payloads whose
+    # onlyMainContent the caller has not pinned True already.
+    _shrunk = dict(payload)
+    can_shrink = ("markdown" in (payload.get("formats") or [])
+                  and not payload.get("onlyMainContent"))
     last = ""
     for k in keys:
         d, st = fc_api("/v2/scrape", payload, k, timeout=timeout)
+        if d is None and st == "relay:truncated-body" and can_shrink:
+            _shrunk["onlyMainContent"] = True
+            d, st = fc_api("/v2/scrape", _shrunk, k, timeout=timeout)
         if d is None:
             if st.startswith("relay:"):
                 return None, st               # relay transport dead —

@@ -176,6 +176,48 @@ class TestGuards:
 
 
 class TestFcApi:
+    def test_truncated_body_unrecoverable_is_distinct_verdict(
+            self, monkeypatch):
+        """[S54-A] the truncated-body wall: blob retrieval 401 across
+        the fleet (the sites live on other netlify accounts) → the
+        32KB cut prefix must be classified as relay:truncated-body —
+        NEVER parsed as the target's answer (the old path json.loads'd
+        the prefix and reported an un-actionable relay:bad-json)."""
+        _env(monkeypatch, NETLIFY_RELAY_URLS=",".join(B[:1]),
+             NETLIFY_RELAY_TOKEN="tok",
+             NETLIFY_RELAY_BLOBS_API="https://blobs.example/x",
+             NETLIFY_RELAY_ADMIN_TOKEN="adm")
+        monkeypatch.setattr(vr, "_blob_fetch", lambda *a, **kw: None)
+        # a CUT-mid-string firecrawl JSON prefix (32KB class)
+        cut_prefix = '{"success": true, "data": {"markdown": "# jo'
+        _relay_server(monkeypatch, [
+            (200, _wrapper({"status": 200,
+                            "inline_body": cut_prefix,
+                            "inline_body_truncated": True,
+                            "blob_key": "k1"})),
+        ])
+        d, st = vr.fc_api("/v2/scrape", {"url": "x"}, "fc-key")
+        assert d is None
+        assert st == "relay:truncated-body"
+
+    def test_truncated_body_with_working_blob_still_parses(
+            self, monkeypatch):
+        """The blob-retrieval success path is unchanged: the full body
+        comes back and parses (the kit redesign will restore this)."""
+        _env(monkeypatch, NETLIFY_RELAY_URLS=",".join(B[:1]),
+             NETLIFY_RELAY_TOKEN="tok",
+             NETLIFY_RELAY_BLOBS_API="https://blobs.example/x",
+             NETLIFY_RELAY_ADMIN_TOKEN="adm")
+        monkeypatch.setattr(vr, "_blob_fetch",
+                            lambda *a, **kw: b'{"success": true}')
+        _relay_server(monkeypatch, [
+            (200, _wrapper({"status": 200, "inline_body": "pre",
+                            "inline_body_truncated": True,
+                            "blob_key": "k1"})),
+        ])
+        d, st = vr.fc_api("/v2/scrape", {"url": "x"}, "fc-key")
+        assert d == {"success": True} and st == "ok"
+
     def test_relay_down_never_falls_back_to_direct(self, monkeypatch):
         """The owner IP-hygiene directive as a pin: with the relay
         configured, a dead relay = an honest failure — never a silent
