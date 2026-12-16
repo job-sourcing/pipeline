@@ -1,8 +1,8 @@
 {
  "label": "genai_recraft",
  "rows": 1,
- "kept": 0,
- "new": 1,
+ "kept": 1,
+ "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,

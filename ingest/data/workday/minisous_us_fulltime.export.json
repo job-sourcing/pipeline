@@ -1,9 +1,9 @@
 {
  "label": "minisous_us_fulltime",
  "rows": 610,
- "kept": 602,
- "new": 8,
- "ghosts_dropped": 28,
+ "kept": 610,
+ "new": 0,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
