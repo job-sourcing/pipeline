@@ -16,3 +16,9 @@ board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs
 board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
 (2026-12-16T11:12:48)
 
+board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed on all 18 fleet keys (last: http402) [per-key: fc-0d:http402, fc-c3:http402, fc-00:http402, fc-26:http402, fc-07:http402, fc-f5:http402, fc-24:http500, fc-7f:http402, fc-32:http402, fc-fc:http402, fc-d2:http402, fc-6e:http402, fc-14:http402, fc-27:http402, fc-22:http402, fc-bd:http402, fc-6c:http402, fc-9a:http402] — failing loudly, state untouched)
+(2026-12-16T11:30:04)
+
+board-watch govee_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:govee: firecrawl scrape failed on all 18 fleet keys (last: http402) [per-key: fc-0d:http402, fc-c3:http402, fc-00:http402, fc-26:http402, fc-07:http402, fc-f5:http402, fc-24:http500, fc-7f:http402, fc-32:http402, fc-fc:http402, fc-d2:http402, fc-6e:http402, fc-14:http402, fc-27:http402, fc-22:http402, fc-bd:http402, fc-6c:http402, fc-9a:http402] — failing loudly, state untouched)
+(2026-12-16T11:33:38)
+

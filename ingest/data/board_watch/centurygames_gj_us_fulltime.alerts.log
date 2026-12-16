@@ -20,3 +20,10 @@ board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError
 board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
 (2026-12-16T11:13:14)
 
+board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: http402) [per-key: fc-0d:http402, fc-c3:http402, fc-00:http402, fc-26:http402, fc-07:http402, fc-f5:http402, fc-24:http500, fc-7f:http402, fc-32:http402, fc-fc:http402, fc-d2:http402, fc-6e:http402, fc-14:http402, fc-27:http402, fc-22:http402, fc-bd:http402, fc-6c:http402, fc-9a:http402] — failing loudly, state untouched)
+(2026-12-16T11:31:05)
+
+Century Games board-watch 2026-12-16: +0 new, -1 gone (0 active [centurygames_gj_us_fulltime])
+GONE Bilingual Game Operations Support (first seen 2026-10-14)
+(2026-12-16T11:34:09)
+
