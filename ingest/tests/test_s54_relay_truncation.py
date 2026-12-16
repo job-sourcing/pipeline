@@ -44,6 +44,78 @@ import role_sweep as rs  # noqa: E402
 
 # ── 3. role_sweep._fc_scrape: the shrink ladder ─────────────────────────────
 
+class TestGtmExhaustiveness:
+    """[S54-C] the DMM-pattern audit round: the missing role classes
+    (the owner's "did we miss any roles, e.g. solution architect?" —
+    the architect was already CORE; the audit found the cloud-vendor
+    pre-sales namings + the renewal/tooling spine missing)."""
+
+    def test_solution_architect_is_core(self):
+        """The owner's named example — pinned: it was NEVER missing
+        (CORE #3); the exhaustive round keeps it verifiable."""
+        from jobsearch.rolefamilies import GTM_QUERY_CORE
+        assert "solutions architect" in GTM_QUERY_CORE
+
+    def test_the_new_tail_classes_present(self):
+        from jobsearch.rolefamilies import GTM_QUERY_TAIL
+        for q in ("customer engineer", "value engineer",
+                  "renewals manager", "customer success architect",
+                  "salesforce administrator", "crm administrator",
+                  "hubspot administrator", "presales manager",
+                  "technical program manager", "partner engineer",
+                  "marketing operations manager",
+                  "professional services manager"):
+            assert q in GTM_QUERY_TAIL, q
+
+    def test_new_gate_classes(self):
+        from jobsearch.rolefamilies import classify_gtm
+        for title, want in (("Customer Engineer", "gtm"),
+                            ("Value Engineer", "gtm"),
+                            ("Renewals Manager", "gtm"),
+                            ("Salesforce Administrator", "gtm"),
+                            ("Customer Success Architect", "gtm")):
+            fam, _ = classify_gtm(title)
+            assert fam == want, f"{title!r} → {fam}"
+
+    def test_nontech_deny_still_kills_the_new_classes(self):
+        from jobsearch.rolefamilies import classify_gtm
+        for title in ("Insurance Renewals Manager",
+                      "Real Estate Account Manager",
+                      "Pharmaceutical Sales Engineer"):
+            assert classify_gtm(title)[0] == "other", title
+
+    def test_query_gate_consistency_no_dead_queries(self):
+        """Every tail query must pass its own gate on its canonical
+        title (a query whose rows all die at the gate is wasted
+        spend — the DMM audit lesson)."""
+        from jobsearch.rolefamilies import classify_gtm
+        for q in GTTM_TAIL_CANONICAL:
+            fam, _ = classify_gtm(q.title())
+            assert fam in ("gtm", "adjacent"), (
+                f"{q!r} → {fam} (the query would never keep a row)")
+
+    def test_total_query_count(self):
+        from jobsearch.rolefamilies import (GTM_QUERY_CORE,
+                                            GTM_QUERY_TAIL)
+        assert len(GTM_QUERY_CORE) == 20
+        assert len(GTM_QUERY_TAIL) == 94
+        assert len(GTM_QUERY_CORE + GTM_QUERY_TAIL) == 114
+
+
+GTTM_TAIL_CANONICAL = [
+    "customer engineer", "technical solutions engineer",
+    "value engineer", "renewals manager", "customer success architect",
+    "salesforce administrator", "salesforce business analyst",
+    "crm administrator", "hubspot administrator", "presales manager",
+    "account manager saas", "business development manager saas",
+    "marketing operations manager", "professional services manager",
+    "growth marketing manager", "technical program manager",
+    "deal desk manager", "revops manager",
+    "customer success operations analyst", "partner engineer",
+]
+
+
+
 class TestRoleSweepShrinkLadder:
     def test_truncated_retry_with_only_main_content(self, monkeypatch):
         """The L3 google-jobs layer revival: the full-page markdown

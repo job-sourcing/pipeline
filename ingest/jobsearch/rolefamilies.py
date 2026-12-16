@@ -1083,12 +1083,19 @@ GTM_CORE = re.compile(
       | \b(?:technical\s+)?pre[-\s]?sales\s+
         (?:engineer|consultant|specialist|architect|manager)\b
       | \bsolutions?\s+(?:architect|consultant|specialist)\b
+      | \bcustomer\s+engineer\b
+      | \bvalue\s+engineer\b
       | \btechnical\s+account\s+manager\b
       | \b(?:customer|technical)?\s*success\s+
-        (?:engineer|manager|specialist|lead|director|operations)\b
+        (?:engineer|manager|specialist|lead|director|operations|architect)\b
       | \bsupport\s+engineer\b
       | \b(?:rev|revenue)\s*ops\b
       | \brevenue\s+operations\b
+      | \brenewals?\s+
+        (?:manager|specialist|analyst|director|operations)\b
+      | \b(?:salesforce|crm|hubspot)\s+
+        (?:administrator|admin|analyst|business\s+analyst|manager|developer|
+            engineer|consultant)\b
       | \bsales\s+(?:operations|ops|enablement|development)\b
       | \b(?:gtm|go[-\s]?to[-\s]?market)\s+
         (?:engineer|ops|operations|specialist|manager|director|lead|
@@ -1118,7 +1125,8 @@ GTM_ROLE_HEAD = re.compile(
             consultant|engineer|architect|representative|rep|
             associate|advis(?:or|er)|advocate|trainer|teacher|
             facilitator|enablement|operations|planner|program|
-            project|success|development|partner)\b""",
+            project|success|development|partner|administrator|
+            admin)\b""",
     re.I | re.VERBOSE)
 
 GTM_TOKEN_HEADS = re.compile(
@@ -1217,10 +1225,10 @@ GTM_QUERY_CORE = [
 ]
 
 GTM_QUERY_TAIL = [
-    # TAIL-60 (the rotating breadth — auto/4 = 15/week): pre-sales
+    # TAIL (the rotating breadth — auto/4 per week): pre-sales
     # depth, ops depth, partnerships/channel, CS ops, DevRel, the
     # SDR/AE ladder, PMM (grammar routes it adjacent — kept, never
-    # head-lined, per GTM_ADJACENT).
+    # head-lined, per GTM_ADJACENT). [S54-C] +19 exhaustiveness.
     "pre sales engineer",
     "pre sales consultant",
     "solutions consultant",
@@ -1295,6 +1303,30 @@ GTM_QUERY_TAIL = [
     "developer relations manager",
     "developer advocate",
     "customer experience operations manager",
+    # [S54-C] the exhaustiveness round (the owner's "did we miss any
+    # roles?" — the DMM-pattern audit): the cloud-vendor pre-sales
+    # namings, the renewal/tooling spine, the adjacent-band queries
+    # the gate already accepts but no query ever pulled.
+    "customer engineer",
+    "technical solutions engineer",
+    "value engineer",
+    "renewals manager",
+    "customer success architect",
+    "salesforce administrator",
+    "salesforce business analyst",
+    "crm administrator",
+    "hubspot administrator",
+    "presales manager",
+    "account manager saas",
+    "business development manager saas",
+    "marketing operations manager",
+    "professional services manager",
+    "growth marketing manager",
+    "technical program manager",
+    "deal desk manager",
+    "revops manager",
+    "customer success operations analyst",
+    "partner engineer",
 ]
 GTM_QUERY_VARIANTS = GTM_QUERY_CORE + GTM_QUERY_TAIL
 

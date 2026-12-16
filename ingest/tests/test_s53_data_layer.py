@@ -330,7 +330,7 @@ def test_gtm_registry_entry():
                                         "yc", "hn", "himalayas",
                                         "l0_bundle")
     assert len(spec["queries_core"]) == 20
-    assert 60 <= len(spec["queries_tail"]) <= 90
+    assert 74 <= len(spec["queries_tail"]) <= 110  # [S54-C] 94 after the exhaustiveness round
     assert "gtm" in FAMILIES
 
 
@@ -359,10 +359,25 @@ def test_gtm_gate_verdicts():
         "Demand Generation Manager": "gtm",
         "Sales Development Representative": "gtm",
         "Implementation Engineer": "gtm",
+        # [S54-C] the exhaustiveness round — the cloud-vendor
+        # pre-sales namings + the renewal/tooling spine
+        "Customer Engineer, Google Cloud": "gtm",
+        "Technical Solutions Engineer": "gtm",
+        "Value Engineer": "gtm",
+        "Renewals Manager": "gtm",
+        "Customer Success Architect": "gtm",
+        "Salesforce Administrator": "gtm",
+        "HubSpot Administrator": "gtm",
+        "CRM Business Analyst": "gtm",
+        "Partner Engineer": "gtm",
+        "Presales Manager": "gtm",
         # adjacent band
         "Product Marketing Manager": "adjacent",
         "Marketing Operations Manager": "adjacent",
         "Developer Advocate": "adjacent",
+        "Technical Program Manager": "adjacent",
+        "Growth Marketing Manager": "adjacent",
+        "Professional Services Manager": "adjacent",
     }
     for title, expected in cases.items():
         fam, _ev = classify_gtm(title)
