@@ -13,3 +13,9 @@ board-watch eveenergy_us_fulltime FAILED: LIST FAILED — nothing to diff; state
 board-watch eveenergy_us_fulltime FAILED: LIST FAILED — nothing to diff; state untouched (fail-safe)
 (2026-12-15T06:47:36)
 
+board-watch eveenergy_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:eveenergy: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2026-12-16T11:21:14)
+
+board-watch eveenergy_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:eveenergy: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 2/14
+(2026-12-16T11:47:37)
+
