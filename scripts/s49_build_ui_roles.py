@@ -56,10 +56,14 @@ DEFAULT_OUT = Path("/home/z/work/job-explorer/public/data")
 
 DEFAULT_FAMILY = "gen"
 # (id, label) — gen first: it is the default landing family (D3).
+# [S53-D] gtm joined AFTER its first sweep landed roles-gtm.json
+# (review R2 P1#6 sequencing: a FAMILY_META entry whose bundle is
+# missing bricks the whole UI ship — producers before consumers).
 FAMILY_META = [
     ("gen", "All Roles (Gen)"),
     ("pm", "Tech PM"),
     ("dmm", "DMM (Ads)"),
+    ("gtm", "GTM (Tech & Software)"),
 ]
 
 

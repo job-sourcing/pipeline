@@ -413,3 +413,25 @@ def test_jd_refetch_lane_carries_gtm():
 def test_mirror_fallbacks_carry_gtm():
     sh = MIRROR_SH.read_text()
     assert '"gtm"' in sh and "roles-gtm.json" in sh
+
+
+def test_jd_refetch_missing_bundle_guard(tmp_path, monkeypatch, capsys):
+    """[S53-D] a family leg before the family's first sweep lands its
+    bundle reports COMPLETE-with-zero, never crashes (the gtm run-1
+    case: the lane's gtm step fired while role-sweep-gtm run 1 was
+    still in flight — the F7 first-run-artifact class)."""
+    import sys as _sys
+    monkeypatch.setattr(jr, "BUNDLE", tmp_path / "roles-gtm.json")
+    monkeypatch.setattr(jr, "STATE",
+                        tmp_path / "jd_refetch_gtm_state.json")
+    monkeypatch.setattr(jr, "REPORT",
+                        tmp_path / "jd_refetch_gtm_report.md")
+    monkeypatch.setattr(jr, "CACHE", tmp_path / "jd_cache.d")
+    saved_argv = _sys.argv
+    _sys.argv = ["jd_refetch.py", "--family", "gtm"]
+    try:
+        rc = jr.main()
+    finally:
+        _sys.argv = saved_argv
+    assert rc == 0
+    assert "nothing to do" in capsys.readouterr().out

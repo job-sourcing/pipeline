@@ -475,6 +475,24 @@ def main() -> int:
         REPORT = REPORT.with_name(
             REPORT.name.replace("jd_refetch", "jd_refetch_emptyfill"))
 
+    # [S53-D] the missing-bundle guard: a family leg dispatched BEFORE
+    # the family's first sweep lands its bundle (the gtm run-1 case —
+    # the jd-refetch lane's gtm step fired while role-sweep-gtm run 1
+    # was still in flight) must report COMPLETE-with-zero, never crash
+    # (the F7 ledger-on-run-1 class: a first-run artifact that
+    # legitimately does not exist must not kill the lane and its
+    # if:always() checkpoint).
+    if not BUNDLE.exists():
+        print(f"[jd_refetch family={args.family}] no bundle at "
+              f"{BUNDLE} (the family's first sweep has not landed it "
+              f"yet) — nothing to do")
+        genv = os.environ.get("GITHUB_ENV")
+        if genv:
+            with open(genv, "a") as f:
+                f.write(f"JD_REFETCH_{args.family.upper()}=complete\n"
+                        f"JD_REFETCH_{args.family.upper()}"
+                        f"_REMAINING=0\n")
+        return 0
     jobs = _load_bundle()
     if args.only_source and not args.empty_fill:
         print("jd_refetch: --only-source is an empty-fill leg flag "
