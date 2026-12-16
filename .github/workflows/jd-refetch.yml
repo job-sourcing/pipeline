@@ -17,19 +17,24 @@ name: JD Refetch
 # dispatcher (checks BOTH keys — one dispatcher, no double-dispatch).
 #
 # Budget guards (the board-watch doctrine): 8min/150-row leg per
-# family; whole-job timeout 30 min (2 legs + install + checkpoint);
-# retrigger while either family is pending, capped 6 runs/day (each
-# run covers both families; date-keyed API count, stateless).
+# family; whole-job timeout 45 min (4 legs + install + checkpoint —
+# [S53-D] the gtm leg joined); retrigger while any family is pending,
+# capped 6 runs/day (each run covers all four families; date-keyed API
+# count, stateless).
 #
 # S41-R1 F7: FILE-LEVEL checkpoint paths ONLY. This lane owns EXACTLY:
-# jd_cache.jsonl, jd_refetch_state.json, jd_refetch_report.md (pm),
-# jd_refetch_gen_state.json, jd_refetch_gen_report.md (gen — [S51]
-# the W2a-3 gap: the gen twins were runner-ephemeral since the family
-# joined the lane; the cache is shared+durable, the state/report were
-# not).
+# jd_cache.d/shard-*.jsonl (S53-A: the shard store — the legacy
+# monolith path stays in the list, existence-guarded, for the
+# migration round only), jd_refetch_state.json, jd_refetch_report.md
+# (pm), jd_refetch_gen_state.json, jd_refetch_gen_report.md (gen —
+# [S51] the W2a-3 gap: the gen twins were runner-ephemeral since the
+# family joined the lane; the cache is shared+durable, the state/report
+# were not).
 # jd_refetch_dmm_state.json, jd_refetch_dmm_report.md (dmm — S42-R1
 # F2: the dmm attrition ledger must be checkpointed too, else it is
 # runner-ephemeral).
+# jd_refetch_gtm_state.json, jd_refetch_gtm_report.md (gtm — S53-D:
+# the fourth family's twins ride the same pattern).
 
 on:
   workflow_dispatch:
@@ -50,7 +55,10 @@ on:
     # (transport-aware target selection). RAISED to max 400 rows x 2
     # family legs ≈ 800/wk (the live backlog was ~2,555 — at the old
     # 130/wk it drained in 20 weeks; at 800/wk it is 3-4 weeks; the
-    # 30m timeout now fully used, firecrawl ≈ 3-5% of the fleet/week).
+    # firecrawl ≈ 3-5% of the fleet/week).
+    # [S53-D] the Saturday fc_relay slot covers all FOUR families;
+    # only pm/dmm take the 800s/400-row catch-up shape, gen/gtm ride
+    # the 480s daily-shape legs (the 45m timeout fits the whole job).
     - cron: "20 12 * * 6"   # Saturdays 12:20Z — fc_relay legs
 
 permissions:
@@ -64,7 +72,12 @@ concurrency:
 jobs:
   refetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # [S53-D] 30 → 45: the 4th family leg (gtm) makes the daily shape
+    # 4 x 480s legs + install + checkpoint ≈ 36 min; the Saturday
+    # fc_relay shape (pm/dmm at 800s) ≈ 43. The old 30m timeout would
+    # kill mid-leg runs and cancel the if:always() checkpoint (a
+    # whole leg's fetched rows lost — the R2 P0#2 catch).
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -137,10 +150,26 @@ jobs:
             --budget-seconds 480 \
             --max-rows "${{ github.event.inputs.max_rows || '150' }}"
 
+      - name: Run JD refetch leg (family=gtm)
+        # [S53-D] the fourth family — GTM tech/software roles ride the
+        # SAME lane pattern (sequential steps, one worktree, one
+        # single-writer cache checkpoint at the end; the shared cache
+        # accumulates all four legs).
+        env:
+          SLOT: ${{ github.event.schedule }}
+        run: |
+          T="${{ github.event.inputs.transport || 'direct' }}"
+          if [ "$SLOT" = "20 12 * * 6" ]; then T="fc_relay"; fi
+          python3 scripts/jd_refetch.py \
+            --family gtm \
+            --transport "$T" \
+            --budget-seconds 480 \
+            --max-rows "${{ github.event.inputs.max_rows || '150' }}"
+
       - name: Retrigger while backlog remains (cap 6 runs/day)
         # the pm step is the sole dispatcher: ANY family pending →
         # one dispatch (the next run re-covers all families)
-        if: env.JD_REFETCH_PM == 'pending' || env.JD_REFETCH_DMM == 'pending' || env.JD_REFETCH_GEN == 'pending'
+        if: env.JD_REFETCH_PM == 'pending' || env.JD_REFETCH_DMM == 'pending' || env.JD_REFETCH_GEN == 'pending' || env.JD_REFETCH_GTM == 'pending'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -168,9 +197,21 @@ jobs:
           # [S51] the gen twins join the checkpoint set — the gen leg's
           # attrition ledger was runner-ephemeral since W2a-3 (the cache
           # is shared+durable; the state/report were lost every run)
-          FILES="ingest/data/roles/jd_cache.jsonl ingest/data/roles/jd_refetch_state.json ingest/data/roles/jd_refetch_report.md ingest/data/roles/jd_refetch_dmm_state.json ingest/data/roles/jd_refetch_dmm_report.md ingest/data/roles/jd_refetch_gen_state.json ingest/data/roles/jd_refetch_gen_report.md"
+          # [S53-A] the SHARD STORE: the 8 shard files + the gtm twins
+          # [S53-D]. The legacy monolith path stays (existence-guarded)
+          # — harmless after the migration, REQUIRED on the migration
+          # round itself (the org's last monolith checkpoint).
+          FILES="ingest/data/roles/jd_cache.d/shard-0.jsonl ingest/data/roles/jd_cache.d/shard-1.jsonl ingest/data/roles/jd_cache.d/shard-2.jsonl ingest/data/roles/jd_cache.d/shard-3.jsonl ingest/data/roles/jd_cache.d/shard-4.jsonl ingest/data/roles/jd_cache.d/shard-5.jsonl ingest/data/roles/jd_cache.d/shard-6.jsonl ingest/data/roles/jd_cache.d/shard-7.jsonl ingest/data/roles/jd_cache.jsonl ingest/data/roles/jd_refetch_state.json ingest/data/roles/jd_refetch_report.md ingest/data/roles/jd_refetch_dmm_state.json ingest/data/roles/jd_refetch_dmm_report.md ingest/data/roles/jd_refetch_gen_state.json ingest/data/roles/jd_refetch_gen_report.md ingest/data/roles/jd_refetch_gtm_state.json ingest/data/roles/jd_refetch_gtm_report.md"
           for f in $FILES; do
-            if [ -e "$f" ]; then cp "$f" "/tmp/jd_state/$f"; fi
+            if [ -e "$f" ]; then
+              # [R1 P0#2] per-path mkdir: the shard files live one dir
+              # deeper (jd_cache.d) than the flat roles/ mkdir above —
+              # a flat `cp` under set -e would die on the first shard
+              # and lose the whole leg's rows (the 5-week lane-death
+              # precedent, re-armed).
+              mkdir -p "/tmp/jd_state/$(dirname "$f")"
+              cp "$f" "/tmp/jd_state/$f"
+            fi
           done
           git config user.name "jd-refetch-bot"
           git config user.email "actions@github.com"
@@ -180,6 +221,7 @@ jobs:
             git reset --hard origin/main
             for f in $FILES; do
               if [ -e "/tmp/jd_state/$f" ]; then
+                mkdir -p "$(dirname "$f")"
                 cp "/tmp/jd_state/$f" "$f"
               fi
             done

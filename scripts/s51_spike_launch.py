@@ -202,6 +202,7 @@ def supervise() -> None:
         r = subprocess.run(
             ["git", "add",
              "ingest/data/roles/jd_cache.jsonl",
+             "ingest/data/roles/jd_cache.d/",
              "ingest/data/roles/jd_spike/"],
             cwd=REPO, capture_output=True, text=True)
         r = subprocess.run(

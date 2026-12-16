@@ -83,8 +83,11 @@ def test_store_cap_equals_consult_read_cap():
 
 
 def test_write_cache_truncates_legacy_12k_rows(tmp_path, monkeypatch):
-    """Legacy rows normalize as they pass through any rewrite."""
-    cache = tmp_path / "jd_cache.jsonl"
+    """Legacy rows normalize as they pass through any rewrite.
+    [S53-A] the cache is the shard store — CACHE is the shard DIR and
+    the read-back is the store's own load (S52 pin semantics preserved:
+    truncation at MAX_FETCH_LEN through any rewrite)."""
+    cache = tmp_path / "jd_cache.d"
     monkeypatch.setattr(jr, "CACHE", cache)
     m = {
         "s|https://x/1": {"source": "s", "url": "https://x/1",
@@ -95,18 +98,23 @@ def test_write_cache_truncates_legacy_12k_rows(tmp_path, monkeypatch):
                           "desc_len": 500, "fetched_at": "2026-12-16"},
     }
     jr._write_cache(m)
-    rows = [json.loads(l) for l in
-            cache.read_text(encoding="utf-8").splitlines()]
-    assert len(rows) == 2
-    long_row = next(r for r in rows if r["url"] == "https://x/1")
+    back = jr._load_cache_map()
+    assert len(back) == 2
+    long_row = back["s|https://x/1"]
     assert len(long_row["desc"]) == 4200
     assert long_row["desc_len"] == 4200
 
 
 def test_write_cache_soft_guard_evicts_oldest_first(tmp_path, monkeypatch):
     """Over the soft cap → evict oldest-fetched_at first until <= target."""
-    cache = tmp_path / "jd_cache.jsonl"
+    cache = tmp_path / "jd_cache.d"
     monkeypatch.setattr(jr, "CACHE", cache)
+    # [S53-A] single-shard mode for this pin: the eviction semantics
+    # are PER SHARD now; with SHARD_N=1 the old GLOBAL semantics are
+    # exactly what the store exercises (one bucket = the old monolith
+    # compaction walk).
+    import jd_store  # noqa: PLC0415 — sys.path is set at module top
+    monkeypatch.setattr(jd_store, "SHARD_N", 1)
     # tiny thresholds for the test: soft 0.0002MB, target 0.00015MB,
     # hard 0.001MB — one row is ~300 bytes; build 3 rows where the
     # oldest is the big one.
@@ -124,9 +132,7 @@ def test_write_cache_soft_guard_evicts_oldest_first(tmp_path, monkeypatch):
                "fetched_at": "2026-12-15"}
     jr._write_cache({
         f"{r['source']}|{r['url']}": r for r in (big, recent, recent2)})
-    rows = [json.loads(l) for l in
-            cache.read_text(encoding="utf-8").splitlines()]
-    urls = {r["url"] for r in rows}
+    urls = {r["url"] for r in jr._load_cache_map().values()}
     assert "https://x/big" not in urls          # the oldest got evicted
     assert {"https://x/new", "https://x/new2"} <= urls
 
@@ -134,7 +140,7 @@ def test_write_cache_soft_guard_evicts_oldest_first(tmp_path, monkeypatch):
 def test_write_cache_hard_guard_fails_loudly(tmp_path, monkeypatch):
     """Past the hard cap after eviction → refuse to write (never commit
     an unpushable cache — GitHub's 100MB per-file limit)."""
-    cache = tmp_path / "jd_cache.jsonl"
+    cache = tmp_path / "jd_cache.d"
     monkeypatch.setattr(jr, "CACHE", cache)
     monkeypatch.setattr(jr, "_CACHE_SOFT_MB", 0.0002)
     monkeypatch.setattr(jr, "_CACHE_TARGET_MB", 0.00019)

@@ -796,7 +796,7 @@ def run(industry_slug: str, skip: str = "", budget_seconds: int = 2400,
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out_json = OUT_DIR / f"{industry_slug}.json"
-    out_json.write_text(json.dumps({
+    _payload = json.dumps({
         "ran_at": env["ran_at"], "industry": industry_slug,
         "envelope": env,
         "gates": gate_counts,
@@ -809,7 +809,20 @@ def run(industry_slug: str, skip: str = "", budget_seconds: int = 2400,
         # S47-B §6.4 (A2-10/F20): the per-query yield table
         "per_query": per_query,
         "jobs": kept, "headlined_rolled": rolled,
-    }, default=str, indent=1))
+    }, default=str, indent=1)
+    # [S53-A Class B] the wall-guard on the serialized string BEFORE
+    # the write (review R2: the artifact regenerates weekly and tracks
+    # the universe — home_services_us.json was 33.1MB 2026-12-16; the
+    # guard makes an unbounded universe growth LOUD instead of a slow
+    # 100MB push rejection weeks later).
+    _payload_b = _payload.encode("utf-8")
+    if len(_payload_b) > 90 * 1048576:
+        raise SystemExit(
+            f"[{industry_slug}] REFUSING to write {out_json.name} at "
+            f"{len(_payload_b) / 1048576:.1f}MB — past the 90MB wall "
+            f"guard (GitHub's 100MB per-file limit). Bound the "
+            f"projection before re-running.")
+    out_json.write_text(_payload)
 
     lines = [
         f"# {ind['display']} — industry sweep report",

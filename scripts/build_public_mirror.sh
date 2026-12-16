@@ -205,7 +205,9 @@ try:
     prefixes = tuple(f["quartet_prefix"] for f in FAMILIES.values()
                      if f.get("quartet_prefix"))
 except Exception:
-    prefixes = ("pm", "dmm", "gen")             # full-list fallback
+    prefixes = ("pm", "dmm", "gen", "gtm")       # full-list fallback
+    # [S53-D] gtm joins the full-list fallback (a partial tuple here
+    # re-arms the 7th S35 incident for roles-gtm.json)
 for prefix in prefixes:
     def ran_at(base, p=prefix):
         try:
@@ -253,50 +255,28 @@ fi
 # NOT cover it. UNCONDITIONAL union-merge by (source,url) key, newest
 # fetched_at wins (the ats_seed verdict-merge precedent). Must run
 # BEFORE the forward rsync so the rsync carries the merged superset.
-if [ -e "$DEST/ingest/data/roles/jd_cache.jsonl" ]; then
+# [S53-A] the merge is SHARD-NATIVE now (scripts/jd_cache_merge.py —
+# jd_cache.d/shard-*.jsonl via jd_store.write_map). The old inline
+# heredoc was monolith-only: its trigger `[ -e jd_cache.jsonl ]` goes
+# false on the org side after the migration and the merge would
+# silently NEVER run again (review R1 P0#1 — the S35-class
+# recurrence, one level up). Trigger: shard dir OR legacy monolith.
+if [ -d "$DEST/ingest/data/roles/jd_cache.d" ] \
+   || [ -e "$DEST/ingest/data/roles/jd_cache.jsonl" ]; then
   mkdir -p "$SRC/ingest/data/roles"
-  python3 - "$DEST" "$SRC" <<'PYJD'
-import json, os, sys
-dest, src = sys.argv[1], os.path.join(sys.argv[2], "ingest/data/roles/jd_cache.jsonl")
-dp = os.path.join(dest, "ingest/data/roles/jd_cache.jsonl")
-def load(p):
-    m = {}
-    if os.path.exists(p):
-        for line in open(p):
-            line = line.strip()
-            if not line:
-                continue
-            try:
-                d = json.loads(line)
-            except json.JSONDecodeError:
-                continue
-            k = f"{d.get('source','')}|{d.get('url','')}"
-            prev = m.get(k)
-            if not prev or d.get("fetched_at","") >= prev.get("fetched_at",""):
-                m[k] = d
-    return m
-merged = load(dp)
-arch = load(src)
-added = 0
-for k, d in arch.items():
-    prev = merged.get(k)
-    if not prev or d.get("fetched_at","") >= prev.get("fetched_at",""):
-        merged[k] = d
-        added += 1
-# [W2c-9/A3-F9] atomic rewrite: a concurrently-consulting sweep must
-# never read a torn cache — write the merged superset to a temp file
-# in the same dir, then os.replace (the lanes' own tmp+replace doctrine).
-_tmp = src + ".tmp"
-with open(_tmp, "w") as f:
-    for d in sorted(merged.values(), key=lambda x: (x.get("source",""), x.get("url",""))):
-        f.write(json.dumps(d, ensure_ascii=False) + "\n")
-os.replace(_tmp, src)
-print(f"[jd-cache-sync] union-merge: org={len(load(dp))} archive={len(arch)} "
-      f"→ merged={len(merged)} (archive-side contributions kept: {added})")
-PYJD
-  (cd "$SRC" && git add ingest/data/roles/jd_cache.jsonl && \
-    git diff --cached --quiet || \
-    git commit -q -m "jd_cache union-merge from org runtime (S41-R1 F6 — unconditional, both-sided writer)")
+  python3 "$SRC/scripts/jd_cache_merge.py" \
+      --dest "$DEST" --src "$SRC"
+  (
+    cd "$SRC" \
+    && if [ -d ingest/data/roles/jd_cache.d ]; then
+         git add ingest/data/roles/jd_cache.d
+       fi \
+    && if [ -e ingest/data/roles/jd_cache.jsonl ]; then
+         git add ingest/data/roles/jd_cache.jsonl
+       fi \
+    && git diff --cached --quiet \
+    || git commit -q -m "jd_cache union-merge from org runtime (S53-A shard-native; S41-R1 F6 — unconditional, both-sided writer)"
+  )
 fi
 # S41 Strategy-2 (S35 rule 4th check — the lesson APPLIED proactively):
 # the industry sweep's artifacts (ingest/data/industry/<slug>.json +
@@ -465,7 +445,8 @@ except Exception:
     # family set, never the pre-gen partial tuple — a partial tuple
     # here re-arms the 7th S35 incident (roles-gen.json rsync-deleted)
     fam_files = ("roles-pm.json", "roles-dmm.json",
-                 "roles-gen.json")   # full-list fallback
+                 "roles-gen.json",
+                 "roles-gtm.json")   # full-list fallback [S53-D]
 for fam_file in fam_files:
     env_file = fam_file.replace("roles-", "").replace(".json", "_envelope.json")
     df = os.path.join(dest, f"ingest/data/ui/{fam_file}")
@@ -490,7 +471,7 @@ PYEOF
   # every family's ui_file is newest-wins-gated above — the rsync
   # excludes derive from the SAME registry (never rsync-deleted again)
   _uiexcl=$(python3 -c 'import sys,os; sys.path.insert(0, os.path.join(os.environ.get("MIRROR_SRC","."),"ingest")); from jobsearch.rolefamilies import FAMILIES; print(" ".join("--exclude="+v["ui_file"] for v in FAMILIES.values() if v.get("ui_file")))' 2>/dev/null || true)
-  [ -n "$_uiexcl" ] || _uiexcl="--exclude=roles-pm.json --exclude=roles-dmm.json --exclude=roles-gen.json"  # [W2a-19] full-list fallback
+  [ -n "$_uiexcl" ] || _uiexcl="--exclude=roles-pm.json --exclude=roles-dmm.json --exclude=roles-gen.json --exclude=roles-gtm.json"  # [W2a-19] full-list fallback [S53-D gtm added]
   rsync -a --delete $_uiexcl \
       "$DEST"/ingest/data/ui/ "$SRC"/ingest/data/ui/
   (cd "$SRC" && git add ingest/data/ui 2>/dev/null && \
@@ -676,7 +657,7 @@ else
   # this catches the entire 10-incident S35 class mechanically.
   DELS=$(git diff --cached --name-status | awk '$1 ~ /^D/' | wc -l)
   DANGER=$(git diff --cached --name-status | awk '$1 ~ /^D/ {print $2}' \
-    | grep -cE '\.(state\.jsonl|newposts\.jsonl|export\.json|quarantine\.json)$' || true)
+    | grep -cE '\.(state\.jsonl|newposts\.jsonl|export\.json|quarantine\.json)$|jd_cache\.d/shard-[0-9]+\.jsonl$' || true)
   echo "[tripwire] staged deletions: ${DELS} (protected-class: ${DANGER})"
   if [ "${DELS}" -gt 20 ] || [ "${DANGER}" -gt 0 ]; then
     echo "FAIL: mirror round wants to delete ${DELS} file(s) (${DANGER} protected-class) — aborting BEFORE push (see the S35 class: an unhandled org-side artifact class). Inspect with: git -C $DEST diff --cached" >&2

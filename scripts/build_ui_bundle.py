@@ -22,7 +22,11 @@ import argparse
 import csv
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import jd_store  # noqa: E402 — [S53-A] the wall-guard helper
 
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "ingest" / "data" / "workday"
@@ -169,6 +173,9 @@ _GEO_CANON = {
 # the adapter, never here.
 _COMPANY_KEY_ALIAS = {
     "riotgames": "riot-games",
+    "neteasegames": "netease-games",   # [S53] the S38 census catch: the
+    # greenhouse board label slugged 'neteasegames' vs the multi-source
+    # 'netease-games' — concatenation-equivalent keys in the corpus view
     "alibaba": "alibaba-group",
     "beigene": "beone-medicines",
     "haier": "ge-appliances",
@@ -344,29 +351,37 @@ def main() -> int:
         "companies": sorted(companies, key=lambda c: -c["rows"]),
         "facets": {k: sorted(v) for k, v in facets.items()},
     }
+
+    # [S53-A Class B] the wall-guards: jobs.json and every per-company
+    # desc/{cid}.json are regen'd projections — guard each serialized
+    # payload BEFORE the write (the explorer side ships these files
+    # too; a >100MB file would brick the UI repo's pushes). 90MB with
+    # honest margin (atomic full writes, no mid-write append).
+    _jobs_payload = json.dumps(
+        {"snapshotDate": index["snapshotDate"], "jobs": jobs},
+        ensure_ascii=False)
+    jd_store.guard_bytes(_jobs_payload, "jobs.json")
     (out / "index.json").write_text(
         json.dumps(index, ensure_ascii=False), encoding="utf-8")
-    (out / "jobs.json").write_text(
-        json.dumps({"snapshotDate": index["snapshotDate"], "jobs": jobs},
-                   ensure_ascii=False), encoding="utf-8")
+    (out / "jobs.json").write_text(_jobs_payload, encoding="utf-8")
+    _desc_payloads: list[tuple[Path, str]] = []
     for cid, rows in descs.items():
-        (out / "desc" / f"{cid}.json").write_text(
-            json.dumps({"companyId": cid, "rows": rows},
-                       ensure_ascii=False), encoding="utf-8")
+        _dp = json.dumps({"companyId": cid, "rows": rows},
+                         ensure_ascii=False)
+        jd_store.guard_bytes(_dp, f"desc/{cid}.json")
+        _desc_payloads.append((out / "desc" / f"{cid}.json", _dp))
+    for p, _dp in _desc_payloads:
+        p.write_text(_dp, encoding="utf-8")
 
     # durable mirror into the research repo
     ui_dir = REPO / "ingest" / "data" / "ui"
     ui_dir.mkdir(parents=True, exist_ok=True)
     (ui_dir / "index.json").write_text(
         json.dumps(index, ensure_ascii=False), encoding="utf-8")
-    (ui_dir / "jobs.json").write_text(
-        json.dumps({"snapshotDate": index["snapshotDate"], "jobs": jobs},
-                   ensure_ascii=False), encoding="utf-8")
+    (ui_dir / "jobs.json").write_text(_jobs_payload, encoding="utf-8")
     (ui_dir / "desc").mkdir(exist_ok=True)
-    for cid, rows in descs.items():
-        (ui_dir / "desc" / f"{cid}.json").write_text(
-            json.dumps({"companyId": cid, "rows": rows},
-                       ensure_ascii=False), encoding="utf-8")
+    for p, _dp in _desc_payloads:
+        (ui_dir / p.name).write_text(_dp, encoding="utf-8")
     # review P2-6: desc orphans for vanished companies accumulate
     # forever — prune to the current corpus ids
     for f in (ui_dir / "desc").glob("*.json"):

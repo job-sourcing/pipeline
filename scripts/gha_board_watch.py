@@ -153,6 +153,46 @@ def _append_jsonl(path: Path, recs: list[dict]) -> None:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
+# [S53-A] the rolling-trim law for append-only event logs: soft 24MB
+# → keep the newest ~20MB of COMPLETE lines (a torn tail line from a
+# crash-mid-append is dropped — it was unreadable anyway). Newest =
+# the TAIL of the file (append order). Atomic replace; S13 split("\n").
+_TRIM_SOFT_MB = 24
+_TRIM_TARGET_MB = 20
+
+
+def _trim_rolling_jsonl(path: Path,
+                        soft_mb: float = _TRIM_SOFT_MB,
+                        target_mb: float = _TRIM_TARGET_MB) -> bool:
+    if not path.exists():
+        return False
+    size = path.stat().st_size
+    if size <= soft_mb * 1048576:
+        return False
+    text = path.read_text(encoding="utf-8")
+    lines = text.split("\n")
+    # drop a trailing torn line + the empty split artifact
+    if lines and lines[-1] == "":
+        lines = lines[:-1]
+    keep: list[str] = []
+    acc = 0
+    for line in reversed(lines):       # newest-first accumulation
+        sz = len(line.encode("utf-8")) + 1
+        if keep and acc + sz > target_mb * 1048576:
+            break
+        if not line.strip():            # interior blank — drop
+            continue
+        acc += sz
+        keep.append(line)
+    keep.reverse()                       # restore append order
+    _atomic_write(path, "\n".join(keep) + "\n" if keep else "")
+    print(f"[trim] {path.name}: {size / 1048576:.1f}MB → "
+          f"{acc / 1048576:.1f}MB (kept newest "
+          f"{len(keep)} lines, dropped {len(lines) - len(keep)})",
+          flush=True)
+    return True
+
+
 def _load_jsonl(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -1760,6 +1800,18 @@ def run_watch(w: dict, cfg: Config) -> str:
         except Exception as exc:   # additive feature — never fatal
             print(f"[watch:{label}] re-corroborate pass skipped: "
                   f"{type(exc).__name__}: {exc}", file=sys.stderr)
+
+    # [S53-A Class B] the rolling trims — newposts.jsonl and
+    # reposts.jsonl are APPEND-ONLY per-label event logs (unbounded by
+    # design; the biggest was 13.9MB 2026-12-16 — years from GitHub's
+    # 100MB per-file wall, but the wall law says never rely on slow
+    # growth). Trim to the newest ~20MB when a file crosses 24MB:
+    # the CSV exports are the permanent record; the feed needs only
+    # the recent window (the lag pass reads RECORROBORATE_DAYS=2 of
+    # history — a 20MB tail cannot starve it). S13 law: split("\n"),
+    # never splitlines(); atomic replace, never in-place truncate.
+    for _suffix in ("newposts", "reposts"):
+        _trim_rolling_jsonl(WATCH_DIR / f"{label}.{_suffix}.jsonl")
 
     # S37-W1 (D-S37-1 A1 / review P0-1): the corroboration freeze made
     # DURABLE. A blocked LinkedIn index used to be an ephemeral stderr

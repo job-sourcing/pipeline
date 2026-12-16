@@ -274,9 +274,15 @@ class TestLanePlumbing:
     def test_mirror_industry_handler_is_dir_wide(self):
         sh = (_REPO / "scripts/build_public_mirror.sh").read_text()
         # new slugs flow through the existing dir-wide handler
-        # [9th-incident] --update required: the plain -a was org-wins-
-        # ALWAYS (the craigslist redaction resurrection class)
-        assert 'rsync -a --update "$DEST"/ingest/data/industry/' in sh
+        # [9th-incident fix, S52-C hardening] the mtime --update gate
+        # was replaced by the CONTENT+stamp-gated PYIND handler (the
+        # mtime gate degenerates on fresh clones — every file reads
+        # newer; the pin holds the CURRENT shape: dir-wide python
+        # handler, stamp-gated, ships content diffs)
+        assert 'python3 - "$DEST/ingest/data/industry" ' \
+            '"$SRC/ingest/data/industry" <<' + "'PYIND'" in sh
+        assert "def stamp(p):" in sh
+        assert "industry-back-sync" in sh
 
     def test_all_lane_yml_run_blocks_are_valid_bash(self):
         # the run-8 lesson: `done` mistyped `fi` in a checkpoint loop
@@ -386,8 +392,10 @@ class TestRefetchFamily:
             "JD_REFETCH_DMM=", "")
 
     def test_atomic_cache_write(self, tmp_path, monkeypatch):
+        # [S53-A] CACHE is the shard DIR now — the atomic-write law is
+        # the STORE's (per-shard tmp+os.replace, all-or-nothing)
         monkeypatch.setattr(jr, "CACHE",
-                            tmp_path / "sub" / "jd_cache.jsonl")
+                            tmp_path / "sub" / "jd_cache.d")
         jr._write_cache({
             "a|u": {"source": "a", "url": "u", "status": "ok",
                     "desc": "x", "desc_len": 1,
@@ -397,9 +405,11 @@ class TestRefetchFamily:
         assert not any(
             p.name.endswith(".tmp")
             for p in tmp_path.rglob("*"))
-        assert json.loads(
-            (tmp_path / "sub" / "jd_cache.jsonl"
-             ).read_text().splitlines()[0])["status"] == "ok"
+        # [S53-A] the store writes ALL 8 shard files (7 of them empty —
+        # a stable git-add surface for the lane checkpoint); the
+        # roundtrip read goes through the LOADER, not one shard file
+        back = jr._load_cache_map()
+        assert back["a|u"]["status"] == "ok"
 
     def test_thick_floor_pinned(self):
         # re-pin the owner doctrine at the S42 layer: >=1k = has the JD

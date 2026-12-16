@@ -1,0 +1,157 @@
+name: Role Sweep GTM (weekly)
+
+# [S53-D] family #4 — GTM tech/software roles through the STANDARDIZED
+# family engine (the dmm clone): same sweep machinery, same reachable
+# sources, same sector grades, same checkpoint SOP. The locked
+# endpoints (talent/muse/wwr/yc/hn/himalayas + the PM-only l0 bundle)
+# are skipped and recorded in the envelope as locked_endpoints — an
+# honest 0, never a silent 0.
+#
+# Cadence: weekly MONDAY 13:00Z (review R2 P0#1: Thu 13:00Z is gen's
+# t1a slot — Tue/Wed/Thu/Sat 13:00Z are all taken; Monday is the free
+# slot, verified across all 27 cron expressions in the fleet).
+# Independent concurrency group — parallel runners by design. The
+# family-registry queries: 20 core + 74 tail (the auto/4 rotation =
+# ~19 tail/week, full tail coverage every 4 weeks, every run bounded).
+# Runtime ≈ the dmm sweep minus the locked sources: ~15-20 min.
+# timeout 90 (adzuna 20 queries × 10pg + jobspy 20q100 headroom).
+#
+# Artifacts (file-level checkpoint — the F7 doctrine): gtm_inventory
+# .csv / gtm_dropped.csv / gtm_envelope.json / gtm_coverage.json +
+# ui/roles-gtm.json + the roles:gtm drift ledger entry. Mirror: the
+# F15 per-family back-sync handlers are FAMILIES-registry-driven (the
+# S53-D fallback tuples updated in the same change).
+
+on:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "core + tail queries (the monthly mode, on demand)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 13 * * 1"    # Mondays 13:00Z — core-20 + the weekly
+    # tail-bucket rotation (the F6 law): auto/4 over the TAIL-74 —
+    # ~19 tail queries/week, full coverage every 4 weeks, every run
+    # bounded (no single 94-query run could finish inside 90m).
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: role-sweep-gtm
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Materialize ingest/.env from secret (S47 fleet wiring)
+        # The firecrawl KEY FLEET lives in INGEST_ENV (vault blob
+        # carries FIRECRAWL_KEYS since 2026-10-24); single-secret lanes
+        # were fleet-blind — gj/builtin/usajobs/zip/glassdoor dark at a
+        # dead key[0] while 3 funded keys idle (S47-A1/A2-1 audit).
+        env:
+          INGEST_ENV: ${{ secrets.INGEST_ENV }}
+        run: |
+          if [ -n "$INGEST_ENV" ]; then
+            printf '%s\n' "$INGEST_ENV" > ingest/.env
+            echo "ingest/.env materialized ($(wc -l < ingest/.env) lines)"
+          else
+            echo "::warning::INGEST_ENV secret not set — running with the per-secret env fallback"
+          fi
+
+
+      - name: Install pipeline + jobspy extra
+        run: pip install -e "ingest[jobspy]" curl_cffi
+
+      - name: Run role sweep (family gtm)
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_API_KEY: ${{ secrets.ADZUNA_API_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          CAREERJET_API_KEY: ${{ secrets.CAREERJET_API_KEY }}
+          CAREERJET_REFERER: ${{ secrets.CAREERJET_REFERER }}
+          FINDWORK_API_KEY: ${{ secrets.FINDWORK_API_KEY }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_USER_AGENT: ${{ secrets.USAJOBS_USER_AGENT }}
+          FULL_SWEEP: ${{ github.event.schedule == '0 13 * * 1' || (github.event_name == 'workflow_dispatch' && inputs.full) }}
+        run: |
+          set -e
+          ARGS="--family gtm"
+          if [ "$FULL_SWEEP" = "true" ]; then
+            ARGS="$ARGS --full"
+            if [ "${{ github.event.schedule }}" = "0 13 * * 1" ]; then
+              # the weekly schedule: the rotating 4-week tail window
+              # (the F6 tail-bucket rotation — every run bounded)
+              ARGS="$ARGS --query-window auto/4"
+            else
+              # [W2a-18, applied at clone time] a manual dispatch
+              # --full is windowed TOO (auto/2) — no single
+              # unbounded 94-query run ever fires.
+              ARGS="$ARGS --query-window auto/2"
+            fi
+          fi
+          # the family seed: unions the PRIOR gtm envelope (run 1 has
+          # none — sweep records ok:skipped per F17); pm's roles-pm
+          # union is deliberately NOT consulted (family isolation)
+          python3 scripts/role_sweep.py $ARGS \
+            --seed-envelope ingest/data/ui/roles-gtm.json
+
+      - name: Drift audit (rides the same lane — roles:* glob)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRIFT_REPO: job-sourcing/pipeline
+        run: python3 scripts/drift_alert.py || true
+
+      - name: Checkpoint artifacts to git (race-proof, file-level — F7)
+        if: always()
+        run: |
+          set -e
+          mkdir -p /tmp/sweep_state
+          PATHS="ingest/data/roles/gtm_inventory.csv ingest/data/roles/gtm_dropped.csv ingest/data/roles/gtm_envelope.json ingest/data/roles/gtm_coverage.json ingest/data/ui/roles-gtm.json ingest/data/board_watch/roles:gtm.runs.jsonl ingest/data/board_watch/drift_baseline.json"
+          for p in $PATHS; do
+            if [ -e "$p" ]; then
+              mkdir -p "/tmp/sweep_state/$(dirname $p)"
+              cp -r "$p" "/tmp/sweep_state/$p" 2>/dev/null || true
+            fi
+          done
+          git config user.name "role-sweep-bot"
+          git config user.email "actions@github.com"
+          push_ok=0
+          for i in 1 2 3; do
+            git fetch origin || true
+            git reset --hard origin/main
+            for p in $PATHS; do
+              if [ -e "/tmp/sweep_state/$p" ]; then
+                cp "/tmp/sweep_state/$p" "$p"
+              fi
+            done
+            # F7 lesson: existence-guarded add — a pathspec for a
+            # file that legitimately does not exist on run 1 exits 128
+            # under set -e and kills the checkpoint
+            for f in ingest/data/roles/gtm_inventory.csv ingest/data/roles/gtm_dropped.csv ingest/data/roles/gtm_envelope.json ingest/data/roles/gtm_coverage.json ingest/data/ui/roles-gtm.json "ingest/data/board_watch/roles:gtm.runs.jsonl" ingest/data/board_watch/drift_baseline.json; do
+              if [ -e "$f" ]; then git add "$f"; fi
+            done
+            if git diff --cached --quiet; then
+              push_ok=1; break
+            fi
+            git commit -m "role-sweep-gtm checkpoint [skip ci]"
+            if git push; then push_ok=1; break; fi
+            sleep 5
+          done
+          if [ "$push_ok" != "1" ]; then
+            echo "::error::role-sweep-gtm checkpoint push failed after 3 attempts — state rescued in /tmp"
+            exit 1
+          fi

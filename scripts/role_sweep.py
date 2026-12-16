@@ -54,7 +54,12 @@ REPO = Path(__file__).resolve().parent.parent
 # ids whose basis embeds the mutable 'posted' (S41-R1 F2); every
 # addressable pending row has a url. The cache is written by the
 # jd-refetch lane (or any local leg — transport-agnostic, committed).
-_JD_CACHE_PATH = REPO / "ingest/data/roles/jd_cache.jsonl"
+_JD_CACHE_PATH = REPO / "ingest/data/roles/jd_cache.d"
+# [S53-A] the shard dir (jd_store.load_map accepts a dir OR a legacy
+# monolith file — the migration window is read-compatible both ways;
+# industry_sweep rides THIS seam unchanged). _JD_CACHE stays the
+# module memo (tests reset it via {}), and the loader still re-reads
+# only when the memo is empty.
 _JD_CACHE: dict[str, dict] = {}
 _STOP = frozenset(
     ("the and for with your you our that this from are have will "
@@ -69,28 +74,15 @@ def _jd_cache_key(source: str, url: str) -> str:
 
 
 def _load_jd_cache() -> dict[str, dict]:
-    """Idempotent load (the sweep calls once; tests reset via reload)."""
+    """Idempotent load (the sweep calls once; tests reset via reload).
+    [S53-A] delegates to the shard store — reads
+    jd_cache.d/shard-*.jsonl (+ unions the legacy monolith when it
+    still exists). The module memo stays: one load per sweep run."""
     global _JD_CACHE
     if _JD_CACHE:
         return _JD_CACHE
-    if _JD_CACHE_PATH.exists():
-        try:
-            for line in _JD_CACHE_PATH.read_text().splitlines():
-                line = line.strip()
-                if not line:
-                    continue
-                try:
-                    d = json.loads(line)
-                except json.JSONDecodeError:
-                    continue
-                k = _jd_cache_key(d.get("source", ""), d.get("url", ""))
-                prev = _JD_CACHE.get(k)
-                # union-merge: newest fetched_at wins per key
-                if not prev or (d.get("fetched_at", "")
-                                >= prev.get("fetched_at", "")):
-                    _JD_CACHE[k] = d
-        except OSError:
-            pass
+    import jd_store  # noqa: PLC0415 — scripts-dir sibling
+    _JD_CACHE = jd_store.load_map(_JD_CACHE_PATH)
     return _JD_CACHE
 
 
@@ -163,7 +155,14 @@ _T1B_METROS = ("Irvine", "Riverside", "Fresno",
 # the B4 lane (§3.4/§3.7): the adzuna category param + the per-row tag
 # stamp apply to gen/dmm ONLY — pm keeps the S41 identity doctrine
 # (bit-identical default behavior, no param, no stamp)
-_B4_FAMILIES = ("gen", "dmm")
+# [S53-D] gtm joins the B4 set (review R2 P0#3): findwork
+# multi-query (the full-JD source — without it only queries[0]
+# hits it, the S47-F17 regression), zip/glassdoor roster,
+# geoTier stamps, salary bands, smb_signal. The dmm/gen
+# behaviors are role-agnostic seams that a "dmm clone" family
+# must inherit or silently lose 2 high-yield sources + salary
+# data + full-JD coverage on 19/20 core queries.
+_B4_FAMILIES = ("gen", "dmm", "gtm")
 
 
 def _geo_tier_config(tier: str, family: str) -> dict:
@@ -2031,6 +2030,10 @@ COMPANY_KEY_VARIANTS = {
     "johnson-and-johnson": "johnson-johnson",
     "jpmorgan-chase-co": "jpmorgan-chase", "meta-platforms": "meta",
     "metasense-inc": "metasense", "microsoft-corporation": "microsoft",
+    "neteasegames": "netease-games",   # [S53] the S38 census catch:
+    # two source spellings (NetEase Games / NetEaseGames) slugged to
+    # concatenation-equivalent keys — the census pin flagged the
+    # live bundle; the variant map is the designed fix seam
     "mmd-services-inc": "mmd-services", "motive-technologies": "motive",
     "mutual-of-enumclaw-insurance-company": "mutual-of-enumclaw",
     "noblesoft-technologies-inc": "noblesoft-technologies",
@@ -3292,14 +3295,27 @@ def sweep(queries: list[str], skip_gj: bool = False,
               f"files stay complete", flush=True)
     ui_rows.sort(key=lambda x: (_sen_order.get(x["seniority"], 4),
                                 x["postedOn"] or ""))
-    _write_atomic(UI_DIR / spec["ui_file"], json.dumps({
+    _bundle_payload = json.dumps({
         "snapshotDate": today, "rows": len(ui_rows),
         "envelope": {**{k: v for k, v in env.items()
                          if k not in ("queries",)},
                      "rowsKept": len(ui_rows),
                      "rowsDroppedOld": dropped_old},
         "jobs": ui_rows,
-    }, default=str).encode())
+    }, default=str).encode()
+    # [S53-A Class B] the writer wall-guard: the row cap above is the
+    # primary bound (20k rows ≈ 64MB); this is the BACKSTOP that the
+    # committed file can never approach GitHub's 100MB per-file limit
+    # even if row width grows (jd desc 4k × 20k rows + envelope).
+    # 90MB not 97: no append-in-mid-write here (atomic full write),
+    # so the margin is honest.
+    if len(_bundle_payload) > 90 * 1048576:
+        raise SystemExit(
+            f"[sweep] REFUSING to write {spec['ui_file']} at "
+            f"{len(_bundle_payload) / 1048576:.1f}MB — past the 90MB "
+            f"wall guard (GitHub's 100MB per-file limit). Lower the "
+            f"row cap or trim the projection before re-running.")
+    _write_atomic(UI_DIR / spec["ui_file"], _bundle_payload)
 
     print(f"[sweep] kept {len(merged)} (dropped {len(dropped)}, "
           f"merges {counters['dedup_merge']}, family_other "
@@ -3362,8 +3378,9 @@ def main() -> int:
                          "9-min-chunk rule: t3 US-wide at 30 queries = "
                          "10+ min fetch alone)")
     ap.add_argument("--family", default="pm",
-                    help="role family slug (pm, dmm, gen — the S41 "
-                         "registry; gen/dmm are the B4 catch-all lanes)")
+                    help="role family slug (pm, dmm, gen, gtm — the "
+                         "S41 registry + S53-D gtm; gen/dmm/gtm are "
+                         "the B4 catch-all lanes)")
     ap.add_argument("--gj-only", action="store_true",
                     help="the firecrawl recovery probe (L3 only)")
     ap.add_argument("--skip", default="",

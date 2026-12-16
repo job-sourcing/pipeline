@@ -42,8 +42,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import jd_store  # noqa: E402 — [S53-A] the wall-guard helper
 
 REPO = Path(__file__).resolve().parent.parent          # job-sourcing-research
 DEFAULT_FROM = REPO / "ingest" / "data" / "ui"
@@ -102,8 +106,18 @@ def build_family(src: Path, fam: str, label: str, out_dir: Path,
     out["family"] = {"id": fam, "label": label}  # additive (S49-D (c))
 
     out_path = out_dir / f"roles-{fam}.ui.json"
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    payload = json.dumps(out, ensure_ascii=False,
+                         separators=(",", ":"))
+    # [S53-A Class B] the wall-guard + the atomic write: this file
+    # SHIPS to the explorer repo too — a >100MB projection would
+    # brick BOTH repos' pushes (roles-gen.ui.json was 46.0MB shipped
+    # 2026-12-16; the trimmer's 1,200-char desc cap is the primary
+    # bound, this is the backstop). Atomic: a torn read during the
+    # mirror-ship would ship a half-written bundle.
+    jd_store.guard_bytes(payload, f"roles-{fam}.ui.json")
+    tmp = out_path.with_suffix(".json.tmp")
+    tmp.write_text(payload, encoding="utf-8")
+    os.replace(tmp, out_path)
 
     # verify: every shipped file must re-parse as valid JSON with the
     # same row count (the ship script json.loads again before pushing)

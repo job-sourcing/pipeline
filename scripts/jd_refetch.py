@@ -73,11 +73,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 # [S47] the firecrawl fleet (rotation-aware scrape) is shared with the
 # sweep engine — one loader, one key list, org lanes get it via the
 # INGEST_ENV-materialized ingest/.env
+# [S53-A] the cache is the SHARDED store (scripts/jd_store.py) —
+# jd_cache.d/shard-{0..7}.jsonl, hash-partitioned by crc32(key) % 8,
+# per-shard guards. CACHE names the shard DIR now.
+import jd_store  # noqa: E402
 from role_sweep import _fc_keys, _fc_scrape  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 BUNDLE = REPO / "ingest/data/ui/roles-pm.json"
-CACHE = REPO / "ingest/data/roles/jd_cache.jsonl"
+CACHE = REPO / "ingest/data/roles/jd_cache.d"
 STATE = REPO / "ingest/data/roles/jd_refetch_state.json"
 REPORT = REPO / "ingest/data/roles/jd_refetch_report.md"
 _FAMILY = "pm"
@@ -102,7 +106,10 @@ def _set_family(family: str) -> None:
     # through _write_cache. Previously byte-identical (sorted rewrite)
     # and thus invisible; the S52 compaction pass made it destructive.
     # Rebind here: every family shares the same per-REPO cache path.
-    CACHE = REPO / "ingest/data/roles/jd_cache.jsonl"
+    # [S53-A] the cache is the shard DIR (jd_cache.d) — the store reads
+    # shards + unions the legacy monolith beside it, so the migration
+    # window is read-compatible both directions.
+    CACHE = REPO / "ingest/data/roles/jd_cache.d"
     _FAMILY = family
     if family == "dmm":
         BUNDLE = REPO / "ingest/data/ui/roles-dmm.json"
@@ -118,6 +125,15 @@ def _set_family(family: str) -> None:
                  "jd_refetch_gen_state.json")
         REPORT = (REPO / "ingest/data/roles/"
                   "jd_refetch_gen_report.md")
+    elif family == "gtm":
+        # [S53-D] family #4 — the GTM tech/software wild cast rides
+        # the same twin pattern (bundle + state/report twins + the
+        # JD_REFETCH_GTM retrigger key the lane's predicate reads).
+        BUNDLE = REPO / "ingest/data/ui/roles-gtm.json"
+        STATE = (REPO / "ingest/data/roles/"
+                 "jd_refetch_gtm_state.json")
+        REPORT = (REPO / "ingest/data/roles/"
+                  "jd_refetch_gtm_report.md")
     elif family == "pm":
         # rebind EXPLICITLY (idempotent + reversible): the dmm/gen
         # calls above mutated the globals — 'pm' must restore them,
@@ -127,7 +143,8 @@ def _set_family(family: str) -> None:
         STATE = REPO / "ingest/data/roles/jd_refetch_state.json"
         REPORT = REPO / "ingest/data/roles/jd_refetch_report.md"
     else:
-        raise SystemExit(f"unknown family: {family!r} (pm, dmm, gen)")
+        raise SystemExit(f"unknown family: {family!r} "
+                         f"(pm, dmm, gen, gtm)")
 
 from jobsearch.rolefamilies import is_board_employer  # noqa: E402
 
@@ -375,22 +392,11 @@ def _quality_reject(text: str) -> str:
 
 
 def _load_cache_map() -> dict[str, dict]:
-    m: dict[str, dict] = {}
-    if CACHE.exists():
-        for line in CACHE.read_text().splitlines():
-            line = line.strip()
-            if not line:
-                continue
-            try:
-                d = json.loads(line)
-            except json.JSONDecodeError:
-                continue
-            k = f"{d.get('source', '')}|{d.get('url', '')}"
-            prev = m.get(k)
-            if not prev or (d.get("fetched_at", "")
-                            >= prev.get("fetched_at", "")):
-                m[k] = d
-    return m
+    """[S53-A] delegates to the shard store: reads
+    jd_cache.d/shard-*.jsonl (+ unions the legacy monolith when it
+    still exists). Union-merge semantics (newest fetched_at wins per
+    key) are the store's own."""
+    return jd_store.load_map(CACHE)
 
 
 def _write_cache(m: dict[str, dict]) -> None:
@@ -403,56 +409,21 @@ def _write_cache(m: dict[str, dict]) -> None:
     guard: estimated bytes > _CACHE_SOFT_MB evicts oldest-fetched_at
     rows first until <= _CACHE_TARGET_MB; > _CACHE_HARD_MB after
     eviction refuses to write (fail loudly — never commit a cache
-    that can't push past GitHub's 100MB per-file limit)."""
-    CACHE.parent.mkdir(parents=True, exist_ok=True)
-
-    def _norm(d: dict) -> dict:
-        desc = d.get("desc") or ""
-        if len(desc) > MAX_FETCH_LEN:
-            d = {**d, "desc": desc[:MAX_FETCH_LEN],
-                 "desc_len": min(d.get("desc_len") or 0, MAX_FETCH_LEN)}
-        return d
-
-    m = {k: _norm(v) for k, v in m.items()}
-    rows = sorted(m.values(), key=lambda x: (x.get("source", ""),
-                                              x.get("url", "")))
-    est = sum(len(json.dumps(d, ensure_ascii=False)) + 1 for d in rows)
-    soft = _CACHE_SOFT_MB * 1048576
-    target = _CACHE_TARGET_MB * 1048576
-    if est > soft:
-        # evict oldest-fetched_at first (junk verdicts are tiny; the
-        # big rows are 'ok' descs — age is the honest eviction axis):
-        # walk NEWEST-first, keep while the budget holds, drop the
-        # oldest tail. At least one row always survives (the hard
-        # guard below then catches the pathological case).
-        newest_first = sorted(rows, key=lambda d: d.get("fetched_at", ""),
-                              reverse=True)
-        keep, evicted = [], 0
-        acc = 0
-        for d in newest_first:
-            sz = len(json.dumps(d, ensure_ascii=False)) + 1
-            if keep and acc + sz > target:
-                evicted += 1
-                continue
-            acc += sz
-            keep.append(d)
-        rows = sorted(keep, key=lambda x: (x.get("source", ""),
-                                           x.get("url", "")))
-        est = acc
-        print(f"[jd_refetch] cache compaction: evicted {evicted} oldest "
-              f"rows (est {est/1048576:.1f}MB -> target "
-              f"{_CACHE_TARGET_MB}MB)", flush=True)
-    if est > _CACHE_HARD_MB * 1048576:
-        raise SystemExit(
-            f"[jd_refetch] REFUSING to write jd_cache.jsonl at "
-            f"{est/1048576:.1f}MB — past the {_CACHE_HARD_MB}MB guard "
-            f"(GitHub's 100MB per-file limit). Compaction failed; the "
-            f"lane stays red rather than committing an unpushable cache.")
-    tmp = CACHE.with_suffix(".jsonl.tmp")
-    with open(tmp, "w") as f:
-        for d in rows:
-            f.write(json.dumps(d, ensure_ascii=False) + "\n")
-    os.replace(tmp, CACHE)
+    that can't push past GitHub's 100MB per-file limit).
+    [S53-A] the write is the SHARD STORE's: hash-partitioned shards,
+    per-shard guards, ALL-OR-NOTHING (any shard past the hard bar
+    aborts the whole write before any file is touched — never a
+    green lane carrying 7-of-8 shards). The knobs stay THIS module's
+    globals so the pinned tests (and any caller) keep flowing."""
+    stats = jd_store.write_map(
+        m, CACHE, max_row=MAX_FETCH_LEN,
+        soft_mb=_CACHE_SOFT_MB, target_mb=_CACHE_TARGET_MB,
+        hard_mb=_CACHE_HARD_MB)
+    if stats["evicted"]:
+        print(f"[jd_refetch] cache compaction: evicted "
+              f"{stats['evicted']} oldest rows across shards "
+              f"({stats['bytes'] / 1048576:.1f}MB total, target "
+              f"{_CACHE_TARGET_MB}MB/shard)", flush=True)
 
 
 def _snapshot_pending(jobs: list[dict]) -> set[str]:
@@ -470,7 +441,7 @@ def main() -> int:
                          "fc_relay = the S47 firecrawl transport "
                          "(superset: direct+hk_only rows, US egress, "
                          "1 credit/row)")
-    ap.add_argument("--family", choices=["pm", "dmm", "gen"],
+    ap.add_argument("--family", choices=["pm", "dmm", "gen", "gtm"],
                     default="pm",
                     help="which family bundle to refill (the cache is "
                          "shared, keyed (source,url))")

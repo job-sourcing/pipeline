@@ -23,6 +23,7 @@ jobsearch/scoring.py
 jobsearch/storage.py
 jobsearch/transport.py
 jobsearch/trust.py
+jobsearch/vendor_relay.py
 jobsearch.egg-info/PKG-INFO
 jobsearch.egg-info/SOURCES.txt
 jobsearch.egg-info/dependency_links.txt
@@ -111,6 +112,10 @@ tests/test_s48_smb_signal.py
 tests/test_s49_adzuna_fleet.py
 tests/test_s49_fleet_tier.py
 tests/test_s49_jd_fill.py
+tests/test_s50_seed_board_skip.py
+tests/test_s51_vendor_relay.py
+tests/test_s52_runner_rot.py
+tests/test_s53_data_layer.py
 tests/test_s9_titlesearch.py
 tests/test_scoring.py
 tests/test_site_boards.py

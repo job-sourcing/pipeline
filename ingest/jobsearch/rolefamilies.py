@@ -1037,6 +1037,269 @@ DMM_QUERY_TAIL = [
 DMM_QUERY_VARIANTS = DMM_QUERY_CORE + DMM_QUERY_TAIL
 
 
+# ── §GTM the GTM family (S53-D — go-to-market TECH/SOFTWARE roles) ──────
+# The owner ask: "add to the overall job sourcing queue one more type
+# of role, similar to DMM also role based wild cast, but this time
+# focus on GTM related tech / software roles." The DMM pattern, family
+# #4: the demand side of tech/software GTM — pre/post-sales ENGINEERING
+# (solutions/sales engineers, TAM/CSM), the ops backbone (RevOps/
+# sales-ops/GTM-ops), partnerships/alliances, demand-gen + enablement.
+# NON-tech GTM (real-estate, insurance, retail, pharma-device sales)
+# is the deny — the tech context is the family's whole identity.
+
+GTM_NONTECH_DENY = re.compile(
+    r"""\b(?:real[\s-]?estate|realty|realtor)\b
+      | \b(?:insurance|insurtech\s+sales)\b
+      | \b(?:financial\s+advis(?:or|er)|wealth\s+management|
+            wealth\s+advis(?:or|er)|retirement\s+advis(?:or|er))\b
+      | \b(?:mortgage|loan)\s+(?:officer|broker|originator|consultant)\b
+      | \b(?:retail|store|in[-\s]?store)\s+(?:sales|associate|
+            salesperson|team\s+member)\b
+      | \b(?:car|auto|automotive)\s+(?:sales|dealer)\b
+      | \b(?:pharmaceutical|pharma|medical\s+device|device)\s+
+        (?:sales|representative|rep)\b
+      | \b(?:telemarketing|door[-\s]?to[-\s]?door|timeshare)\b
+      | \b(?:solar|roofing|hvac|pest)\s+(?:sales|consultant)\b
+      | \b(?:revenue\s+cycle|billing|collections)\b
+      | \b(?:territory|territory\s+sales)\s+manager\b
+      | \b(?:inside\s+sales|telesales)\b
+      | \b(?:gym|fitness|membership)\s+(?:sales|advisor|consultant)\b
+      | \b(?:cashier|banker|bank\s+teller|branch\s+manager)\b
+      | \b(?:headhunter|recruiter|recruiting)\b
+      | \bsales\s+(?:associate|representative|rep|personnel|
+            clerk|agent)\b
+      | \bstaffing\s+manager\b""",
+    re.I | re.VERBOSE)
+
+GTM_TECH_MARK = re.compile(
+    r"""\b(?:saas|software|cloud|api|platform|developer|engineering|
+            enterprise|b2b|tech|technical|data|ai|ml|infrastructure|
+            devops|it)\b""",
+    re.I | re.VERBOSE)
+
+GTM_CORE = re.compile(
+    r"""\b(?:solutions?|sales|field|technical)\s+engineer(?:ing|s)?\b
+      | \b(?:pre|post)[-\s]?sales\b
+      | \b(?:technical\s+)?pre[-\s]?sales\s+
+        (?:engineer|consultant|specialist|architect|manager)\b
+      | \bsolutions?\s+(?:architect|consultant|specialist)\b
+      | \btechnical\s+account\s+manager\b
+      | \b(?:customer|technical)?\s*success\s+
+        (?:engineer|manager|specialist|lead|director|operations)\b
+      | \bsupport\s+engineer\b
+      | \b(?:rev|revenue)\s*ops\b
+      | \brevenue\s+operations\b
+      | \bsales\s+(?:operations|ops|enablement|development)\b
+      | \b(?:gtm|go[-\s]?to[-\s]?market)\s+
+        (?:engineer|ops|operations|specialist|manager|director|lead|
+            analyst|strategist|program\s+manager)\b
+      | \b(?:partnerships?|alliances?|partner)\s+
+        (?:manager|director|lead|specialist|analyst|development|
+            operations|engineer|success|marketing)\b
+      | \bdemand\s+gen(?:eration)?\b
+      | \b(?:customer|client)\s+onboarding\b
+      | \b(?:onboarding|implementation|deployment|installation)\s+
+        (?:engineer|consultant|specialist|manager|lead)\b
+      | \b(?:sales|business)\s+development\s+
+        (?:representative|rep|manager|lead|director)\b
+      | \b(?:sdr|bdr)\b
+      | \b(?:account|customer\s+success)\s+executive\b
+      | \b(?:deal\s+desk|deal\s+operations|quote[-\s]?to[-\s]?cash|
+            revenue\s+integrity)\b
+      | \bgrowth\s+(?:operations|ops)\b
+      | \b(?:customer|revenue)\s+operations\s+
+        (?:manager|analyst|specialist|lead)\b
+      | \b(?:sales|revenue)\s+(?:engineer|architect)\b""",
+    re.I | re.VERBOSE)
+
+GTM_ROLE_HEAD = re.compile(
+    r"""\b(?:manager|mgr|director|head|vp|vice\s+president|chief|
+            officer|lead|specialist|analyst|coordinator|strategist|
+            consultant|engineer|architect|representative|rep|
+            associate|advis(?:or|er)|advocate|trainer|teacher|
+            facilitator|enablement|operations|planner|program|
+            project|success|development|partner)\b""",
+    re.I | re.VERBOSE)
+
+GTM_TOKEN_HEADS = re.compile(
+    r"""\b(?:revops|revenue\s+operations|sales\s+operations|sales\s+ops|
+            sales\s+enablement|sales\s+engineering|solutions\s+
+            engineering|presales|pre[-\s]?sales|post[-\s]?sales|
+            customer\s+success|technical\s+account|demand\s+gen|
+            demand\s+generation|growth\s+operations|partnerships|
+            allianc(?:e|es)|channel\s+manager|partner\s+manager|
+            sales\s+development|business\s+development|sdr|bdr|
+            gtm\s+engineer|go[-\s]?to[-\s]?market|deal\s+desk|
+            onboarding|implementation)\b""",
+    re.I | re.VERBOSE)
+
+GTM_ADJACENT = re.compile(
+    r"""\bproduct\s+marketing\b
+      | \bmarketing\s+(?:operations|ops)\b
+      | \b(?:field|partner|channel)\s+marketing\b
+      | \bgrowth\s+(?:marketing|manager|analyst|specialist)\b
+      | \b(?:customer|client)\s+experience\s+
+        (?:manager|operations|specialist|analyst)\b
+      | \bdeveloper\s+(?:relations|advocate|advocacy|evangelist)\b
+      | \bdevrel\b
+      | \bcustomer\s+training\b
+      | \b(?:sales|revenue)\s+(?:training|coaching)\b
+      | \btechnical\s+program\s+manager\b
+      | \bprofessional\s+services\s+
+        (?:manager|consultant|engineer|director|lead)\b
+      | \b(?:client|customer)\s+partner\b
+      | \b(?:strategic|key)\s+account\s+manager\b
+      | \baccount\s+manager\b""",
+    re.I | re.VERBOSE)
+
+
+def classify_gtm(title: str, query_is_gtm: bool = False) -> tuple[str, str]:
+    """family ∈ {gtm, adjacent, other} — the tech/software GTM gate.
+
+    Signature mirrors classify_family/classify_dmm (query-provenance
+    reserved). Rule order (the DMM shape):
+    1. NON-TECH deny first (the family's identity gate — real-estate
+       / insurance / retail / pharma-device GTM is 'other')
+    2. core + role-head require (the department-name trap: "Sales
+       Director — Manufacturing" dies at a bare-form deny below)
+    3. token heads (revops/presales/CSM-class titles need no further
+       role head — the token IS the head)
+    4. bare-form 'adjacent' band (kept, never head-lined)
+    A generic-looking core title (account executive, sales manager)
+    needs a TECH MARKER somewhere in the title to pass — the tech
+    context is the family's whole identity (the owner's words)."""
+    if not isinstance(title, str) or not title.strip():
+        return "other", "grammar"
+    if GTM_NONTECH_DENY.search(title):
+        return "other", "grammar"
+    if GTM_CORE.search(title) and GTM_ROLE_HEAD.search(title):
+        return "gtm", "grammar"
+    if GTM_TOKEN_HEADS.search(title):
+        return "gtm", "grammar"
+    # bare-form core (no role head): only with a tech marker —
+    # "Account Executive" (an insurance shop) dies here; "Account
+    # Executive, SaaS Platform" passes.
+    _bare = ("account executive", "sales manager", "sales director",
+             "account manager", "business development manager",
+             "sales operations", "revenue operations")
+    if any(b in title.lower() for b in _bare) \
+            and GTM_TECH_MARK.search(title):
+        return "gtm", "grammar"
+    if GTM_ADJACENT.search(title):
+        return "adjacent", "grammar"
+    return "other", "grammar"
+
+
+GTM_QUERY_CORE = [
+    # CORE-20 (the weekly rotation) — the highest-signal GTM-tech titles:
+    # pre/post-sales engineering first (the family's core identity),
+    # then the ops backbone, partnerships, demand-gen.
+    "solutions engineer",
+    "sales engineer",
+    "solutions architect",
+    "technical account manager",
+    "sales development representative",
+    "business development representative",
+    "account executive saas",
+    "customer success manager",
+    "customer success engineer",
+    "support engineer",
+    "sales operations manager",
+    "revenue operations manager",
+    "gtm engineer",
+    "partnerships manager",
+    "alliances manager",
+    "demand generation manager",
+    "sales enablement manager",
+    "implementation engineer",
+    "onboarding specialist",
+    "technical pre sales",
+]
+
+GTM_QUERY_TAIL = [
+    # TAIL-60 (the rotating breadth — auto/4 = 15/week): pre-sales
+    # depth, ops depth, partnerships/channel, CS ops, DevRel, the
+    # SDR/AE ladder, PMM (grammar routes it adjacent — kept, never
+    # head-lined, per GTM_ADJACENT).
+    "pre sales engineer",
+    "pre sales consultant",
+    "solutions consultant",
+    "sales engineering manager",
+    "senior sales engineer",
+    "staff sales engineer",
+    "presales solutions architect",
+    "solutions engineer saas",
+    "sales engineer saas",
+    "sales engineer software",
+    "sales engineer cloud",
+    "sales engineer ai",
+    "solutions architect saas",
+    "customer solutions architect",
+    "customer onboarding manager",
+    "customer onboarding specialist",
+    "implementation consultant",
+    "implementation manager",
+    "deployment engineer",
+    "professional services consultant",
+    "professional services engineer",
+    "technical consultant",
+    "revops analyst",
+    "revops lead",
+    "revenue operations analyst",
+    "revenue operations lead",
+    "revenue operations director",
+    "sales operations analyst",
+    "sales operations specialist",
+    "sales operations director",
+    "director of revenue operations",
+    "sales enablement specialist",
+    "sales enablement lead",
+    "sales training manager",
+    "deal desk analyst",
+    "gtm operations manager",
+    "go to market manager",
+    "go to market strategy",
+    "gtm program manager",
+    "gtm analyst",
+    "sdr manager",
+    "sdr team lead",
+    "sales development manager",
+    "bdr tech",
+    "outbound sdr",
+    "account executive software",
+    "account executive enterprise saas",
+    "enterprise account executive",
+    "senior account executive saas",
+    "strategic account manager",
+    "technical account manager saas",
+    "customer success operations manager",
+    "customer operations manager",
+    "customer success director",
+    "head of customer success",
+    "customer success lead",
+    "channel manager",
+    "channel sales manager",
+    "partner manager",
+    "partner development manager",
+    "partner operations manager",
+    "partner marketing manager",
+    "strategic partnerships manager",
+    "director of business development",
+    "head of partnerships",
+    "growth operations manager",
+    "demand generation specialist",
+    "demand generation lead",
+    "demand generation director",
+    "product marketing manager",
+    "field marketing manager",
+    "developer relations manager",
+    "developer advocate",
+    "customer experience operations manager",
+]
+GTM_QUERY_VARIANTS = GTM_QUERY_CORE + GTM_QUERY_TAIL
+
+
+
 # ── §2.8 the GEN family (S46-B4 §3.2a/§3.5 — the SMB office catch-all) ──────
 # The owner cut: GENERAL/white-collar office roles for SMBs — admin,
 # office manager, estimates coordinator, field-visit coordinator,
@@ -1329,6 +1592,31 @@ FAMILIES: dict[str, dict] = {
         "locked_endpoints": (),     # [S49-B] the startup unlock — all
                                     # six startup sources + l0 are
                                     # family-parameterized now
+    },
+    "gtm": {
+        # [S53-D] family #4 — GTM tech/software roles (the owner's
+        # "similar to DMM also role based wild cast, but this time
+        # focus on GTM related tech / software roles"). The DMM shape:
+        # a role-based wild cast over the standard source fleet, its
+        # own gate (classify_gtm — the non-tech GTM deny is the
+        # family's identity), its own quartet + UI bundle + drift
+        # label. locked_endpoints mirrors DMM's set (the six startup
+        # sources + l0 stay gen/pm territory — the GTM demand
+        # doctrine); l0_bundle False (no l0 corpus projection).
+        "slug": "gtm",
+        "display": "GTM (Tech & Software)",
+        "gate": (lambda t, query_is_pm=False:
+                 classify_gtm(t, query_is_gtm=query_is_pm)),
+        "seniority": None,          # pm_seniority reused (role-agnostic
+                                    # tier logic)
+        "queries_core": GTM_QUERY_CORE,
+        "queries_tail": GTM_QUERY_TAIL,
+        "quartet_prefix": "gtm",
+        "ui_file": "roles-gtm.json",
+        "drift_label": "roles:gtm",
+        "l0_bundle": False,
+        "locked_endpoints": ("talent", "muse", "wwr_rss", "yc", "hn",
+                             "himalayas", "l0_bundle"),
     },
 }
 

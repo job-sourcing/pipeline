@@ -360,15 +360,26 @@ def test_lane_checkpoints_are_file_level():
 
 def test_mirror_has_unconditional_jd_cache_merge():
     """F6: the union-merge handler must exist and be UN-gated (the
-    quartet's pm_envelope newest-wins gate must not cover it)."""
+    quartet's pm_envelope newest-wins gate must not cover it).
+    [S53-A] the handler is the SHARD-NATIVE merge tool now — the
+    trigger covers the shard dir OR the legacy monolith (a
+    monolith-only trigger goes false post-migration and the
+    back-sync silently never runs again — review R1 P0#1)."""
     sh = (REPO / "scripts/build_public_mirror.sh").read_text()
-    assert "jd-cache-sync" in sh
+    # [S53-A] the jd-cache-sync tag moved WITH the merge logic into
+    # the tool (scripts/jd_cache_merge.py prints it every round — the
+    # e2e audit-trail line; a silent no-op is the R1 P0#1 signature)
+    assert "jd-cache-sync" in (REPO /
+                               "scripts/jd_cache_merge.py").read_text()
+    assert "jd_cache_merge.py" in sh
     assert "union-merge" in sh
-    # the handler's gate must be EXISTENCE ONLY — never a ran_at
-    # newest-wins comparison (that's the quartet handler's class)
+    # the handler's gate must be EXISTENCE ONLY (dir OR file) — never
+    # a ran_at newest-wins comparison (that's the quartet handler's)
+    assert '[ -d "$DEST/ingest/data/roles/jd_cache.d" ]' in sh
+    assert '|| [ -e "$DEST/ingest/data/roles/jd_cache.jsonl" ]' in sh
     m = re.search(
-        r'if \[ -e "\$DEST/ingest/data/roles/jd_cache\.jsonl" \]; then'
-        r".*?PYJD", sh, re.S)
+        r'if \[ -d "\$DEST/ingest/data/roles/jd_cache\.d" \] \\\n'
+        r"[^;]*; then.*?jd_cache_merge\.py", sh, re.S)
     assert m, "jd_cache back-sync handler missing or gated differently"
     block = m.group(0)
     assert "ran_at" not in block and "newest-wins" not in block
