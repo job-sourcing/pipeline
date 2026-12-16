@@ -1607,3 +1607,7 @@ GONE Vendor Operations Specialist (first seen 2026-12-11)
 board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T04:03:57)
 
+Anthropic board-watch 2026-12-16: +0 new, -1 gone (533 active [anthropic_us_fulltime])
+GONE Engineering Manager, Search (first seen 2026-09-19)
+(2026-12-16T06:06:34)
+

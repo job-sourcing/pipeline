@@ -477,3 +477,7 @@ REPOSTED E-Commerce Specialist (Website)  (label reset 153d→0d)
 board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Reolink&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T04:05:14)
 
+Reolink board-watch 2026-12-16: +0 new, -1 gone (94 active [reolink_us_fulltime])
+GONE Group Human Resource (HR) Manager | APAC  (first seen 2026-11-20)
+(2026-12-16T06:07:43)
+
