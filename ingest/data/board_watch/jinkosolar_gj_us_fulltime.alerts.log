@@ -78,3 +78,13 @@ board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: 
 board-watch jinkosolar_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jinkosolar: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
 (2026-12-16T11:12:41)
 
+JinkoSolar board-watch 2026-12-16: +2 new, -5 gone (4 active [jinkosolar_gj_us_fulltime])
+NEW Preventive Maintenance Technician – Equipment Reliability | Jacksonville, FL |  | https://www.google.com/search?q=Preventive+Maintenance+Technician+%E2%80%93+Equipment+Reliability+JinkoSolar&ibp=htl;jobs&hl=en&gl=us
+NEW High School Internship | Jacksonville, FL |  | https://www.google.com/search?q=High+School+Internship+JinkoSolar&ibp=htl;jobs&hl=en&gl=us
+GONE Process Technical Engineer I (first seen 2026-10-13)
+GONE Warehouse Operations Engineer (first seen 2026-10-13)
+GONE Facility Maintenance Technician (first seen 2026-11-25)
+GONE Senior SQE I: Lead Supplier Quality & Cost Reduction (first seen 2026-11-25)
+GONE UF Technical Day 2026 (first seen 2026-11-25)
+(2026-12-16T11:22:58)
+

@@ -64,3 +64,8 @@ board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjo
 board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed on all 18 fleet keys (last: http402) — failing loudly, state untouched)
 (2026-12-16T11:13:03)
 
+Jackery board-watch 2026-12-16: +1 new, -1 gone (2 active [jackery_gj_us_fulltime])
+NEW After-Sales Repair & Warehouse Lead | California |  | https://www.google.com/search?q=After-Sales+Repair+%26+Warehouse+Lead+Jackery&ibp=htl;jobs&hl=en&gl=us
+GONE Inbound Website Sales Specialist DTC (first seen 2026-11-25)
+(2026-12-16T11:23:24)
+
