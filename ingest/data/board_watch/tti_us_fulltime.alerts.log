@@ -2100,3 +2100,37 @@ GONE Sr Full Stack Developer (first seen 2026-11-17)
 GONE Staff Network Engineer (first seen 2026-09-30)
 (2026-12-15T07:57:40)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T02:44:13)
+
+Techtronic Industries board-watch 2026-12-16: +22 new, -6 gone (923 active [tti_us_fulltime])
+NEW Director of Digital Experience - AI & Optimization | Anderson, SC | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Director-of-Digital-Experience---AI---Optimization_R80619
+NEW Equipment Operator | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Equipment-Operator_R80455
+NEW Equipment Operator | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Equipment-Operator_R80492-1
+NEW Field Sales & Marketing Representative - S. Austin, TX (MKE) | S. Austin, TX | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/S-Austin-TX/Field-Sales---Marketing-Representative---S-Austin--TX--MKE-_R80610
+NEW Field Sales & Marketing Representative - S. Austin, TX (R2) | S. Austin, TX | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/S-Austin-TX/Field-Sales---Marketing-Representative---S-Austin--TX--R2-_R80611
+NEW Field Sales and Marketing representative - Dover, NJ | Dover, NJ | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Dover-NJ/Field-Sales-and-Marketing-representative---Dover--NJ_R80620
+NEW Field Sales and Marketing Representative - Wildwood, FL | Wildwood, FL | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Wildwood-FL/Field-Sales-and-Marketing-Representative---Wildwood--FL_R80615
+NEW Fulfillment Assoc II | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Fulfillment-Assoc-II_R80494
+NEW Gatekeeper | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/Gatekeeper_R80482-1
+NEW OB Assembler 1 | Byhalia, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/OB-Assembler-1_R80527-1
+NEW OB Equipment Operator Warehouse | Byhalia, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/OB-Equipment-Operator-Warehouse_R80530
+NEW OB Fulfillment Assoc II | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Fulfillment-Assoc-II_R80483-1
+NEW OB Fulfillment Assoc II | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Fulfillment-Assoc-II_R80484
+NEW OB Lead DC | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Lead-DC_R80447
+NEW OB Lead DC | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Lead-DC_R80449
+NEW OB Lead DC | Olive Branch, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Olive-Branch-MS/OB-Lead-DC_R80481
+NEW OB Quality Auditor | Byhalia, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/OB-Quality-Auditor_R80529
+NEW OB Quality Auditor | Byhalia, MS | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Byhalia-MS/OB-Quality-Auditor_R80528
+NEW Product Safety Coordinator | Brookfield, WI | 2026-12-15 — 25 applicants | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Product-Safety-Coordinator_R79897
+NEW Recruiter - Marketing | Brookfield, WI | 2026-12-15 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Recruiter---Marketing_R80175-1
+NEW Sr Financial Analyst - Commercial Finance | Menomonee Falls, WI | 2026-10-28 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Menomonee-Falls-WI/Sr-Financial-Analyst---Commercial-Finance_R78559-1
+NEW Field Sales and Marketing Representative  - Methuen, MA | Methuen, MA | 2026-10-06 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Methuen-MA/Field-Sales-and-Marketing-Representative----Methuen--MA_R78376
+GONE Metrology Applications Engineer (first seen 2026-12-01)
+GONE Administrative Assistant (first seen 2026-11-25)
+GONE Field Sales and Marketing Representative - Beavercreek, OH (first seen 2026-11-22)
+GONE Video Editor (first seen 2026-10-30)
+GONE Commodity Manager – Packaging (first seen 2026-10-28)
+GONE Regulatory Engineer (first seen 2026-09-30)
+(2026-12-16T02:44:13)
+
