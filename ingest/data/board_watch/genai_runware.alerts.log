@@ -61,3 +61,27 @@ NEW Staff Site Reliability Engineer | (Remote) | Posted Today | https://apply.wo
 board-watch genai_runware CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Runware&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-12T22:47:26)
 
+Runware board-watch 2026-12-16: +21 new, -0 gone (32 active [genai_runware])
+NEW DevOps Engineer | Bucharest, Bucharest; Bucharest | Posted 19 Days Ago | https://apply.workable.com/j/E8D862D5E8
+NEW Electrical Engineer, US Codes & Design Validation (Bucharest) | Bucharest, Bucharest; Bucharest | Posted 20 Days Ago | https://apply.workable.com/j/EDFBC0A6C2
+NEW Engineering Manager | London, England (Remote); London | Posted 21 Days Ago | https://apply.workable.com/j/771442E40D
+NEW Fabricator (Prototyping) | Bucharest, Bucharest; Bucharest | Posted 42 Days Ago | https://apply.workable.com/j/C75307D821
+NEW GTM Engineer | (Remote) | Posted 1 Days Ago | https://apply.workable.com/j/875170E9F0
+NEW IT & Systems Administrator | (Remote) | Posted 33 Days Ago | https://apply.workable.com/j/68D0FD1F71
+NEW Mechanical Engineer | Bucharest, Bucharest; Bucharest | Posted 19 Days Ago | https://apply.workable.com/j/93EABFD890
+NEW MIG/MAG Welder | Bucharest, Bucharest; Bucharest | Posted 26 Days Ago | https://apply.workable.com/j/D876FEA0DF
+NEW Product Lead - LLM Inference | (Remote) | Posted 1 Days Ago | https://apply.workable.com/j/48D193A991
+NEW Product Lead - Serverless & Compute | London, England (Remote); London | Posted 49 Days Ago | https://apply.workable.com/j/6C385A09BC
+NEW Production Technician | Bucharest, Bucharest; Bucharest | Posted 11 Days Ago | https://apply.workable.com/j/FA121A4398
+NEW Project Manager, Pod Production | Bucharest, Bucharest; Bucharest | Posted 19 Days Ago | https://apply.workable.com/j/0432071DAB
+NEW Senior DevOps Engineer | (Remote) | Posted 232 Days Ago | https://apply.workable.com/j/FC21A14B50
+NEW Senior Machine Learning Engineer | (Remote) | Posted 98 Days Ago | https://apply.workable.com/j/B0A0A14125
+NEW Senior Product Manager - LLM Inference | (Remote) | Posted 1 Days Ago | https://apply.workable.com/j/1B08F71ECC
+NEW Senior Product Manager - Serverless & Compute | London, England (Remote); London | Posted 77 Days Ago | https://apply.workable.com/j/1BFF7576E1
+NEW Senior Security Engineer | Bucharest, Bucharest; Bucharest | Posted 19 Days Ago | https://apply.workable.com/j/BF947EDEB9
+NEW Senior Site Reliability Engineer | (Remote) | Posted 149 Days Ago | https://apply.workable.com/j/7869EFBE16
+NEW Senior Software Engineer - Web App & DevEx | (Remote) | Posted 56 Days Ago | https://apply.workable.com/j/EA63D51FBF
+NEW Senior Technical Support Engineer | (Remote) | Posted 1 Days Ago | https://apply.workable.com/j/F6600D1E24
+NEW Welding Coordinator / Welding Engineer | Bucharest, Bucharest; Bucharest | Posted 5 Days Ago | https://apply.workable.com/j/8D8E58B1CD
+(2026-12-16T06:09:40)
+
