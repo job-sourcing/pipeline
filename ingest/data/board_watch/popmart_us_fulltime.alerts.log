@@ -905,3 +905,21 @@ Pop Mart board-watch 2026-12-15: +1 new, -0 gone (174 active [popmart_us_fulltim
 NEW Store Supervisor (Westfield Stratford) | London | 2026-12-15 | https://popmart.wd102.myworkdayjobs.com/popmart/job/London/Store-Supervisor--Westfield-Stratford-_JR102468
 (2026-12-15T15:43:44)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-16T02:43:33)
+
+Pop Mart board-watch 2026-12-16: +2 new, -5 gone (171 active [popmart_us_fulltime])
+NEW Retail General Manager - SoHo | New York City, NY | 2026-12-15 — 123 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/New-York-City-NY/Retail-General-Manager---SoHo_JR102482
+NEW Retail Department Manager - SoHo (NYC) | New York City, NY | 2026-12-15 | https://popmart.wd102.myworkdayjobs.com/popmart/job/New-York-City-NY/Retail-Department-Manager---SoHo--NYC-_JR102477
+GONE Retail Sales Lead - Tangram Mall (first seen 2026-12-15)
+GONE Retail Sales Lead - SoHo (first seen 2026-12-03)
+GONE Retail General Manager - SOHO (first seen 2026-10-31)
+GONE Retail Department Manager - SoHo (NYC) (first seen 2026-11-04)
+GONE Retail Store Manager - Century City (first seen 2026-11-04)
+REPOSTED (4)
+REPOSTED District Manager - Northern California (label reset 11d→0d, startDate +40d)
+REPOSTED Senior Manager, Vending Machine Operations (ROBO shops) (label reset 30+d→0d, startDate +54d)
+REPOSTED District Manager, Retail Operations - Los Angeles Metro (label reset 14d→0d, startDate +14d)
+REPOSTED Allocation Manager (label reset 14d→0d, startDate +32d)
+(2026-12-16T02:43:33)
+
