@@ -71,8 +71,15 @@ jobs:
             echo "::error::GH_SHIP_PAT secret not set — the lane cannot push the archive/explorer"
             exit 1
           fi
-          printf '#!/bin/sh\necho "$GH_SHIP_PAT"\n' > /tmp/askpass.sh
+          # Bake the PAT INTO the askpass file: env vars do NOT cross
+          # step boundaries, and the askpass must work in EVERY later
+          # step's process env (run 1's lesson: an empty-echo askpass
+          # = 'Repository not found' on the private clone). The file
+          # lives only on the ephemeral runner disk; its CONTENT never
+          # appears in any log (git consumes the echo).
+          printf '#!/bin/sh\nprintf "%%s\\n" "%s"\n' "$GH_SHIP_PAT" > /tmp/askpass.sh
           chmod +x /tmp/askpass.sh
+          echo "askpass armed (PAT baked, never logged)"
 
       - name: Clone the private archive (shallow — the mirror SRC)
         env:
