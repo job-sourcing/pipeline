@@ -1607,3 +1607,21 @@ NEW Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting | 
 GONE Account Executive (first seen 2026-11-11)
 (2026-12-16T17:39:04)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-17T13:49:38)
+
+Airwallex board-watch 2026-12-17: +4 new, -4 gone (500 active [airwallex_us_fulltime])
+NEW Engineering Lead, Billing | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/25da333f-d040-4ef0-a765-c9dc74283bc5
+NEW Staff Data Scientist, Analytics - Marketing  | US - San Francisco | Posted 1 Days Ago | https://jobs.ashbyhq.com/airwallex/dd24ad2d-c4bd-4d0a-9642-d7016fcce1aa
+NEW Senior Software Engineer (Frontend) | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/39db576a-4c90-4237-8186-5e59c896c022
+NEW Account Executive, Enterprise | UK - London | Posted Today | https://jobs.ashbyhq.com/airwallex/13adae39-1c0b-4d5d-aaab-fcbe767f2141
+GONE Senior Software Engineer, Billing (Frontend) (first seen 2026-10-30)
+GONE Senior Software Engineer, Ecosystem (first seen 2026-10-15)
+GONE Software Engineer, Ecosystem (first seen 2026-10-15)
+GONE Staff Software Engineer, GTPN Platform (first seen 2026-10-15)
+REPOSTED (3)
+REPOSTED Account Executive, Commerical (label reset 7d→1d)
+REPOSTED Senior Customer Insights Strategist (label reset 6d→1d)
+REPOSTED Account Executive, Commerical (label reset 7d→1d)
+(2026-12-17T13:49:38)
+
