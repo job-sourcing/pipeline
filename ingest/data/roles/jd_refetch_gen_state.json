@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-17T19:36:03Z",
+ "last_leg": "2026-12-17T19:57:01Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 4910,
+ "remaining": 4760,
  "targets_seen": 6249,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5940036159?utm_medium=api&utm_source=46fd1e82",
