@@ -814,3 +814,23 @@ Fuyao Glass America board-watch 2026-12-16: +0 new, -1 gone (180 active [fuyao_u
 GONE Supervisor in Training- all shifts (first seen 2026-09-27)
 (2026-12-16T06:06:27)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-17T13:50:13)
+
+Fuyao Glass America board-watch 2026-12-17: +6 new, -8 gone (178 active [fuyao_us_fulltime])
+NEW Product Engineer - Bilingual Mandarin | South Carolina, Fountain Inn, SC, US | 2026-12-17 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347673436_868&lang=en_US
+NEW Statistician - Bilingual Mandarin | South Carolina, Fountain Inn, SC, US | 2026-12-17 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347673436_767&lang=en_US
+NEW Packaging Engineer | Moraine, OH, US | 2026-12-17 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347673436_558&lang=en_US
+NEW Process Engineer | Dayton, Moraine, OH, US | 2026-12-17 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201347673436_517&lang=en_US
+NEW Container Keeper 2nd Shift | Moraine, OH, US | 2026-12-17 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201308451430_1&lang=en_US
+NEW Container Keeper | Moraine, OH, US | 2026-11-05 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201315492565_410&lang=en_US
+GONE Data Management Specialist - Tempering Assembly SL B Dept (first seen 2026-12-15)
+GONE Maintenance Engineer - System Engineering Dept (first seen 2026-12-15)
+GONE Technical Supervisor - ARG Pre-Assembly Dept (first seen 2026-12-15)
+GONE Shift Supervisor (first seen 2026-12-04)
+GONE Process Engineer (first seen 2026-10-06)
+GONE Software Control Engineer (first seen 2026-09-27)
+GONE Receptionist (first seen 2026-09-27)
+GONE Production Associate (first seen 2026-09-27)
+(2026-12-17T13:50:13)
+
