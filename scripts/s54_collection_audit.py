@@ -163,11 +163,13 @@ def main():
     report["ui_jobs"] = {"size": _s(D / "ui" / "jobs.json")}
 
     # ── 7. SMB name lists (census) ────────────────────────────────────
+    # [S55 patch] mtime lies on a fresh clone (checkout stamps every
+    # file "today"); for git-tracked files the last COMMIT date is the
+    # truth (the clone-artifact class: the S54 re-run read the SMB
+    # pools as "2026-12-17 fresh" on a day nothing touched them).
     census_files = sorted((D / "census").glob("smb_*"))
     report["census_smb"] = {
-        f.name: datetime.fromtimestamp(f.stat().st_mtime,
-                                        timezone.utc).date().isoformat()
-        for f in census_files}
+        f.name: _data_stamp(f) for f in census_files}
 
     print(json.dumps(report, indent=1, default=str))
 
@@ -177,6 +179,22 @@ def _s(p: Path) -> int:
         return p.stat().st_size
     except OSError:
         return 0
+
+
+def _data_stamp(p: Path) -> str:
+    """mtime + git-commit-date, whichever is EARLIER for tracked files
+    (a checkout mtime newer than the last commit = clone artifact)."""
+    import subprocess
+    mtime = datetime.fromtimestamp(p.stat().st_mtime,
+                                  timezone.utc).date().isoformat()
+    try:
+        g = subprocess.run(
+            ["git", "log", "-1", "--format=%cs", "--", str(p)],
+            cwd=str(REPO), capture_output=True, text=True,
+            timeout=15).stdout.strip()
+    except Exception:
+        g = ""
+    return min(mtime, g) if g else mtime
 
 
 if __name__ == "__main__":

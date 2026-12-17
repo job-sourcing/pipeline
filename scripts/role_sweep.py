@@ -626,6 +626,9 @@ def fetch_adzuna(queries: list[str],
     return rows, "ok"
 
 
+_JOOBLE_ZR_BUDGET = 25          # S55: zenrows calls per process
+
+
 def fetch_jooble(queries: list[str],
                    location: str | None = None,
                    remote: bool = False) -> tuple[list[dict], str]:
@@ -634,6 +637,29 @@ def fetch_jooble(queries: list[str],
         return [], "no-key"
     rows: list[dict] = []
     max_page = 5                        # S38 §2a: depth 2→5
+    # [S55-A] the Azure-egress block: jooble's API 403s the GHA runner
+    # (Cloudflare on the datacenter range — works from the session
+    # egress, verified 147 rows/5 pages); the dmm bundle's 2,723 jooble
+    # rows were decaying to zero on this. Fallback: page 1 rides the
+    # zenrows POST transport (the usajobs adapter's pattern — live-
+    # verified 20 rows/page, fits under the relay's 32KB inline cap),
+    # bounded to the first _JOOBLE_ZR_BUDGET queries per run (the
+    # li_keyword 25-query cap precedent). Pages 2+ keep the honest
+    # direct-only contract; the verdict discloses the transport.
+    transport = "direct"
+    zr_state = {"used": 0}
+
+    def _zr_fetch(q: str, page: int) -> dict | None:
+        if zr_state["used"] >= _JOOBLE_ZR_BUDGET:
+            return None
+        from jobsearch.transport import zenrows_fetch_json  # noqa: PLC0415
+        zr_state["used"] += 1
+        return zenrows_fetch_json(
+            f"https://jooble.org/api/{key}",
+            json_body={"keywords": q,
+                       "location": location or "United States",
+                       "page": page},
+            method="POST", proxy_country="us")
     for q in queries:
         for page in range(1, max_page + 1):
             try:
@@ -645,8 +671,17 @@ def fetch_jooble(queries: list[str],
                     headers={"Content-Type": "application/json"})
             except Exception as exc:
                 if page == 1:
-                    return rows, f"error:page{page}:{q[:12]}:{type(exc).__name__}"
-                break
+                    d = None
+                    try:
+                        d = _zr_fetch(q, page)
+                        if d is not None:
+                            transport = "zenrows"
+                    except Exception:
+                        d = None
+                    if d is None:
+                        return rows, f"error:page{page}:{q[:12]}:{type(exc).__name__}"
+                else:
+                    break
             for j in d.get("jobs", []):
                 # S46-B4 §3.3 t4: jooble has no remote param — the
                 # client-side doctrine (jooble.py:139): "remote" in
@@ -668,7 +703,7 @@ def fetch_jooble(queries: list[str],
             if not d.get("jobs"):
                 break
             time.sleep(1.0)
-    return rows, "ok"
+    return rows, "ok" if transport == "direct" else "ok:zenrows"
 
 
 def fetch_jobspy_indeed(queries: list[str],
@@ -820,6 +855,43 @@ def _parse_rss_date(s: str) -> str:
         except ValueError:
             continue
     return ""
+
+
+def fetch_wn() -> tuple[list[dict], str]:
+    """[S55-B] WorkingNomads open feed —
+    `workingnomads.com/api/exposed_jobs/` keyless JSON list (the
+    recent-jobs firehose, ~40-60 rows; full JDs; pub_date ISO with tz).
+    S55 gap-probe verdict: reachable 200 from the sandbox egress
+    (s55_gap_probes.py); the audit's missing-class fill (the Aug-2026
+    SOURCE_AUDIT listed WorkingNomads in the never-built long tail).
+    Client-side US lens like free_trio/arbeitnow (no server-side
+    search); rows are remote-heavy by board nature."""
+    rows: list[dict] = []
+    try:
+        d = _http_json(
+            "https://www.workingnomads.com/api/exposed_jobs/")
+    except Exception as exc:
+        return rows, f"error:{type(exc).__name__}"
+    if not isinstance(d, list):
+        return rows, "error:shape"
+    for j in d:
+        if not isinstance(j, dict):
+            continue
+        title = j.get("title") or ""
+        if not title:
+            continue
+        loc = j.get("location") or ""
+        rows.append({
+            "title": title,
+            "company": j.get("company_name") or "",
+            "loc": loc[:80],
+            "url": j.get("url") or "",
+            "posted": (j.get("pub_date") or "")[:10],
+            "desc": (j.get("description") or "")[:12000],
+            "source": "wn", "layer": "l2", "query": "wn:feed",
+            "rid": (j.get("url") or "").rstrip("/").rsplit("/", 1)[-1],
+        })
+    return rows, "ok"
 
 
 def fetch_free_trio() -> tuple[list[dict], str]:
@@ -1913,8 +1985,17 @@ def project_l0() -> tuple[list[dict], str]:
             "company": j.get("company") or "",
             "loc": j.get("primaryLocation") or "",
             "url": j.get("url") or "",
-            "posted": (j.get("firstPublishedIso") or
-                       (j.get("postedOn") or "")[-10:] or ""),
+            # [S55 data-quality] F8's twin fix lands in the PM
+            # projection now: earliestEvidenceDate is the ONLY ISO
+            # date the corpus rows carry (6,240/8,750); the legacy
+            # postedOn fallback was ('6 Days Ago'/'sted Today' garbage
+            # sliced to 10 chars — 62 pm-bundle rows shipped garbage
+            # dates while gen fixed the same seam in S49-B). Rows with
+            # neither field stay HONESTLY dateless, exactly like the
+            # gen twin (no staleness-bound impact: the l0 merge ladder
+            # treats dateless board rows by corpus verdict).
+            "posted": (j.get("earliestEvidenceDate")
+                       or j.get("firstPublishedIso") or "")[:10],
             "desc": "", "source": "board", "layer": "l0",
             "query": "l0:bundle", "rid": j.get("id") or "",
             "company_key": j.get("companyKey") or "",
@@ -2379,6 +2460,7 @@ def sweep(queries: list[str], skip_gj: bool = False,
             ("hn", fetch_hn, [family], None),
             ("wwr_rss", fetch_wwr, [family], None),
             ("free_trio", fetch_free_trio, [], None),
+            ("wn", fetch_wn, [], None),
             ("talent", fetch_talent, [family], None),
         ]
         if "muse" not in skip_set:
@@ -2482,7 +2564,7 @@ def sweep(queries: list[str], skip_gj: bool = False,
                           "ziprecruiter": "l1.5", "glassdoor": "l1.5",
                           "li": "l1", "gj": "l3", "yc": "l2",
                           "wellfound": "l2", "hn": "l2", "wwr": "l2",
-                          "remoteok": "l2", "jobicy": "l2",
+                          "remoteok": "l2", "jobicy": "l2", "wn": "l2",
                           "arbeitnow": "l2", "muse": "l2",
                           "usajobs": "l2", "talent": "l2",
                           "builtin": "l2", "himalayas": "l2",
