@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-17T20:08:30Z",
+ "last_leg": "2026-12-17T20:31:00Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 1801,
+ "remaining": 1651,
  "targets_seen": 3844,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5933125778?utm_medium=api&utm_source=46fd1e82",
