@@ -286,3 +286,10 @@ Pharmaron board-watch 2026-12-16: +0 new, -1 gone (31 active [pharmaron_us_fullt
 GONE Scientist III (first seen 2026-11-18)
 (2026-12-16T02:42:35)
 
+board-watch pharmaron_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pharmaron&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-17T13:50:41)
+
+Pharmaron board-watch 2026-12-17: +1 new, -0 gone (32 active [pharmaron_us_fulltime])
+NEW AI Engineer | Franklin Township, NJ |  | https://pharmaron.isolvedhire.com/jobs/1923422
+(2026-12-17T13:50:41)
+
