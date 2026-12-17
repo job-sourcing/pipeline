@@ -21847,114 +21847,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5663,https://jobs.ashbyhq.com/openai/0a7f5df1-f5aa-4df6-98a8-5afbc660782b,,,,,,,no_match,,2026-09-19,,2026-12-17,,,,true,0,,,,,Technical Program Management,,,false,,,,,,
-4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d,"Technical Program Manager, Infrastructure Systems & Tooling",openai,openai,Full time,Posted 22 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
-
-OpenAI's Industrial Compute organization is building and operating the infrastructure foundation for the next generation of AI. Infrastructure Operations works across facilities, hardware, network operations, incident management, data center engineering, delivery teams, and external partners to bring capacity online safely, understand its operational state, and improve it over time.
-
-As OpenAI's data center portfolio grows across first-party and partner-delivered capacity, the organization needs clear goals, trusted data, repeatable processes, and systems that make ownership, risk, readiness, and performance visible. This role will help build the operating mechanisms that allow Infrastructure Operations to scale with rigor.
-
-About the Role
-
-We are seeking a Technical Program Manager to own the systems, data, reporting, governance, and program-management backbone for Infrastructure Operations. Reporting to the Delivery & Operations Lead, you will translate strategy into executable goals and operating cadences, turn operational needs into software and data solutions, and create the mechanisms that keep a rapidly evolving organization aligned and accountable.
-
-This role will also own the current 1P+3P delivery-tracking layer within Operations: milestones, delivery timelines, quantity forecasts, risks, decisions, and executive reporting. You will partner closely with 1P Delivery Program Management, Compute TPMs, Data Center Engineering, construction, commissioning, and operations leaders to ensure that delivery information becomes complete, usable input for readiness, handover, and ongoing operations.
-
-You will own program health and the operating system around it: the goals, data definitions, workflows, reporting, decision paths, and follow-through that help functional DRIs execute. The ideal candidate is comfortable in ambiguity, technically fluent enough to implement real systems, and relentless about converting scattered information into durable mechanisms.
-
-Key Responsibilities
-
-Establish and run Infrastructure Operations' goal-setting and operating cadence, including quarterly goals, weekly performance reviews, prioritization, action tracking, decision logs, escalation paths, and closure criteria.
-
-•
-Translate leadership priorities into clear programs with owners, milestones, dependencies, success metrics, and resourcing assumptions; maintain source-of-truth hygiene across goals, status, dates, risks, and decisions.
-
-•
-Build and operate dashboards, scorecards, and executive-ready reporting for operational health, capacity readiness, SLA and MTTR performance, delivery pipeline status, and material risks.
-
-•
-Define authoritative data models and reporting standards for milestones, timelines, delivery risk, capacity state, readiness, handover, exceptions, and operational performance; drive consistent adoption across the portfolio.
-
-•
-Own the 1P+3P delivery-tracking program across sites and partners, integrating schedule and progress inputs, maintaining quantity and timeline forecasts, surfacing risks early, and driving cross-functional follow-through.
-
-•
-Define Operations' requirements for capacity acceptance and operational handover, including readiness evidence, risk and exception workflows, approvals, sign-offs, and post-handover action tracking.
-
-•
-Own the Information Governance Process and controlled-document lifecycle across relevant Operations workflows, including standards, procedures, work instructions, templates, ownership, approvals, versioning, exceptions, and obsolescence.
-
-•
-Lead operations software and tooling implementations from discovery through rollout: map workflows, write requirements, design data and integration patterns, partner with engineering and vendors, test solutions, and drive adoption.
-
-•
-Improve the connections among reporting, ticketing, knowledge, delivery-tracking, sourcing, and operational systems so teams can work from consistent data instead of manual, fragmented updates.
-
-•
-Program-manage cross-functional initiatives across Infrastructure Operations and its interfaces with Data Center Engineering, Compute TPMs, 1P Delivery, construction, commissioning, sourcing, and external infrastructure partners.
-
-•
-Coordinate internal and external resources supporting systems, dashboards, process design, and document governance; make dependencies and ownership explicit while keeping functional DRIs accountable for their domains.
-
-•
-Capture lessons learned, identify recurring operational bottlenecks, and implement automation and process improvements that make the organization more predictable, scalable, and effective.
-
-Qualifications
-
-•
-Have 8+ years of experience in technical program management, operations program management, infrastructure delivery, operations transformation, or a comparable role in a complex technical environment.
-
-•
-Have led end-to-end software or systems implementations for an operations organization, including workflow discovery, requirements, data models, integrations, testing, rollout, adoption, and continuous improvement.
-
-•
-Are fluent with dashboards, KPIs, operational data, and executive reporting; you can turn incomplete inputs into clear definitions, trusted metrics, and decisions.
-
-•
-Have built governance mechanisms that work in practice: goal-setting, operating reviews, intake and prioritization, risk and issue management, action tracking, decision logs, and escalation.
-
-•
-Bring experience with data centers, construction, commissioning, infrastructure operations, cloud, manufacturing, or another mission-critical physical-infrastructure environment.
-
-•
-Can influence across senior leaders, technical DRIs, vendors, and partner organizations without relying on direct authority, and communicate clearly from working-team detail to executive summary.
-
-•
-Are comfortable navigating ambiguity, changing ownership boundaries, urgent timelines, and high operational stakes while maintaining rigor and momentum.
-
-•
-Hold a bachelor's degree in Engineering, Computer Science, Information Systems, Construction Management, Operations Management, Business, or an equivalent combination of education and practical experience.
-
-Preferred Skills
-
-•
-Experience with hyperscale or AI infrastructure, including 1P, 3P, colocation, or CSP delivery models.
-
-•
-Familiarity with project controls, scheduling, operational readiness, commissioning, capacity acceptance, SLA/MTTR reporting, incident or ticketing workflows, and handover governance.
-
-•
-Technical fluency with APIs, integration patterns, BI/reporting tools, workflow platforms, data quality controls, and automation; SQL or equivalent analytical skills are a plus.
-
-•
-Experience managing vendors, consultants, or embedded support resources and converting ad hoc support into repeatable operating capability.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",9364,https://jobs.ashbyhq.com/openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d,,,,,,,no_match,,2026-09-19,,2026-12-17,,,,true,0,,,,,Scaling,,,false,,,,,,
 9d4d2727-27f3-4a63-857c-a96466130645,"Machine Learning Engineer, Core Experimentation",openai,openai,Full time,Posted 2 Days Ago,,,Seattle,1,Seattle,false,,United States,,0,"About the Team
 
 The Statsig team within OpenAI builds the experimentation, feature rollout, dynamic configuration, and analytics systems that help OpenAI ship products with speed, safety, and evidence. Our work sits on the critical path for how product, engineering, research, and go-to-market teams learn from real-world usage and make high-confidence decisions.
@@ -25348,90 +25240,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5676,https://jobs.ashbyhq.com/openai/7caed1e8-c6f6-4569-9d45-2d7a7a56a025,,,,,,,no_match,,2026-09-25,,2026-12-17,,,,true,0,,,,,Applied AI,,,false,59,210000,255000,310000,subset,Member of Technical Staff (Software Engineer)
-6fd50ace-941b-4559-992f-e53f9b76c9a0,Security Program Manager,openai,openai,Full time,Posted 2 Days Ago,,,US - Remote,5,"US - Remote; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}}; {'location': 'Seattle', 'address': {'postalAddress': {'addressRegion': 'Washington', 'addressCountry': 'United States', 'addressLocality': 'Seattle'}}}; {'location': 'Washington, DC', 'address': {'postalAddress': {'addressRegion': 'District of Columbia', 'addressCountry': 'United States', 'addressLocality': 'Washington'}}}; {'location': 'San Francisco', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Francisco'}}}",true,,United States,,0,"About the Team
-
-OpenAI builds powerful AI systems like ChatGPT, the OpenAI API, and enterprise products that serve millions of users across the globe. As we scale, securing our infrastructure, protecting sensitive data, supporting employees’ velocity, and meeting global compliance standards are essential to our success and societal impact.
-
-Security at OpenAI is a cross-cutting organization that includes Security, Privacy, IT, GRC, Corporate Security, and other teams. Program Managers play a critical role in aligning teams and delivering execution at scale.
-
-About the Role
-
-We’re seeking a Program Manager to build and own programs that span OpenAI’s Security organization, with a core focus on Mergers & Acquisitions. You will work across domains from diligence through Day 1 readiness, integration, onboarding, and transition to ongoing ownership. You will also apply what you build to other priorities that span Security teams. You will learn how work actually moves between teams, spot gaps and unclear ownership, and build practical systems that make complex transitions easier to execute.
-
-This role is deeply cross-functional and execution-focused. It requires a structured operator who thrives in ambiguity, partners effectively across boundaries, and applies principled judgment to drive programs at speed from initial planning through durable handoff. You will use AI and automation to reduce repetitive work and help teams operate at greater scale, while applying sound judgment to sensitive information and consequential decisions.
-
-In this role, you will:
-
-•
-Own Security & IT M&A programs, including supporting System Operations and other engineering teams in defining and performing timely diligence assessments, and scoping, planning, and executing acquisition integrations. Carry the work through Day 1 readiness, onboarding of people and systems, post-close priorities, and handoff to ongoing owners.
-
-•
-Partner with Corporate Development, IT, Infrastructure, Application, Legal, Privacy, Security, GRC, Corporate Security and other teams to understand cross-functional requirements and navigate tradeoffs. Make responsibilities and decision rights clear while bringing in the right experts for technical and risk judgments.
-
-•
-Learn partner teams’ workflows and identify missed dependencies, bottlenecks, duplicated effort, and risks that could slow an integration or weaken its outcome. Address recurring problems at their source.
-
-•
-Establish scalable frameworks and processes to support core programs, including defining durable program goals and core measures of success. Build useful intake paths, playbooks, onboarding checklists, decision points, and handoff standards that teams adopt in practice.
-
-•
-Use AI and automation to organize information, surface gaps, improve documentation, route work, and track follow-through, with appropriate handling of sensitive information and human review of risk decisions.
-
-•
-Create and maintain program-level visibility across deals, risks, milestones, and dependencies, ensuring program outcomes are delivered reliably and at high quality. Measure whether the work improves readiness, reduces manual effort, closes risks, and makes future transitions more predictable.
-
-•
-Communicate status, risks, tradeoffs, and decisions clearly to technical and executive audiences and drive cross-functional execution with urgency and care.
-
-•
-Own additional programs that span Security and IT as organizational priorities evolve, applying and improving the systems built through the M&A portfolio.
-
-You might thrive in this role if you:
-
-•
-Are an empathetic communicator and leader who is able to influence a variety of cross-functional and executive audiences, and build durable trust with partners.
-
-•
-Have 5+ years of experience leading complex cross-functional programs, with a proven record of successful partnership in security, IT, infrastructure, privacy, trust, product risk, or other technical domains.
-
-•
-Have carried programs from an ambiguous starting point through execution and lasting ownership.
-
-•
-Have built a new program, workflow, or operating model yourself and can show how you earned adoption and improved results.
-
-•
-Are curious about how teams work in practice and can find the underlying issue behind a missed handoff or recurring exception.
-
-•
-Have used AI or automation to improve a real workflow and can explain what changed, how people adopted it, and where human judgment remains necessary.
-
-•
-Have experience in Mergers & Acquisitions or related areas.
-
-•
-Thrive in high-trust environments, bring rigor and systems thinking to ambiguity, and operate with a bias for aligned execution over org boundaries.
-
-•
-Are structured, detail-oriented, and rigorous in ensuring quality, accountability, and durable delivery.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",7348,https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0,,https://www.linkedin.com/jobs/view/4470066847,2026-09-25,32,32 applicants,,matched,title,2026-09-25,2026-09-26T04:19:28,2026-12-17,,83,startDate+linkedin,true,0,,,,,Security,2026-09-25,,false,,,,,,
 125db0ea-d5e1-4c49-bc1a-e6ffc8ea71ff,"Strategic Delivery Lead, Cyber",OpenAI,openai,Full time,Posted 1 Days Ago,,,"Washington, DC",1,"Washington, DC",false,,United States,,0,"About the team
 
 The OpenAI for Government team is a dynamic, mission-driven group leveraging frontier AI to transform how governments achieve their missions. Our team works to empower public servants with secure, compliant AI tools (e.g., ChatGPT Enterprise, ChatGPT Gov) and mission-aligned deployments that meet government technical requirements with strong reliability and safety.
@@ -28829,80 +28637,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6973,https://jobs.ashbyhq.com/openai/329fe50f-7701-4f07-982d-a4e10cbec236,,,,,,,not_checked,,2026-10-15,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-c717b98e-5394-4ad1-ae3f-e036717ad9b5,"B2B Ecosystem Lead, Business Development",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,2,"San Francisco; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}}",false,,United States,,0,"About the Team:
-
-We are a small and fast-moving B2B partnerships team that shapes and executes OpenAI’s most important collaborations. We develop strategic and product partnerships across the B2B ecosystem, bringing together OpenAI’s capabilities and partners’ technology, expertise, data, workflows, and customer relationships. Working closely with Product, Engineering, and Sales, we turn these opportunities into useful offerings and new ways for businesses to adopt and benefit from OpenAI.
-
-About the Role:
-
-As a B2B Ecosystem Lead, you will identify, develop, and execute strategic and product partnerships across B2B segments. This is a hands-on individual contributor role spanning opportunity assessment, partnership design, commercial negotiation, and execution. You will own the partner work behind product initiatives, from defining partner needs through launch and sustained adoption at scale. These may include Sign in with ChatGPT and industry-specific offerings. You bring a generalist’s ability to connect product priorities with partner capabilities, build a business case, and align teams around a practical path forward. You will remain accountable after signing and launch, including for selected high-touch strategic partnerships.
-
-Key Responsibilities:
-
-•
-Identify strategic and product partnership opportunities across B2B segments; translate product priorities and customer needs into partner plans, joint value propositions, and a focused set of prospective partners.
-
-•
-Own the partner work stream for assigned product initiatives, aligning requirements, commitments, milestones, and ongoing responsibilities with Product, Engineering, and partner teams.
-
-•
-Develop business cases and negotiate product and commercial partnerships with Legal, Finance, and Product, including selected high-touch strategic deals in coordination with other partnership owners.
-
-•
-Take partner initiatives from pilot through launch and scale, defining readiness criteria, coordinating integrations, and expanding successful offerings to more partners and business customers.
-
-•
-Work with Sales and partner teams on target accounts, referrals, joint selling, and customer introductions, with clear responsibilities for follow-up and opportunity tracking.
-
-•
-Coordinate Product, Engineering, Sales, Marketing, Legal, Finance, Security, Policy, and Operations to resolve launch and adoption barriers, with clear ownership and handoffs into ongoing partner programs.
-
-•
-Maintain partner relationships after launch and bring customer feedback, integration gaps, and adoption barriers back to Product and Engineering; help turn early implementations into repeatable offerings.
-
-•
-Define success measures with product and go-to-market teams, track activation, sustained usage, customer outcomes, and commercial impact, and drive follow-up when an initiative falls short.
-
-Qualifications:
-
-•
-8+ years of experience in business development, strategic or product partnerships, or related roles developing commercial opportunities in technology or other B2B businesses.
-
-•
-Experience developing B2B partnerships and taking a product, integration, or partner initiative from concept or pilot through launch and sustained adoption, working closely with product and technical teams.
-
-•
-A broad business perspective and the ability to learn unfamiliar industries, evaluate partner capabilities and strategic fit, and turn an ambiguous opportunity into a clear business case and partnership plan.
-
-•
-Understanding of how businesses use software, data, and services, and how product integrations, distribution, and complementary capabilities create value. Experience across B2B sectors and business models is a plus.
-
-•
-Strong commercial and analytical judgment, including the ability to assess economics, prioritize competing opportunities, and use performance data to guide decisions.
-
-•
-Ability to build relationships with partner practitioners and leaders, work effectively across technical and business teams, and move projects forward without formal authority.
-
-•
-Clear writing and communication, curiosity about AI, and a willingness to do the detailed work of growing partnerships. You combine initiative and adaptability with disciplined follow-through.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6794,https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5,,,,,,,not_checked,,2026-09-19,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 e8e7fd72-bc4e-4717-8a67-81e4798372c7,SoC Engineer,OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
 
 OpenAI’s Hardware organization develops custom silicon and systems for advanced AI workloads. Our first-party accelerator team works across chip architecture, design, software, and systems to build the computing platforms that power frontier models. We are a small, dynamic team that values technical breadth, hands-on engineering, and creative approaches to building complex hardware.
@@ -29074,86 +28808,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5106,https://jobs.ashbyhq.com/openai/f2d8ed04-3c2f-4298-832b-dda7e1644c1b,,,,,,,not_checked,,2026-10-15,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-616ef2ce-3790-432d-9a6d-32abb2f52ff9,Platform Operations Program Manager,OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
-
-The Account & Platform Integrity Operations team protects OpenAI’s ecosystem by ensuring that users, developers, partners, and organizations can access and build on our platform safely and responsibly. The team works across account integrity, fraud prevention, abuse detection, and platform risk to prevent bad actors from exploiting OpenAI’s products and developer surfaces.
-
-This role will sit within the Account & Platform Integrity Operations team while partnering closely with teams across the Ecosystem organization to ensure the platform can scale rapidly without compromising trust, quality, or safety.
-
-About the Role - Platform Operations Program Manager
-
-As OpenAI's developer ecosystem expands, we're building the operational foundation to support the next generation of plugins, MCP apps, agent skills, and integrations. As a Platform Operations Program Manager, you'll partner across Product, Engineering, Policy, Legal, Security, and Developer Experience to design the systems and operating models that enable ecosystem growth while maintaining quality, trust, and an exceptional developer experience.
-
-This role requires strong operational judgment, a deep understanding of developer platforms and APIs, empathy for the developer experience, and the ability to translate evolving product, platform, and policy requirements into scalable operational systems.
-
-Location: San Francisco, CA (Hybrid - 3 days in office)
-
-What You'll Do
-
-•
-Own the operational processes that help developers bring apps, plugins, and integrations to market, from submission and review through launch, appeals, and ongoing monitoring.
-
-•
-Manage external review partners and policy operations workflows, helping teams apply standards consistently while identifying areas where guidance, process, or quality expectations need to improve.
-
-•
-Partner with Product, Engineering, Policy, Legal, Security, Developer Experience, and Go-to-Market teams to turn platform goals and requirements into clear, effective operating processes.
-
-•
-Lead high-priority partner reviews and escalations, balancing speed to launch with user trust, and consistent standards.
-
-•
-Create feedback loops across product, policy, tooling, and developer experience teams to reduce friction for developers and improve the quality of integrations over time.
-
-•
-Lead automation and AI-driven initiatives, such as agentic workflows, to improve the speed, consistency, and scale review and support processes.
-
-•
-Serve as a senior cross-functional partner, using operational expertise and platform insights to help shape product strategy and improve how the ecosystem works.
-
-You Might Thrive If You
-
-•
-Have 8+ years of experience in program management, developer operations, product operations, or related fields.
-
-•
-Are comfortable engaging with technical concepts such as MCP, APIs, OAuth, authentication, permissions, and data flows, even if you're not writing production code.
-
-•
-Exercise strong operational judgment and can balance speed, safety, and business priorities when making decisions.
-
-•
-Bring structure to ambiguous, cross-functional problems and drive alignment across Product, Engineering, Policy, Legal, Security, and Operations.
-
-•
-Think in systems rather than individual cases, identifying recurring patterns and building durable processes instead of one-off solutions.
-
-•
-Have experience using AI and automation to reduce manual work, improve quality, and scale operational processes.
-
-•
-Communicate clearly with both technical and non-technical audiences, translating complex requirements into practical guidance.
-
-•
-Care deeply about developer and partner experience while maintaining consistent standards that protect the platform and its users.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6282,https://jobs.ashbyhq.com/openai/616ef2ce-3790-432d-9a6d-32abb2f52ff9,,,,,,,not_checked,,2026-10-16,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 8f8e9acf-37e7-4085-9ab4-f794c186331a,"Workforce Development & Education Manager, Infrastructure Sites",OpenAI,openai,Full time,Posted 1 Days Ago,,,US - Remote,1,US - Remote,true,,United States,,0,"About the Role
 
 At OpenAI, we are proud to build and operate our data centers with a community-first led approach. From construction to operations, we want to be positive partners within our data center communities that we are honored to call home…and we are just getting started.
@@ -33683,83 +33337,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6313,https://jobs.ashbyhq.com/openai/4bcc25ef-cf03-47db-896c-0fd9122afab1,,,,,,,not_checked,,2026-10-30,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-500c16b5-26ca-46be-9280-abbfff3b5c2b,"Trusted Access Lead, Critical Harm Operations",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the team
-
-Trusted Access helps eligible customers access and use advanced AI capabilities with appropriate safeguards. Within User Safety & Risk Operations, we connect customer onboarding, eligibility review, access provisioning, and support into a service customers can navigate with confidence.
-
-We work with Product, Engineering, technical support, regional operations, and customer-facing teams to resolve difficult access problems and improve the systems behind them. Our work combines sound judgment on individual cases with better products, clearer guidance, and automation that reduces unnecessary friction.
-
-About the role
-
-We’re looking for a senior operations leader to own the Trusted Access operating strategy and lead a team of risk-operations specialists. You will set priorities across programs, build a reliable customer access service, and hire, manage, and develop your direct reports.
-
-This role combines program ownership with formal people management. You will establish shared commitments with technical support and regional escalation leaders, who manage their own teams, and bring those groups together around customer outcomes. You’ll stay close enough to complex cases to challenge assumptions while giving specialists the ownership and capacity to fix recurring problems.
-
-Success means customers reach the right access outcome with clear communication, teams make consistent decisions, and the service scales with less avoidable escalation and manual work.
-
-In this role, you will:
-
-•
-Own the operating strategy and roadmap across Trusted Access programs, translating customer needs and organizational priorities into clear service commitments, ownership, and investment decisions.
-
-•
-Build a coherent customer journey from application and eligibility review through approval, provisioning coordination, and confirmed access, including appeals and subsequent access changes. Establish clear handoffs and route exceptions to authorized decision-makers.
-
-•
-Hire, coach, and develop your team. Set expectations, delegate meaningful ownership, give direct feedback, address performance gaps, and build the capabilities needed as programs grow.
-
-•
-Make capacity and prioritization decisions across urgent customer needs, launch readiness, and lasting improvements. Coordinate regional coverage, vendor support, and backup with partner teams while protecting time to eliminate recurring work.
-
-•
-Lead consequential customer escalations, bringing incomplete or conflicting evidence into a clear decision process. Align owners on the next action and ensure customers receive accurate updates and a clear resolution.
-
-•
-Turn support patterns into a prioritized roadmap with Product and Engineering: improve onboarding, provisioning workflows, tooling, self-service, and AI-assisted operations. Validate that changes work before expanding them.
-
-•
-Establish measures of service health and decision quality. Distinguish fast responses from actual resolution, investigate persistent delays, and use evidence to change priorities.
-
-•
-Prepare new programs and customer channels for launch and scale. Align support responsibilities, review standards, customer guidance, and technical dependencies; make readiness gaps and tradeoffs clear to leadership.
-
-You might thrive in this role if you:
-
-•
-Have built and run complex customer support, onboarding, access, risk, or service operations, with measurable improvements beyond handling more volume.
-
-•
-Have formally managed people through hiring, development, difficult feedback, and performance decisions, and can show how your leadership increased the team’s capability and ownership. 5+ years of management experience preferred.
-
-•
-Can make defensible tradeoffs among customer commitments, safeguards, service quality, and capacity, even when stakeholders disagree or the evidence is incomplete.
-
-•
-Have led work across teams you do not manage, resolving ownership gaps and negotiating commitments that hold up in execution.
-
-•
-Are analytically and technically fluent enough to diagnose workflow failures, evaluate automation, and partner effectively on product and provisioning changes.
-
-•
-Communicate with precision and empathy, from explaining an access blocker to a customer to presenting a difficult investment decision to leadership.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6852,https://jobs.ashbyhq.com/openai/500c16b5-26ca-46be-9280-abbfff3b5c2b,,,,,,,not_checked,,2026-10-30,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 5ebf3a52-0023-484c-a0fd-75f6ec7483ca,"Trusted Access Specialist, Critical Harm Operations",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the team
 
 Trusted Access helps eligible customers access and use advanced AI capabilities with appropriate safeguards. Within User Safety & Risk Operations, we connect customer onboarding, eligibility review, access provisioning, and support into a service customers can navigate with confidence.
@@ -34854,92 +34431,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",7634,https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f,,,,,,,not_checked,,2026-11-04,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-48bd347f-c799-48ac-aa5b-1b0dfbff90f7,"Counsel, AI Safety & Cyber Incident Response",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,2,"San Francisco; {'location': 'Washington, DC', 'address': {'postalAddress': {'addressRegion': 'District of Columbia', 'addressCountry': 'United States', 'addressLocality': 'Washington'}}}",false,,United States,,0,"About the Team
-
-OpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe and responsible use of our tools. We work closely with technical and operational teams to provide practical advice on novel, consequential, and fast-moving issues.
-
-About the Role
-
-We are seeking a counsel to help lead legal responses to cybersecurity and AI safety incidents. This is an opportunity to bring deep incident response expertise to some of the hardest questions in AI, and help build the legal frameworks and practices for answering them.
-
-You will advise on complex cybersecurity incidents, from discovery through to resolution, and also help develop our response to incidents involving the safety of our models and tools. AI safety incident response is a new and rapidly evolving legal practice area. Your work will help define how frontier AI companies investigate and respond to safety events such as unexpected model behavior, degradation of safeguards, harmful uses of our services, and potential harm to third parties—often where established legal standards do not yet exist. Working directly with Security, Safety, Product, Engineering, and colleagues across Legal, you will advise on consequential decisions where established approaches may offer little guidance.
-
-We are looking for a practical, dynamic lawyer who can turn incomplete information into clear recommendations, exercise sound judgment on novel questions, and follow matters through to resolution. You will help establish the facts, assess risks, and guide investigations, communications, remediation, and reporting. You will also turn lessons from individual incidents into durable response processes, helping further develop a legal function that evolves alongside the technology.
-
-This role is based in Washington, D.C. or San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.
-
-In this role, you will be:
-
-•
-Serving as legal lead on assigned cybersecurity and AI safety incidents, coordinating fact development, legal analysis and advising, cross-functional escalation, and follow-through with the response team.
-
-•
-Working with investigators to understand incident scope, attack paths, root cause, and affected systems and data, and potential third-party impacts, while helping teams distinguish established facts from gaps in the evidence.
-
-•
-Managing outside counsel and third party service provider engagements necessary to incident response.
-
-•
-Serving as key Legal point of contact for cross-functional teams.
-
-•
-Partnering with Privacy, Product, Regulatory, and other counsel to assess notification and reporting obligations, advise on timely customer and user communications, and coordinate third-party outreach and incident-related information sharing with industry peers and government partners.
-
-•
-Preparing concise incident updates and decision materials that distinguish established facts, uncertainties, options, and recommended next steps.
-
-•
-Developing severity-based escalation criteria, response playbooks, exercises, and clear decision and handoff processes for cybersecurity and AI safety incidents, adapting established practices to emerging model risks.
-
-•
-Supporting post-incident reviews, tracking agreed corrective actions, and turning lessons into practical improvements to safeguards and response processes.
-
-You might thrive in this role if you have:
-
-•
-A JD and a license or qualification to practice law in your jurisdiction.
-
-•
-5+ years of relevant experience.
-
-•
-Relevant legal experience managing cybersecurity or privacy incident responses or comparable complex technology investigations at a technology company, law firm, or government agency, including work with technical teams, other counsel, and communications partners.
-
-•
-The ability to translate technical findings into practical legal advice, with a working understanding of technical information.
-
-•
-Sound judgment under time pressure, clear communication of uncertainty, and an understanding of when to act, seek specialist advice, or escalate.
-
-•
-Clear, concise writing and the ability to keep cross-functional teams aligned through changing facts and competing priorities.
-
-•
-Ownership of details and follow-through, paired with collaborative work with colleagues who bring different expertise.
-
-•
-A strong interest in the novel challenges of AI safety and a willingness to help develop new approaches. Direct AI incident experience is helpful; strong transferable incident response skills are welcome.
-
-•
-Availability to participate in time-sensitive incident response, including occasional work outside normal business hours.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",7392,https://jobs.ashbyhq.com/openai/48bd347f-c799-48ac-aa5b-1b0dfbff90f7,,https://www.linkedin.com/jobs/view/4486305647,2026-11-04,25,among first 25,,matched,,2026-11-04,2026-11-04T14:56:41,2026-12-17,,43,startDate+linkedin,true,0,,,,,,2026-11-04,,true,,,,,,
 5692fcec-bd48-40b4-9cd3-2c881faf176c,Silicon Design Lead,OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
 
 OpenAI’s Hardware organization develops AI-native silicon and system-level solutions for the unique demands of advanced AI workloads. Building on efforts like Jalapeño, the team is developing future generations of AI-native silicon and tightly integrated systems to power the next generation of frontier models. By co-designing chips, systems, tools, and methodologies, the team helps deliver faster, more efficient, and production-ready hardware for OpenAI’s supercomputing platform.
@@ -40169,145 +39660,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",8537,https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d,,https://www.linkedin.com/jobs/view/4489267993,2026-11-12,25,among first 25,,matched,,2026-11-12,2026-11-12T18:37:02,2026-12-17,,35,startDate+linkedin,true,0,,,,,,2026-11-12,,true,,,,,,
-fcfc366b-354d-4604-9fc3-ede92e531a61,"Partner Director, EY North America",OpenAI,openai,Full time,Posted 1 Days Ago,,,New York City,2,"New York City; {'location': 'San Francisco', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'San Francisco'}}}",false,,United States,,0,"About the Team
-
-OpenAI’s GTM Partnerships team builds a strategic, global partner ecosystem to accelerate customer success, enable responsible enterprise AI adoption, and drive durable growth in support of OpenAI’s mission. We work cross-functionally across Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, Operations, and Customer Success to translate strategic partnerships into measurable outcomes for customers.
-
-Global advisory and consulting partners help enterprises move from AI strategy to production deployment. This role will lead OpenAI’s partnership with EY across North America, bringing together EY’s industry, business transformation, technology consulting, and delivery expertise with OpenAI’s products and capabilities. You will turn the global alliance strategy into a focused North America business plan and repeatable field execution that delivers customer and commercial impact.
-
-About the Role
-
-We are hiring a Partner Director, EY North America to lead OpenAI’s partner business with EY across the region. You will own North America joint business plan, build executive alignment, and activate EY and OpenAI field teams to generate qualified pipeline, win strategic opportunities, and drive successful production adoption. You will align regional priorities and execution with the global EY alliance strategy.
-
-This is a strategic and hands-on leadership role. You will connect senior executive engagement with joint account planning, co-selling, solution and delivery alignment, field enablement, governance, and day-to-day execution. Success requires a strong understanding of how a large, partner-led professional services organization operates, commercial discipline, technical fluency, and the ability to align teams without formal authority.
-
-The ideal candidate has led a high-impact partnership with EY, built measurable pipeline and customer outcomes across North America, and knows how to turn alliance strategy into account-level execution and successful deployments.
-
-In this role, you will:
-
-•
-Own North America partnership with EY, including regional strategy, executive alignment, joint planning, pipeline growth, customer outcomes, delivery quality, and long-term expansion, in alignment with the global alliance.
-
-•
-Develop and execute a North America joint business plan with clear account and industry priorities, investments, decision rights, milestones, and measures of success.
-
-•
-Build trusted relationships with EY’s North America leadership, senior partners, industry and consulting practice leaders, alliance teams, client account leaders, technical teams, and delivery leaders, while staying aligned with global stakeholders.
-
-•
-Translate executive priorities into repeatable field execution spanning account mapping, opportunity qualification, co-selling, solution development, technical engagement, delivery handoffs, and escalation.
-
-•
-Shape joint solutions and industry plays that combine OpenAI products and capabilities with EY’s business transformation, technology consulting, data, risk, governance, and delivery strengths.
-
-•
-Lead joint account planning and strategic customer pursuits with EY and OpenAI field teams across North America, with particular focus on complex and regulated enterprises.
-
-•
-Create a clear engagement model for OpenAI sellers and technical teams, including when to involve EY, how opportunities are qualified, who owns each step, and how channel conflict is resolved.
-
-•
-Partner with Product, Engineering, Solutions, Security, Legal, Finance, and Commercial teams to support complex customer engagements and remove technical, contractual, compliance, and operational blockers, including applicable independence and conflict-of-interest considerations.
-
-•
-Build EY’s North America field and delivery readiness through executive sponsorship, sales enablement, technical training, reusable solution patterns, and disciplined delivery handoffs.
-
-•
-Establish regional governance across executive business reviews, pipeline inspection, forecasting, milestone tracking, performance reporting, and escalation, connected to the global alliance operating model.
-
-•
-Set and monitor North America partnership KPIs, including qualified pipeline, conversion, production adoption, customer value, partner readiness, delivery quality, and return on OpenAI investment.
-
-•
-Prioritize OpenAI resources for North America opportunities with the greatest strategic value, commercial potential, customer impact, delivery readiness, and repeatability.
-
-•
-Represent OpenAI in senior partner, customer, and industry engagements with clarity, sound judgment, and strong executive presence.
-
-•
-Build the regional operating model and identify the team capacity needed to scale the EY partnership across North America.
-
-You might thrive in this role if you have:
-
-•
-Significant experience leading strategic alliances, GSI, or advisory partnerships, ecosystem sales, business development, or enterprise go-to-market programs in AI, cloud, data, SaaS, or enterprise technology.
-
-•
-Direct experience working with EY and deep familiarity with its North America organization, partner economics, decision-making networks, commercial model, industry and consulting practices, and enterprise delivery motions.
-
-•
-A proven record of leading a multi-year partnership or regional alliance business with measurable pipeline, revenue, adoption, deployment, or customer outcomes.
-
-•
-Experience designing and scaling joint operating models across large, matrixed organizations, including governance, account planning, incentives, staffing, delivery handoffs, and escalation.
-
-•
-Demonstrated success shaping and advancing complex C-suite enterprise transformation opportunities from strategy through production deployment.
-
-•
-Strong executive presence and the ability to build credibility with senior EY and customer leaders while remaining close to operating details.
-
-•
-Commercial judgment and experience prioritizing investments, qualifying opportunities, managing forecasts, and making clear tradeoffs.
-
-•
-Technical fluency across enterprise AI, cloud environments, data platforms, security, governance, risk, and modern application architectures.
-
-•
-Strong cross-functional leadership and the ability to align Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, and Operations without direct authority.
-
-•
-Experience building partner enablement, joint solutions, industry plays, and scalable field engagement models across North America.
-
-•
-Comfort operating in ambiguity and creating structure, accountability, and momentum in a rapidly evolving market.
-
-•
-Excellent written and verbal communication, negotiation, and executive presentation skills.
-
-•
-A builder mindset, high ownership, low ego, and a consistent focus on customer value and responsible AI adoption.
-
-What success looks like
-
-•
-OpenAI and EY have a clear North America growth strategy, differentiated joint value proposition, executive governance model, and measurable business plan aligned with the global alliance.
-
-•
-EY and OpenAI field teams across North America know when and how to engage one another, and qualified opportunities progress through a consistent co-sell and delivery motion.
-
-•
-The North America partnership generates qualified pipeline and converts priority opportunities into secure, successful production deployments with demonstrable customer value.
-
-•
-Joint solution patterns and industry plays become repeatable rather than remaining bespoke.
-
-•
-OpenAI resources are allocated transparently toward the highest-impact opportunities.
-
-•
-EY’s North America teams demonstrate growing readiness and accountability across selling, architecture, implementation, and customer success.
-
-•
-The North America partnership earns sustained executive sponsorship and delivers measurable year-over-year growth.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",10428,https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61,,,,,,,not_checked,,2026-11-13,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 fd5522f1-8e39-4d60-8b8a-34fae61104cb,"Federal Account Director, Intelligence Community",OpenAI,openai,Full time,Posted 1 Days Ago,,,"Washington, DC",1,"Washington, DC",false,,United States,,0,"About the Team
 OpenAI’s mission is to build safe artificial general intelligence (AGI) which benefits all of humanity. This long-term undertaking brings the world’s best scientists, engineers, and business professionals into one lab together to accomplish this.
 
@@ -49133,73 +48485,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6045,https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85,,,,,,,not_checked,,2026-12-02,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b,"Product Manager, Healthcare",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the team
-
-The OpenAI Healthcare team builds AI products that equip players across the healthcare ecosystem to transform their clinical and operational workflows. We are a mission-driven organization focused on ensuring AI delivers better health outcomes at population-level scale. We work closely with OpenAI’s health research team to turn the latest model developments into useful products that embed in the healthcare workflow.
-
-About the role
-
-We are looking for a Product Manager for our ChatGPT for Clinicians product, a free experience that brings the best models and clinical evidence to verified healthcare providers. This is a hands-on individual contributor role. You will work with clinicians and healthcare partners to understand their needs, make product decisions with engineering, design, and research, and be accountable for growing the product and measuring its impact on health outcomes.
-
-This role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.
-
-In this role you will
-
-•
-Define a clear direction for ChatGPT for Clinicians, grounded in the problems clinicians and healthcare organizations need to solve.
-
-•
-Prototype with engineering, design, and research to test assumptions and turn emerging model capabilities into useful products.
-
-•
-Work with clinical, privacy, safety, and legal partners to establish evaluations and launch criteria. Understand failures and improve reliability before expanding use.
-
-•
-Use partner deployments to identify recurring needs and develop reusable capabilities that fit clinical and operational workflows.
-
-•
-Set measures for adoption and retention, and combine them with direct user feedback to understand where the product delivers value or falls short.
-
-•
-Work with customer-facing teams to help users succeed, and turn what you learn after launch into clear priorities for the team.
-
-You might thrive in this role if
-
-•
-You have shipped and improved products that people rely on, and can explain the decisions behind their adoption.
-
-•
-You think from first principles and communicate your reasoning clearly, including the tradeoffs behind a difficult product choice.
-
-•
-You are technically curious and can reason with research and engineering partners about model capabilities, evaluations, and limitations.
-
-•
-You take initiative in ambiguous situations, persist through setbacks, and know when a safety or reliability question needs deeper work.
-
-•
-You listen with empathy, seek out expertise, and change your mind when evidence challenges your assumptions.
-
-•
-You bring creative approaches to difficult workflow problems and care deeply about improving health. Experience in healthcare or similarly complex environments is valuable.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5334,https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b,,,,,,,not_checked,,2026-12-02,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 9276dc8b-8c26-4d06-83ec-5804252d193c,"Head of Commercial Intelligence, Scaled - Ads Solutions",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
 
 OpenAI’s Scaled Ads team helps mid-market advertisers grow on the platform while protecting user trust. Client Partners own commercial relationships, vendor teams optimise delivery and AI agents take on repeatable work.
@@ -49470,73 +48755,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6618,https://jobs.ashbyhq.com/openai/f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc,,,,,,,not_checked,,2026-11-21,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-00fdad34-20a7-4e8c-9471-afba29ebcbc4,"Product Manager, Ads Format",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,2,"San Francisco; {'location': 'Mountain View', 'address': {'postalAddress': {'addressRegion': 'California', 'addressCountry': 'United States', 'addressLocality': 'Mountain View'}}}",false,,United States,,0,"About the Team
-
-OpenAI’s Ads team is building an advertising experience that helps people discover products and services while supporting broad access to powerful AI. We hold ads to the same high bar for usefulness as the consumer product itself: ads should serve people’s goals, protect their privacy, and remain clearly separate from ChatGPT’s independent answers.
-
-About the Role
-
-We’re hiring a Product Manager to own ad formats in Chat. You’ll define how advertising fits naturally into a conversation, from visual cards and carousels to richer, interactive experiences enabled by generative UI. Your challenge is not to transplant familiar ad units into a chatbot. It is to build experiences that help people explore, compare, and act while delivering meaningful results for businesses.
-
-This role is based in San Francisco or Mountain View, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.
-
-In this role, you will:
-
-•
-Own the ad formats roadmap for Chat. Identify the highest-value opportunities, prioritize investments, and lead cross-functional delivery across new formats and improvements to existing experiences.
-
-•
-Build AI-native experiences. Develop visual, interactive, and generative UI formats that complement the evolving ChatGPT experience and help users discover and evaluate relevant offerings.
-
-•
-Connect format and context. Partner with ML and engineering to determine which format, creative, and interaction best serves a user’s intent and the surrounding conversation.
-
-•
-Protect user trust. Build clear sponsored labeling, appropriate separation from organic answers, and safeguards for privacy and sensitive contexts into the product from the start.
-
-You might thrive in this role if you:
-
-•
-Have a track record of owning and shipping consumer-facing products, with strong product judgment and attention to interaction design.
-
-•
-Have experience building advertising, monetization, commerce, or discovery experiences that balance user value and business outcomes.
-
-•
-Are excited to rethink advertising for conversational AI rather than optimize only within established formats.
-
-•
-Can work deeply with design, engineering, and ML partners, translating model capabilities and constraints into useful product experiences.
-
-•
-Are rigorous with data and experimentation, and can distinguish a short-term engagement lift from a durable improvement in user and advertiser value.
-
-•
-Can lead complex, cross-functional work as an individual contributor, set a clear direction, and move quickly without losing sight of quality.
-
-•
-Bring sound judgment about privacy, transparency, and the trust people place in an AI assistant.
-
-•
-Experience with generative AI products, creative optimization, ad ranking, or two-sided marketplaces is especially relevant.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5380,https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4,,,,,,,not_checked,,2026-12-03,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4,Public Sector Partnerships Program Manager,OpenAI,openai,Full time,Posted Today,,,"Washington, DC",1,"Washington, DC",false,,United States,,0,"About the Team
 
 OpenAI’s OpenAI for Government Partnerships team builds a strategic, global partner ecosystem designed to accelerate customer success, secure AI adoption, and drive growth in support of OpenAI’s mission toward AGI. We collaborate closely across internal teams to ensure unified strategy and seamless execution.
@@ -52638,74 +51856,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",6499,https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4,,,,,,,not_checked,,2026-12-07,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-dba4155b-700d-43da-b838-57e7d551f8c0,GTM Strategy & Operations – Specialist Ops Manager,OpenAI,openai,Full time,Posted Today,,,San Francisco,2,"San Francisco; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}}",false,,United States,,0,"About the Team
-
-The Specialist Ops team within GTM Strategy & Operations helps OpenAI’s Government, Education, and Cyber businesses grow. We work with business leaders to set revenue and customer success goals, shape go-to-market strategy, and turn that strategy into operating plans. We also lead GTM diligence and integration for acquisitions.
-
-About the Role
-
-We’re hiring a GTM strategy and operations generalist who can take on high-priority work across Government, Education, Cyber, and M&A as business needs evolve. In this individual contributor role, you might design how Cyber specialists partner with core account teams, build a coverage and capacity plan for Education, or define how an acquired product will be sold and supported after close.
-
-You’ll own projects from defining the problem through implementation and measurement. You’ll work closely with Sales, Technical Success, Product, Finance, Marketing, and Corporate Development, bringing in the right partners for each project.
-
-In this role, you will:
-
-•
-Shape GTM strategy. Size market opportunities, evaluate customer segments, and recommend how to cover accounts, deploy specialists, and bring new offerings to market.
-
-•
-Turn strategy into operating plans. Partner with business leaders and Finance on revenue targets, headcount, and capacity. Translate decisions into clear roles, rules of engagement, and field processes.
-
-•
-Build and improve how teams operate. Define success metrics, partner with Data Science on reporting, and set up forecasting and business reviews that help leaders spot risks and act on them.
-
-•
-Launch and test new GTM motions. Coordinate cross-functional execution and use results to recommend what to scale or change.
-
-•
-Drive GTM diligence and integration. Partner with Corporate Development to assess acquisition targets’ commercial opportunities and risks. Lead assigned integration workstreams, from Day 1 readiness through post-close execution, and track results.
-
-You might thrive in this role if you:
-
-•
-Have 7+ years of experience in GTM strategy and operations, revenue operations, business operations, management consulting, or a related field, with experience working with B2B go-to-market teams.
-
-•
-Have designed or improved a GTM motion, coverage model, planning process, or operating cadence and stayed involved through rollout and measurement.
-
-•
-Can get up to speed quickly in an unfamiliar business, identify the decisions that matter, and make a clear recommendation with imperfect information.
-
-•
-Are comfortable analyzing pipeline and performance data, building business cases, and explaining tradeoffs to senior leaders.
-
-•
-Have led cross-functional work through execution by aligning stakeholders, clarifying ownership, and adapting as priorities change.
-
-•
-Bring experience launching a new product, segment, or sales motion, or supporting commercial due diligence or post-acquisition integration. These experiences are a plus.
-
-Workplace & Location
-
-This role is based in San Francisco or New York City. We use a hybrid work model of three days in the office per week and offer relocation assistance as applicable for new employees.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5701,https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0,,,,,,,not_checked,,2026-12-08,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 0f589a54-2a20-48ee-90ac-e89cd39606f4,"Partner Director, Capgemini AMER",OpenAI,openai,Full time,Posted Today,,,San Francisco,2,"San Francisco; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}}",false,,United States,,0,"About the Team
 
 OpenAI’s GTM Partnerships team builds a strategic, global partner ecosystem to accelerate customer success, enable responsible enterprise AI adoption, and drive durable growth in support of OpenAI’s mission. We work cross-functionally across Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, Operations, and Customer Success to translate strategic partnerships into measurable outcomes for customers.
@@ -53074,104 +52224,6 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5810,https://jobs.ashbyhq.com/openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4,,,,,,,not_checked,,2026-12-10,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
-2d54a2c3-3fc5-4492-bfe3-724357977379,Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO),OpenAI,openai,Full time,Posted Today,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
-
-OpenAI’s Industrial Security team builds the personnel, facility, and program security capabilities that support our work with U.S. government partners. We protect sensitive information, establish secure spaces, and turn government requirements into practical ways of working. By partnering with Security, Legal, Facilities, IT, and program teams, we enable government partners to work directly with the researchers and engineers building frontier AI.
-
-About the Role
-
-You’ll build and lead the industrial security program for OpenAI’s San Francisco facility as our Contractor Special Security Officer (CSSO) and local Facility Security Officer (FSO). You’ll own day-to-day security across Sensitive Compartmented Information (SCI), collateral classified work, and assigned special access programs. Working directly with government sponsors and our Facilities team, you’ll help bring secure spaces through accreditation and lead their ongoing security operations.
-
-Your responsibilities extend across the facility: personnel and visitor security, collateral safeguarding, contract security requirements, security education and training, inspections, and incident reporting. This role calls for someone who has run SCI operations for a government customer, worked directly with an accreditor, and can independently manage the local FSO program in partnership with Industrial Security leadership. It is a demanding, hands-on role in a rapidly evolving technology environment, with competing priorities and substantial ownership. The reward is seeing the program you build enable meaningful collaboration between government partners and the teams advancing frontier AI.
-
-This role is based in San Francisco, CA. We welcome candidates already in the Bay Area and those willing to relocate. We offer relocation assistance to new employees. Our hybrid model is three days in the office per week, with additional time on site as the work requires. Occasional travel may be required. We are hiring for an immediate need and will discuss your earliest realistic start date during the hiring process.
-
-At the time of application, you must have active Top Secret eligibility, current SCI access, and a current counterintelligence (CI) polygraph at a minimum. A current full-scope polygraph is preferred, not required to apply. You must be able to obtain and maintain any additional access required by the customer.
-
-In this role, you will:
-
-•
-Serve as the facility’s CSSO and local FSO, accountable for daily industrial security across SCI, collateral classified work, and assigned Special Access Programs (SAPs). Coordinate with Industrial Security leadership and the responsible government security authorities.
-
-•
-Manage SCI access from nomination through debriefing. Coordinate requests with government sponsors, verify approvals before granting site access, and keep briefing, visit, and access records current.
-
-•
-Serve as the San Francisco point of contact for the sponsor’s security office. Resolve questions about who can participate in a classified meeting, where it can take place, and what information can be discussed.
-
-•
-Lead accreditation efforts for secure spaces with the responsible government officials. Agree on requirements before construction, assemble the evidence for the site review, and work with Facilities and IT to close findings.
-
-•
-Lead security operations for secure spaces after accreditation. Maintain operating procedures, check proposed changes against the conditions of approval, and coordinate with the accreditor before a change affects authorized work.
-
-•
-Own the local FSO program under the NISPOM (32 CFR Part 117). Maintain facility security records and required reporting, apply DD Form 254 and classification guidance, and oversee collateral classified information handling, marking, storage, transmission, accountability, and destruction within approved authorizations.
-
-•
-Manage local personnel and visitor security with the personnel security team: clearance and access verification, need-to-know, visit authorizations, onboarding, debriefings, departures, and required reporting. Maintain accurate records and trained backup coverage with Corporate Security.
-
-•
-Lead self-inspections and government security reviews across collateral and special program operations. Coordinate incident response, required reporting, corrective actions, and follow-through with the responsible security authorities and insider threat team.
-
-•
-Lead a readiness review before operations begin or the space changes. Tell program leads what can proceed, what needs customer approval, and what must wait.
-
-•
-Own the site’s security education and training program, including initial and refresher briefings, role-specific instruction, counterintelligence and threat awareness, insider threat awareness, reporting responsibilities, and debriefings. Track completion, check understanding, and update training when requirements or risks change.
-
-•
-Work with researchers and engineers to resolve day-to-day security questions early. Use approved large language models (LLMs), AI agents, and automation to streamline recurring administrative work, draft and maintain training materials, organize requirements, and improve follow-through. Validate outputs and measure time saved, quality, and reliability.
-
-You might thrive in this role if you:
-
-•
-Have been responsible for daily SCI operations as a CSSO, a government Special Security Officer (SSO), or a security lead with comparable responsibilities. What matters is the work you owned with government sponsors, not your job title.
-
-•
-Have worked directly with government security offices on access nominations, reciprocity, or visits. You can explain how you resolved a case when someone had clearance eligibility but not yet the access the work required.
-
-•
-Have applied government personnel and physical security requirements, technical standards for secure spaces, the NISPOM, and applicable Security Executive Agent Directives to real personnel and facility decisions.
-
-•
-Have owned a substantive part of the accreditation or major modification of secure spaces. You can describe a finding you resolved with the accreditor and how you kept the site compliant afterward.
-
-•
-Have successfully managed government customer relationships and can communicate clearly with security officials, technical teams, program leaders, and senior executives.
-
-•
-Have hands-on FSO or equivalent industrial security experience covering collateral safeguarding, personnel security, DD Form 254 requirements, facility records, inspections, incident reporting, and corrective actions.
-
-•
-Have experience in the technology sector or a similarly fast-moving environment, where priorities shift quickly and you balance several workstreams. You take initiative, turn ambiguity into a practical plan, and follow through with limited direction. You can move quickly while maintaining sound security judgment, communicating tradeoffs, and escalating decisions that require approval.
-
-•
-Bring established, hands-on experience using LLMs and AI agents in your day-to-day work. We strongly prefer candidates who have built or adapted repeatable workflows that automate routine tasks, reduce manual effort, and make delivery faster. Be ready to explain what you personally implemented, how you checked its outputs, and the results. Use only tools and data approved for the task, with human accountability for security decisions and customer approvals.
-
-•
-Have built and delivered security education and training for cleared personnel and other site staff as appropriate, maintained completion records, and trained alternates to provide reliable coverage.
-
-•
-Have worked with multiple government sponsors, managed communications security (COMSEC), or helped establish a new SCI program.
-
-About OpenAI
-
-OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
-
-We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
-
-For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
-
-Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
-
-To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
-
-We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
-
-OpenAI Global Applicant Privacy Policy
-
-At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",10377,https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379,,,,,,,not_checked,,2026-09-19,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
 366523fa-d193-468d-8126-71c207694559,Talent Operations Automation Lead,OpenAI,openai,Full time,Posted Today,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
 
 OpenAI’s People team hires, engages, and retains world-class talent to safely build and deploy AGI that benefits all of humanity.
@@ -58239,3 +57291,225 @@ We are committed to providing reasonable accommodations to applicants with disab
 OpenAI Global Applicant Privacy Policy
 
 At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",7171,https://jobs.ashbyhq.com/openai/97b4f21e-6d86-49ee-bf98-0a40db0258ba,,,,,,,not_checked,,2026-12-16,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
+508164ae-7c60-4aec-bcc8-fca4db95c840,"Manufacturing & Quality Engineer, PCBA",OpenAI,openai,Full time,Posted Today,,,San Francisco,1,San Francisco,false,,United States,,0,"About the Team
+
+OpenAI’s hardware teams qualify and sustain the manufacturing processes behind the systems that support frontier AI. This work connects board design, NPI, manufacturing operations, supplier quality, test, repair, and fleet reliability.
+
+About the Role
+
+The Manufacturing & Quality Engineer, PCBA will qualify suppliers and manufacturing and repair processes for printed circuit board assemblies, including second sources and primary JDM partners. You will investigate defects from factory build through field return, establish containment boundaries, and verify that corrective actions prevent recurrence on subsequent lots.
+
+Key Responsibilities
+
+•
+Qualify PCBA suppliers, second sources, and repair processes against product, process, and reliability requirements.
+
+•
+Review process risks, work instructions, material handling, ESD controls, and process controls before line qualification.
+
+•
+Validate inspection coverage for hidden joints, board support, and other high-risk assembly steps, including appropriate AOI and X-ray methods.
+
+•
+Analyze yield and defect trends by lot, line, supplier, and board revision; trace defects to the process step that introduced them.
+
+•
+Investigate returned boards using original build data, repair history, inspection results, and retest evidence.
+
+•
+Define affected serial and lot boundaries, coordinate containment, and document evidence required for release.
+
+•
+Lead supplier corrective actions and requalify significant process changes; verify effectiveness on subsequent production lots.
+
+•
+Partner with board design, NPI, test, manufacturing operations, supplier quality, repair depots, and fleet reliability.
+
+Qualifications
+
+•
+Hands-on experience in PCBA manufacturing quality, supplier quality, process engineering, sustaining engineering, or manufacturing and repair qualification.
+
+•
+Strong understanding of SMT processes, solder joints, BGA assembly, inspection coverage, and common board-level failure modes.
+
+•
+Experience with defect analysis, containment, supplier corrective action, and verification that a manufacturing fix is effective.
+
+•
+Ability to use production, inspection, repair, and test records to establish a defensible lot or serial-number boundary.
+
+•
+Experience applying statistical and quality methods to yield, defect, and recurrence data.
+
+•
+Clear communication and program ownership across suppliers and internal engineering and operations teams.
+
+Preferred Skills
+
+•
+Experience interpreting AOI and X-ray results and investigating intermittent solder or assembly defects.
+
+•
+Experience qualifying second sources or supporting high-volume server, accelerator, or other complex electronics manufacturing.
+
+•
+Familiarity with RMA and depot repair traceability and closed-loop feedback to manufacturing.
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+
+OpenAI Global Applicant Privacy Policy
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5334,https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840,,,,,,,not_checked,,2026-12-17,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
+6d8203cd-f7eb-41cb-bd40-b91148e29d56,"Investigations Manager, Misalignment",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,3,"San Francisco; {'location': 'New York City', 'address': {'postalAddress': {'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}}; {'location': 'Washington, DC', 'address': {'postalAddress': {'addressRegion': 'District of Columbia', 'addressCountry': 'United States', 'addressLocality': 'Washington'}}}",false,,United States,,0,"About the Team
+
+OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn.
+
+The Intelligence and Investigations team supports this by identifying and investigating misuses and misbehaviors of our technology – especially new and harmful risks. This enables our partner teams to develop data-backed policies, safety mitigations and model improvements. Precisely understanding how models behave in real-world conditions allows us to safely enable users to build useful things with our products.
+
+About the Role
+
+As the Misalignment Investigations Manager, you’ll lead and support the team that investigates when AI agents act outside a user’s intention or authority. You’ll help investigators establish what happened, who was affected, and whether the behavior could recur.
+
+You will support the team, develop strong relationships with partner teams and represent the interests of the subject matter investigators you support. The primary responsibilities of this role include organizing a new team, setting goals, direction, supporting growth and reporting up and across.
+
+This role is based in San Francisco, New York City, and Washington, DC, with three days a week in the office. Eligible hires will receive relocation support. Investigations may involve reviewing sensitive content and complex model behaviors, requiring strong judgment and resilience in high-pressure environments.
+
+In this role, you will:
+
+•
+Coach and nurture the misalignment investigations team. Review cases together, give specific feedback, and support the team through urgent escalations.
+
+•
+Set standards for evaluating evidence. Help investigators test competing explanations and spot gaps in monitoring.
+
+•
+Brief leaders on impact and uncertainty. Work with Security, Legal, and Policy to protect users and their privacy.
+
+•
+Turn investigative findings into model improvements and safeguards with Research, Safety Systems, and Product. Measure whether those changes work.
+
+•
+Build an excellent team culture.
+
+You might thrive in this role if you:
+
+•
+Have managed technical investigators, analysts, or researchers and earn the trust of your team and leadership.
+
+•
+Are someone many partner teams trust and enjoy working with.
+
+•
+Have made decisions with incomplete evidence while leading investigations in AI safety, security, trust and safety, or a related field.
+
+•
+Can review SQL or Python analysis, spot gaps in the data, and explain how context, memory, permissions, and tools shape an agent’s behavior.
+
+•
+Have built repeatable ways to detect and investigate emerging risks and can verify where automated approaches fall short.
+
+•
+Can bring partners with different views of risk to a decision and explain what would change your recommendation.
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+
+OpenAI Global Applicant Privacy Policy
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",5418,https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56,,https://www.linkedin.com/jobs/view/4502320006,2026-12-17,25,among first 25,,matched,,2026-12-17,2026-12-17T13:51:52,2026-12-17,,0,startDate+linkedin,true,0,,,,,,2026-12-17,,true,,,,,,
+760746bd-8d4c-4972-9b59-4beefae05c8c,"Head of Design, Enterprise Verticals",OpenAI,openai,Full time,Posted 1 Days Ago,,,San Francisco,1,San Francisco,false,,United States,,0,"About the role
+
+We’re looking for a Product Design Lead to shape useful, thoughtful, and well-crafted products. You’ll connect customer needs with business goals, establish a clear design direction, and guide ideas from early exploration through delivery.
+
+This role combines hands-on design with leadership. You’ll partner across disciplines, guide other designers, and help the team make sound decisions throughout the development process. You bring strong creative judgment, attention to detail, and the ability to turn complex challenges into compelling products and experiences.
+
+In this role, you will:
+
+•
+Set the design vision and direction for a product or portfolio, grounded in customer needs and business priorities.
+
+•
+Lead the design process from research and concept development through prototyping, testing, refinement, and delivery.
+
+•
+Translate customer insights into clear opportunities, design principles, and product requirements.
+
+•
+Collaborate with partners across engineering, product development, operations, and commercial teams to bring ideas to life.
+
+•
+Balance quality, usability, aesthetics, feasibility, cost, and timing when making design decisions.
+
+•
+Establish and uphold standards for design quality and consistency.
+
+•
+Evaluate products after launch and use customer feedback and performance insights to guide improvements.
+
+You might thrive in this role if you:
+
+•
+Have a track record of bringing successful products from concept to market.
+
+•
+Bring strong design fundamentals and a portfolio that demonstrates creativity, craft, problem-solving, and customer impact.
+
+•
+Can move between a broader product vision and the details required to execute it well.
+
+•
+Have experience leading design initiatives and guiding the work of other designers.
+
+•
+Use research, experimentation, and prototyping to explore ideas and validate decisions.
+
+•
+Communicate ideas clearly and build productive relationships across disciplines.
+
+•
+Navigate ambiguity and practical constraints while maintaining a high standard of design.
+
+•
+Consider accessibility, durability, sustainability, and the full product lifecycle where relevant.
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link.
+
+OpenAI Global Applicant Privacy Policy
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",4692,https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c,,,,,,,not_checked,,2026-12-17,,2026-12-17,,,,true,0,,,,,,,,,,,,,,
