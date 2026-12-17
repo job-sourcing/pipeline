@@ -1,5 +1,5 @@
 ﻿reqId,title,company,hiringOrg,timeType,postedOn,startDate,postingAgeDays,primaryLocation,nLocations,locations,remoteFlag,stateCodes,country,questionnaireId,similarJobsCount,description,descriptionLength,url,detailError,linkedinUrl,linkedinPostedDate,numApplicants,applicantLabel,dateDeltaDays,corroborationStatus,matchMethod,firstSeenDate,corroboratedOn,dumpDate,endDate,daysOnMarket,daysOnMarketBasis,censored,repostCount,lastResetDate,applicationDeadline,daysLeftToApply,workerSubType,jobFamilyGroup,earliestEvidenceDate,crossSourceRepostEvidence,applicantCensored,h1bFilings,h1bWageP25,h1bWageP50,h1bWageP75,h1bMatchBasis,h1bMatchTitle
-19557,海外TnS政策专家 / Trust & Safety Policy Specialist,Xiaohongshu,Xiaohongshu,,Posted 1 Days Ago,2026-09-23,84,美国,4,美国; 新加坡; 上海市; 北京市,false,,United States,,0,"我们正在寻找一位 Policy Specialist（政策专家）加入Trust & Safety（信任与安全）政策团队。你将参与制定和优化全球内容与社区政策，保障平台在国际市场中的安全性、合规性以及生态健康。
+19557,海外TnS政策专家 / Trust & Safety Policy Specialist,Xiaohongshu,Xiaohongshu,,Posted 1 Days Ago,2026-09-23,85,美国,4,美国; 新加坡; 上海市; 北京市,false,,United States,,0,"我们正在寻找一位 Policy Specialist（政策专家）加入Trust & Safety（信任与安全）政策团队。你将参与制定和优化全球内容与社区政策，保障平台在国际市场中的安全性、合规性以及生态健康。
 在这一角色中，你需要应对不断变化的内容风险议题，将政策原则转化为可执行的审核与治理标准，并与法务、产品、工程及审核团队等跨部门伙伴紧密合作。该岗位需要具备良好的分析能力、跨文化理解能力，以及在快速变化的国际环境中做出高质量决策的能力。
 
 主要职责
@@ -17,8 +17,8 @@
 加分项
 1、有全球互联网平台（如 YouTube、Meta、TikTok、Twitter/X 等）内容政策相关经验。
 2、熟悉国际平台治理及数据隐私相关法规（如 GDPR、DSA、COPPA 等）。
-3、有应对跨境内容风险或全球重大事件的经验。",678,https://job.xiaohongshu.com/social/position/19557,,,,,,,no_match,,2026-09-24,,2026-12-16,,84,startDate,false,0,2026-10-15,,,,非技术,2026-09-23,,false,,,,,,
-21357,iOS Software Engineer - rednote,Xiaohongshu,Xiaohongshu,,Posted 2 Days Ago,2026-09-22,85,美国,1,美国,false,,United States,,0,"About Us:
+3、有应对跨境内容风险或全球重大事件的经验。",678,https://job.xiaohongshu.com/social/position/19557,,,,,,,no_match,,2026-09-24,,2026-12-17,,85,startDate,false,0,2026-10-15,,,,非技术,2026-09-23,,false,,,,,,
+21357,iOS Software Engineer - rednote,Xiaohongshu,Xiaohongshu,,Posted 2 Days Ago,2026-09-22,86,美国,1,美国,false,,United States,,0,"About Us:
 rednote is one of the fastest-growing lifestyle community platforms in the world. We are building our client engineering team in New York City to craft product experiences for users across the globe. You will work on core features of the rednote mobile apps (iOS/Android), collaborating with teams across the US, Singapore, and China to bring ""share and discover a wonderful life"" to a global audience.
 rednote 是全球增长最快的生活方式社区之一，我们正在纽约组建客户端研发团队，服务全球用户的产品体验。你将参与 rednote 客户端iOS的核心功能研发，与中国、新加坡及美国多地团队协作，把""分享和发现美好生活""带给全世界。
 
@@ -58,8 +58,8 @@ Nice to Have:
 2.有出海产品经验，熟悉多语言/多时区/隐私合规（GDPR/CCPA/COPPA）适配
 3.有 Flutter/React Native 跨端经验，或参与过动态化框架建设
 4.有音视频、图像处理、端智能（On-device ML）方向的积累
-5.活跃的开源贡献或技术博客",3154,https://job.xiaohongshu.com/social/position/21357,,,,,,,no_match,,2026-09-24,,2026-12-16,,85,startDate,false,0,,,,,前端开发,2026-09-22,,false,,,,,,
-19841,【美国】后端开发工程师-rednote,Xiaohongshu,Xiaohongshu,,Posted 7 Days Ago,2026-09-17,90,美国,1,美国,false,,United States,,0,"主要职责：
+5.活跃的开源贡献或技术博客",3154,https://job.xiaohongshu.com/social/position/21357,,,,,,,no_match,,2026-09-24,,2026-12-17,,86,startDate,false,0,,,,,前端开发,2026-09-22,,false,,,,,,
+19841,【美国】后端开发工程师-rednote,Xiaohongshu,Xiaohongshu,,Posted 7 Days Ago,2026-09-17,91,美国,1,美国,false,,United States,,0,"主要职责：
 负责支持小红书国际化业务在美国及全球市场的系统开发与维护工作，赋能海外业务高效迭代与规模化拓展。
 参与服务端核心模块的技术选型与架构设计，构建高性能、高可用的分布式系统，确保其在跨地域、高并发场景下的稳定性、可扩展性与低延迟。
 与分布在全球的产品、运营、前后端及测试团队紧密协作，高效推进国际化项目的交付落地与持续优化。
@@ -83,8 +83,8 @@ Proficient in at least one of Java or Go programming languages, with excellent c
 Deep understanding of MySQL, Redis, RocketMQ/Kafka, ElasticSearch, and other common technologies, with knowledge of their core principles and application scenarios. Open-source project contributions are a strong plus.
 Strong understanding of distributed system design, with practical experience in microservices architecture and service governance (e.g., service discovery, configuration management, traffic routing, observability, fault tolerance, and disaster recovery). Experience in high-concurrency system design and performance optimization is preferred.
 Strong sense of ownership and business awareness, capable of taking end-to-end responsibility for complex business modules. Excellent cross-team and cross-regional communication and collaboration skills, able to drive problem-solving efficiently and adapt to a diverse, fast-paced international team environment.
-Ability to communicate effectively in English (both written and spoken) and collaborate seamlessly with global teams.",2824,https://job.xiaohongshu.com/social/position/19841,,,,,,,no_match,,2026-09-24,,2026-12-16,,90,startDate,false,0,2026-11-21,,,,后端开发,2026-09-17,,false,,,,,,
-20061,IT基建专家,Xiaohongshu,Xiaohongshu,,Posted 11 Days Ago,2026-09-13,94,北京市,5,北京市; 上海市; 杭州市; 美国; 新加坡,false,,United States,,0,"1、整体负责海外职场扩张相关的IT项目，对全球职场建设的交付结果负责；
+Ability to communicate effectively in English (both written and spoken) and collaborate seamlessly with global teams.",2824,https://job.xiaohongshu.com/social/position/19841,,,,,,,no_match,,2026-09-24,,2026-12-17,,91,startDate,false,0,2026-11-21,,,,后端开发,2026-09-17,,false,,,,,,
+20061,IT基建专家,Xiaohongshu,Xiaohongshu,,Posted 11 Days Ago,2026-09-13,95,北京市,5,北京市; 上海市; 杭州市; 美国; 新加坡,false,,United States,,0,"1、整体负责海外职场扩张相关的IT项目，对全球职场建设的交付结果负责；
 2、在项目规划阶段能够提供专业前置咨询能力，为职场扩展提供专业的IT相关技术需求咨询及顾问能力；
 3、在设计阶段配合设计师及工程团队，保障相关IT基建标准落地；
 4、在施工阶段管理各类实施资源，管理风险并协调国内外各类供应商确保项目落地；
@@ -96,8 +96,8 @@ Ability to communicate effectively in English (both written and spoken) and coll
 3、熟悉IT相关的强弱电施工标准，并且管理过弱电施工项目；
 4、具备建筑咨询管理经验优先；
 5、具备物业管理经验优先；
-6、中文流利，英文流利。",418,https://job.xiaohongshu.com/social/position/20061,,,,,,,no_match,,2026-09-24,,2026-12-16,,94,startDate,false,0,2026-12-03,,,,研发,2026-09-13,,false,,,,,,
-20305,IT Business Partner,Xiaohongshu,Xiaohongshu,,Posted 12 Days Ago,2026-09-12,95,美国,2,美国; 新加坡,false,,United States,,0,"1、Build and sustain partnerships with local business teams in your dedicated regions and across multiple IT function teams as the point of contact(POC)；
+6、中文流利，英文流利。",418,https://job.xiaohongshu.com/social/position/20061,,,,,,,no_match,,2026-09-24,,2026-12-17,,95,startDate,false,0,2026-12-03,,,,研发,2026-09-13,,false,,,,,,
+20305,IT Business Partner,Xiaohongshu,Xiaohongshu,,Posted 12 Days Ago,2026-09-12,96,美国,2,美国; 新加坡,false,,United States,,0,"1、Build and sustain partnerships with local business teams in your dedicated regions and across multiple IT function teams as the point of contact(POC)；
 2、Engage with local support resources and aligned with global IT strategy to maintain technological health；
 3、Work as a key escalation contact for your region on critical IT technology escalations and emerging issues in real-time. Assist with coordinating rapid resolution, root cause analysis, and stakeholder communication；
 4、Work as a key partner in local production validation testing to ensure new systems meet IT operational requirements and quality standards before rollout；
@@ -108,8 +108,8 @@ Ability to communicate effectively in English (both written and spoken) and coll
 3、Strong troubleshooting and problem solving skills;
 4、General knowledge of network and IT infrastructure, general knowledge of system development and product designing;
 5、Ability to work variable hours including weekends and holidays；
-6、Bachelor's degree or equivalent relevant work experience. Excellent written and spoken communication skills in English and Mandarin;",1255,https://job.xiaohongshu.com/social/position/20305,,,,,,,no_match,,2026-09-24,,2026-12-16,,95,startDate,false,0,2026-12-03,,,,研发,2026-09-12,,false,,,,,,
-19658,"用户信任与透明度产品经理/Product Manager, User Trust & Transparency",Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,99,美国,1,美国,false,,United States,,0,"我们正在寻找一位产品经理，负责Trust & Safety（信任与安全）体系中的用户信任与透明度产品能力建设。
+6、Bachelor's degree or equivalent relevant work experience. Excellent written and spoken communication skills in English and Mandarin;",1255,https://job.xiaohongshu.com/social/position/20305,,,,,,,no_match,,2026-09-24,,2026-12-17,,96,startDate,false,0,2026-12-03,,,,研发,2026-09-12,,false,,,,,,
+19658,"用户信任与透明度产品经理/Product Manager, User Trust & Transparency",Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,100,美国,1,美国,false,,United States,,0,"我们正在寻找一位产品经理，负责Trust & Safety（信任与安全）体系中的用户信任与透明度产品能力建设。
 在这个角色中，你将设计和打造面向用户的治理沟通产品能力，帮助用户理解平台治理机制，包括审核决策、处罚结果、申诉流程以及举报机制。你的工作将帮助平台治理变得更加透明、可理解且公平，提升用户对平台规则与治理决策的信任。
 你将与工程、设计、政策、运营及数据团队紧密合作，将复杂的治理规则转化为简单清晰且可规模化的产品体验，服务全球用户生态。
 
@@ -131,8 +131,8 @@ Ability to communicate effectively in English (both written and spoken) and coll
 加分项
 1、有大型互联网平台用户信任机制或治理透明度产品经验。
 2、熟悉Trust & Safety、内容审核或平台治理相关体系。
-3、有全球互联网平台或大规模 UGC 产品经验。",814,https://job.xiaohongshu.com/social/position/19658,,https://www.linkedin.com/jobs/view/4465008032,2026-09-09,118,118 applicants,1,matched,title,2026-09-24,2026-09-24T21:30:48,2026-12-16,,99,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
-19596,"Trust & Safety平台产品经理/ Product Manager, Trust & Safety Platform",Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,99,美国,1,美国,false,,United States,,0,"我们正在寻找一位平台产品经理加入Trust & Safety（信任与安全）团队，共同打造下一代AI Native安全治理平台与系统，服务全球内容平台生态。
+3、有全球互联网平台或大规模 UGC 产品经验。",814,https://job.xiaohongshu.com/social/position/19658,,https://www.linkedin.com/jobs/view/4465008032,2026-09-09,118,118 applicants,1,matched,title,2026-09-24,2026-09-24T21:30:48,2026-12-17,,100,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
+19596,"Trust & Safety平台产品经理/ Product Manager, Trust & Safety Platform",Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,100,美国,1,美国,false,,United States,,0,"我们正在寻找一位平台产品经理加入Trust & Safety（信任与安全）团队，共同打造下一代AI Native安全治理平台与系统，服务全球内容平台生态。
 你将与工程、机器学习、政策及运营团队紧密合作，设计 AI 驱动的平台能力，支持全球内容生态中的审核、调查与安全决策。
 
 主要职责
@@ -151,8 +151,8 @@ Ability to communicate effectively in English (both written and spoken) and coll
 1、有 Trust & Safety、审核平台或风控平台建设经验。
 2、有与机器学习或LLM 团队合作构建 AI 产品的经验。
 3、熟悉Agent Orchestration、Prompt Engineering 或 AI 自动化框架。
-4、有全球互联网平台或大规模UGC内容生态经验。",711,https://job.xiaohongshu.com/social/position/19596,,https://www.linkedin.com/jobs/view/4464996382,2026-09-09,163,163 applicants,1,matched,title,2026-09-24,2026-09-24T21:30:49,2026-12-16,,99,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
-19566,海外安全策略运营专家（Trust & Safety）/  Safety Strategy Operations Specialist (Trust & Safety),Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,99,美国,1,美国,false,,United States,,0,"我们正在寻找一位 海外安全策略运营专家 加入 Trust & Safety（信任与安全）团队。在这一岗位中，你将负责全球内容平台的风险监控、应急响应及运营流程优化，保障平台在国际市场中的内容安全、用户保护和合规运营。
+4、有全球互联网平台或大规模UGC内容生态经验。",711,https://job.xiaohongshu.com/social/position/19596,,https://www.linkedin.com/jobs/view/4464996382,2026-09-09,163,163 applicants,1,matched,title,2026-09-24,2026-09-24T21:30:49,2026-12-17,,100,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
+19566,海外安全策略运营专家（Trust & Safety）/  Safety Strategy Operations Specialist (Trust & Safety),Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,100,美国,1,美国,false,,United States,,0,"我们正在寻找一位 海外安全策略运营专家 加入 Trust & Safety（信任与安全）团队。在这一岗位中，你将负责全球内容平台的风险监控、应急响应及运营流程优化，保障平台在国际市场中的内容安全、用户保护和合规运营。
 你将与审核、政策、产品及数据团队紧密合作，识别新兴风险并推动风险策略落地，持续提升一线风险治理效率。该岗位需要具备良好的分析能力、运营判断力以及在快速变化的国际环境中应对复杂风险场景的能力。
 
 主要职责
@@ -170,8 +170,8 @@ Ability to communicate effectively in English (both written and spoken) and coll
 加分项
 1、有内容平台 Trust & Safety 运营、风控运营或反作弊经验。
 2、有与政策团队、审核团队、外包团队或跨国团队协作经验。
-3、在互联网平台或内容社区参与过风险治理或安全相关项目。",654,https://job.xiaohongshu.com/social/position/19566,,,,,,,no_match,,2026-09-24,,2026-12-16,,99,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
-19840,【美国】数据仓库专家-rednote,Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,99,美国,1,美国,false,,United States,,0,"主要职责
+3、在互联网平台或内容社区参与过风险治理或安全相关项目。",654,https://job.xiaohongshu.com/social/position/19566,,,,,,,no_match,,2026-09-24,,2026-12-17,,100,startDate,true,0,2026-11-30,,,,非技术,2026-09-08,,false,,,,,,
+19840,【美国】数据仓库专家-rednote,Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,100,美国,1,美国,false,,United States,,0,"主要职责
 负责设计、构建并维护公司级基础数据平台与公共数据层，为社区、电商、广告等核心业务提供通用、稳定、高性能的数据能力支持，提升数据驱动业务的整体效率。
 深入各业务领域，主导专题数据仓库与数据产品的建设，提供精准、易用的数据服务与分析模型，直接支持战略决策与业务运营。
 建立并推行公司级数据治理体系，融合业务需求、元数据管理与技术实现，持续优化数据资源成本，全面提升数据质量、一致性、安全性与产出稳定性。
@@ -195,8 +195,8 @@ Solid experience in data warehouse development, with a deep understanding of the
 Strong knowledge of data management and governance principles and best practices, including familiarity with data governance, data standards, enterprise data modeling, metadata management, and master data management methodologies.
 Proficiency in big data technologies and ecosystems, with hands-on experience in building real-time or batch data pipelines. Practical project experience with multiple technologies such as Hive, Kafka, Spark, Flink, HBase, etc., is required.
 Excellent ability to learn quickly, strong cross-team communication and collaboration skills, and superior logical thinking and problem-solving capabilities.
-Ability to communicate effectively in English (both written and spoken) and collaborate seamlessly within a global team environment.",2498,https://job.xiaohongshu.com/social/position/19840,,,,,,,no_match,,2026-09-24,,2026-12-16,,99,startDate,true,0,2026-11-05,,,,研发,2026-09-08,,false,,,,,,
-21358,Android Software Engineer - rednote,Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,99,美国,1,美国,false,,United States,,0,"About Us:
+Ability to communicate effectively in English (both written and spoken) and collaborate seamlessly within a global team environment.",2498,https://job.xiaohongshu.com/social/position/19840,,,,,,,no_match,,2026-09-24,,2026-12-17,,100,startDate,true,0,2026-11-05,,,,研发,2026-09-08,,false,,,,,,
+21358,Android Software Engineer - rednote,Xiaohongshu,Xiaohongshu,,Posted 16 Days Ago,2026-09-08,100,美国,1,美国,false,,United States,,0,"About Us:
 rednote is one of the fastest-growing lifestyle community platforms in the world. We are building our client engineering team in New York City to craft product experiences for users across the globe. You will work on core features of the rednote mobile apps (iOS/Android), collaborating with teams across the US, Singapore, and China to bring ""share and discover a wonderful life"" to a global audience.
 rednote 是全球增长最快的生活方式社区之一，我们正在纽约组建客户端研发团队，服务全球用户的产品体验。你将参与 rednote 客户端iOS的核心功能研发，与中国、新加坡及美国多地团队协作，把""分享和发现美好生活""带给全世界。
 
@@ -236,8 +236,8 @@ Nice to Have:
 2.有出海产品经验，熟悉多语言/多时区/隐私合规（GDPR/CCPA/COPPA）适配
 3.有 Flutter/React Native 跨端经验，或参与过动态化框架建设
 4.有音视频、图像处理、端智能（On-device ML）方向的积累
-5.活跃的开源贡献或技术博客",3125,https://job.xiaohongshu.com/social/position/21358,,,,,,,no_match,,2026-09-24,,2026-12-16,,99,startDate,true,0,2026-12-15,,,,前端开发,2026-09-08,,false,,,,,,
-19223,应用开发工程师（交互原型与工程化验证）,Xiaohongshu,Xiaohongshu,,Posted 47 Days Ago,2026-08-08,130,北京市,5,北京市; 上海市; 深圳市; 美国; 杭州市,false,,United States,,0,"1. 将交互设想转成可运行原型 / 高保真 Demo（动效、手势、反馈、边界条件完整），必要时支持小流量验证甚至发布到应用市场中
+5.活跃的开源贡献或技术博客",3125,https://job.xiaohongshu.com/social/position/21358,,,,,,,no_match,,2026-09-24,,2026-12-17,,100,startDate,true,0,2026-12-15,,,,前端开发,2026-09-08,,false,,,,,,
+19223,应用开发工程师（交互原型与工程化验证）,Xiaohongshu,Xiaohongshu,,Posted 47 Days Ago,2026-08-08,131,北京市,5,北京市; 上海市; 深圳市; 美国; 杭州市,false,,United States,,0,"1. 将交互设想转成可运行原型 / 高保真 Demo（动效、手势、反馈、边界条件完整），必要时支持小流量验证甚至发布到应用市场中
 2. 端到端负责探索闭环：问题定义、假设拆解、原型实现、数据采集、评估设计与实验验证，输出清晰结论（继续/停止/转向）
 3. 与后端/算法等多角色协作，把探索方案在工程约束下落稳、落准，并完成可观测与回滚设计
 4. 参与并推动实验室工程路线图与关键架构决策：低成本验证、快速回滚、可观测、可复用
@@ -251,8 +251,8 @@ Nice to Have:
 - 丰富的多团队协作经验：能推动跨角色对齐目标、推进落地，并清晰表达技术权衡
 - 智能体验方向经验（匹配任一即可）：多模态理解驱动 UI、对话式交互、创作辅助、推荐解释/可控性、内容结构化与可编辑体验
 - 3D / 空间交互相关经验：做过 3D UI、空间布局、手势/空间操作、3D 动效与渲染；熟悉 WebGL/Three.js、Unity/Unreal、SceneKit/RealityKit 等任一技术栈；或有 3D 资产管线/性能优化经验
-- 在 HCI/交互/AI 体验相关方向有公开影响力：论文、专利、开源项目或行业分享",735,https://job.xiaohongshu.com/social/position/19223,,,,,,,no_match,,2026-09-24,,2026-12-16,,130,startDate,true,0,,,,,客户端开发,2026-08-08,,false,,,,,,
-21500,Data Privacy Expert,Xiaohongshu,Xiaohongshu,,Posted 57 Days Ago,2026-07-29,140,美国,1,美国,false,,United States,,0,"1. Develop a comprehensive and iterative data privacy governance framework by gaining in-depth understanding of the Company's business operations and data lifecycle, and by incorporating external signals including applicable laws and regulations, regulatory requirements, and industry best practices.
+- 在 HCI/交互/AI 体验相关方向有公开影响力：论文、专利、开源项目或行业分享",735,https://job.xiaohongshu.com/social/position/19223,,,,,,,no_match,,2026-09-24,,2026-12-17,,131,startDate,true,0,,,,,客户端开发,2026-08-08,,false,,,,,,
+21500,Data Privacy Expert,Xiaohongshu,Xiaohongshu,,Posted 57 Days Ago,2026-07-29,141,美国,1,美国,false,,United States,,0,"1. Develop a comprehensive and iterative data privacy governance framework by gaining in-depth understanding of the Company's business operations and data lifecycle, and by incorporating external signals including applicable laws and regulations, regulatory requirements, and industry best practices.
 2. Collaborate closely with cross-functional teams across the organization to translate data privacy requirements into necessary policies, processes, solutions, technical infrastructure, and employee awareness initiatives, while proactively identifying compliance risks from a business perspective.
 3. Drive the implementation of the data privacy governance framework through dedicated initiatives and mechanisms, continuously elevating and sustaining the Company's overall data privacy posture.
 4. Lead the incident response, root cause analysis, and long-term remediation of internal and external data privacy and security incidents.
@@ -260,8 +260,8 @@ Nice to Have:
 1. Bachelor's degree or above, with a minimum of 4 years of experience in privacy protection, data security, information security, or a related field. Prior experience in the internet industry is preferred.
 2. Strong technical understanding and solid familiarity for underlying data privacy governance solutions, including but not limited to App compliance inspection, server-side data governance controls, data architecture, traffic governance, etc.
 3. Sound knowledge of data privacy laws and industral enforcement standards, including GDPR, COPPA, PIPL, EU AI Act, DSA, and related frameworks.
-4. Excellent capabilities in logical reasoning, communication, and project management, with a high degree of professionalism and strong self-motivation.",1687,https://job.xiaohongshu.com/social/position/21500,,,,,,,no_match,,2026-09-24,,2026-12-16,,140,startDate,true,0,2026-11-10,,,,研发,2026-07-29,,false,,,,,,
-23081,增长策略产品经理（Growth Strategy Product Manager）,Xiaohongshu,Xiaohongshu,,Posted Today,2026-11-16,30,北京市,3,北京市; 上海市; 美国,false,,United States,,0,"1. 增长策略与玩法设计：围绕用户增长、活跃、留存及内容供给等核心目标，洞察用户行为与增长机会，设计任务、激励、裂变、成长体系等增长机制，推动业务规模化增长。
+4. Excellent capabilities in logical reasoning, communication, and project management, with a high degree of professionalism and strong self-motivation.",1687,https://job.xiaohongshu.com/social/position/21500,,,,,,,no_match,,2026-09-24,,2026-12-17,,141,startDate,true,0,2026-11-10,,,,研发,2026-07-29,,false,,,,,,
+23081,增长策略产品经理（Growth Strategy Product Manager）,Xiaohongshu,Xiaohongshu,,Posted Today,2026-11-16,31,北京市,3,北京市; 上海市; 美国,false,,United States,,0,"1. 增长策略与玩法设计：围绕用户增长、活跃、留存及内容供给等核心目标，洞察用户行为与增长机会，设计任务、激励、裂变、成长体系等增长机制，推动业务规模化增长。
 2. 流量与资源策略：负责增长场景下的流量资源配置和激励策略，通过用户分层、资源分配、权益设计及投入产出优化，提升流量转化效率与增长 ROI。
 3. 增长机制与策略产品化：将有效的增长玩法抽象为可配置、可复用的产品能力，建设规则引擎、策略配置、实验平台等核心能力，支持业务快速试错和规模化复制。
 4. 内容生态增长策略：围绕内容生产、创作者激励及内容消费链路，设计供需匹配和增长机制，促进优质内容供给、分发效率及用户消费转化。
@@ -279,4 +279,4 @@ Nice to Have:
 - 有 TikTok、抖音、快手、拼多多、百度等大规模内容或增长平台的策略产品经验。
 - 有流量资源治理、创作者激励、内容生态增长或大事件增长的成功案例。
 - 熟悉推荐算法、智能决策、AI Agent 或自动化策略系统，并有相关产品落地经验。
-- 有国际化产品经验，能够针对不同市场设计本地化增长机制。",919,https://job.xiaohongshu.com/social/position/23081,,,,,,,not_checked,,2026-11-16,,2026-12-16,,30,startDate,false,0,,,,,,2026-11-16,,,,,,,,
+- 有国际化产品经验，能够针对不同市场设计本地化增长机制。",919,https://job.xiaohongshu.com/social/position/23081,,,,,,,not_checked,,2026-11-16,,2026-12-17,,31,startDate,false,0,,,,,,2026-11-16,,,,,,,,
