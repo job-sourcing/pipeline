@@ -2149,3 +2149,35 @@ GONE Design Engineer II (first seen 2026-09-30)
 GONE Commodity Manager – Packaging Components (first seen 2026-09-30)
 (2026-12-16T17:41:42)
 
+board-watch tti_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Techtronic+Industries&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-17T13:52:33)
+
+Techtronic Industries board-watch 2026-12-17: +11 new, -15 gone (921 active [tti_us_fulltime])
+NEW Field Sales and Marketing Representative - Las Vegas, NV | Las Vegas, NV | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/TeamTTI-Jobs/job/Las-Vegas-NV/Field-Sales-and-Marketing-Representative---Las-Vegas--NV_R80680
+NEW Hydraulic Warranty Coordinator | Greenwood, MS | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Greenwood-MS/Hydraulic-Warranty-Coordinator_R80570
+NEW Machine Operator 1 - 1st Shift | Grenada, MS | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Grenada-MS/Machine-Operator-1---1st-Shift_R80275
+NEW Machine Operator 2 | Jackson, MS | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Jackson-MS/Machine-Operator-2_R80548
+NEW Machine Tech 1 | Grenada, MS | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Grenada-MS/Machine-Tech-1_R80552-1
+NEW Machine Tech 1 | Grenada, MS | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Grenada-MS/Machine-Tech-1_R80556
+NEW Material Operator | Cookeville, TN | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Cookeville-TN/Material-Operator_R80637
+NEW Material Operator | Cookeville, TN | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Cookeville-TN/Material-Operator_R80633
+NEW Material Operator | Cookeville, TN | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Cookeville-TN/Material-Operator_R80631
+NEW Quality Technician | PE-Wellford | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/TTI_PE/job/PE-Wellford/Quality-Technician_R80679
+NEW Warranty Coordinator | Greenwood, IN | 2026-12-16 | https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Greenwood-IN/Warranty-Coordinator_R79901-1
+GONE Jackson CNC Operator - 2nd Shift (first seen 2026-12-16)
+GONE Jackson CNC Operator - 3rd Shift (first seen 2026-12-16)
+GONE OB DC Clerk (first seen 2026-12-10)
+GONE Service Desk Technician (first seen 2026-12-02)
+GONE Gatekeeper (first seen 2026-11-19)
+GONE Quality Technician I - Weekend Y Shift (first seen 2026-11-19)
+GONE 2nd Shift Material Handler (first seen 2026-11-12)
+GONE Staff Industrial Designer - Hand Tools (first seen 2026-11-05)
+GONE Sr Demand Planner (first seen 2026-10-28)
+GONE Motors Engineer II (first seen 2026-10-27)
+GONE Simulation & Analysis Engineer II (first seen 2026-10-02)
+GONE Sr. Graphic Designer - LATAM (first seen 2026-09-30)
+GONE Principal Motor Engineer (first seen 2026-09-30)
+GONE Set Up Technician - 2nd Shift (first seen 2026-09-30)
+GONE Staff Software Engineer (Oracle Fusion) (first seen 2026-09-30)
+(2026-12-17T13:52:33)
+

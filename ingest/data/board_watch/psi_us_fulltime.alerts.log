@@ -364,3 +364,10 @@ GONE Driver CDL - 2nd shift (first seen 2026-11-04)
 board-watch psi_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Power+Solutions+International&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T02:42:40)
 
+Power Solutions International board-watch 2026-12-17: +2 new, -2 gone (41 active [psi_us_fulltime])
+NEW Materials Team Member - 2nd Shift- Global Supply | WI Beloit 2 - Beloit, WI 53511 |  — 25 applicants | https://www.paycomonline.net/v4/ats/web.php/portal/39DCF574C16448FF09ADD3EF809F9EF2/career-page
+NEW Materials Team Member - 1st Shift - Global Supply | WI Beloit 2 - Beloit, WI 53511 |  — 25 applicants | https://www.paycomonline.net/v4/ats/web.php/portal/39DCF574C16448FF09ADD3EF809F9EF2/career-page
+GONE Supply Chain Buyer/Planner (first seen 2026-11-21)
+GONE Materials Team Member - 1st Shift - Global Supply (first seen 2026-12-08)
+(2026-12-17T13:51:49)
+
