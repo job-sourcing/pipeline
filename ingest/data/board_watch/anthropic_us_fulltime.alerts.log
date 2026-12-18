@@ -1637,3 +1637,20 @@ GONE Marketing Lead, Claude Frontier Academy (first seen 2026-11-03)
 GONE Web Design Manager (first seen 2026-11-07)
 (2026-12-17T13:50:38)
 
+board-watch anthropic_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Anthropic&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-18T13:28:48)
+
+Anthropic board-watch 2026-12-18: +6 new, -5 gone (544 active [anthropic_us_fulltime])
+NEW Accounting Analytics & BI Engineer | San Francisco, CA | New York City, NY | Posted 44 Days Ago — 200 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5471539008
+NEW Chip Packaging Engineer | San Francisco, CA | New York City, NY | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5513899008
+NEW Incentive Operations Manager | San Francisco, CA | New York City, NY | Posted Today — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5491596008
+NEW OT Security Engineer, Physical Security and Building Systems | Remote-Friendly (Travel Required), United States | Posted Today | https://job-boards.greenhouse.io/anthropic/jobs/5513121008
+NEW Program Manager, Security GRC | San Francisco, CA | New York City, NY; San Francisco, CA; Seattle, WA; Washington, D.C. | Posted 1 Days Ago | https://job-boards.greenhouse.io/anthropic/jobs/5513317008
+NEW Security Engineer - Threat Intel | San Francisco, CA | New York City, NY; Remote-Friendly US (Travel Required) | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/anthropic/jobs/5513924008
+GONE Finance & Strategy, GTM AMER Sales (first seen 2026-12-09)
+GONE GTM Strategy & Operations, Frontier (first seen 2026-09-19)
+GONE Recruiting Analytics Data Engineer  (first seen 2026-09-19)
+GONE Technical Recruiter (first seen 2026-09-19)
+GONE Workforce Transformation Program Manager (first seen 2026-12-03)
+(2026-12-18T13:28:48)
+
