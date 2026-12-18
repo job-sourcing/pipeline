@@ -147,3 +147,6 @@ NEW Business Development Manager - Philippines | Manila | 2026-12-16 | https://e
 NEW Business Development Manager - Vietnam | Hanoi; Ho Chi Minh City | 2026-11-05 | https://ecoflow.jobs.feishu.cn/index/position/7704693550445971766/detail
 (2026-12-16T17:38:55)
 
+board-watch ecoflowus_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=EcoFlow+%28US%29&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-18T16:29:43)
+
