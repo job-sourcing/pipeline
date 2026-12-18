@@ -169,3 +169,11 @@ GONE Graphic Designer (first seen 2026-12-16)
 board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-17T13:52:12)
 
+Higgsfield board-watch 2026-12-18: +2 new, -3 gone (101 active [genai_higgsfield])
+NEW Graphic Designer | Almaty, Kazakhstan | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/da3e45be-411f-4d29-9eb6-b87fed38d5c8
+NEW Associate General Counsel, Growth | Almaty, Kazakhstan | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/ff48ff59-bff4-4ad0-8c88-5003f282abd8
+GONE Creative Content Creator (first seen 2026-12-16)
+GONE Office Manager (first seen 2026-12-16)
+GONE Junior Finance Specialist (first seen 2026-12-16)
+(2026-12-18T13:31:57)
+

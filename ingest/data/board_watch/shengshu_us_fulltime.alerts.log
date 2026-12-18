@@ -2,3 +2,16 @@ Shengshu board-watch 2026-12-15: +1 new, -0 gone (2 active [shengshu_us_fulltime
 NEW 海外大客户销售（东南亚） | Singapore | 2026-12-15 | https://shengshu.jobs.feishu.cn/index/position/7719517672643725618/detail
 (2026-12-15T15:44:12)
 
+board-watch shengshu_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Shengshu&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-18T13:30:47)
+
+Shengshu board-watch 2026-12-18: +5 new, -2 gone (5 active [shengshu_us_fulltime])
+NEW 企业服务AI销售经理 - 美国（base北上深） | San Francisco | 2026-12-17 | https://shengshu.jobs.feishu.cn/index/position/7720289509573380362/detail
+NEW 企业服务AI销售经理-印度及东南亚（base新加坡） | Singapore | 2026-12-17 | https://shengshu.jobs.feishu.cn/index/position/7720288242306615606/detail
+NEW 企业服务AI销售经理（base美国） | San Francisco | 2026-12-17 | https://shengshu.jobs.feishu.cn/index/position/7720288191190370579/detail
+NEW 美国区域总经理（base美国） | San Francisco | 2026-12-17 | https://shengshu.jobs.feishu.cn/index/position/7720282066935597363/detail
+NEW AI售前解决方案架构师 - 印度&东南亚（base新加坡） | Singapore | 2026-12-17 | https://shengshu.jobs.feishu.cn/index/position/7720242782962534692/detail
+GONE 海外大客户销售（东南亚） (first seen 2026-12-15)
+GONE 海外大客户销售（美国） (first seen 2026-09-24)
+(2026-12-18T13:30:47)
+
