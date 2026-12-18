@@ -1554,3 +1554,9 @@ GONE Part-Time Shift Leader (first seen 2026-11-05)
 GONE Seasonal Part-Time Sales Associate (first seen 2026-10-14)
 (2026-12-17T13:53:31)
 
+board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
+(2026-12-18T13:31:19)
+
+board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
+(2026-12-18T13:37:15)
+

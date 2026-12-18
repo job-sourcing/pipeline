@@ -546,3 +546,11 @@ GONE Associate Manager/Manager Somerset Quality Operations and Validation (first
 board-watch legendbiotech_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Legend+Biotech&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T04:06:21)
 
+board-watch legendbiotech_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Legend+Biotech&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-18T13:31:07)
+
+Legend Biotech board-watch 2026-12-18: +2 new, -0 gone (95 active [legendbiotech_us_fulltime])
+NEW Director, Scientific Communications | United States | Posted 1 Days Ago — 25 applicants | https://job-boards.greenhouse.io/legendcareers/jobs/4765452005
+NEW Field Medical Liaison, NYC Metro | New York, USA | Posted 1 Days Ago | https://job-boards.greenhouse.io/legendcareers/jobs/4765600005
+(2026-12-18T13:31:07)
+
