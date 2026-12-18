@@ -1560,3 +1560,9 @@ board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Serv
 board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
 (2026-12-18T13:37:15)
 
+board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
+(2026-12-18T16:32:16)
+
+board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
+(2026-12-18T16:35:48)
+
