@@ -1,10 +1,10 @@
 {
- "last_leg": "2026-12-18T19:55:57Z",
- "transport": "direct",
+ "last_leg": "2026-12-19T17:40:49Z",
+ "transport": "fc_relay",
  "mode": "pending",
  "fetched": 150,
- "remaining": 4315,
- "targets_seen": 6249,
+ "remaining": 5686,
+ "targets_seen": 6410,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5940036159?utm_medium=api&utm_source=46fd1e82",
   "adzuna|https://www.adzuna.com/details/5940037532?utm_medium=api&utm_source=46fd1e82",
