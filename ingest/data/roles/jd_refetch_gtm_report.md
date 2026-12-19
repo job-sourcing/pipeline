@@ -1,11 +1,13 @@
 # JD-refetch ledger (family: gtm)
 
-- last leg: **2026-12-19T17:46:04Z** (transport: fc_relay)
-- fetched this leg: 150 | remaining: 1514 | targets seen: 2363
+- last leg: **2026-12-19T18:06:19Z** (transport: direct)
+- fetched this leg: 150 | remaining: 1297 | targets seen: 2363
 - pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
 
 ## per-source status counters
 
-- adzuna:error:fleet:http402: 46
-- adzuna:http-error:429: 100
-- dice:http-error:429: 4
+- adzuna:http-error:403: 30
+- adzuna:http-error:404: 16
+- adzuna:http-error:410: 2
+- adzuna:ok: 88
+- dice:ok: 14

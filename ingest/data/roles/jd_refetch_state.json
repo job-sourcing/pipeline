@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-19T17:21:52Z",
- "transport": "fc_relay",
+ "last_leg": "2026-12-19T17:52:28Z",
+ "transport": "direct",
  "mode": "pending",
- "fetched": 59,
- "remaining": 3707,
+ "fetched": 150,
+ "remaining": 1522,
  "targets_seen": 3880,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5935134760?utm_medium=api&utm_source=46fd1e82",

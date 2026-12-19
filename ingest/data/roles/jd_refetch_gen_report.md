@@ -1,13 +1,15 @@
 # JD-refetch ledger (family: gen)
 
-- last leg: **2026-12-19T17:40:49Z** (transport: fc_relay)
-- fetched this leg: 150 | remaining: 5686 | targets seen: 6410
-- pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
+- last leg: **2026-12-19T18:01:31Z** (transport: direct)
+- fetched this leg: 150 | remaining: 4393 | targets seen: 5827
+- pending attrition since last leg: 526 (vanished without a verdict — F1 ledger)
 
 ## per-source status counters
 
-- adzuna:error:fleet:http402: 51
-- adzuna:http-error:429: 87
-- careerjet:http-error:429: 9
-- dice:http-error:429: 2
-- jooble:http-error:429: 1
+- adzuna:http-error:403: 20
+- adzuna:http-error:404: 8
+- adzuna:http-error:410: 17
+- adzuna:ok: 100
+- dice:ok: 3
+- talent:http-error:404: 1
+- talent:ok: 1
