@@ -1031,3 +1031,12 @@ board-watch canadiansolar_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 4
 board-watch canadiansolar_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs) — SOURCE-BLOCKED, state untouched; streak 12/14
 (2026-12-19T12:53:57)
 
+board-watch canadiansolar_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs) — SOURCE-BLOCKED, state untouched; streak 13/14
+(2026-12-19T15:37:21)
+
+board-watch canadiansolar_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs) — SOURCE-BLOCKED, state untouched; streak 14/14
+(2026-12-19T15:40:15)
+
+board-watch canadiansolar_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (14 legs) — escalating to failed: the source has been walled for 14 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-19T15:40:15)
+
