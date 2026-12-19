@@ -4036,3 +4036,15 @@ board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Clie
 board-watch nvidia_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (14 legs) — escalating to failed: the source has been walled for 14 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
 (2026-12-19T00:58:35)
 
+board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs) — SOURCE-BLOCKED, state untouched; streak 15/14
+(2026-12-19T12:50:36)
+
+board-watch nvidia_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (15 legs) — escalating to failed: the source has been walled for 15 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-19T12:50:36)
+
+board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs) — SOURCE-BLOCKED, state untouched; streak 16/14
+(2026-12-19T12:54:10)
+
+board-watch nvidia_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (16 legs) — escalating to failed: the source has been walled for 16 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-19T12:54:10)
+
