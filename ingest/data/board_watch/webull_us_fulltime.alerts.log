@@ -165,3 +165,9 @@ board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client
 board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
 (2026-12-19T00:57:50)
 
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T12:50:38)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T12:53:05)
+
