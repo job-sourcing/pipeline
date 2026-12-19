@@ -27,3 +27,5 @@
 {"ts": "2026-12-16T07:47:43Z", "family": "gen", "verdict": "complete", "rows": 27428, "sources_dead": ["muse", "usajobs", "builtin", "gj_role"]}
 {"ts": "2026-12-16T08:16:23Z", "family": "gen", "verdict": "complete", "rows": 26688, "sources_dead": ["careerjet:California", "jooble:California"]}
 {"ts": "2026-12-17T18:10:32Z", "family": "gen", "verdict": "complete", "rows": 25860, "sources_dead": ["careerjet:Sacramento, CA", "jooble:Sacramento, CA", "careerjet:San Francisco, CA", "jooble:San Francisco, CA", "careerjet:Los Angeles, CA", "jooble:Los Angeles, CA", "careerjet:San Diego, CA", "jooble:San Diego, CA"]}
+{"ts": "2026-12-19T17:29:32Z", "family": "gen", "verdict": "complete", "rows": 26005, "sources_dead": ["careerjet:Irvine, CA", "jooble:Irvine, CA", "careerjet:Riverside, CA", "jooble:Riverside, CA", "careerjet:Fresno, CA", "jooble:Fresno, CA", "careerjet:Bakersfield, CA", "jooble:Bakersfield, CA"]}
+{"ts": "2026-12-19T17:38:35Z", "family": "gen", "verdict": "complete", "rows": 25652, "sources_dead": ["careerjet:remote", "jooble:remote"]}
