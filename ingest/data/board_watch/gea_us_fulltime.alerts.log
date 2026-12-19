@@ -1248,3 +1248,12 @@ board-watch gea_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client 
 board-watch gea_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/GE_Appliances/jobs) — SOURCE-BLOCKED, state untouched; streak 12/14
 (2026-12-18T16:35:20)
 
+board-watch gea_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/GE_Appliances/jobs) — SOURCE-BLOCKED, state untouched; streak 13/14
+(2026-12-19T00:55:24)
+
+board-watch gea_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/GE_Appliances/jobs) — SOURCE-BLOCKED, state untouched; streak 14/14
+(2026-12-19T00:58:29)
+
+board-watch gea_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (14 legs) — escalating to failed: the source has been walled for 14 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-19T00:58:29)
+
