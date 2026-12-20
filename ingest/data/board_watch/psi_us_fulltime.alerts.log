@@ -404,3 +404,9 @@ board-watch psi_us_fulltime FAILED: list fetch crashed (HTTPError: HTTP Error 42
 board-watch psi_us_fulltime FAILED: list fetch crashed (HTTPError: HTTP Error 422: Unprocessable Entity)
 (2026-12-19T15:39:59)
 
+board-watch psi_us_fulltime FAILED: list fetch crashed (HTTPError: HTTP Error 422: Unprocessable Entity)
+(2026-12-20T00:01:56)
+
+board-watch psi_us_fulltime FAILED: list fetch crashed (HTTPError: HTTP Error 422: Unprocessable Entity)
+(2026-12-20T00:04:20)
+
