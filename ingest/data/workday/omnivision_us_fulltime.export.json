@@ -1,8 +1,8 @@
 {
  "label": "omnivision_us_fulltime",
- "rows": 59,
- "kept": 55,
- "new": 4,
+ "rows": 58,
+ "kept": 58,
+ "new": 0,
  "ghosts_dropped": 1,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 59,
+ "state_rows": 58,
  "banded": 40,
  "lca_pools": 44,
- "snapshot": "2026-12-19"
+ "snapshot": "2026-12-20"
 }
