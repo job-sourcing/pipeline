@@ -27,3 +27,6 @@ NEW Specialist II, Manufacturing Production | United States | 2026-04-27 | https
 NEW … and 36 more (newposts.jsonl)
 (2026-09-30T13:44:41)
 
+board-watch wuxibio_us_fulltime FAILED: list fetch crashed (RuntimeError: wuxibio:www.wuxibiologics.com: server.php filterBy failed — board dead or shape changed; refusing)
+(2026-12-20T15:51:02)
+
