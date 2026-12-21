@@ -1,18 +1,18 @@
 {
  "label": "genai_runware",
- "rows": 24,
- "kept": 23,
+ "rows": 25,
+ "kept": 24,
  "new": 1,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 9,
+ "gate_dropped": 11,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 9,
+ "gate_dropped_new": 11,
  "feed_excluded_state": 0,
- "state_rows": 33,
+ "state_rows": 36,
  "banded": 0,
  "lca_pools": 0,
- "snapshot": "2026-12-16"
+ "snapshot": "2026-12-21"
 }
