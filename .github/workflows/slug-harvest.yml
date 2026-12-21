@@ -1,0 +1,74 @@
+name: slug-harvest
+# [S58] the durable harvest lane — the older-collection front, as a runner.
+#
+# THE PROBLEM: the 4x slug headroom lives in the ~84 Common Crawl collections
+# from 2016-2024, each holding a DIFFERENT sample of the web (a tenant whose
+# career page was crawled in 2019 and is still live today is a long-tail slug
+# the 2026 crawls never saw). Harvesting them is ~3 min each = ~4h — too long
+# for a session, and the sandbox dies. So the harvest becomes a lane: one
+# collection per run, committed to the repo, resumed by the next run.
+#
+# THE MECHANICS (the S57 seek harvester): cluster.idx is sorted plain text, so
+# one platform's entries form ONE contiguous byte range — a binary search over
+# Range reads finds it in ~14 small reads instead of downloading 113MB.
+#
+# The pools land in ingest/data/ats_seed/cc_pools/seek_<COL>.json; a session or
+# a weekly lane verifies them (s57_verify_pools.py) and seeds (seed_s57).
+name: slug-harvest
+on:
+  schedule:
+    - cron: "23 */2 * * *"       # every 2 hours, one collection per run
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: slug-harvest
+  cancel-in-progress: false
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Harvest the next older collection (resumable)
+        run: |
+          set -u
+          mkdir -p ingest/data/ats_seed/cc_pools
+          cd ingest/data/ats_seed/cc_pools
+          # the live-collection census: probe the 2016-2024 ids once, cache it
+          if [ ! -f older_collections.txt ]; then
+            : > /tmp/cands
+            for y in 2024 2023 2022 2021 2020 2019 2018 2017 2016; do
+              for w in $(seq 1 53); do printf "CC-MAIN-%s-%02d\n" "$y" "$w"; done
+            done > /tmp/cands
+            : > older_collections.txt
+            while read -r col; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" -r 0-0 \
+                "https://data.commoncrawl.org/cc-index/collections/$col/indexes/cluster.idx")
+              [ "$code" = "206" ] && echo "$col" >> older_collections.txt
+            done < /tmp/cands
+            echo "census: $(wc -l < older_collections.txt) live older collections"
+          fi
+          # the resume loop: the first collection without a pool file wins
+          NEXT=""
+          while read -r col; do
+            [ -f "seek_$col.json" ] || { NEXT="$col"; break; }
+          done < older_collections.txt
+          if [ -z "$NEXT" ]; then echo "every older collection is harvested"; exit 0; fi
+          echo "=== harvesting $NEXT"
+          cd /home/runner/work/pipeline/pipeline
+          python3 scripts/s57_cc_seek.py --col "$NEXT" \
+            --out ingest/data/ats_seed/cc_pools --download 2>&1 | tail -25
+      - name: Commit the pool
+        run: |
+          git config user.email "harvest@local" || true
+          git config user.name "slug-harvest" || true
+          git add ingest/data/ats_seed/cc_pools 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "nothing new — no commit"
+          else
+            git commit -m "slug-harvest: +1 older CC collection [skip ci]"
+            git push origin HEAD:main
+          fi
