@@ -106,13 +106,52 @@ def _csv(name: str) -> list[str]:
     return out
 
 
+# [S57] the deploy-mortality repair. Netlify per-DEPLOY urls
+# (6aa8a8…--fetchkit-fleet.netlify.app) are ephemeral: once the deploy is
+# deleted the host answers "site not found" — the S57 measurement found the
+# WHOLE 100-deploy fleet dead while the PRODUCTION site url
+# (fetchkit-fleet.netlify.app) still answered. The site url is derived from
+# every deploy url (the part after '--') and appended as a TERMINAL fallback,
+# so the fleet order (and every existing pin) is unchanged while the durable
+# route is always tried last.
+_SITE_RX = re.compile(r"--([a-z0-9][a-z0-9-]{2,}\.netlify\.app)")
+
+
+def _production_sites() -> list[str]:
+    """Stable production site urls derived from the per-deploy bases."""
+    out: list[str] = []
+    for b in _csv("NETLIFY_RELAY_URLS"):
+        m = _SITE_RX.search(b)
+        if not m:
+            continue
+        site = f"https://{m.group(1)}"
+        if site not in out:
+            out.append(site)
+    return out
+
+
 def relay_bases() -> list[str]:
-    """The fleet, deduped, order-preserving. [] = relay unconfigured."""
+    """The fleet (per-deploy urls), deduped, order-preserving.
+    [] = relay unconfigured. The production site fallbacks are served by
+    _production_sites() and appended to the ATTEMPT list by relay_fetch."""
     return _csv("NETLIFY_RELAY_URLS")
 
 
+def relay_tokens() -> list[str]:
+    """The bearer pool, order-preserving. NETLIFY_RELAY_TOKEN is the fleet
+    deploy credential; NETLIFY_SCRAPER_TOKEN is the credential the
+    production site answers to (the S57 finding — the two differ)."""
+    out: list[str] = []
+    for name in ("NETLIFY_RELAY_TOKEN", "NETLIFY_SCRAPER_TOKEN"):
+        for v in re.split(r"[,\s]+", _envval(name) or ""):
+            v = v.strip()
+            if v and v not in out:
+                out.append(v)
+    return out
+
+
 def relay_configured() -> bool:
-    return bool(relay_bases() and _envval("NETLIFY_RELAY_TOKEN"))
+    return bool((relay_bases() or _production_sites()) and relay_tokens())
 
 
 def _fc_mode() -> str:
@@ -148,60 +187,86 @@ def relay_fetch(url: str, *, method: str = "GET",
     base — up to max_bases per call. The TARGET's status is always an
     answer (returned verbatim, never retried here).
     """
-    bases = relay_bases()
-    token = _envval("NETLIFY_RELAY_TOKEN")
-    if not bases or not token:
+    fleet = relay_bases()
+    tokens = relay_tokens()
+    fallbacks = _production_sites()
+    if not (fleet or fallbacks) or not tokens:
         return {"status": None, "text": "", "err": "relay-unconfigured",
                 "base": "", "truncated": False}
-    n = len(bases)
-    start = _CUR["i"] % n
-    _CUR["i"] = (_CUR["i"] + 1) % n
+    # the attempt list: max_bases ROTATING fleet slots, then every
+    # production site fallback (always — that is the deploy-mortality
+    # repair: a wholly-dead fleet still reaches the durable route).
+    attempts: list[str] = []
+    if fleet:
+        n = len(fleet)
+        start = _CUR["i"] % n
+        _CUR["i"] = (start + 1) % n
+        attempts += [fleet[(start + k) % n].rstrip("/")
+                     for k in range(min(max_bases, n))]
+    attempts += fallbacks
     last_err = "relay:no-attempt"
-    for k in range(min(max_bases, n)):
-        base = bases[(start + k) % n].rstrip("/")
+    for base in attempts:
         job: dict = {"url": url, "engine": "fetch", "method": method}
         if headers:
             job["headers"] = headers
         if body is not None:
             job["body"] = body
-        try:
-            req = urllib.request.Request(
-                f"{base}/api/scrape",
-                data=json.dumps({"jobs": [job],
-                                 "result_mode": "inline"}).encode(),
-                method="POST",
-                headers={"Content-Type": "application/json",
-                         "Authorization": f"Bearer {token}"})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                wrapper = json.loads(r.read().decode("utf-8", "replace"))
-        except urllib.error.HTTPError as e:
-            # wrapper-level auth/deploy failures: THIS endpoint is dead
-            last_err = f"wrapper-http{e.code}"
-            continue
-        except Exception as e:                  # noqa: BLE001
-            last_err = f"wrapper-{type(e).__name__}"
-            continue
-        results = wrapper.get("results") or []
-        if not results:
-            last_err = "wrapper:no-results"
-            continue
-        res = results[0]
-        status = res.get("status")
-        err = res.get("error")
-        # fake-success guard: inner fetch failed (DNS/refused/timeout)
-        if err and status in (None, 0, False):
-            last_err = f"inner-fetch-failed:{str(err)[:40]}"
-            continue
-        text = res.get("inline_body") or ""
-        truncated = False
-        if res.get("inline_body_truncated"):
-            blob = _blob_fetch(res.get("blob_key") or "", timeout)
-            if blob is not None:
-                text = blob.decode("utf-8", "replace")
-            else:
-                truncated = True     # keep the 32KB prefix + flag it
-        return {"status": status, "text": text, "err": "",
-                "base": base, "truncated": truncated}
+        # [S57] the token pool: the production site answers to a different
+        # bearer than the per-deploy fleet, and an unauthorized wrapper
+        # surfaces as HTTP 200 {"error":"unauthorized"} with NO results —
+        # previously that read as "no-results" and rotated the base, so a
+        # live-but-differently-credentialed deploy was indistinguishable
+        # from a dead one. Now the wrapper's own error string is surfaced
+        # and the SAME base is retried with the next token.
+        for ti, token in enumerate(tokens):
+            try:
+                req = urllib.request.Request(
+                    f"{base}/api/scrape",
+                    data=json.dumps({"jobs": [job],
+                                     "result_mode": "inline"}).encode(),
+                    method="POST",
+                    headers={"Content-Type": "application/json",
+                             "Authorization": f"Bearer {token}"})
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    wrapper = json.loads(r.read().decode("utf-8", "replace"))
+            except urllib.error.HTTPError as e:
+                # wrapper-level failures: 401/403 are CREDENTIAL-shaped
+                # (the production site answers to a different bearer than
+                # the fleet deploys — the S57 finding), so the SAME base is
+                # retried with the next token; anything else means THIS
+                # endpoint is dead.
+                last_err = f"wrapper-http{e.code}"
+                if e.code in (401, 403) and ti < len(tokens) - 1:
+                    continue
+                break
+            except Exception as e:              # noqa: BLE001
+                last_err = f"wrapper-{type(e).__name__}"
+                break
+            werr = wrapper.get("error")
+            results = wrapper.get("results") or []
+            if not results:
+                last_err = (f"wrapper:{str(werr)[:40]}" if werr
+                            else "wrapper:no-results")
+                if werr and ti < len(tokens) - 1:
+                    continue                   # retry this base, next token
+                break
+            res = results[0]
+            status = res.get("status")
+            err = res.get("error")
+            # fake-success guard: inner fetch failed (DNS/refused/timeout)
+            if err and status in (None, 0, False):
+                last_err = f"inner-fetch-failed:{str(err)[:40]}"
+                break
+            text = res.get("inline_body") or ""
+            truncated = False
+            if res.get("inline_body_truncated"):
+                blob = _blob_fetch(res.get("blob_key") or "", timeout)
+                if blob is not None:
+                    text = blob.decode("utf-8", "replace")
+                else:
+                    truncated = True     # keep the 32KB prefix + flag it
+            return {"status": status, "text": text, "err": "",
+                    "base": base, "truncated": truncated}
     return {"status": None, "text": "", "err": last_err,
             "base": "", "truncated": False}
 

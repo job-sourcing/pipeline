@@ -281,6 +281,95 @@ def seed_s56(conn: sqlite3.Connection) -> None:
     print(f"[seed-s56] imported: {dict(added)}")
 
 
+def seed_s57(conn: sqlite3.Connection) -> None:
+    """[S57] the second-pass discovery import.
+
+    Three pools, mirroring seed_s56's contract:
+      (1) `<ats>_verified.json` — slugs whose PROBE answered live during
+          discovery: they land live + counted + stamped (the drain skips
+          the re-probe), and existing dead/error rows flip live (the
+          resurrection class — newer evidence wins).
+      (2) `pending_cc.json` — unverified CC pools, seeded ONLY for an
+          ATS with a probe contract (the RA16 law; a probe-less pool
+          dead-classifies evidence-free on the first leg).
+      (3) `<ats>_shells.json` — tenants whose probe answered SHELL
+          (exists but inactive): seeded pending so the drain's cadence
+          re-checks them (the S56 census-as-probe law: absence ≠
+          departure).
+    Idempotent: INSERT OR IGNORE throughout."""
+    now = _now()
+    added: dict[str, int] = defaultdict(int)
+    sdir = SEED_DIR / "s57"
+    if not sdir.exists():
+        print(f"[seed-s57] missing {sdir}")
+        return
+
+    # (1) verified-live pools
+    for path in sorted(sdir.glob("*_verified.json")):
+        ats = path.name[: -len("_verified.json")]
+        if ats not in PROBES:
+            print(f"[seed-s57] {ats}: no probe contract — skipped")
+            continue
+        try:
+            data = json.loads(path.read_text())
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"[seed-s57] {ats}: unreadable {path}: {exc}")
+            continue
+        if not isinstance(data, dict):
+            print(f"[seed-s57] {ats}: unexpected shape in {path}")
+            continue
+        rows = []
+        for slug, v in data.items():
+            jobs = int(v["jobs"] if isinstance(v, dict) else v)
+            company = (v.get("company") or "") if isinstance(v, dict) else ""
+            rows.append((jobs, company, slug))
+        for jobs, company, slug in rows:
+            cur = conn.execute(
+                "INSERT OR IGNORE INTO directory (ats, slug, company, "
+                "job_count, status, last_probed_at) VALUES (?,?,?,?,?,?)",
+                (ats, slug, company, jobs, "live", now))
+            added[ats] += cur.rowcount if cur.rowcount > 0 else 0
+        if rows:
+            conn.executemany(
+                "UPDATE directory SET status='live', job_count=?, "
+                "last_probed_at=?, attempts=0, company=CASE WHEN "
+                "directory.company='' THEN ? ELSE directory.company END "
+                "WHERE ats=? AND slug=? AND status IN ('dead','error')",
+                [(jobs, now, company, ats, slug)
+                 for jobs, company, slug in rows])
+        conn.commit()
+        print(f"[seed-s57] {ats}: {len(rows)} verified rows "
+              f"({added[ats]} new)")
+
+    # (2)+(3) pending pools + shells
+    for fname, status in (("pending_cc.json", "pending"),
+                          ("shells.json", "pending")):
+        path = sdir / fname
+        if not path.exists():
+            continue
+        try:
+            pools = json.loads(path.read_text())
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"[seed-s57] {fname} unreadable: {exc}")
+            continue
+        bad = [a for a, v in (pools or {}).items() if a not in PROBES]
+        for a in bad:
+            pools.pop(a)
+        if bad:
+            print(f"[seed-s57] {fname}: dropped probe-less pools: {bad}")
+        for ats, slugs in (pools or {}).items():
+            existing = {r[0] for r in conn.execute(
+                "SELECT slug FROM directory WHERE ats = ?", (ats,))}
+            fresh = [s for s in slugs if s not in existing]
+            if fresh:
+                conn.executemany(
+                    "INSERT OR IGNORE INTO directory (ats, slug, status) "
+                    "VALUES (?, ?, ?)", [(ats, s, status) for s in fresh])
+            added[ats] = added.get(ats, 0) + len(fresh)
+        conn.commit()
+    print(f"[seed-s57] imported: {dict(added)}")
+
+
 # ── per-ATS probes (same endpoints the adapters use) ────────────────────────
 
 def probe_greenhouse(slug: str) -> tuple[str, int, str]:
@@ -657,6 +746,135 @@ def probe_workable(slug: str) -> tuple[str, int, str]:
 
 
 
+# ── [S57] the five contracts the S56 pools needed ───────────────────────────
+# Each mirrors its PRODUCTION adapter's endpoint; each was CALIBRATED against
+# CC-discovered pool slugs (the live rates that justify the contract are in
+# audit/s57_discovery_audit/). The RA16 law: a pool seeds only when a probe
+# exists — without these the drain would dead-classify discovered rows
+# evidence-free on the first leg.
+
+def probe_personio(slug: str) -> tuple[str, int, str]:
+    """{slug}.jobs.personio.com/xml — PersonioAdapter's feed form. The
+    feed root is <workzag-jobs> and each posting is a <position> carrying
+    a <subcompany> (the tenant's own company name). A 0-job tenant still
+    serves the wrapper → live:0, never dead."""
+    try:
+        r = requests.get(
+            f"https://{quote(slug)}.jobs.personio.com/xml",
+            headers=UA, timeout=_TIMEOUT)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    text = r.text or ""
+    if "<" not in text[:200] or "workzag-jobs" not in text:
+        return ("dead", 0, "")          # an HTML parking page
+    m = re.search(r"<subcompany>([^<]+)</subcompany>", text)
+    return ("live", text.count("<position>"),
+            (m.group(1).strip() if m else ""))
+
+
+def probe_teamtailor(slug: str) -> tuple[str, int, str]:
+    """{slug}.teamtailor.com/jobs.json — TeamtailorAdapter. The feed is a
+    JSON FEED whose postings are the "items" array (a 0-job tenant serves
+    items: [] → live:0); the feed "title" is the company name."""
+    try:
+        r = requests.get(
+            f"https://{quote(slug)}.teamtailor.com/jobs.json",
+            headers=UA, timeout=_TIMEOUT)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    try:
+        d = r.json()
+    except ValueError:
+        return ("dead", 0, "")           # HTML = no tenant at this host
+    if isinstance(d, list):
+        return ("live", len(d), "")
+    items = d.get("items") if isinstance(d, dict) else None
+    if isinstance(items, list):
+        return ("live", len(items), (d.get("title") or ""))
+    return ("error", 0, "")
+
+
+def probe_jazzhr(slug: str) -> tuple[str, int, str]:
+    """{slug}.applytojob.com — JazzHRAdapter's host (JazzHR moved off
+    jazz.co). An INACTIVE tenant serves a 200 page titled "JazzHR -
+    Inactive Career Page" → shell (the S56 census-as-probe law: absence
+    ≠ departure); the live proof is an active career page with apply
+    links."""
+    try:
+        r = requests.get(
+            f"https://{quote(slug)}.applytojob.com", headers=UA,
+            timeout=_TIMEOUT)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    text = r.text or ""
+    if "inactive career page" in text.lower():
+        return ("shell", 0, "")
+    if "applytojob" not in text.lower() and "jazz" not in text.lower():
+        return ("dead", 0, "")           # provider parking page
+    return ("live", len(re.findall(r"/apply/[0-9]+", text)), "")
+
+
+def probe_recruitee(slug: str) -> tuple[str, int, str]:
+    """{slug}.recruitee.com — Recruitee career sites are SSR HTML (no JSON
+    feed); the live proof is an offer link, the count = distinct offer ids."""
+    try:
+        r = requests.get(
+            f"https://{quote(slug)}.recruitee.com/", headers=UA,
+            timeout=_TIMEOUT)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    text = r.text or ""
+    if "recruitee" not in text.lower() and "/job/" not in text:
+        return ("dead", 0, "")
+    return ("live", len(set(re.findall(r"/job/([0-9]+)", text))), "")
+
+
+def probe_pinpoint(slug: str) -> tuple[str, int, str]:
+    """{slug}.pinpointhq.com — Pinpoint serves a JSON jobs feed at
+    /api/jobs (fallback /jobs.json); the live fallback is the SSR page."""
+    try:
+        base = f"https://{quote(slug)}.pinpointhq.com"
+        r = requests.get(base + "/api/jobs", headers=UA, timeout=_TIMEOUT)
+        if r.status_code == 200:
+            try:
+                d = r.json()
+            except ValueError:
+                d = None
+            if isinstance(d, list):
+                return ("live", len(d), "")
+            if isinstance(d, dict):
+                for k in ("jobs", "data", "results"):
+                    if isinstance(d.get(k), list):
+                        return ("live", len(d[k]), "")
+        r = requests.get(base + "/", headers=UA, timeout=_TIMEOUT)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    text = r.text or ""
+    if "pinpoint" not in text.lower() and "/job/" not in text:
+        return ("dead", 0, "")
+    return ("live", text.count("/job/"), "")
+
+
 PROBES = {
     "greenhouse": probe_greenhouse,
     "lever": probe_lever,
@@ -669,6 +887,15 @@ PROBES = {
     "jobvite": probe_jobvite,
     "taleo": probe_taleo,
     "workable": probe_workable,
+    # [S57] the contracts the S56 pools needed (the RA16 law: no probe →
+    # no seeding). Each mirrors its PRODUCTION adapter's endpoint and was
+    # calibrated against CC-discovered pool slugs; the live rates that
+    # justified each contract are in audit/s57_discovery_audit/.
+    "personio": probe_personio,
+    "teamtailor": probe_teamtailor,
+    "jazzhr": probe_jazzhr,
+    "recruitee": probe_recruitee,
+    "pinpoint": probe_pinpoint,
 }
 
 
@@ -895,6 +1122,7 @@ def main() -> int:
         if args.seed:
             seed(conn)
             seed_s56(conn)      # [S56] the Scenario-2 discovery import
+            seed_s57(conn)      # [S57] the second-pass discovery import
         if args.stats:
             stats(conn)
         if not args.stats and not args.seed:
