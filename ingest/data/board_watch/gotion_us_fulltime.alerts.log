@@ -310,3 +310,7 @@ NEW Senior Energy Storage Engineer | Manteno, Illinois | Posted 1 Days Ago | htt
 board-watch gotion_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Gotion&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-19T15:37:16)
 
+Gotion board-watch 2026-12-21: +0 new, -1 gone (135 active [gotion_us_fulltime])
+GONE Supply Chain Specialist  (first seen 2026-10-29)
+(2026-12-21T16:19:20)
+

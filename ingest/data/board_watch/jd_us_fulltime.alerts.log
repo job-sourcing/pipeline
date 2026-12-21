@@ -1504,3 +1504,15 @@ board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client E
 board-watch jd_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (28 legs) — escalating to failed: the source has been walled for 28 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
 (2026-12-21T00:46:03)
 
+board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs) — SOURCE-BLOCKED, state untouched; streak 29/14
+(2026-12-21T16:19:31)
+
+board-watch jd_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (29 legs) — escalating to failed: the source has been walled for 29 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-21T16:19:31)
+
+board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs) — SOURCE-BLOCKED, state untouched; streak 30/14
+(2026-12-21T16:23:25)
+
+board-watch jd_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (30 legs) — escalating to failed: the source has been walled for 30 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-21T16:23:25)
+
