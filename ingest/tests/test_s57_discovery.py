@@ -273,6 +273,46 @@ class TestSeedS57:
         finally:
             conn.close()
 
+    def test_pending_row_is_upgraded_by_verified_evidence(self, monkeypatch,
+                                                          tmp_path):
+        # the S57 re-seed finding: INSERT OR IGNORE silently drops the
+        # verified counts when the row arrived as PENDING — the UPDATE's
+        # pending arm is what saves the drain the re-probe
+        self._write_s57(tmp_path, {
+            "teamtailor_verified.json": {"acme": {"jobs": 7, "company": "Acme"}}})
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        conn = self._conn(tmp_path)
+        try:
+            conn.execute(
+                "INSERT INTO directory (ats, slug, status) "
+                "VALUES ('teamtailor','acme','pending')")
+            conn.commit()
+            batd.seed_s57(conn)
+            row = conn.execute(
+                "SELECT status, job_count, company FROM directory "
+                "WHERE ats='teamtailor' AND slug='acme'").fetchone()
+            assert row == ("live", 7, "Acme")
+        finally:
+            conn.close()
+
+    def test_live_row_with_empty_count_is_filled(self, monkeypatch, tmp_path):
+        self._write_s57(tmp_path, {
+            "ashby_verified.json": {"acme": {"jobs": 9, "company": ""}}})
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        conn = self._conn(tmp_path)
+        try:
+            conn.execute(
+                "INSERT INTO directory (ats, slug, status, job_count) "
+                "VALUES ('ashby','acme','live',0)")
+            conn.commit()
+            batd.seed_s57(conn)
+            n = conn.execute(
+                "SELECT job_count FROM directory "
+                "WHERE ats='ashby' AND slug='acme'").fetchone()[0]
+            assert n == 9
+        finally:
+            conn.close()
+
     def test_import_is_idempotent(self, monkeypatch, tmp_path):
         files = {"ashby_verified.json": {"acme": {"jobs": 3, "company": ""}}}
         self._write_s57(tmp_path, files)

@@ -330,11 +330,17 @@ def seed_s57(conn: sqlite3.Connection) -> None:
                 (ats, slug, company, jobs, "live", now))
             added[ats] += cur.rowcount if cur.rowcount > 0 else 0
         if rows:
+            # the verified evidence upgrades a row from dead/error (the
+            # resurrection class) AND from pending (the discovery pool that
+            # landed unverified) — and fills a live row's empty count.
+            # Without the pending arm the verified counts are silently
+            # dropped on INSERT OR IGNORE (the S57 re-seed finding).
             conn.executemany(
                 "UPDATE directory SET status='live', job_count=?, "
                 "last_probed_at=?, attempts=0, company=CASE WHEN "
                 "directory.company='' THEN ? ELSE directory.company END "
-                "WHERE ats=? AND slug=? AND status IN ('dead','error')",
+                "WHERE ats=? AND slug=? AND (status IN "
+                "('dead','error','pending') OR job_count=0)",
                 [(jobs, now, company, ats, slug)
                  for jobs, company, slug in rows])
         conn.commit()

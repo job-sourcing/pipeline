@@ -34,9 +34,21 @@ def main() -> int:
     pending: dict[str, list] = defaultdict(list)
     shells: dict[str, list] = defaultdict(list)
     dropped = []
+    # the SHAPE rule (the RA16 law's subtler form): a probe existing is
+    # not enough — the pool must be probe-SHAPED. workday's probe takes a
+    # 'tenant|instance|site' triple while the CC pool is BARE tenants:
+    # seeding those dead-classifies live boards (the pair form
+    # tenant|wdN resolves the instance at harvest time — see
+    # s57_workday_resolve.py — but not the site, so the pool stays out
+    # until a triple-shaped pass exists).
+    UNSHAPED = {"workday"}
     for ats, slugs in sorted(pools.items()):
         if ats not in B.PROBES:
             dropped.append(ats)          # the RA16 law
+            continue
+        if ats in UNSHAPED:
+            print(f"{ats}: probe exists but the pool shape does not match "
+                  f"(bare tenants vs the triple probe) — held out")
             continue
         # merge BOTH verification passes: {ats}.json (the 4-collection
         # calibration pass) and full_{ats}.json (the full-union pass) —
