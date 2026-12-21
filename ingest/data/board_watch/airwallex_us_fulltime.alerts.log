@@ -1652,3 +1652,9 @@ GONE Manager, Marketing Operations, America (first seen 2026-10-02)
 board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-20T15:49:18)
 
+Airwallex board-watch 2026-12-21: +3 new, -0 gone (499 active [airwallex_us_fulltime])
+NEW Technical Account Manager, Enterprise | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/8067c791-b651-41be-8c47-d26f204fbaeb
+NEW Corporate Security Engineer II | US - San Francisco | Posted Today | https://jobs.ashbyhq.com/airwallex/1ba30b91-9107-49c4-88d9-ea83b6e16520
+NEW Senior Counsel, Data & Privacy  | SG - Singapore | Posted Today | https://jobs.ashbyhq.com/airwallex/fa6ae531-84e3-4100-9e9a-8830a07de9aa
+(2026-12-21T16:18:55)
+
