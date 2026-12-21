@@ -147,3 +147,57 @@ Webull board-watch 2026-12-16: +0 new, -1 gone (19 active [webull_us_fulltime])
 GONE Production Engineer  (first seen 2026-09-27)
 (2026-12-16T02:44:11)
 
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-18T13:30:00)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-18T13:32:27)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-18T16:32:38)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-18T16:34:56)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T00:55:33)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T00:57:50)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T12:50:38)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T12:53:05)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T15:38:06)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-19T15:40:26)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T00:01:45)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T00:03:52)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T12:55:54)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T12:58:02)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T15:51:04)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-20T15:53:10)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-21T00:43:26)
+
+board-watch webull_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/webull/jobs?page=0)
+(2026-12-21T00:45:34)
+

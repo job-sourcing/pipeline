@@ -188,6 +188,10 @@ _COMPANY_KEY_ALIAS = {
         "power-solutions-international",
     "bosonai": "boson-ai",
     "moonshot": "moonshot-ai",
+    # [S56] the live-census pair caught by the s38 test: 'NIO USA'
+    # slugged to nio-usa and shipped alongside 'nio' (5 rows in the
+    # Dec-21 csv-export state-merge bundle — the corporate-suffix gap)
+    "nio-usa": "nio",
 }
 
 

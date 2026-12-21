@@ -475,3 +475,187 @@ class TestRefreshMode:
                 ("workday", "workday_companies.json", None)]:
             assert ats in batd.PROBES, \
                 f"{ats} is seeded but has no probe (mass-kill risk)"
+
+
+class _S56Resp:
+    """A requests.Response stand-in with url/content (the redirect-aware
+    probes read those; the base _FakeResp carries neither)."""
+
+    def __init__(self, status_code=200, text="", url="https://jobs.jobvite.com/x",
+                 content=None):
+        self.status_code = status_code
+        self.text = text
+        self.url = url
+        self.content = content if content is not None else text.encode()
+
+
+class TestS56DiscoveryProbes:
+    """[S56] the Scenario-2 discovery contracts, pinned to the
+    live-measured shapes (AUDIT-S56 §B, measured 2026-12-21)."""
+
+    def test_jobvite_invalid_redirect_is_dead(self, monkeypatch):
+        # the verified dead-marker: unknown tenants land on the support
+        # page with invalid=1 (200-redirect, NOT a 404)
+        _patch_requests(monkeypatch, [_S56Resp(
+            url="https://www.jobvite.com/support/job-seeker-support"
+                "?invalid=1")])
+        assert batd.probe_jobvite("not-a-tenant")[0] == "dead"
+
+    def test_jobvite_board_with_markers_is_live(self, monkeypatch):
+        body = "x" * 6000 + ' "jobId" '
+        _patch_requests(monkeypatch, [_S56Resp(text=body)])
+        assert batd.probe_jobvite("hunterdouglas") == ("live", 0, "")
+
+    def test_jobvite_parked_shell_is_dead(self, monkeypatch):
+        _patch_requests(monkeypatch, [_S56Resp(text="x" * 300)])
+        assert batd.probe_jobvite("parked")[0] == "dead"
+
+    def test_jobvite_markerless_board_is_shell(self, monkeypatch):
+        _patch_requests(monkeypatch, [_S56Resp(text="y" * 7000)])
+        assert batd.probe_jobvite("empty-board") == ("shell", 0, "")
+
+    def test_jobvite_request_error_is_error(self, monkeypatch):
+        _patch_requests(monkeypatch, [
+            batd.requests.RequestException("net")])
+        assert batd.probe_jobvite("x")[0] == "error"
+
+    def test_taleo_live_with_jobs_marker(self, monkeypatch):
+        body = "z" * 25000 + "Showing 30 jobs"
+        _patch_requests(monkeypatch, [_S56Resp(text=body)])
+        assert batd.probe_taleo("encompasshealth|ext_all") == \
+            ("live", 30, "")
+
+    def test_taleo_redirect_shell_is_shell(self, monkeypatch):
+        _patch_requests(monkeypatch, [_S56Resp(text="htmlredirection")])
+        assert batd.probe_taleo("nexcom|nex") == ("shell", 0, "")
+
+    def test_taleo_404_is_dead(self, monkeypatch):
+        _patch_requests(monkeypatch, [_S56Resp(status_code=404)])
+        assert batd.probe_taleo("gone|sec")[0] == "dead"
+
+    def test_taleo_missing_pipe_is_error_never_dead(self, monkeypatch):
+        # malformed seed row: error, not dead (never terminal on shape)
+        _patch_requests(monkeypatch, [_S56Resp(text="z" * 30000)])
+        assert batd.probe_taleo("nopipe") == ("error", 0, "")
+
+    def test_workable_census_live_and_counts(self, monkeypatch, tmp_path):
+        s56 = tmp_path / "s56"
+        s56.mkdir()
+        (s56 / "workable_feed.json").write_text(
+            '{"Dawn Aerospace": 12, "Tech Firefly": 3}')
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        # company echoes the slug (the name IS the identity on the
+        # feed platform — the [RA4] name-preservation pattern)
+        assert batd.probe_workable("Dawn Aerospace") == \
+            ("live", 12, "Dawn Aerospace")
+        assert batd.probe_workable("Tech Firefly") == \
+            ("live", 3, "Tech Firefly")
+
+    def test_workable_missing_company_is_dead(self, monkeypatch, tmp_path):
+        s56 = tmp_path / "s56"
+        s56.mkdir()
+        (s56 / "workable_feed.json").write_text('{"A": 1}')
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        assert batd.probe_workable("Departed Co")[0] == "dead"
+
+    def test_workable_missing_census_file_is_error(self, monkeypatch,
+                                                   tmp_path):
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        assert batd.probe_workable("Anyone")[0] == "error"
+
+
+class TestSeedS56:
+    """[S56] the discovery import: verified-live rows land live+counted,
+    dead rows get resurrected (the S54 craigslist-refresh class), the
+    pending pools land pending, and the import is idempotent."""
+
+    def _write_s56(self, tmp_path):
+        s56 = tmp_path / "s56"
+        s56.mkdir(exist_ok=True)
+        (s56 / "gh_cc_verified.json").write_text(
+            '{"newboard": {"jobs": 9, "company": "NewBoard Inc"}, '
+            '"olddead": {"jobs": 4, "company": ""}}')
+        (s56 / "lever_cc_verified.json").write_text(
+            '{"levernew": {"jobs": 2, "company": ""}}')
+        (s56 / "ashby_cc_verified.json").write_text('{}')
+        (s56 / "taleo_verified.json").write_text(
+            '{"uiowa|2b": 767}')
+        (s56 / "workable_feed.json").write_text('{"Acme Feed Co": 5}')
+        (s56 / "pending_cc.json").write_text(
+            '{"icims": ["p1", "p2"], "bamboohr": ["b1"]}')
+        return s56
+
+    def test_verified_live_lands_live_with_count(self, db, monkeypatch,
+                                                 tmp_path):
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        row = db.execute("SELECT status, job_count, company, "
+                         "last_probed_at FROM directory WHERE "
+                         "ats='greenhouse' AND slug='newboard'").fetchone()
+        assert row[0] == "live" and row[1] == 9 and row[2] == "NewBoard Inc"
+        assert row[3]  # stamped
+
+    def test_dead_row_resurrects_to_live(self, db, monkeypatch, tmp_path):
+        db.execute("INSERT INTO directory (ats, slug, status) "
+                   "VALUES ('greenhouse', 'olddead', 'dead')")
+        db.commit()
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        row = db.execute("SELECT status, job_count FROM directory "
+                         "WHERE ats='greenhouse' AND slug='olddead'"
+                         ).fetchone()
+        assert row == ("live", 4)
+
+    def test_pending_pool_lands_pending(self, db, monkeypatch, tmp_path):
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        rows = db.execute("SELECT status FROM directory WHERE "
+                          "ats='icims' AND slug IN ('p1','p2')"
+                          ).fetchall()
+        assert [r[0] for r in rows] == ["pending", "pending"]
+
+    def test_workable_rows_land_live_from_feed(self, db, monkeypatch,
+                                               tmp_path):
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        row = db.execute("SELECT status, job_count FROM directory "
+                          "WHERE ats='workable' AND "
+                          "slug='Acme Feed Co'").fetchone()
+        assert row == ("live", 5)
+
+    def test_taleo_pair_lands_live(self, db, monkeypatch, tmp_path):
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        row = db.execute("SELECT status, job_count FROM directory "
+                          "WHERE ats='taleo' AND slug='uiowa|2b'"
+                         ).fetchone()
+        assert row == ("live", 767)
+
+    def test_idempotent_rerun(self, db, monkeypatch, tmp_path):
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        n1 = db.execute("SELECT COUNT(*) FROM directory").fetchone()[0]
+        batd.seed_s56(db)
+        n2 = db.execute("SELECT COUNT(*) FROM directory").fetchone()[0]
+        assert n1 == n2
+
+    def test_live_rows_not_downgraded_by_rerun(self, db, monkeypatch,
+                                               tmp_path):
+        # a row already live must stay live (no dead-flip on re-import)
+        self._write_s56(tmp_path)
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        batd.seed_s56(db)
+        db.execute("UPDATE directory SET job_count=99 WHERE "
+                   "ats='greenhouse' AND slug='newboard'")
+        db.commit()
+        batd.seed_s56(db)
+        row = db.execute("SELECT status, job_count FROM directory "
+                         "WHERE ats='greenhouse' AND slug='newboard'"
+                         ).fetchone()
+        assert row[0] == "live"

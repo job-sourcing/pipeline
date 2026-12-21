@@ -16,6 +16,13 @@ sys.path.insert(0, str(_REPO / "scripts"))
 sys.path.insert(0, str(_REPO / "ingest"))
 
 import pytest
+def _ago(days: int) -> str:
+    """[S56] fixture dates RELATIVE to today — the fixed Oct-2026 dates
+    crossed the role_sweep 60-day staleness cutoff between Dec-17 and
+    Dec-21 (the suite was green at S55 close; the time-bomb class)."""
+    from datetime import date, timedelta
+    return (date.today() - timedelta(days=days)).isoformat()
+
 
 import role_sweep as rs
 from jobsearch.rolefamilies import (
@@ -299,7 +306,7 @@ class TestSeedLayerForNewSources:
                 "title": "Office Manager", "company": "Acme SNF",
                 "companyKey": "acme-snf", "loc": "US",
                 "url": "https://www.ziprecruiter.com/co/Acme-SNF",
-                "postedOn": "2026-10-20", "desc": "run the office",
+                "postedOn": _ago(10), "desc": "run the office",
                 "source": "ziprecruiter",
                 "id": "ziprecruiter:Acme-SNF:officemanager",
                 "geoTier": "t3",
@@ -308,7 +315,7 @@ class TestSeedLayerForNewSources:
                 "title": "Business Office Manager", "company":
                     "Palmetto", "companyKey": "palmetto", "loc": "US",
                 "url": "https://www.glassdoor.com/job-listing/x?jl=123",
-                "postedOn": "2026-10-20", "desc": "run the office",
+                "postedOn": _ago(10), "desc": "run the office",
                 "source": "glassdoor", "id": "glassdoor:jl123",
                 "geoTier": "t3",
             }, {
@@ -317,7 +324,7 @@ class TestSeedLayerForNewSources:
                 "title": "Office Coordinator", "company": "Zen Co",
                 "companyKey": "zen-co", "loc": "US",
                 "url": "https://www.glassdoor.com/job-listing/y?jl=9",
-                "postedOn": "2026-10-20", "desc": "coordinate",
+                "postedOn": _ago(10), "desc": "coordinate",
                 "source": "glassdoor", "id": "gd_3_17427389",
                 "geoTier": "t3",
             }],
@@ -358,18 +365,18 @@ class TestSeedLegacyGeoTierStamp:
                      # the legacy shapes: "" tier + NO tier key
                      {"title": "Office Manager", "company": "Legacy Co",
                       "companyKey": "legacy-co", "loc": "US",
-                      "url": "https://x/1", "postedOn": "2026-10-20",
+                      "url": "https://x/1", "postedOn": _ago(10),
                       "desc": "run the office", "source": "adzuna",
                       "id": "adz:L1", "geoTier": ""},
                      {"title": "Office Coordinator", "company":
                       "Old LLC", "companyKey": "old-llc", "loc": "US",
-                      "url": "https://x/2", "postedOn": "2026-10-20",
+                      "url": "https://x/2", "postedOn": _ago(10),
                       "desc": "coordinate", "source": "indeed",
                       "id": "ex:L2"},
                      # a tiered seed row keeps its OWN tier
                      {"title": "Office Administrator", "company":
                       "Metro Co", "companyKey": "metro-co", "loc": "US",
-                      "url": "https://x/3", "postedOn": "2026-10-20",
+                      "url": "https://x/3", "postedOn": _ago(10),
                       "desc": "administer", "source": "adzuna",
                       "id": "adz:T3", "geoTier": "t1a"},
                  ]}
@@ -391,7 +398,7 @@ class TestSeedLegacyGeoTierStamp:
                  "jobs": [{
                      "title": "Senior Product Manager", "company":
                      "TechCo", "companyKey": "techco", "loc": "US",
-                     "url": "https://x/9", "postedOn": "2026-10-20",
+                     "url": "https://x/9", "postedOn": _ago(10),
                      "desc": "roadmap", "source": "adzuna",
                      "id": "adz:P9", "geoTier": "",
                  }]}

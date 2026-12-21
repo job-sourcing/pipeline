@@ -20,6 +20,12 @@ Three layers, one law each:
    upgradeable (the overlap gate's title-token fallback).
 """
 import json
+
+def _ago(days: int) -> str:
+    """[S56] fixture dates RELATIVE to today (the time-bomb fix)."""
+    from datetime import date, timedelta
+    return (date.today() - timedelta(days=days)).isoformat()
+
 import sys
 from pathlib import Path
 
@@ -267,7 +273,7 @@ class TestConsultUpgradeEndToEnd:
         # the l0 projection shape: desc "" (project_l0's hardcode),
         # description_source "none", us_status stamped by the source
         board = _row(title=self.BOARD_TITLE, company="bytedance",
-                     loc="US", posted="2026-10-14", source="board",
+                     loc="US", posted=_ago(10), source="board",
                      layer="l0", desc="", url=self.BOARD_URL)
         board["description_source"] = "none"
         board["us_status"] = "us"
@@ -311,7 +317,7 @@ class TestConsultUpgradeEndToEnd:
                 "title": "Senior Product Manager", "company":
                 "Payments Co", "companyKey": "payments-co",
                 "loc": "US", "url": url,
-                "postedOn": "2026-10-20",        # ≥60d-fresh
+                "postedOn": _ago(10),            # [S56] relative — 60d-fresh always
                 "desc": "", "source": "careerjet",
                 "id": "careerjet:hash:abc",
             }],
@@ -341,7 +347,7 @@ class TestConsultUpgradeEndToEnd:
         monkeypatch.setattr(rs, "_JD_CACHE", {})
         monkeypatch.setattr(rs, "_JD_CACHE_PATH", p)
         board = _row(title=self.BOARD_TITLE, company="bytedance",
-                     loc="US", posted="2026-10-14", source="board",
+                     loc="US", posted=_ago(10), source="board",
                      layer="l0", desc="", url=self.BOARD_URL)
         board["description_source"] = "none"
         board["us_status"] = "us"

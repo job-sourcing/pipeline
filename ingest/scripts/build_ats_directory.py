@@ -30,9 +30,11 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sqlite3
 import sys
 import time
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
@@ -171,6 +173,83 @@ def seed(conn: sqlite3.Connection) -> None:
             "wework", "yardi", "ServiceNow", "Visa", "Nvidia", "Ubisoft")])
     conn.commit()
     print(f"[seed] total new: {total}")
+
+
+
+def seed_s56(conn: sqlite3.Connection) -> None:
+    """[S56] the Scenario-2 discovery import: verified-live rows enter
+    with status live + counted jobs + today's probe stamp (saving the
+    drain the re-probe); the unverified CC pools enter as pending (the
+    drain's probes classify them on the weekly cadence); Workable enters
+    live-by-feed-evidence (the XML feed census IS the probe — see
+    probe_workable). Idempotent: INSERT OR IGNORE throughout."""
+    now = _now()
+    added = defaultdict(int)
+
+    # (1) verified-live boards (GH/Lever/Ashby from the CC cdx union;
+    # taleo pairs) — live + jobs + today stamp
+    for ats, fname in (
+            ("greenhouse", "gh_cc_verified.json"),
+            ("lever", "lever_cc_verified.json"),
+            ("ashby", "ashby_cc_verified.json"),
+            ("taleo", "taleo_verified.json")):
+        path = SEED_DIR / "s56" / fname
+        if not path.exists():
+            print(f"[seed-s56] missing {path}")
+            continue
+        data = json.loads(path.read_text())
+        rows = []
+        for slug, v in data.items():
+            jobs = int(v["jobs"] if isinstance(v, dict) else v)
+            company = (v.get("company") or "") if isinstance(v, dict) else ""
+            rows.append(("live", jobs, company, slug))
+        for status, jobs, company, slug in rows:
+            cur = conn.execute(
+                "INSERT OR IGNORE INTO directory (ats, slug, company, "
+                "job_count, status, last_probed_at) VALUES (?,?,?,?,?,?)",
+                (ats, slug, company, jobs, status, now))
+            added[ats] += cur.rowcount if cur.rowcount > 0 else 0
+        # live rows already present but dead/error: the discovery is
+        # NEWER evidence — flip them live (the resurrection class,
+        # session-side like the S54 craigslist refresh)
+        if rows:
+            conn.executemany(
+                "UPDATE directory SET status='live', job_count=?, "
+                "last_probed_at=?, attempts=0, company=CASE WHEN "
+                "directory.company='' THEN ? ELSE directory.company END "
+                "WHERE ats=? AND slug=? AND status IN ('dead','error')",
+                [(jobs, now, company, ats, slug)
+                 for status, jobs, company, slug in rows])
+
+    # (2) Workable — the feed census (company name = slug; live+count)
+    wf = SEED_DIR / "s56" / "workable_feed.json"
+    if wf.exists():
+        feed = json.loads(wf.read_text())
+        cur_rows = [(name, int(jobs or 0))
+                    for name, jobs in feed.items()]
+        conn.executemany(
+            "INSERT OR IGNORE INTO directory (ats, slug, company, "
+            "job_count, status, last_probed_at) VALUES (?,?,?,?,?,?)",
+            [("workable", n, n, j, "live", now) for n, j in cur_rows])
+        added["workable"] = len(cur_rows)
+
+    # (3) the unverified CC pools + the jobvite shell pool — pending
+    pc = SEED_DIR / "s56" / "pending_cc.json"
+    if pc.exists():
+        pools = json.loads(pc.read_text())
+        for ats, slugs in pools.items():
+            existing = {r[0] for r in conn.execute(
+                "SELECT slug FROM directory WHERE ats = ?", (ats,))}
+            fresh = [s for s in slugs if s not in existing]
+            if fresh:
+                conn.executemany(
+                    "INSERT OR IGNORE INTO directory (ats, slug) "
+                    "VALUES (?, ?)",
+                    [(ats, s) for s in fresh])
+            added[ats] = added.get(ats, 0) + len(fresh)
+
+    conn.commit()
+    print(f"[seed-s56] imported: {dict(added)}")
 
 
 # ── per-ATS probes (same endpoints the adapters use) ────────────────────────
@@ -445,6 +524,87 @@ def probe_paylocity(guid: str) -> tuple[str, int, str]:
     return ("live", n, "")
 
 
+
+# [S56] ── the Scenario-2 discovery probes (all live-verified 2026-12-21;
+# see audit/s56_discovery_audit/AUDIT-S56.md for the evidence) ────────────
+
+def probe_jobvite(slug: str) -> tuple[str, int, str]:
+    """jobs.jobvite.com/{slug} — the invalid-redirect dead contract.
+    [S56] VERIFIED: unknown/departed tenants 200-redirect to
+    www.jobvite.com/support/job-seeker-support?invalid=1 (the marker);
+    live boards stay on the jobs host with a real payload. The jobs
+    count is not server-rendered (the SPA shell carries no count we can
+    trust) — count stays 0 until the harvest lane exists. Jobvite is
+    END-OF-LIFE (96% dead in the 3,099-slug verification) — the
+    contract is kept for the shell-class census only.
+    """
+    try:
+        r = requests.get(f"https://jobs.jobvite.com/{quote(slug)}",
+                         headers=UA, timeout=_TIMEOUT, allow_redirects=True)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if "invalid=1" in r.url or "job-seeker-support" in r.url:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    body = r.text or ""
+    if len(body) < 5_000:
+        return ("dead", 0, "")        # parked domain shell
+    m = re.search(r"__NEXT_DATA__|jobId|job-openings", body)
+    if m:
+        return ("live", 0, "")
+    return ("shell", 0, "")           # board exists; no renderable jobs
+
+
+def probe_taleo(slug: str) -> tuple[str, int, str]:
+    """slug = 'tenant|section' (the CC pair extraction). The
+    careersection jobsearch.ftl contract: >20KB body + an 'N jobs'
+    marker = live with count; the 1.5KB htmlredirection shell (wrong
+    section or login-wall) = shell; 404 = dead.
+    [S56] VERIFIED on 535 CC-extracted pairs: 380 live (top:
+    encompasshealth|ext_all = 1,864 jobs), 115 shell, 16 dead."""
+    if "|" not in slug:
+        return ("error", 0, "")        # malformed seed row
+    tenant, section = slug.split("|", 1)
+    try:
+        r = requests.get(
+            f"https://{quote(tenant)}.taleo.net/careersection/"
+            f"{quote(section)}/jobsearch.ftl",
+            params={"lang": "en"}, headers=UA, timeout=_TIMEOUT,
+            allow_redirects=True)
+    except requests.RequestException:
+        return ("error", 0, "")
+    if r.status_code == 404:
+        return ("dead", 0, "")
+    if r.status_code != 200:
+        return ("error", 0, "")
+    if len(r.content) < 20_000:
+        return ("shell", 0, "")       # the 1.5KB redirect shell
+    m = re.search(r"(\d+)\s+jobs", r.text or "")
+    return ("live", int(m.group(1)) if m else 0, "")
+
+
+def probe_workable(slug: str) -> tuple[str, int, str]:
+    """slug = company NAME from the public XML feed census
+    (workable.xml — the full-tenant feed: <company> per posting, rebuilt
+    hourly). The census IS the live evidence: a company present in the
+    feed is live with its postings TODAY; the feed re-census is the
+    refresh (no per-board HTTP probe exists — Workable is the
+    centralized-feed platform, like the global JSON API the adapter
+    already reads).
+    [S56] feed census 2026-12-21: 4,887 companies / 153,040 jobs."""
+    path = SEED_DIR / "s56" / "workable_feed.json"
+    try:
+        feed = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return ("error", 0, "")       # census file missing — run the feeder
+    jobs = feed.get(slug)
+    if jobs is None:
+        return ("dead", 0, "")        # fell out of the feed since census
+    return ("live", int(jobs or 0), slug)
+
+
+
 PROBES = {
     "greenhouse": probe_greenhouse,
     "lever": probe_lever,
@@ -454,6 +614,9 @@ PROBES = {
     "bamboohr": probe_bamboohr,
     "icims": probe_icims,
     "paylocity": probe_paylocity,
+    "jobvite": probe_jobvite,
+    "taleo": probe_taleo,
+    "workable": probe_workable,
 }
 
 
@@ -678,6 +841,7 @@ def main() -> int:
     try:
         if args.seed:
             seed(conn)
+            seed_s56(conn)      # [S56] the Scenario-2 discovery import
         if args.stats:
             stats(conn)
         if not args.stats and not args.seed:
