@@ -1602,3 +1602,6 @@ board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Serv
 board-watch minisous_us_fulltime FAILED: list fetch crashed (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-miniso-us.icims.com/jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all)
 (2026-12-20T15:59:10)
 
+board-watch minisous_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ConnectionError: HTTPSConnectionPool(host='careers-miniso-us.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all (Caused by NameResolutionError("HTTPSConnection(host='careers-miniso-us.icims.com', port=443): Failed to resolve 'careers-miniso-us.icims.com' ([Errno -2] Name or service not known)"))) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-21T00:44:04)
+
