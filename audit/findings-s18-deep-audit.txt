@@ -1,0 +1,263 @@
+PASS | D1 gea invariants | 172 rows
+PASS | D1 xpeng invariants | 20 rows
+PASS | D1 faradayfuture invariants | 70 rows
+PASS | D1 didi invariants | 9 rows
+PASS | D1 tcl invariants | 3 rows
+PASS | D1 gotion invariants | 136 rows
+PASS | D1 moonshot invariants | 4 rows
+PASS | D1 weride invariants | 8 rows
+PASS | D1 tplink invariants | 86 rows
+PASS | D1 pony invariants | 9 rows
+PASS | D1 nvidia invariants | 1410 rows
+PASS | D1 netflix invariants | 369 rows
+PASS | D1 tencent invariants | 34 rows
+PASS | D1 jd invariants | 55 rows
+PASS | D1 openai invariants | 659 rows
+PASS | D1 anthropic invariants | 467 rows
+PASS | D1 bytedance invariants | 443 rows
+PASS | D1 alibaba invariants | 47 rows
+PASS | D1 tripcom invariants | 10 rows
+PASS | D1 baidu invariants | 25 rows
+PASS | D1 byd invariants | 22 rows
+PASS | D1 neteasegames invariants | 3 rows
+PASS | D1 shein invariants | 17 rows
+PASS | D1 minimax invariants | 14 rows
+PASS | D1 shengshu invariants | 1 rows
+PASS | D1 horizon invariants | 1 rows
+PASS | D1 xiaohongshu invariants | 20 rows
+PASS | D1 hoyoverse invariants | 6 rows
+PASS | D1 plusai invariants | 41 rows
+PASS | D1 unitedimaging invariants | 41 rows
+PASS | D2 gea chain spot-audit | REQ-26868:ok;REQ-23984:ok
+PASS | D2 xpeng chain spot-audit | 389:ok;396:ok
+PASS | D2 faradayfuture chain spot-audit | 1542:ok;1536:ok
+PASS | D2 didi chain spot-audit | 8198298:ok;8198299:ok
+PASS | D2 tcl chain spot-audit | 1866273:ok;1866086:ok
+PASS | D2 gotion chain spot-audit | 796:ok;689:ok
+PASS | D2 moonshot chain spot-audit | e1417b0c-b499-43a0-bfd9-88c6ecbbd1e9:ok;32c82938-05fa-48a4-b06e-c6b16d9e3ae7:ok
+PASS | D2 weride chain spot-audit | 5cde0d09-ba2d-408d-947e-4a42028cd4f7:ok;628b7118-d946-47a2-a03b-ac034622d908:ok
+PASS | D2 tplink chain spot-audit | C85070BF2C:ok;2DE6C64BD1:ok
+PASS | D2 pony chain spot-audit | AC3184DC42:ok;95D88E76BE:ok
+PASS | D2 nvidia chain spot-audit | JR2025602:ok;JR2007944:ok
+PASS | D2 netflix chain spot-audit | JR30403:ok;JR42011:ok
+PASS | D2 tencent chain spot-audit | R106650:ok;R105831:ok
+PASS | D2 jd chain spot-audit | JR102033:ok;JR103403:ok
+PASS | D2 openai chain spot-audit | e961c9df-caa0-4b29-b37c-a3e02c564615:ok;05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d:ok
+PASS | D2 anthropic chain spot-audit | 267178:ok;267043:ok
+PASS | D2 bytedance chain spot-audit | A128801:ok;A40225:ok
+PASS | D2 alibaba chain spot-audit | GP100009763009:ok;GP100009683009:ok
+PASS | D2 tripcom chain spot-audit | MJ001812:ok;MJ001300:ok
+PASS | D2 baidu chain spot-audit | 4499671:ok;8212178:ok
+PASS | D2 byd chain spot-audit | 188:ok;195:ok
+PASS | D2 neteasegames chain spot-audit | 1024:ok;983:ok
+PASS | D2 shein chain spot-audit | GRQ20260219-0001:ok;GRQ20260911-0001:ok
+PASS | D2 minimax chain spot-audit | 7568756534944221450:ok;7638902024088471849:ok
+PASS | D2 shengshu chain spot-audit | 7615580033793886507:ok
+PASS | D2 horizon chain spot-audit | 81ef015f-fdbf-4b7e-ac6e-1e066b6d1828:ok
+PASS | D2 xiaohongshu chain spot-audit | 19223:ok;21500:ok
+PASS | D2 hoyoverse chain spot-audit | 2bcf6272-0ef7-458f-bc0c-f43610f32eb9:ok;05155f73-0acc-4d7d-82ad-3db8265fe435:ok
+PASS | D2 plusai chain spot-audit | 89a2ec90-547f-4ec2-8476-3985353c17d6:ok;655f34e1-8acf-4cef-8589-692ded655d54:ok
+PASS | D2 unitedimaging chain spot-audit | 4526053:ok;4405376:ok
+PASS | D3 gea join (n=172) | matched 88/172 (51%) within the honest band (5-95%)
+PASS | D3 xpeng join (n=20, hand-verified) | matched 16/20 (80%); non-match titles absent from li_index (max sim 0.89)
+PASS | D3 faradayfuture join (n=70) | matched 10/70 (14%) within the honest band (5-95%)
+PASS | D3 didi join (n=9, hand-verified) | matched 7/9 (78%); non-match titles absent from li_index (max sim 0.49)
+PASS | D3 tcl join (n=3, hand-verified) | matched 3/3 (100%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 gotion join (n=136) | matched 41/136 (30%) within the honest band (5-95%)
+PASS | D3 moonshot join (n=4, hand-verified) | matched 0/4 (0%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 weride join (n=8, hand-verified) | matched 8/8 (100%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 tplink join (n=86) | matched 62/86 (72%) within the honest band (5-95%)
+PASS | D3 pony join (n=9, hand-verified) | matched 8/9 (89%); non-match titles absent from li_index (max sim 0.72)
+PASS | D3 nvidia join (n=1410) | matched 1050/1410 (74%) within the honest band (5-95%)
+PASS | D3 netflix join (n=369) | matched 187/369 (51%) within the honest band (5-95%)
+PASS | D3 tencent join (n=34) | matched 26/34 (76%) within the honest band (5-95%)
+PASS | D3 jd join (n=55) | matched 41/55 (75%) within the honest band (5-95%)
+PASS | D3 openai join (n=659) | matched 327/659 (50%) within the honest band (5-95%)
+PASS | D3 anthropic join (n=467) | matched 289/467 (62%) within the honest band (5-95%)
+PASS | D3 bytedance join (n=443) | matched 204/443 (46%) within the honest band (5-95%)
+PASS | D3 alibaba join (n=47) | matched 5/47 (11%) within the honest band (5-95%)
+PASS | D3 tripcom join (n=10, hand-verified) | matched 7/10 (70%); non-match titles absent from li_index (max sim 0.79)
+PASS | D3 baidu join (n=25, hand-verified) | matched 9/25 (36%); non-match titles absent from li_index (max sim 0.68)
+PASS | D3 byd join (n=22, hand-verified) | matched 6/22 (27%); non-match titles absent from li_index (max sim 0.72)
+PASS | D3 neteasegames join (n=3, hand-verified) | matched 1/3 (33%); non-match titles absent from li_index (max sim 0.61)
+PASS | D3 shein join (n=17, hand-verified) | matched 14/17 (82%); non-match titles absent from li_index (max sim 0.60)
+PASS | D3 minimax join (n=14, hand-verified) | matched 0/14 (0%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 shengshu join (n=1, hand-verified) | matched 0/1 (0%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 horizon join (n=1, hand-verified) | matched 1/1 (100%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 xiaohongshu join (n=20, hand-verified) | matched 0/20 (0%); non-match titles absent from li_index (max sim 0.87)
+PASS | D3 hoyoverse join (n=6, hand-verified) | matched 6/6 (100%); non-match titles absent from li_index (max sim 0.00)
+PASS | D3 plusai join (n=41) | matched 35/41 (85%) within the honest band (5-95%)
+PASS | D3 unitedimaging join (n=41) | matched 0/41 (0%) — EMPTY li_index (no LI surface; 0% is the verdict)
+PASS | D4 gea h1b | 0/172 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 xpeng h1b | 0/20 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 faradayfuture h1b | 0/70 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 didi h1b | 1/9 banded
+PASS | D4 tcl h1b | 0/3 banded
+PASS | D4 gotion h1b | 14/136 banded
+PASS | D4 moonshot h1b | 0/4 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 weride h1b | 3/8 banded
+PASS | D4 tplink h1b | 0/86 banded
+PASS | D4 pony h1b | 7/9 banded
+PASS | D4 nvidia h1b | 716/1410 banded
+PASS | D4 netflix h1b | 148/369 banded
+PASS | D4 tencent h1b | 1/34 banded
+PASS | D4 jd h1b | 0/55 banded
+PASS | D4 openai h1b | 174/659 banded
+PASS | D4 anthropic h1b | 57/467 banded
+PASS | D4 bytedance h1b | 183/443 banded
+PASS | D4 alibaba h1b | 5/47 banded
+PASS | D4 tripcom h1b | 0/10 banded
+PASS | D4 baidu h1b | 0/25 banded
+PASS | D4 byd h1b | 2/22 banded
+PASS | D4 neteasegames h1b | 0/3 banded
+PASS | D4 shein h1b | 0/17 banded
+PASS | D4 minimax h1b | 0/14 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 shengshu h1b | 0/1 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 horizon h1b | 0/1 banded
+PASS | D4 xiaohongshu h1b | 0/20 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 hoyoverse h1b | 0/6 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 plusai h1b | 0/41 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D4 unitedimaging h1b | 0/41 banded (no extract yet — the S16 h1b dispatch is pending)
+PASS | D5 gea state-vs-board | state=173, dump=172, list.status rows=172
+PASS | D5 xpeng state-vs-board | state=20, dump=20, list.status rows=20
+PASS | D5 faradayfuture state-vs-board | state=71, dump=70, list.status rows=70
+PASS | D5 didi state-vs-board | state=9, dump=9, list.status rows=9
+PASS | D5 tcl state-vs-board | state=3, dump=3, list.status rows=3
+PASS | D5 gotion state-vs-board | state=141, dump=136, list.status rows=136
+PASS | D5 moonshot state-vs-board | state=4, dump=4, list.status rows=4
+PASS | D5 weride state-vs-board | state=8, dump=8, list.status rows=8
+PASS | D5 tplink state-vs-board | state=86, dump=86, list.status rows=86
+PASS | D5 pony state-vs-board | state=9, dump=9, list.status rows=9
+PASS | D5 nvidia state-vs-board | state=1383, dump=1410, list.status rows=1410
+PASS | D5 netflix state-vs-board | state=366, dump=369, list.status rows=369; bounded-rate backlog drain (one-fetch contract)
+PASS | D5 tencent state-vs-board | state=31, dump=34, list.status rows=34
+PASS | D5 jd state-vs-board | state=54, dump=55, list.status rows=55; bounded-rate backlog drain (one-fetch contract)
+PASS | D5 openai state-vs-board | state=656, dump=659, list.status rows=659
+PASS | D5 anthropic state-vs-board | state=465, dump=467, list.status rows=467
+PASS | D5 bytedance state-vs-board | state=440, dump=443, list.status rows=443
+PASS | D5 alibaba state-vs-board | state=46, dump=47, list.status rows=47
+PASS | D5 tripcom state-vs-board | state=10, dump=10, list.status rows=10
+PASS | D5 baidu state-vs-board | state=25, dump=25, list.status rows=25
+PASS | D5 byd state-vs-board | state=21, dump=22, list.status rows=22
+PASS | D5 neteasegames state-vs-board | state=3, dump=3, list.status rows=3
+PASS | D5 shein state-vs-board | state=16, dump=17, list.status rows=17
+PASS | D5 minimax state-vs-board | state=14, dump=14, list.status rows=14
+PASS | D5 shengshu state-vs-board | state=1, dump=1, list.status rows=1
+PASS | D5 horizon state-vs-board | state=1, dump=1, list.status rows=1
+PASS | D5 xiaohongshu state-vs-board | state=20, dump=20, list.status rows=20
+PASS | D5 hoyoverse state-vs-board | state=6, dump=6, list.status rows=6
+PASS | D5 plusai state-vs-board | state=41, dump=41, list.status rows=41
+PASS | D5 unitedimaging state-vs-board | state=41, dump=41, list.status rows=41
+PASS | D6 gea freshness | report age 0d; complete=True
+PASS | D6 xpeng freshness | report age 0d; complete=True
+PASS | D6 faradayfuture freshness | report age 0d; complete=True
+PASS | D6 didi freshness | report age 0d; complete=True
+PASS | D6 tcl freshness | report age 0d; complete=True
+PASS | D6 gotion freshness | report age 0d; complete=True
+PASS | D6 moonshot freshness | report age 0d; complete=True
+PASS | D6 weride freshness | report age 0d; complete=True
+PASS | D6 tplink freshness | report age 0d; complete=True
+PASS | D6 pony freshness | report age 0d; complete=True
+PASS | D6 nvidia freshness | report age 7d; complete=True
+PASS | D6 netflix freshness | report age 5d; complete=True
+PASS | D6 tencent freshness | report age 5d; complete=True
+PASS | D6 jd freshness | report age 5d; complete=True
+PASS | D6 openai freshness | report age 5d; complete=True
+PASS | D6 anthropic freshness | report age 0d; complete=True
+PASS | D6 bytedance freshness | report age 1d; complete=True
+PASS | D6 alibaba freshness | report age 0d; complete=True
+PASS | D6 tripcom freshness | report age 1d; complete=True
+PASS | D6 baidu freshness | report age 0d; complete=True
+PASS | D6 byd freshness | report age 0d; complete=True
+PASS | D6 neteasegames freshness | report age 0d; complete=True
+PASS | D6 shein freshness | report age 0d; complete=True
+PASS | D6 minimax freshness | report age 0d; complete=True
+PASS | D6 shengshu freshness | report age 0d; complete=True
+PASS | D6 horizon freshness | report age 0d; complete=True
+PASS | D6 xiaohongshu freshness | report age 0d; complete=True
+PASS | D6 hoyoverse freshness | report age 0d; complete=True
+PASS | D6 plusai freshness | report age 0d; complete=True
+PASS | D6 unitedimaging freshness | report age 0d; complete=True
+PASS | D7 watch config roster == 30 | 30 watches
+PASS | D7 h1b employers roster == 30 | 30 pairs
+PASS | D7 dump artifacts cover all 23 | 30 labels with CSVs
+PASS | D8 baidu live replay | live total 28, US rows 25 (dump 25, churn tolerance ±15%)
+PASS | D8 byd live replay | live total 21, US rows 21 (dump 22, churn tolerance ±15%)
+PASS | D8 neteasegames live replay | live total 30, US rows 3 (dump 3, churn tolerance ±15%)
+PASS | D8 shein live replay | live total 18, US rows 17 (dump 17, churn tolerance ±15%)
+PASS | D8 xpeng live replay | live total 25, US rows 21 (dump 20, churn tolerance ±15%)
+PASS | D8 faradayfuture live replay | live total 71, US rows 71 (dump 70, churn tolerance ±15%)
+PASS | D8 didi live replay | live total 9, US rows 9 (dump 9, churn tolerance ±15%)
+PASS | D8 tcl live replay | live total 4, US rows 3 (dump 3, churn tolerance ±15%)
+PASS | D8 gotion live replay | live total 150, US rows 141 (dump 136, churn tolerance ±15%)
+PASS | D8 moonshot live replay | live 4 rows (dump 4, ±15% churn)
+PASS | D8 weride live replay | live 8 rows (dump 8, ±15% churn)
+PASS | D8 tplink live replay | live 86 rows (dump 86, ±15% churn)
+PASS | D8 pony live replay | live 9 rows (dump 9, ±15% churn)
+PASS | D8 minimax live replay | live 14 rows (dump 14, ±15% churn)
+PASS | D8 shengshu live replay | live 1 rows (dump 1, ±15% churn)
+PASS | D8 horizon live replay | live 1 rows (dump 1, ±15% churn)
+PASS | D8 hoyoverse live replay | live 6 rows (dump 6, ±15% churn)
+PASS | D8 plusai live replay | live 41 rows (dump 41, ±15% churn)
+PASS | D8 unitedimaging live replay | live 41 rows (dump 41, ±15% churn)
+PASS | D9 anthropic office telemetry | 20 ids, modal 4001218008 on 426/621 jobs, discriminate=True
+PASS | D9 baidu office telemetry | 1 ids, modal 1570 on 26/28 jobs, discriminate=False
+PASS | D9 byd office telemetry | 5 ids, modal 4034417008 on 7/21 jobs, discriminate=True
+PASS | D9 neteasegames office telemetry | 15 ids, modal 4039084007 on 23/30 jobs, discriminate=True
+PASS | D9 shein office telemetry | 3 ids, modal 4032768008 on 11/18 jobs, discriminate=True
+PASS | D9 xpeng office telemetry | 4 ids, modal 4009910002 on 21/25 jobs, discriminate=True
+PASS | D9 faradayfuture office telemetry | 5 ids, modal 4117761003 on 66/71 jobs, discriminate=True
+PASS | D9 didi office telemetry | 1 ids, modal 24375 on 9/9 jobs, discriminate=False
+PASS | D9 tcl office telemetry | 2 ids, modal 4054438009 on 3/4 jobs, discriminate=True
+PASS | D9 gotion office telemetry | 7 ids, modal 4077167002 on 99/150 jobs, discriminate=True
+PASS | D10 shein timeType | 17/17 Full time, 0 honest blanks
+PASS | D10 weride timeType | 8/8 Full time, 0 honest blanks
+PASS | D10 tplink timeType | 77/86 Full time, 9 honest blanks
+PASS | D10 pony timeType | 8/9 Full time, 1 honest blanks
+PASS | D10 minimax timeType | 14/14 Full time, 0 honest blanks
+PASS | D10 shengshu timeType | 1/1 Full time, 0 honest blanks
+PASS | D10 xiaohongshu timeType | 20/20 honest blanks (no field in API)
+PASS | D10 hoyoverse timeType | 6/6 Full time, 0 honest blanks
+PASS | D10 plusai timeType | 41/41 Full time, 0 honest blanks
+PASS | D10 unitedimaging timeType | 41/41 honest blanks (no field in API)
+PASS | D11 gea upstream parity | dump 172 vs live-global 179 (churn floor 85%)
+PASS | D11 alibaba upstream parity | dump 47 vs live 46; hosts_skipped=[]
+PASS | D11 minimax upstream parity | dump 14 vs live 14 (churn floor 80%) complete=True
+PASS | D11 shengshu upstream parity | dump 1 vs live 1 (churn floor 80%) complete=True
+PASS | D11 horizon upstream parity | dump 1 vs live 1 (churn floor 80%) complete=True
+PASS | D11 xiaohongshu upstream parity | dump 20 vs live 20 (churn floor 80%) complete=True
+PASS | D11 hoyoverse upstream parity | dump 6 vs live 6 (churn floor 80%) complete=True
+PASS | D11 plusai upstream parity | dump 41 vs live 41 (churn floor 80%) complete=True
+PASS | D11 unitedimaging upstream parity | dump 41 vs live 41 (churn floor 80%) complete=True
+PASS | D12 gea headroom | cards 98, matched 88, hit_indexed 11, no_card 79, blocked 0, questionnaires 8 defs
+PASS | D12 xpeng headroom | cards 17, matched 16, hit_indexed 0, no_card 4, blocked 0, questionnaires 0 defs
+PASS | D12 faradayfuture headroom | cards 10, matched 10, hit_indexed 0, no_card 60, blocked 0, questionnaires 0 defs
+PASS | D12 didi headroom | cards 9, matched 7, hit_indexed 0, no_card 2, blocked 0, questionnaires 0 defs
+PASS | D12 tcl headroom | cards 10, matched 3, hit_indexed 0, no_card 0, blocked 0, questionnaires 0 defs
+PASS | D12 gotion headroom | cards 43, matched 41, hit_indexed 2, no_card 95, blocked 0, questionnaires 0 defs
+PASS | D12 moonshot headroom | cards 0, matched 0, hit_indexed 0, no_card 4, blocked 0, questionnaires 0 defs
+PASS | D12 weride headroom | cards 8, matched 8, hit_indexed 0, no_card 0, blocked 0, questionnaires 0 defs
+PASS | D12 tplink headroom | cards 110, matched 62, hit_indexed 5, no_card 35, blocked 0, questionnaires 0 defs
+PASS | D12 pony headroom | cards 10, matched 8, hit_indexed 0, no_card 1, blocked 0, questionnaires 0 defs
+PASS | D12 nvidia headroom | cards 1588, matched 1050, hit_indexed 58, no_card 344, blocked 3, questionnaires 4 defs
+PASS | D12 netflix headroom | cards 271, matched 187, hit_indexed 16, no_card 166, blocked 1, questionnaires 3 defs
+PASS | D12 tencent headroom | cards 38, matched 26, hit_indexed 6, no_card 23, blocked 0, questionnaires 6 defs
+PASS | D12 jd headroom | cards 72, matched 41, hit_indexed 0, no_card 15, blocked 0, questionnaires 1 defs
+PASS | D12 openai headroom | cards 400, matched 327, hit_indexed 9, no_card 323, blocked 0, questionnaires 0 defs
+PASS | D12 anthropic headroom | cards 532, matched 289, hit_indexed 6, no_card 184, blocked 0, questionnaires 0 defs
+PASS | D12 bytedance headroom | cards 267, matched 204, hit_indexed 62, no_card 192, blocked 0, questionnaires 0 defs
+PASS | D12 alibaba headroom | cards 45, matched 5, hit_indexed 36, no_card 7, blocked 0, questionnaires 0 defs
+PASS | D12 tripcom headroom | cards 9, matched 7, hit_indexed 0, no_card 3, blocked 0, questionnaires 0 defs
+PASS | D12 baidu headroom | cards 10, matched 9, hit_indexed 0, no_card 16, blocked 0, questionnaires 0 defs
+PASS | D12 byd headroom | cards 7, matched 6, hit_indexed 0, no_card 16, blocked 0, questionnaires 0 defs
+PASS | D12 neteasegames headroom | cards 1, matched 1, hit_indexed 1, no_card 1, blocked 0, questionnaires 0 defs
+PASS | D12 shein headroom | cards 26, matched 14, hit_indexed 0, no_card 3, blocked 0, questionnaires 0 defs
+PASS | D12 minimax headroom | cards 0, matched 0, hit_indexed 0, no_card 14, blocked 0, questionnaires 0 defs
+PASS | D12 shengshu headroom | cards 0, matched 0, hit_indexed 0, no_card 1, blocked 0, questionnaires 0 defs
+PASS | D12 horizon headroom | cards 1, matched 1, hit_indexed 0, no_card 0, blocked 0, questionnaires 0 defs
+PASS | D12 xiaohongshu headroom | cards 2, matched 0, hit_indexed 0, no_card 18, blocked 0, questionnaires 0 defs
+PASS | D12 hoyoverse headroom | cards 6, matched 6, hit_indexed 0, no_card 0, blocked 0, questionnaires 0 defs
+PASS | D12 plusai headroom | cards 35, matched 35, hit_indexed 0, no_card 6, blocked 0, questionnaires 0 defs
+PASS | D12 unitedimaging headroom | cards 0, matched 0, hit_indexed 0, no_card 41, blocked 0, questionnaires 0 defs
+PASS | D12 corpus edges + h1b utilization | similarJobs edges 10125 total; h1b 1311 banded rows from 10940 filings (n>=3 pools, exact-normalized title gates — small boards honestly under the gate)
+PASS | D13 column hygiene | 0 issues across 23 CSVs (U+2028, blank titles); duplicate URLs are INV-1's job per-label

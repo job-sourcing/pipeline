@@ -1,0 +1,86 @@
+{
+ "probed_at": "2026-10-14T23:5xZ",
+ "egress": "HK Alibaba (sandbox)",
+ "remoteok": {
+  "total": 99,
+  "pm_titled": 5
+ },
+ "jobicy": {
+  "total": 200,
+  "pm_titled": 6,
+  "note": "tag/industry params ignored or 400 - client-side filter only"
+ },
+ "remotive": {
+  "total": 15,
+  "pm_titled": 0,
+  "verdict": "DEGRADED/DEAD - 15 fixed rows regardless of params"
+ },
+ "arbeitnow": {
+  "total": 300,
+  "pm_titled": 8
+ },
+ "adzuna_us": {
+  "total_matches": 244124,
+  "per_page": 50,
+  "sample": [
+   [
+    "A.O. Smith",
+    "Product Manager II"
+   ],
+   [
+    "Trinet",
+    "Senior Product Manager"
+   ],
+   [
+    "Cargill",
+    "Product Manager - ServiceNow"
+   ],
+   [
+    "Trinet",
+    "Senior Product Manager - Benefits"
+   ]
+  ]
+ },
+ "jooble_us": {
+  "total_matches": 48640,
+  "per_page": 30,
+  "sample": [
+   [
+    "Techvilla Solutions",
+    "Product Owner"
+   ],
+   [
+    "Neshent Technologies",
+    "Data Product Manager"
+   ],
+   [
+    "ATS Companies",
+    "Product Manager"
+   ],
+   [
+    "PB consulting",
+    "Workforce Management Product Lead"
+   ]
+  ]
+ },
+ "bundle_l0": {
+  "total": 8083,
+  "pm_titled": 168,
+  "companies": 26
+ },
+ "firecrawl_gj": {
+  "verdict": "OUTAGE 2026-10-14 - all google.com/search scrapes HTTP 500 incl known-good Renogy; credits 1202 remaining (plan 1000 + 202)"
+ },
+ "linkedin_guest_kw": {
+  "verdict": "LIVE - HTTP 200, 10 cards/page (Stripe/Databricks/Affirm/Confluent cards measured); pagination probe hit 429 on page-0 (tight per-IP politeness; GHA Azure = production lane)"
+ },
+ "wwr_rss": {
+  "verdict": "LIVE - 20 items in remote-product-jobs.rss (Lattice/Oportun/Expel)"
+ },
+ "jobspy_indeed": {
+  "verdict": "LIVE from HK - 20 US PM rows via site_name=['indeed'] (Wood Mackenzie/GM/eLend); NOTE site= param falls back to BDJobs garbage"
+ },
+ "hn_whos_hiring": {
+  "verdict": "adapter in-repo (sources/hn_whos_hiring.py); not re-probed today"
+ }
+}

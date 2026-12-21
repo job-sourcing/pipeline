@@ -1,0 +1,854 @@
+{
+ "comments": "21/08/2026: Cursor pagination is now available and is the preferred way to page through the feed. Pass the nextCursor value from each response back as ?cursor=. It is faster than offset and will never return the same job twice. The offset parameter is deprecated and will be removed in a future release. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1792084721,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 123634,
+ "nextCursor": "MjAyNi0xMC0xNVQxNzowOTo1NS40NTA5NjFafDI0MTE4NDc",
+ "jobs": [
+  {
+   "title": "Events and Partnership Marketing Manager",
+   "excerpt": "About Recom At Recom, we push boundaries, redefine expectations, and deliver exceptional results for our brand partners.",
+   "companyName": "Recom",
+   "companySlug": "recom",
+   "companyLogo": "https://cdn-images.himalayas.app/4ii5nncylfqr8t93jiesekr8429w",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Manager"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Marketing-Manager",
+    "Event-Manager",
+    "Partnerships-Manager",
+    "Marketing-Events-Manager",
+    "Partnerships-Marketing-Manager",
+    "Events-and-Partnerships-Manager",
+    "Events-Marketing-Manager",
+    "Marketing-And-Events-Manager",
+    "Marketing-Partnerships-Manager",
+    "Event-Marketing-Manager",
+    "Marketing-Partnership-Manager"
+   ],
+   "parentCategories": [
+    "Marketing"
+   ],
+   "description": "<div>\n<p><b><strong>About <a href=\"https://himalayas.app/companies/recom\">Recom</a></strong></b></p>\n<p>At <a href=\"https://himalayas.app/companies/recom\">Recom</a>, we push boundaries, redefine expectations, and deliver exceptional results for our brand partners. As the premier Amazon accelerator, we empower global brands to take control, accelerate sales, and maximize profitability on the world\u2019s largest marketplace. Our expert teams\u2014spanning design, copywriting, data analytics, marketing, brand protection, software development, and logistics\u2014work together to drive growth.</p>\n<p>With $700M+ in annual revenue and 500+ team members, <a href=\"https://himalayas.app/companies/recom\">Recom</a> has been featured on the Inc. 500 list of America\u2019s fastest growing companies list for three consecutive years (ranked as high as #64). Proudly backed by Topspin Consumer Partners, a leading New York-based private equity firm, <a href=\"https://himalayas.app/companies/recom\">Recom</a> offers innovation and endless opportunities for growth.</p>\n<p>Ready to grow with us? Learn more at www.recom.co.</p>\n</div><div>\n<p><b><strong>Role Description</strong></b></p>\n<p>Turn <a href=\"https://himalayas.app/companies/recom\">Recom</a>-hosted forums, trade shows and partner marketing programs into high-quality executive engagement and qualified demand. Own event planning and execution, prepare sellers for targeted conversations and coordinate partner campaigns with commercial relationship owners. Reporting to the SVP Marketing, you will collaborate across the relevant marketing and commercial teams to deliver these priorities.</p>\n<p><b><strong>Key Responsibilities</strong></b></p>\n<ul>\n<li>Build the event calendar, budgets and project plans with marketing and sales; prioritize attendance against target accounts.</li>\n<li>Execute hosted summits, forums and roundtables, including venues, vendors, invitations, materials and attendee experience.</li>\n<li>Analyze exhibitor and attendee lists against target profiles and prepare account intelligence, floor plans and seller playbooks.</li>\n<li>Coordinate prebooked meetings, seller schedules and follow-up responsibilities with Outbound and New Business teams.</li>\n<li>Develop joint webinars, co-marketing and event activations with approved partners and relationship owners.</li>\n<li>Track attendance, meetings, accepted opportunities and event costs with Revenue Operations; improve the program using results.</li>\n</ul>\n<p><b><strong>Minimum Qualifications</strong></b></p>\n<ul>\n<li>3+ years in events, field marketing, project management or a comparable coordination-intensive role.</li>\n<li>Demonstrated ability to manage multiple projects, vendors, budgets and deadlines.</li>\n<li>Strong written communication for invitations, account briefs and sales-facing materials.</li>\n<li>Ability to coordinate marketing, sales and external partners with clear follow-through.</li>\n</ul>\n<p><b><strong>Preferred Qualifications</strong></b></p>\n<ul>\n<li>Experience with executive events, trade shows or partner marketing.</li>\n<li>Experience in ecommerce, premium brands or B2B services.</li>\n<li>Experience preparing account research and pre-event outreach programs.</li>\n<li>Knowledge of CRM campaign tracking and event-to-pipeline measurement.</li>\n</ul>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084721,
+   "expiryDate": 1797268719,
+   "applicationLink": "https://himalayas.app/companies/recom/jobs/events-and-partnership-marketing-manager",
+   "guid": "https://himalayas.app/companies/recom/jobs/events-and-partnership-marketing-manager"
+  },
+  {
+   "title": "Senior Clinical Trial Manager",
+   "excerpt": "Vera Therapeutics is a commercial-stage biotechnology company focused on the pursuit of truth in science to transform medicine in autoimmune disease, starting with the kidney.",
+   "companyName": "Vera Therapeutics, Inc.",
+   "companySlug": "vera-therapeutics-inc",
+   "companyLogo": "",
+   "employmentType": "Full Time",
+   "minSalary": 130000,
+   "maxSalary": 190000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior",
+    "Manager"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Clinical-Trial-Manager",
+    "Clinical-Research-Manager",
+    "Clinical-Operations-Manager",
+    "Clinical-Study-Manager",
+    "Clinical-Development-Manager",
+    "Senior-Clinical-Trial-Manager",
+    "Senior-Clinical-Trials-Manager",
+    "Senior-Clinical-Study-Manager",
+    "Senior-Project-Manager-Clinical-Trials",
+    "Clinical-Trials-Manager",
+    "Senior-Clinical-Project-Manager"
+   ],
+   "parentCategories": [],
+   "description": "<div class=\"content-intro\">\n<div class=\"x_elementToProof\">Vera Therapeutics is a commercial-stage biotechnology company focused on the pursuit of truth in science to transform medicine in autoimmune disease, starting with the kidney. Vera Therapeutics\u2019 flagship commercial product is TRUTAKNA<sup>TM</sup> (atacicept-vymj), a B-cell activating factor (BAFF) and A proliferation-inducing ligand<em> (</em>APRIL) inhibitor. Vera Therapeutics is evaluating multiple diseases where the reduction of autoantibodies through inhibition of BAFF and APRIL may prove clinically meaningful. Vera Therapeutics was founded in 2016 and is based in Brisbane, California. To learn more, visit .</div>\n<div class=\"x_elementToProof\">At Vera, our values are the cornerstone of our culture and guide how we work together every day. We lead with empathy, act with an owner\u2019s mindset, demand clarity, work without fences, and execute with urgency because patients are counting on us. From how we hire and develop our people to how we advance rigorous science, we are building a team committed to transforming medicine in autoimmune diseases, starting with the kidney. </div>\n</div><h3>Position Summary:</h3><p>We are seeking a highly skilled and motivated Senior Clinical Trial Manager to join a fast-paced and collaborative team.  The Senior Clinical Trial Manager will be responsible for the day-to-day operational oversight of assigned trial(s) in accordance with the protocol, standard operating procedures (SOPs) and GCP/ICH guidelines to support successful execution of the trial within timelines, budget and with the highest quality.</p><h3>Responsibilities:</h3><ul>\n<li>Manage all clinical operational aspects of a global clinical trial including start-up, conduct and close out activities. </li>\n<li>Monitor assigned trial for adherence to the GCP, protocol, SOPs and other key performance indicators (e.g., review of monitoring reports, study tracking tools, etc.) to ensure proper oversight of the CRO and sites.</li>\n<li>Proactively identifies potential study issues/risks and recommends/implements solutions.</li>\n<li>Manages CRO interactions, including sponsor oversight of operational functional activities (e.g., study management, monitoring, site management, project files) and serves as the primary CRO/vendor contact.</li>\n<li>Supports the CRO to ensure quality and accurate data is generated and assists in resolving any issues (e.g., subject eligibility, deviations, etc.) .</li>\n<li>Manages study timelines to align with corporate and cross-functional goals.</li>\n<li>Contribute to the writing, review and finalization of protocols or components of clinical study reports.</li>\n<li>Prepares metrics and updates for Vera management.</li>\n<li>Organizes and leads clinical operational meetings.</li>\n<li>Organizes and leads study team meetings.</li>\n<li>Develop and maintain strong working relationships with principal investigators, key clinical opinion leaders and sites.</li>\n<li>May contribute to development of RFPs and participates in selection of CROs/vendors as well as review of any CRO budgets and /or change orders.</li>\n<li>Develop strong cross-functional relationships and exhibits leadership skills with counterparts to ensure efficient execution of clinical trial.</li>\n<li>Ensure site and CRO adherence with SOP, applicable regulations, GCP, and ICH guidelines.</li>\n<li>Contributes to the development and/or review of study plans, ICFs, site manuals, patient materials, CRF completion guidelines, system specifications, etc.</li>\n<li>Attend and/or present at Investigator Meetings as needed.</li>\n<li>May travel up to 30%, as needed, to support clinical development programs.</li>\n</ul><h3>Qualifications:</h3><ul>\n<li>BS or higher in life sciences or health-related field.</li>\n<li>5+ years clinical development experience and progressive experience in clinical research within the pharmaceutical or biotechnology industry.</li>\n<li>Rare disease and inflammatory diseases and/or difficult enrolling study experience preferred.</li>\n<li>Regulatory filing and experience with inspection readiness preferred.</li>\n<li>Experienced in managing, mentoring, and developing junior staff.</li>\n<li>Flexible self-starter to operate in a fast-paced start-up environment.  Ability to develop out of the box solutions with limited infrastructure.</li>\n<li>Experience is all aspects of clinical operations.</li>\n<li>Working proficiency of GCP, ICH guidelines and FDA regulations.</li>\n<li>Ability to work independently as well as collaboratively in cross-functional team environment.</li>\n<li>Proficiency with MS Office (e.g., Word, Excel, PowerPoint, Outlook, Project).</li>\n<li>Strong interpersonal skills with excellent oral and written communications.</li>\n<li>Innovative, analytical, and extremely organized to drive projects to completion.</li>\n</ul><div class=\"content-pay-transparency\"><div class=\"pay-input\">\n<div class=\"description\">\n<p>Vera Therapeutics Inc. is an equal-opportunity employer.</p>\n<p>Vera Therapeutics is committed to fair and equitable compensation practices and we strive to provide employees with total compensation packages that are market competitive. The exact base pay offered for this role will depend on various factors, including but not limited to the candidate\u2019s geography, qualifications, skills, and experience.</p>\n</div>\n<div class=\"title\">For this role, the anticipated base pay range is</div>\n<div class=\"pay-range\">$130,000\u2014$190,000 USD</div>\n</div></div><div class=\"content-conclusion\">\n<p>At Vera, base pay is only one part of your total compensation package. The successful candidate will be eligible for an annual performance incentive bonus, new hire equity, and ongoing performance-based equity. Vera Therapeutics also offers various benefits offerings, including, but not limited to, medical, dental, and vision insurance, 401k match, flexible time off, and a number of paid holidays.</p>\n<h3>Notice to Recruiters/Staffing Agencies</h3>\n<p>Recruiters and staffing agencies should not contact Vera Therapeutics through this page. All recruitment vendors (search firms, recruitment agencies, and staffing companies) are prohibited from contacting our hiring manager(s), executive team members, or employees.</p>\n<p>We require that all recruiters and staffing agencies have a fully executed, formal written agreement on file.</p>\n<p>Vera Therapeutics\u2019 receipt or acceptance of an unsolicited resume submitted by a vendor organization to this website or employee does not constitute an actual or implied contract between Vera Therapeutics and such organization and will be considered unsolicited and Vera Therapeutics will not be responsible for related fees.</p>\n<h3>Fraud Alert</h3>\n<p>To all candidates: your personal information and online safety are a top priority for us. At Vera Therapeutics, recruiters only direct candidates to apply through our official career page at .</p>\n<p>Recruiters will always contact you using the domain of veratx.com. We will never request payments, ask for financial account information or sensitive information like social security numbers. If you are unsure if a message is from Vera Therapeutics, please email human resources.</p>\n<h3>CA Privacy Notice</h3>\n<p>Applicants residing in California should review our California Privacy Notice for Employees, Job Applicants, and Contractors, which describes the categories of personal information we collect, how we use it, and your privacy rights under the California Consumer Privacy Act, as amended by the California Privacy Rights Act: .</p>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084721,
+   "expiryDate": 1797268718,
+   "applicationLink": "https://himalayas.app/companies/vera-therapeutics-inc/jobs/senior-clinical-trial-manager",
+   "guid": "https://himalayas.app/companies/vera-therapeutics-inc/jobs/senior-clinical-trial-manager"
+  },
+  {
+   "title": "Lead Java Architect + AI (Remoto)",
+   "excerpt": "We are knowmad mood! Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda.",
+   "companyName": "knowmad mood",
+   "companySlug": "knowmad-mood",
+   "companyLogo": "https://cdn-images.himalayas.app/w4dng2jslpmos7qp41y2g696ynts",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior",
+    "Director"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Spain"
+   ],
+   "timezoneRestrictions": [
+    0,
+    1
+   ],
+   "categories": [
+    "AI-Solutions-Architect",
+    "Java-Architect",
+    "Solutions-Architect",
+    "Software-Architect",
+    "Senior-Java-Architect",
+    "Lead-Java-Engineer",
+    "Java-Application-Architect",
+    "Lead-Java-Software-Engineer",
+    "Java-Developer",
+    "Java-Tech-Lead"
+   ],
+   "parentCategories": [
+    "Data Science",
+    "Developer"
+   ],
+   "description": "<h3>We are <a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a>!</h3><p>Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda.</p><p>Formado por m\u00e1s de 3.000 personas creativas, digitales e innovadoras conectadas a un prop\u00f3sito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptaci\u00f3n a las necesidades de nuestros clientes y del mercado, a la vez que proporciona valor, visi\u00f3n, creatividad, expertise, profesionalidad y pasi\u00f3n por la tecnolog\u00eda en cada proyecto.</p><p>Los valores que marcan nuestro rumbo y nos gu\u00edan hacia la excelencia son la colaboraci\u00f3n, la innovaci\u00f3n, el compromiso, la diversi\u00f3n y la con\ufb01anza.</p><p>\u00danete a nuestro equipo como \ud83d\udcbb<strong><em>AI</em> Solutions Architect / Lead <em>Java</em> Architect</strong>\ud83d\udcbb y disfruta de un entorno de trabajo innovador y colaborativo.</p><h3>\u00bfCu\u00e1l ser\u00e1 tu misi\u00f3n en el proyecto?</h3><p>Ser\u00e1s responsable de dise\u00f1ar y evolucionar soluciones tecnol\u00f3gicas de alto impacto dentro del ecosistema digital, definiendo arquitecturas escalables, guiando la adopci\u00f3n de buenas pr\u00e1cticas de desarrollo e impulsando el uso de herramientas de <em>IA</em> aplicadas al ciclo de vida del software.</p><p>Adem\u00e1s, actuar\u00e1s como referente t\u00e9cnico en la adopci\u00f3n y evoluci\u00f3n de asistentes de desarrollo basados en <em>IA</em>, colaborando estrechamente con negocio, arquitectura y equipos de desarrollo para acelerar la entrega de valor.</p><h3>Requisitos m\u00ednimos</h3><ul>\n<li><p><strong>Experiencia en desarrollo <em>Java</em> 8+</strong> y ecosistema <strong><em>Spring</em></strong> (<em>Spring</em> Boot, <em>Spring</em> MVC, <em>Spring</em> Data, <em>Spring</em> Cloud, etc.).</p></li>\n<li><p>Experiencia demostrable en <strong>arquitecturas distribuidas basadas en <em>microservicios</em></strong>.</p></li>\n<li><p>Conocimientos s\u00f3lidos de sistemas de mensajer\u00eda y comunicaci\u00f3n as\u00edncrona mediante <strong>Apache <em>Kafka</em></strong>.</p></li>\n<li><p>Experiencia trabajando con <strong>consistencia eventual</strong> y arquitecturas desacopladas.</p></li>\n<li><p>Conocimiento de arquitecturas <strong>Data-Centric</strong> y plataformas de procesamiento y streaming de datos en tiempo real.</p></li>\n<li><p>Experiencia en dise\u00f1o e implementaci\u00f3n de soluciones <strong>Cloud Native</strong> en entornos h\u00edbridos y escalables sobre <strong><em>Azure</em>, <em>AWS</em> o GCP</strong>.</p></li>\n<li><p>Capacidad para definir arquitecturas de integraci\u00f3n, componentes y flujos de datos complejos.</p></li>\n<li><p>Experiencia en entornos Agile y colaboraci\u00f3n con equipos multidisciplinares (Desarrollo, QA, DevOps, Arquitectura, An\u00e1lisis Funcional, etc.).</p></li>\n<li><p>Experiencia en interlocuci\u00f3n con negocio y transformaci\u00f3n de necesidades funcionales en soluciones t\u00e9cnicas.</p></li>\n<li>\n<p>Conocimiento y experiencia pr\u00e1ctica en herramientas de <em>IA</em> para desarrollo, especialmente:</p>\n<ul>\n<li><h3>GitHub <em>Copilot</em>\n</h3></li>\n<li><p>Muy valorable experiencia con <strong><em>Claude</em> Code</strong></p></li>\n<li><p>Uso de asistentes de desarrollo, generaci\u00f3n de c\u00f3digo, refactorizaci\u00f3n y automatizaci\u00f3n de tareas de ingenier\u00eda.</p></li>\n</ul>\n</li>\n</ul><h3>Valorable</h3><ul>\n<li><p>Experiencia liderando iniciativas de transformaci\u00f3n tecnol\u00f3gica.</p></li>\n<li><p>Participaci\u00f3n en procesos de adopci\u00f3n y evangelizaci\u00f3n de herramientas de <em>IA</em> dentro de equipos de desarrollo.</p></li>\n<li><p>Experiencia en plataformas de comercio electr\u00f3nico o ecosistemas digitales de gran escala.</p></li>\n<li><p>Conocimiento de arquitecturas evolutivas y sistemas de elevada criticidad.</p></li>\n</ul><h3>Responsabilidades:</h3><ul>\n<li><p>Dise\u00f1ar y evolucionar arquitecturas distribuidas basadas en <em>microservicios</em>.</p></li>\n<li><p>Definir requisitos funcionales, criterios de aceptaci\u00f3n, arquitectura de integraci\u00f3n, componentes y modelo de datos.</p></li>\n<li><p>Participar activamente en la evoluci\u00f3n del framework y ecosistema tecnol\u00f3gico core de la compa\u00f1\u00eda.</p></li>\n<li><p>Actuar como interlocutor t\u00e9cnico con negocio y stakeholders clave.</p></li>\n<li><p>Promover buenas pr\u00e1cticas de desarrollo, calidad y arquitectura.</p></li>\n<li><p>Impulsar la adopci\u00f3n de herramientas de <em>IA</em> dentro de los equipos de desarrollo.</p></li>\n<li><p>Formar y acompa\u00f1ar a los equipos en el uso avanzado de <strong>GitHub <em>Copilot</em></strong> y otros asistentes basados en <em>IA</em>.</p></li>\n<li><p>Participar en la evoluci\u00f3n de copilotos y aceleradores internos una vez adquirido el conocimiento funcional y t\u00e9cnico del ecosistema.</p></li>\n<li><p>Colaborar con equipos multidisciplinares en un entorno Agile de largo recorrido, iterando sobre soluciones existentes y construyendo capacidades estrat\u00e9gicas para la organizaci\u00f3n.</p></li>\n</ul><h3>\u00bfQu\u00e9 ofrecemos?</h3><ul>\n<li><h3>Contrato indefinido</h3></li>\n<li><p><strong>Modelo de trabajo en remoto</strong> \ud83c\udfe1. Opci\u00f3n de ir a trabajar a oficinas pero siempre a elecci\u00f3n del trabajador.</p></li>\n<li><p><strong>Horario flexible</strong> \u23f0: horario flexible entrada 8.30h salida 18h con viernes intensivo de 8h a 15h y en verano (julio y agosto) intensivo de 8h a 15h</p></li>\n<li><p><strong>Vacaciones</strong> \ud83c\udf34: 22 d\u00edas de vacaciones + 2 d\u00edas de libre disposici\u00f3n, adem\u00e1s de los d\u00edas 24 y 31 de diciembre libres.</p></li>\n<li><p><strong>Contrato indefinido</strong> \ud83d\udcc4: Desde el primer d\u00eda, con opci\u00f3n de 12 o 14 pagas.</p></li>\n<li><p><strong>Retribuci\u00f3n flexible</strong> \ud83d\udcb3: Tarjeta restaurante, cheque guarder\u00eda, seguro m\u00e9dico, formaci\u00f3n y otros beneficios con ventajas fiscales.</p></li>\n<li><p><strong>Club de ventajas</strong> \ud83c\udf81: Descuentos en tecnolog\u00eda, ocio y formaci\u00f3n.</p></li>\n<li><p><strong>Formaci\u00f3n continua</strong> \ud83d\udcda: Acceso a Udemy Business, cursos de idiomas, certificaciones oficiales y formaci\u00f3n t\u00e9cnica.</p></li>\n<li><p><strong>Plan de carrera</strong> \ud83d\ude80: Acompa\u00f1amiento para crecer, especializarte o asumir nuevos retos.</p></li>\n<li><p><strong>Bienestar integral</strong> \ud83d\udc9a: Programas de nutrici\u00f3n, actividad f\u00edsica y equilibrio emocional.</p></li>\n<li><p><strong>Conciliaci\u00f3n +VIDA</strong> \ud83d\udc68 \ud83d\udc69 \ud83d\udc67 \ud83d\udc66: Asistencia personal y familiar 24/7.</p></li>\n<li><p><strong>Ambiente inclusivo</strong> \ud83c\udf0d: Entorno diverso y multicultural.</p></li>\n<li><p><strong>Eventos sociales</strong> \ud83c\udfae: Actividades para conectar con el equipo.</p></li>\n</ul><p>\u00a1<strong>Ap\u00fantate y te daremos m\u00e1s detalles!</strong> \ud83d\ude80</p><p>Para estar al corriente de nuestras novedades s\u00edguenos aqu\u00ed -&gt;<a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></p><p><em>En</em><strong><em><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></em></strong><em>nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminaci\u00f3n en todos nuestros procesos de selecci\u00f3n.</em></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084661,
+   "expiryDate": 1797268660,
+   "applicationLink": "https://himalayas.app/companies/knowmad-mood/jobs/lead-java-architect-ai-remoto",
+   "guid": "https://himalayas.app/companies/knowmad-mood/jobs/lead-java-architect-ai-remoto"
+  },
+  {
+   "title": "Coordinator (Needs-Led Pathway)",
+   "excerpt": "POSITION: Fixed Term Contract (up to 2 years) - Full/Part Time (minimum of 30 hours per week required) LOCATION: Fully remote, UK based SALARY: Up to \u00a328,000 per year Fixed term contract - This is a 2 year fixed term opportunity created to support the delivery of a specific contract commitment.",
+   "companyName": "Healios",
+   "companySlug": "healios",
+   "companyLogo": "",
+   "employmentType": "Contractor",
+   "minSalary": 28000,
+   "maxSalary": 28000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "GBP",
+   "locationRestrictions": [
+    "United Kingdom"
+   ],
+   "timezoneRestrictions": [
+    0
+   ],
+   "categories": [
+    "Care-Coordinator",
+    "Patient-Navigator",
+    "Healthcare-Coordinator",
+    "Administrative-Coordinator",
+    "Pathway-Coordinator",
+    "Special-Educational-Needs-Coordinator",
+    "Special-Education-Coordinator",
+    "IEP-Coordinator"
+   ],
+   "parentCategories": [],
+   "description": "<p><strong>POSITION:</strong> Fixed Term Contract (up to 2 years) - Full/Part Time (minimum of 30 hours per week required)</p><p><strong>LOCATION:</strong> Fully remote, UK based </p><p><strong>SALARY:</strong> Up to \u00a328,000 per year </p><p><strong>Fixed term contract - </strong>This is a 2 year fixed term opportunity created to support the delivery of a specific contract commitment. Any continuation beyond the initial fixed term period would be dependent on the ongoing requirement for the work associated with the contract.  We are unable to guarantee that the role will continue beyond the two year term.</p><p><strong>United by our vision. Leading with empathy. Pioneers in curiosity.</strong></p><p><a href=\"https://himalayas.app/companies/healios\">Healios</a> exists to bring exceptional healthcare to anyone, anytime, anywhere.  By digitising entire clinical pathways, we enable children, adults and their family members to receive and seamlessly transition between clinical services from the comfort of their home. </p><p>Innovation is at the heart of what we do as we strive to be the leading provider of neurodevelopmental and associated mental health services.  You can find out more about us by clicking here!</p><p><a href=\"https://himalayas.app/companies/healios\">Healios</a> is all about helping families feel better and that includes our own families too, which is why we embrace diversity in all its forms and offer unparalleled flexibility for our employees. For more information on what it\u2019s like to be a <a href=\"https://himalayas.app/companies/healios\">Healios</a> employee, and our hiring processes, take a look at our Notion page.</p><p><strong>\u201cGreat minds </strong><strong><em>don\u2019t</em></strong><strong> think alike\u201d</strong></p><p>From our talented tech teams to our standout clinical expertise, we\u2019re bringing great minds together to build more accessible services.  </p><p>As the <strong>Coordinator</strong> for our <strong>Needs-Led Pathway </strong>, you will play a pivotal role in our team, which we deliver in partnership with Sirona care &amp; health for families across Bristol, North Somerset and South Gloucestershire (BNSSG). You\u2019ll keep work flowing through the pathway: supporting families to complete their onboarding questionnaires and paperwork, answering their questions, coordinating their appointments, and linking them with their dedicated Care Navigator clinician.</p><p>Your primary responsibility will be to make sure every family has a positive, predictable and respectful experience of the clinical pathway \u2013 from their first contact with us through to their final \u2018Moving Forward\u2019 conversation \u2013 and of how the pathway connects with our Integrated Therapeutic Service (ITS) and our neurodevelopmental (ND) teams. The Needs-Led Pathway supports children and young people from early years up to 18, based on what they need rather than whether they have, or are waiting for, a diagnosis.</p><h3>Working in a neuro-affirmative way</h3><p>Many of the children, young people and parents you\u2019ll speak to are neurodivergent. We work in a neuro-affirmative way: we see autism, ADHD and other neurodevelopmental differences as part of who someone is rather than problems to be fixed, and we adapt how we work instead of expecting families to adapt to us. You don\u2019t need to be an expert on day one \u2013 we\u2019ll train and support you \u2013 but you\u2019ll need to share these values. In this role, they show up in small, practical ways every day:</p><ul>\n<li>Telling families clearly what will happen next, when, and how long it will take \u2013 for many people, predictability is an access need rather than a preference</li>\n<li>Writing in plain, direct language, and following up phone or video conversations in writing so families have something to refer back to</li>\n<li>Asking families how they would like to be contacted, and respecting it \u2013 unexpected phone calls can be hard for some people</li>\n<li>Using the language families use about themselves and their children (for example \u201cautistic\u201d or \u201chas autism\u201d) and not correcting them</li>\n<li>Remembering that a parent or carer may be neurodivergent too, and that forms, deadlines and phone calls are harder for some families than others</li>\n<li>Not reading a missed deadline, a short reply or a difficult call as a lack of interest \u2013 and understanding distressed behaviour as communication</li>\n<li>Noticing and passing on what is going well for a child, not only what is difficult</li>\n</ul><h3>What you\u2019ll be doing</h3><h3><em>Coordinating the pathway</em></h3><ul>\n<li>Managing the flow of work through the pathway and its service lines, so that referrals from Sirona move promptly and no family gets stuck</li>\n<li>Booking and coordinating appointments, including Care Navigation Meetings, Core Needs Assessments, Single Session Consultations, four-weekly check-ins and Moving Forward appointments</li>\n<li>Linking families with their dedicated Care Navigator clinician, and passing on what families have already told us so they don\u2019t have to repeat their story</li>\n<li>Sending questionnaires and reminders at the right points in the journey, including the onboarding questionnaires and the closing questionnaire ahead of a family\u2019s Moving Forward appointment</li>\n<li>Supporting families who want to come back to the service after their episode of care, using the agreed re-entry route</li>\n</ul><h3><em>Supporting families</em></h3><ul>\n<li>Supporting families and young people to complete onboarding questionnaires and paperwork, including talking it through by phone or video where a form doesn\u2019t work for them</li>\n<li>Arranging alternative formats, interpreters and reasonable adjustments, and recording them so every member of the team knows</li>\n<li>Helping families get set up on, and find their way around, our <a href=\"https://himalayas.app/companies/healios\">Healios</a> Connect resource library, including logins and digital access</li>\n<li>Responding to questions from families and young people by email, telephone and message \u2013 clearly, warmly and promptly</li>\n<li>Recognising when something a family says may signal a safety or safeguarding concern, and passing it to the duty or Care Navigator clinician straight away, following <a href=\"https://himalayas.app/companies/healios\">Healios</a> safeguarding procedures. You won\u2019t make clinical decisions, but you will know how and when to escalate</li>\n</ul><h3><em>Records, information and quality</em></h3><ul>\n<li>Keeping accurate, timely records in our clinical record system, and checking the record before asking a family for information we already hold</li>\n<li>Liaising with Sirona, schools and other professionals to gather referral and background information, within data-sharing agreements and information governance rules</li>\n<li>Supporting monthly operational reporting, such as appointment capacity, questionnaire completion and family feedback</li>\n<li>General administration and coordination duties that support the Sirona pathway, clinical and operations teams</li>\n<li>Sharing what you hear from families, so we can keep improving the pathway</li>\n</ul><h3>What you need to have</h3><p><em>If you feel you could be a good fit for the role but do not meet all of the criteria, please do make an application and we will be happy to consider your application.</em></p><ul>\n<li>Administrative and organisational experience, ideally in a healthcare, education or customer-facing setting</li>\n<li>Good time management, and the ability to switch between tasks without losing track of the detail</li>\n<li>Experience of resolving queries and concerns, and troubleshooting problems</li>\n<li>Experience using MS Word, Excel, Outlook and/or Google Docs, Sheets, Calendar, and confidence learning new systems</li>\n<li>Clear, warm and professional communication, particularly by email and telephone, and the flexibility to adapt how you communicate to the person in front of you</li>\n<li>An understanding of, or genuine interest in, neurodiversity and neuro-affirmative practice, and a willingness to keep learning</li>\n<li>Keeping families and young people at the heart of everything you do</li>\n<li>Good judgement about when to ask for help, and the confidence to escalate concerns promptly</li>\n<li>An understanding of confidentiality and data protection when handling sensitive personal information</li>\n<li>A professional home working environment with a minimum WIFI connection of 2 Mbps up and download speed</li>\n<li>Flexibility to support our mission of bringing healthcare to anyone, anytime, anywhere</li>\n<li>A commitment to ethical practice and adherence to the highest standards of safeguarding of adults and children</li>\n</ul><h3>It would be great if you also have</h3><ul>\n<li>Experience in NHS, children\u2019s, SEND or neurodevelopmental services</li>\n<li>Experience using a clinical record or case management system</li>\n<li>Knowledge of services and support available to families across BNSSG</li>\n<li>Experience supporting families of younger children, including under-5s</li>\n<li>Autism, ADHD or neuro-affirmative training</li>\n<li>Lived experience of neurodivergence, yourself or in your family \u2013 we welcome and value this</li>\n</ul><h3>What\u2019s in it for you </h3><ul>\n<li>33 days holiday (including Bank Holidays)</li>\n<li>Paid Christmas closure (between Christmas and New Year)</li>\n<li>Birthday Leave - paid day off on your birthday</li>\n<li>Life Leave\" - 2 days of extra leave to take when things you can't plan for happen</li>\n<li>Enhanced family friendly policies including a phased return to work and receive full pay</li>\n<li>Paid company sick pay scheme</li>\n<li>Contributory Pension Scheme (6% matched)</li>\n<li>Employee Discount to access a private assessment (for ADHD, Autism or a combined assessment) through our Melios service for your child</li>\n<li>Fully personalised flexible benefits package including; Health Cash Plan, Life Assurance, EAP Service, Will Writing, Critical Illness Cover, employee discount and savings portal, Cycle to Work Scheme, Tech Scheme and Wine Club!</li>\n<li>Work from anywhere policy </li>\n<li>Access to NHS and Perks at Work discounts, including the Blue Light Card </li>\n<li>Free access to co-working spaces</li>\n<li>CPD/Growth day per year, plus personal development allowance to invest in your growth Bespoke <a href=\"https://himalayas.app/companies/healios\">Healios</a> Training and on demand learning including schedule of monthly CPD for clinicians</li>\n<li>Bespoke <a href=\"https://himalayas.app/companies/healios\">Healios</a> Training and on demand learning including schedule of monthly CPD for clinicians</li>\n</ul><p><strong>ACCOMMODATIONS</strong>We\u2019re glad to accommodate candidates who need adjustments throughout the hiring process and we're always learning about different accessibility needs to ensure our hiring process is accessible for all candidates. We encourage you to be open about the adjustments you need so we can adapt our interview process. You can read more about <a href=\"https://himalayas.app/companies/healios\">Healios</a> being an Inclusive Employer on our Notion page</p><p>We are a Disability Confident Employer and operate a Guaranteed Interview Scheme (GIS). This means we are committed to interviewing all disabled applicants who meet the minimum criteria for this role. If you wish to be considered under this scheme, please indicate this when asked about disability on the application form. </p><div class=\"content-conclusion\">\n<h3>DIVERSITY AND INCLUSION</h3>\n<p>\u201cDo the right thing\u201d is one of our core <a href=\"https://himalayas.app/companies/healios\">Healios</a> values. And building a diverse and inclusive workplace where everyone feels supported is absolutely the right thing to do. Whether we\u2019re developing a new service line or enhancing one of our products, we need people with different skills, backgrounds, identities and perspectives to ensure our innovations will work for the children and young people we are here to serve. By embracing diversity, we can deliver better care experiences and outcomes, while tackling the inequalities in healthcare provision that exist today.</p>\n<h3>SAFER RECRUITMENT &amp; PRE- EMPLOYMENT CHECKS </h3>\n<p><a href=\"https://himalayas.app/companies/healios\">Healios</a> ensures that supporting people to be safe is at the heart of our work and a key priority across all areas of the organisation, We will do our absolute best to keep the people that we support, safe from harm. This starts with our recruitment processes.</p>\n<p>As part of our pre-employment checks, all employees of <a href=\"https://himalayas.app/companies/healios\">Healios</a> will be asked to have a Disclosure and Barring Service (DBS) check. Dependent on your role within the business, this will either be an Enhanced or Basic. A Protecting Vulnerable Groups (PVG) check will be required. You will also be asked to provide two professional references as a minimum. </p>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084655,
+   "expiryDate": 1797268654,
+   "applicationLink": "https://himalayas.app/companies/healios/jobs/coordinator-needs-led-pathway",
+   "guid": "https://himalayas.app/companies/healios/jobs/coordinator-needs-led-pathway"
+  },
+  {
+   "title": "Principal Med Writer",
+   "excerpt": "Work ScheduleStandard (Mon-Fri)Environmental ConditionsOfficeJob DescriptionProvides high-quality medical and scientific writing from planning and coordination through delivery of final drafts to internal and external clients.",
+   "companyName": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "companySlug": "200510503z-thermo-fisher-scientific-pte-ltd",
+   "companyLogo": "",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "India"
+   ],
+   "timezoneRestrictions": [
+    5.5
+   ],
+   "categories": [
+    "Medical-Writer",
+    "Clinical-Research-Writer",
+    "Regulatory-Writing",
+    "Senior-Medical-Writer",
+    "Scientific-Writer",
+    "Principal-Medical-Writer",
+    "Lead-Medical-Writer"
+   ],
+   "parentCategories": [
+    "Content Creator",
+    "Research & Development"
+   ],
+   "description": "<h3>Work Schedule</h3>Standard (Mon-Fri)<h3>Environmental Conditions</h3>Office<h3>Job Description</h3><p>Provides high-quality medical and scientific writing from planning and coordination through delivery of final drafts to internal and external clients. As the lead writer, reviews documents for the team and provides training and guidance to junior team members. Provides advice on document development strategy, regulations and industry best practices. Demonstrates subject matter and therapeutic area expertise. Acts as backup program manager. Collaborates with internal and external clients, supporting and enabling effective and efficient communication that results in operational excellence.<br><br>Researches, writes, and edits clinical study reports and study protocols, and summarizes data from clinical studies.</p><p>Researches, writes, and edits clinical study reports and study protocols, and summarizes data from clinical studies.</p><ul>\n<li>Serves as primary author who writes and provides input on complex clinical and scientific and program level documents, including IBs, INDs, and MAAs.</li>\n<li>Provides senior level review of routine and complex documents. Provides training and mentorship for other writers and program managers on document preparation, the use of software for document development, document types, regulatory requirements, and therapeutic area knowledge.</li>\n<li>Ensures compliance with quality processes and requirements for assigned documents. As the subject matter expert, develops and reviews best practices, methods and techniques for achieving optimal results, including various client-specific processes, and leads process improvement initiatives. May also develop, review and manage performance metrics for assigned projects.</li>\n<li>May serve as backup program manager. Identifies and resolves out-of-scope activities. Duties could include developing timelines, budgets, forecasts and contract modifications, and assisting business development with client presentations and proposal text review and attending bid defense meetings and capabilities presentations.</li>\n<li>Represents the department at project launch meetings, review meetings, and project team meetings.<br><br>\n</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084568,
+   "expiryDate": 1797268567,
+   "applicationLink": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/principal-med-writer",
+   "guid": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/principal-med-writer"
+  },
+  {
+   "title": "IA Tech Lead",
+   "excerpt": "We are knowmad mood! Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda.",
+   "companyName": "knowmad mood",
+   "companySlug": "knowmad-mood",
+   "companyLogo": "https://cdn-images.himalayas.app/w4dng2jslpmos7qp41y2g696ynts",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Spain"
+   ],
+   "timezoneRestrictions": [
+    0,
+    1
+   ],
+   "categories": [
+    "Technical-Lead",
+    "AI-Engineer",
+    "Software-Architect",
+    "Backend-Engineer",
+    "Software-Engineer",
+    "Technical-Lead-IAM"
+   ],
+   "parentCategories": [
+    "Developer",
+    "Data Science"
+   ],
+   "description": "<h3>We are <a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a>!</h3><p>Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda. Nacimos para provocar un cambio real a trav\u00e9s de la innovaci\u00f3n y el desarrollo sostenible, con la misi\u00f3n de aportar valor a los clientes e impulsar nuestro talento.</p><p>Formado por m\u00e1s de 3.000 personas creativas, digitales e innovadoras conectadas a un prop\u00f3sito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptaci\u00f3n a las necesidades de nuestros clientes y del mercado, a la vez que proporciona valor, visi\u00f3n, creatividad, expertise, profesionalidad y pasi\u00f3n por la tecnolog\u00eda en cada proyecto.</p><p>Los valores que marcan nuestro rumbo y nos gu\u00edan hacia la excelencia son la colaboraci\u00f3n, la innovaci\u00f3n, el compromiso, la diversi\u00f3n y la con\ufb01anza.</p><h3>\u00bfQu\u00e9 es lo que valoramos?</h3><ul>\n<li><p>Experiencia s\u00f3lida en dise\u00f1o y desarrollo de arquitecturas software complejas.</p></li>\n<li><p>Conocimiento avanzado de patrones de arquitectura y Arquitectura Hexagonal.</p></li>\n<li><h3>Dominio de principios SOLID.</h3></li>\n<li><p>Experiencia en arquitecturas orientadas a microservicios, nanoservicios y arquitecturas dirigidas por eventos (EDA).</p></li>\n<li><h3>Experiencia en entornos serverless.</h3></li>\n<li><p>Experiencia como Arquitecto de Software back end JAVA.</p></li>\n<li><h3>Amplia experiencia con Spring Framework.</h3></li>\n<li><p>Conocimientos avanzados en apificaci\u00f3n, servicios web SOAP y REST, as\u00ed como plataformas de API Management.</p></li>\n<li><p>Experiencia en estrategias de descomposici\u00f3n y migraci\u00f3n de aplicaciones monol\u00edticas.</p></li>\n<li><p>Conocimientos de seguridad aplicada al desarrollo de software: autenticaci\u00f3n, autorizaci\u00f3n, identidad, JWT, OAuth, SAML y mecanismos relacionados.</p></li>\n<li><p>Conocimientos de arquitecturas frontend basadas en tecnolog\u00edas como Angular, React u otros frameworks JavaScript modernos.</p></li>\n<li><p>Experiencia con herramientas de integraci\u00f3n y entrega continua dentro de entornos DevOps.</p></li>\n<li><p>Conocimientos de bases de datos relacionales y no relacionales, incluyendo tecnolog\u00edas como MySQL, Oracle, MongoDB o Redis.</p></li>\n<li><p>Amplia experiencia en infraestructuras y servicios cloud en plataformas como AWS, Microsoft Azure o Google Cloud Platform.</p></li>\n<li><p>Conocimiento de procesos de desarrollo de software y calidad del software.</p></li>\n</ul><h3>Inteligencia Artificial</h3><ul>\n<li><p>Experiencia en Prompt Engineering y Context Engineering.</p></li>\n<li><p>Experiencia en desarrollo asistido por IA mediante herramientas como GitHub Copilot, Claude Code o Codex.</p></li>\n<li><p>Conocimiento pr\u00e1ctico de modelos de lenguaje (LLMs), incluyendo ajuste de par\u00e1metros, optimizaci\u00f3n de consumo de tokens y mejora de rendimiento.</p></li>\n<li><p>Experiencia o conocimiento de plataformas ag\u00e9nticas de hiperescaladores como AWS, Azure o Google Cloud.</p></li>\n</ul><h3>\u00bfCu\u00e1les ser\u00e1n tus funciones?</h3><ul>\n<li><p>Liderar el dise\u00f1o y evoluci\u00f3n de arquitecturas software alineadas con los objetivos de negocio y las necesidades t\u00e9cnicas de cada proyecto.</p></li>\n<li><p>Definir e implementar arquitecturas basadas en microservicios, nanoservicios, eventos (EDA) y entornos serverless.</p></li>\n<li><p>Dise\u00f1ar estrategias de modernizaci\u00f3n tecnol\u00f3gica y transformaci\u00f3n de aplicaciones monol\u00edticas hacia arquitecturas distribuidas.</p></li>\n<li><p>Establecer est\u00e1ndares y buenas pr\u00e1cticas de desarrollo basados en principios SOLID y patrones de arquitectura.</p></li>\n<li><p>Dise\u00f1ar y supervisar la implementaci\u00f3n de APIs y servicios web, garantizando su escalabilidad, seguridad y mantenibilidad.</p></li>\n<li><p>Impulsar la adopci\u00f3n de tecnolog\u00edas de Inteligencia Artificial en los procesos de desarrollo y en las soluciones entregadas.</p></li>\n<li><p>Liderar iniciativas relacionadas con Prompt Engineering y Context Engineering para maximizar el valor de modelos generativos.</p></li>\n<li><p>Optimizar el uso de modelos de lenguaje (LLMs), ajustando par\u00e1metros, gestionando el consumo de tokens y mejorando su rendimiento.</p></li>\n<li><p>Promover el desarrollo asistido por IA mediante herramientas como GitHub Copilot, Claude Code o Codex.</p></li>\n<li><p>Colaborar con equipos de infraestructura y operaciones para definir arquitecturas cloud robustas y eficientes.</p></li>\n<li><p>Garantizar la calidad del software mediante la aplicaci\u00f3n de metodolog\u00edas, procesos y buenas pr\u00e1cticas de ingenier\u00eda.</p></li>\n<li><p>Asesorar t\u00e9cnicamente a equipos de desarrollo y participar en la definici\u00f3n de la hoja de ruta tecnol\u00f3gica.</p></li>\n</ul><h3>Y con nosotros podr\u00e1s disfrutar de:</h3><h3>\u2705Contrato Indefinido</h3><p>\u2705<strong>100% REMOTO</strong></p><p>\u2705Formaci\u00f3n interna y acceso a certificaciones \u267bConsulta nuestro calendario aqu\u00ed:</p><p></p><p>\u2705Plan de retribuci\u00f3n flexible (seguro m\u00e9dico, transporte, tickets guarder\u00eda, tickets restaurante)</p><p>\u2705Embajador de nuestra marca, a trav\u00e9s de nuestro plan amigo</p><p>\u00a1Recomienda a tus amigos y ll\u00e9vate un extra!</p><p>\u2705\u00a1Eventos, meetups, techdays, charlas...y mucho m\u00e1s!</p><p>\u2705 26 d\u00edas de descanso (22 d\u00edas vacaciones, 2 d\u00edas de libre disposici\u00f3n y 24 y 31 diciembre festivos por defecto)</p><p>\u2705 Horario: 8.30 a 18h ( flexible) L-J y V 8 a 15h e Intensiva de Verano Julio y Agosto de 8 a 15h</p><p>Para estar al corriente de nuestras novedades s\u00edguenos aqu\u00ed -&gt;<a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></p><p><em>En</em><strong><em><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></em></strong><em>nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminaci\u00f3n en todos nuestros procesos de selecci\u00f3n.</em></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084563,
+   "expiryDate": 1797268562,
+   "applicationLink": "https://himalayas.app/companies/knowmad-mood/jobs/ia-tech-lead",
+   "guid": "https://himalayas.app/companies/knowmad-mood/jobs/ia-tech-lead"
+  },
+  {
+   "title": "Senior Technical Account Manager (Strategic Alliances)",
+   "excerpt": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
+   "companyName": "Affirm",
+   "companySlug": "affirm",
+   "companyLogo": "https://cdn-images.himalayas.app/ockf2pzyp3ow8p2feg9jdrizh2l5",
+   "employmentType": "Full Time",
+   "minSalary": 133000,
+   "maxSalary": 183000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "CAD",
+   "locationRestrictions": [
+    "Canada"
+   ],
+   "timezoneRestrictions": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3.5
+   ],
+   "categories": [
+    "Technical-Account-Manager",
+    "Senior-Technical-Account-Manager",
+    "Solutions-Architect",
+    "Partner-Engineer",
+    "Solutions-Engineer",
+    "Senior-Technical-Account-Management",
+    "Technical-Alliances-Manager",
+    "Strategic-Partnerships-Account-Manager"
+   ],
+   "parentCategories": [
+    "Sales",
+    "Developer"
+   ],
+   "description": "<div class=\"content-intro\"><p>At <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>As a Senior Technical Account Manager (Senior TAM, L6) at <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>, you will own the operational aspect of technical account management across <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s strategic alliance portfolio\u2014alerting, monitoring, troubleshooting, delivering against SLAs, fielding technical inquiries, and performing investigations and analysis, while also driving technical initiatives that translate merchant business objectives into technical strategies and product optimizations. Senior TAMs are part of the Engineering team and collaborate closely with <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s Product, Engineering, Operations, Customer Success, and Frontline Technical Support teams.</p><p>This is an operations-heavy role to start. Expect the majority of your early focus to be on keeping merchant integrations healthy\u2014monitoring, triage, troubleshooting, and SLA delivery\u2014while you progressively take on more custom solutioning and cross-functional initiatives. Over your first 6\u201312 months, as you build operational mastery, you will grow into owning your own book of accounts and carrying it through to end-to-end account ownership.</p><p>A Senior TAM independently owns operational health across the strategic alliance portfolio, designs custom integration solutions grounded in <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s standard integrations, drives cross-team collaboration on initiatives, acts as a technical lead on team projects, and mentors less-experienced members of the team.</p><h3>What You'll Do</h3><ul>\n<li><p>Own the operational aspect of technical account management across <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s strategic alliance portfolio\u2014alerting, monitoring, troubleshooting, and fielding technical inquiries\u2014so integrations stay healthy and issues are resolved quickly.</p></li>\n<li><p>Deliver against SLAs, proactively surfacing technical risks before they become customer-impacting and responding with urgency to merchant issues.</p></li>\n<li><p>Perform in-depth investigations and root-cause analysis across logs, queries, and integration data, owning resolution end to end and escalating to cross-functional partners or executives when needed.</p></li>\n<li><p>Drive technical initiatives and partner with internal and merchant stakeholders on launch initiatives\u2014expansions, promotions, new product adoption, and integration optimizations\u2014that grow the value of the accounts after launch.</p></li>\n<li><p>Design and deliver high-scope, often-custom integration solutions grounded in <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s standard integrations\u2014combining, extending, and tailoring them to complex, open-ended problems while balancing speed, quality, maintainability, reliability, and scalability.</p></li>\n<li><p>Act as a technical lead for internal projects, defining and delivering well-scoped milestones and executing the project roadmap.</p></li>\n<li><p>Operationalize best practices by creating and updating playbooks, runbooks, alerting, and UAT certification plans across the strategic alliance portfolio and continuously reduce keep-the-lights-on (KTLO) work.</p></li>\n<li><p>Partner with Product and Engineering leads to identify, plan, and prioritize projects based on team goals and resources, acting as the voice of the merchant to influence the roadmap.</p></li>\n<li><p>Mentor and level up less-experienced TAMs, share learnings from your integrations and investigations, and contribute to interviewing and team development.</p></li>\n<li><p>Over your first 6\u201312 months, grow into owning a dedicated book of strategic alliance accounts\u2014carrying operational ownership through to end-to-end account ownership.</p></li>\n</ul><h3>What We Look For</h3><ul>\n<li><p><strong>Professional Background:</strong> at least six years in a technical, external-facing role such as Technical Account Management, Solutions/Partner Engineering, or Solutions Architecture\u2014ideally within FinTech, payments, or SaaS\u2014with a demonstrated track record of owning the operational health of technical accounts and delivering against SLAs.</p></li>\n<li><p><strong>Operational Ownership:</strong> proven ability to run alerting, monitoring, troubleshooting, and technical inquiries across a set of accounts, balancing reactive operational work with proactive initiatives.</p></li>\n<li><p><strong>Ownership &amp; Autonomy:</strong> proven ability to independently scope and deliver complex, open-ended technical work, and to partner with stakeholders on launch initiatives, with strong project management and follow-through.</p></li>\n<li><p><strong>API Expertise:</strong> deep understanding of RESTful APIs, webhooks, and the HTTP protocol, with hands-on experience using tools like Postman to debug and validate integrations.</p></li>\n<li><p><strong>Architecture Fluency:</strong> Experience in API integrations and the ability to design custom solutions on top of them to solve complex merchant challenges.</p></li>\n<li><p><strong>Coding &amp; Code Fluency:</strong> ability to read and understand production-level code (HTML, JavaScript, SQL, and ideally one server-side language such as Python) and to author new, novel queries to diagnose merchant or system issues.</p></li>\n<li><p><strong>Troubleshooting Acumen:</strong> ability to diagnose issues using browser developer consoles, log analysis and observability platforms (e.g., Snowflake, Chronosphere), and ticketing systems (e.g., Jira, Notion).</p></li>\n<li><p><strong>Technical Communication:</strong> excellent verbal and written communication; able to tailor explanations to both non-technical leaders and technical teams, read a room and adjust in real time, and synthesize technical challenges back to internal teams.</p></li>\n<li><p><strong>Relationship Management:</strong> ability to discover and develop relationships with technical decision-makers, secure written consensus on integration milestones, and drive cross-team collaboration.</p></li>\n<li><p><strong>Leadership &amp; Mentorship:</strong> demonstrated ability to mentor teammates, set best practices, and lead technical initiatives; a growth mindset with self-awareness and a habit of seeking and acting on feedback.</p></li>\n</ul><h3>Nice to Have</h3><ul>\n<li><h3>Familiarity with the payments ecosystem.</h3></li>\n<li><p>Familiarity with web/mobile application architecture.</p></li>\n<li><p>Experience implementing or customizing e-commerce platforms, payment gateways, or in-store point-of-sale systems.</p></li>\n<li><p>Experience acting as a technical lead on cross-functional projects and influencing product roadmaps.</p></li>\n</ul><div><div>\n<p>Pay Grade - L</p>\n<h3>Equity Grade - 4</h3>\n<p>Employees new to <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> typically come in at the start of the pay range. <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. <br><br>Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> Holdings, Inc. (parent company).<br><br>CAN base pay range per year: $133,000 - $183,000</p>\n<p><strong>Location - Remote CanadaThis remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</strong></p>\n</div></div><div class=\"content-conclusion\">\n<div>\n<p><strong><strong>Remote-first with flexibility built in</strong><a href=\"https://himalayas.app/companies/affirm\">Affirm</a> is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</strong></p>\n<p><strong><strong>Benefits designed for you</strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</strong></p>\n<ul>\n<li><strong>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</strong></li>\n<li><strong>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</strong></li>\n<li><strong>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</strong></li>\n<li><strong>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> stock at a discount.</strong></li>\n</ul>\n<p><strong>We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help.</strong></p>\n<p><strong>For positions based in San Francisco or Los Angeles: <a href=\"https://himalayas.app/companies/affirm\">Affirm</a> considers qualified applicants with arrest and conviction records, as required by law.</strong></p>\n</div>\n<div><p><strong>By clicking \"Submit Application,\" you acknowledge that you have read <a href=\"https://himalayas.app/companies/affirm\">Affirm</a>'s Global Candidate Privacy Notice and consent to the use of your personal information as described.</strong></p></div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084444,
+   "expiryDate": 1797268442,
+   "applicationLink": "https://himalayas.app/companies/affirm/jobs/senior-technical-account-manager-strategic-alliances",
+   "guid": "https://himalayas.app/companies/affirm/jobs/senior-technical-account-manager-strategic-alliances"
+  },
+  {
+   "title": "Arquitecto Cloud- Azure- 100% Remoto",
+   "excerpt": "Arquitecto/a de Cloud (Azure)\ud83d\udccd 100% Remoto | knowmad mood En knowmad mood seguimos creciendo y queremos incorporar a una persona con mentalidad curiosa, s\u00f3lida capacidad anal\u00edtica y clara orientaci\u00f3n a la resoluci\u00f3n de problemas complejos.",
+   "companyName": "knowmad mood",
+   "companySlug": "knowmad-mood",
+   "companyLogo": "https://cdn-images.himalayas.app/w4dng2jslpmos7qp41y2g696ynts",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Spain"
+   ],
+   "timezoneRestrictions": [
+    0,
+    1
+   ],
+   "categories": [
+    "Cloud-Architect",
+    "Solutions-Architect",
+    "Azure-Architect",
+    "Platform-Architect",
+    "Cloud-Solutions-Architect",
+    "Arquitecto-Cloud",
+    "Architecture-Cloud",
+    "Azure",
+    "Azure-Cloud-Architecture",
+    "Azure-Architecture",
+    "Azure-Cloud-Architect"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3>Arquitecto/a de Cloud (Azure)</h3><p>\ud83d\udccd 100% Remoto | <strong><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></strong></p><p>En <strong><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></strong> seguimos creciendo y queremos incorporar a una persona con mentalidad curiosa, s\u00f3lida capacidad anal\u00edtica y clara orientaci\u00f3n a la resoluci\u00f3n de problemas complejos.</p><p>Formar\u00e1s parte de un equipo t\u00e9cnico en constante evoluci\u00f3n, dentro de una compa\u00f1\u00eda especializada en transformaci\u00f3n digital que colabora con grandes organizaciones para dise\u00f1ar y construir soluciones con impacto real. Todo ello, en un entorno basado en la innovaci\u00f3n, la colaboraci\u00f3n y la confianza.</p><hr><p><strong>\u00bfCu\u00e1l ser\u00e1 tu misi\u00f3n?</strong>Definir e impulsar la estrategia y arquitectura cloud corporativa, dise\u00f1ando soluciones multicloud seguras, escalables y eficientes que aceleren la transformaci\u00f3n tecnol\u00f3gica de la organizaci\u00f3n. Ser\u00e1s responsable de evolucionar arquitecturas cloud e h\u00edbridas, estableciendo est\u00e1ndares, patrones de referencia y capacidades de plataforma que permitan a los equipos desarrollar y operar soluciones de forma \u00e1gil, automatizada y sostenible.<strong>\u00bfQu\u00e9 har\u00e1s en tu d\u00eda a d\u00eda?</strong></p><ul>\n<li><p>Definir la arquitectura cloud corporativa y el modelo de referencia multicloud alineado con la estrategia tecnol\u00f3gica.</p></li>\n<li><p>Dise\u00f1ar y evolucionar landing zones empresariales integrando gobierno, identidad, networking, seguridad, observabilidad y control de costes.</p></li>\n<li><p>Dise\u00f1ar arquitecturas cloud-native y cloud-hybrid para entornos complejos y distribuidos.</p></li>\n<li><p>Definir est\u00e1ndares, arquitecturas de referencia y buenas pr\u00e1cticas reutilizables.</p></li>\n<li><p>Impulsar la adopci\u00f3n de Infraestructura como C\u00f3digo (Terraform) y la automatizaci\u00f3n de plataformas.</p></li>\n<li><p>Colaborar con equipos de plataforma, desarrollo e infraestructura para habilitar modelos de autoservicio.</p></li>\n<li><p>Promover pr\u00e1cticas DevOps, observabilidad y FinOps en el dise\u00f1o de soluciones.</p></li>\n<li><p>Participar en la toma de decisiones tecnol\u00f3gicas y en el gobierno arquitect\u00f3nico de iniciativas estrat\u00e9gicas.</p></li>\n<li><p>Resolver desaf\u00edos t\u00e9cnicos complejos en entornos cloud, h\u00edbridos y multicloud.</p></li>\n</ul><h3>\u00bfQu\u00e9 buscamos?</h3><ul>\n<li><p>Experiencia en arquitectura cloud o h\u00edbrida de al menos 5 a\u00f1os dise\u00f1ando e implementando soluciones complejas.</p></li>\n<li><p>Experiencia s\u00f3lida en AWS, Azure o GCP y comprensi\u00f3n de entornos multicloud.</p></li>\n<li><p>Conocimiento en dise\u00f1o e implementaci\u00f3n de landing zones y modelos de gobierno cloud.</p></li>\n<li><p>Experiencia en automatizaci\u00f3n mediante Terraform y estrategias de Infraestructura como C\u00f3digo.</p></li>\n<li><p>Conocimiento de modelos de plataforma (IDP), DevOps y pipelines CI/CD.</p></li>\n<li><p>Experiencia en contenedores, Kubernetes y ecosistemas cloud-native.</p></li>\n<li><p>Conocimiento de observabilidad: logs, m\u00e9tricas y trazabilidad.</p></li>\n<li><p>Experiencia o conocimiento en FinOps y optimizaci\u00f3n de costes cloud.</p></li>\n<li><p>Capacidad para dise\u00f1ar arquitecturas escalables, resilientes y seguras.</p></li>\n<li><p>Excelente comunicaci\u00f3n y capacidad de influencia con equipos t\u00e9cnicos y de negocio.</p></li>\n</ul><h3>\u00bfQu\u00e9 ofrecemos?</h3><ul>\n<li><h3>Contrato indefinido</h3></li>\n<li><p><strong>Modelo de trabajo en remoto 100%</strong> \ud83c\udfe1.</p></li>\n<li><p><strong>Horario flexible</strong> \u23f0: horario flexible entrada 8.30h salida 18h con viernes intensivo de 8h a 15h y en verano (julio y agosto) intensivo de 8h a 15h</p></li>\n<li><p><strong>Vacaciones</strong> \ud83c\udf34: 22 d\u00edas de vacaciones + 2 d\u00edas de libre disposici\u00f3n, adem\u00e1s de los d\u00edas 24 y 31 de diciembre libres.</p></li>\n<li><p><strong>Contrato indefinido</strong> \ud83d\udcc4: Desde el primer d\u00eda, con opci\u00f3n de 12 o 14 pagas.</p></li>\n<li><p><strong>Retribuci\u00f3n flexible</strong> \ud83d\udcb3: Tarjeta restaurante, cheque guarder\u00eda, seguro m\u00e9dico, formaci\u00f3n y otros beneficios con ventajas fiscales.</p></li>\n<li><p><strong>Club de ventajas</strong> \ud83c\udf81: Descuentos en tecnolog\u00eda, ocio y formaci\u00f3n.</p></li>\n<li><p><strong>Formaci\u00f3n continua</strong> \ud83d\udcda: Acceso a Udemy Business, cursos de idiomas, certificaciones oficiales y formaci\u00f3n t\u00e9cnica.</p></li>\n<li><p><strong>Plan de carrera</strong> \ud83d\ude80: Acompa\u00f1amiento para crecer, especializarte o asumir nuevos retos.</p></li>\n<li><p><strong>Bienestar integral</strong> \ud83d\udc9a: Programas de nutrici\u00f3n, actividad f\u00edsica y equilibrio emocional.</p></li>\n<li><p><strong>Conciliaci\u00f3n +VIDA</strong> \ud83d\udc68 \ud83d\udc69 \ud83d\udc67 \ud83d\udc66: Asistencia personal y familiar 24/7.</p></li>\n<li><p><strong>Ambiente inclusivo</strong> \ud83c\udf0d: Entorno diverso y multicultural.</p></li>\n<li><p><strong>Eventos sociales</strong> \ud83c\udfae: Actividades para conectar con el equipo.</p></li>\n</ul><p>\u00a1<strong>Ap\u00fantate y te daremos m\u00e1s detalles!</strong> \ud83d\ude80</p><p><em>En</em><strong><em><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></em></strong><em>nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminaci\u00f3n en todos nuestros procesos de selecci\u00f3n.</em></p><p>Para estar al corriente de nuestras novedades s\u00edguenos aqu\u00ed -&gt;<a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084423,
+   "expiryDate": 1797268421,
+   "applicationLink": "https://himalayas.app/companies/knowmad-mood/jobs/arquitecto-cloud-azure-100-remoto",
+   "guid": "https://himalayas.app/companies/knowmad-mood/jobs/arquitecto-cloud-azure-100-remoto"
+  },
+  {
+   "title": "IT and Engineering Recruitment Consultant",
+   "excerpt": "This is a remote position. ITMAGINATION helps its Clients by becoming a true extension of their software and data development capabilities.",
+   "companyName": "Virtusa",
+   "companySlug": "virtusa",
+   "companyLogo": "https://cdn-images.himalayas.app/hwt3kulfbkrb9qlgu333k5ken5b8",
+   "employmentType": "Contractor",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "PLN",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "IT-Recruiter",
+    "Recruitment-Consultant",
+    "Technical-Recruiter",
+    "Talent-Acquisition-Specialist",
+    "Staffing-Consultant",
+    "Engineering-Recruiter",
+    "IT-Technical-Recruiter",
+    "IT-Recruitment",
+    "Engineering-Recruitment",
+    "Technical-Recruiting-Consultant",
+    "IT-Recruiting",
+    "Technology-Recruiter",
+    "Recruitment-Consultancy"
+   ],
+   "parentCategories": [
+    "Human Resources"
+   ],
+   "description": "<h3>This is a remote position.</h3><div>\n<b>ITMAGINATION</b> helps its Clients by becoming a true extension of their software and data development capabilities. Through our readily set up, comprehensive, and self-governing teams, we let our Clients focus on their business. Simultaneously, we make sure that our software products and data tools scale up accordingly and with outstanding quality. <div>We are looking for an experienced team player to fill the <b>IT and Engineering Recruitment Consultant</b> position and to become responsible for attracting the best IT talent from the market and being a true support to the recruitment team. <b>We are currently recruiting for a fixed-term replacement position (2-year contract), with potential for extension.</b><div><div>\n<b>Your tasks:</b><ul>\n<li>Managing end-to-end recruitment processes for technical IT positions </li>\n<li>Taking care of professional and candidate-focused communication on Social Media</li>\n<li>Delivering professional feedback to candidates at all stages of the recruitment process. </li>\n<li>Active direct search</li>\n<li>Cooperation with Delivery team and Global teams</li>\n</ul>\n<br><h3>Requirements</h3>\n<div>\n<div>\n<b>Please note that this is a fixed-term replacement position (2-year contract), with potential for extension.</b><ul>\n<li>\n<b>Min. 2 years</b> of experience in IT recruitment for technical positions  </li>\n<li>Practical experience in using different online channels to identify and attract the best candidates </li>\n<li>\n<b>Strong interpersonal and communication skills</b> with the ability to address different candidates' personal concerns </li>\n<li>Familiarity with<b>IT domain terms and technologies</b>\n</li>\n<li>\n<b>Goal-oriented approach</b> and ability to measure and quantify weekly activities </li>\n<li>Ability to make quick decisions and predict various outcomes </li>\n<li><b>German skills (C1), English (B2), Polish (C1)</b></li>\n</ul>\n</div>\n<br><h3>Benefits</h3>\n<div><ul>\n<li><b>Fully remote position</b></li>\n<li>Attractive bonus system </li>\n</ul></div>\n<br>\n</div>\n</div></div>\n</div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084409,
+   "expiryDate": 1797268408,
+   "applicationLink": "https://himalayas.app/companies/virtusa/jobs/it-and-engineering-recruitment-consultant",
+   "guid": "https://himalayas.app/companies/virtusa/jobs/it-and-engineering-recruitment-consultant"
+  },
+  {
+   "title": "EHR Application Analyst II Government Programs",
+   "excerpt": "Make a difference.  Be happy.  Grow your career.  The EHR Application Analyst II Government Programs provides advanced support for clinical and business applications within the Managed Services division of Nordic Global.",
+   "companyName": "Nordic Global",
+   "companySlug": "nordic-global",
+   "companyLogo": "https://cdn-images.himalayas.app/j8fak4qexpsf5pdrogfwsyq80dy4",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "EHR-Analyst",
+    "Healthcare-IT-Analyst",
+    "Application-Analyst",
+    "EHR-Applications-Analyst",
+    "EHR-Application-Analyst",
+    "EHR-Application-Specialist",
+    "IT-Application-Analyst-II"
+   ],
+   "parentCategories": [],
+   "description": "<p>Make a difference. Be happy. Grow your career.</p><p>The EHR Application Analyst II Government Programs provides advanced support for clinical and business applications within the Managed Services division of <a href=\"https://himalayas.app/companies/nordic-global\">Nordic Global</a>. This role requires a comprehensive understanding of the healthcare landscape, application functionalities and great responsibility in managing support requests, documentation, and vendor relationships.</p><p>Nordic, repeat Best in KLAS IT Services Firm and solely serving the healthcare industry, strives to empower healthcare providers to leverage technology and to realize digital transformation. All Nordic staff embrace Nordic\u2019s maxims and mission to serve our customers who care so well for us.</p><br><h3>Key Responsibilities</h3><ul>\n<li>Respond to application support requests and incidents within defined SLAs, ensuring high-level customer service and communication.</li>\n<li>Manage application and team documentation through proper document management lifecycles.</li>\n<li>Maintain and expand relationships with software vendors, ensuring application teams receive top-tier support.</li>\n<li>Plan and execute application upgrades, ensuring applications stay patched for security vulnerabilities.</li>\n<li>Achieve necessary certifications and continue professional development.</li>\n<li>Participate in and lead smaller analyst-led projects, taking on basic project management tasks such as scheduling calls, coordinating with team members, tracking follow-ups and communicating project status.</li>\n<li>Gain proficiency in clinically integrated hospital and physician office workflows (both clinical and business).</li>\n<li>Participate in the development and routine maintenance of detailed architecture documentation including system diagrams, and documentation of system dependency maps, integrations, and other critical components as needed to comply with disaster recovery, security, and operational requirements.</li>\n<li>Participate in the entire application lifecycle to include implementations, upgrades, and eventual decommissioning and data archiving.</li>\n<li>Work well independently, requesting help only when needed.  Escalate appropriately after completing due diligence/proper investigation.</li>\n</ul><h3>Skills and Experience</h3><ul>\n<li>Bachelor's degree in Information Technology, Engineering, Healthcare Informatics, Computer Sciences, or a related field (relevant education and/or 8+ years\u2019 industry experience).</li>\n<li>5 years\u2019 experience in healthcare IT or equivalent IT application analyst position with degree requirement.</li>\n<li>Proven analytical thinking and problem-solving skills.</li>\n<li>Experience in executing ITIL-aligned service management processes, including Incident, Request, and Change Management</li>\n<li>Excellent communication and customer service abilities.</li>\n<li>Experience in managing application support and documentation.</li>\n<li>Ability to work collaboratively in a team-oriented environment and independently.</li>\n</ul><h3>Additional details</h3><ul><li>Some roles may require participation in an on-call rotation to provide 24x7 support for critical applications, ensuring continuous and reliable service availability and travel as necessary to support the business.  </li></ul><p><b>Nordic is an equal opportunity employer. We are committed to creating an inclusive environment for all employees and applicants. We do not discriminate on the basis of race, color, religion, sex, national origin, age, disability, genetic information, marital or veteran status, or any other protected status under applicable federal, state, or local laws. We encourage individuals of all backgrounds to apply, including women, minorities, individuals with disabilities, and veterans.</b></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084403,
+   "expiryDate": 1797268402,
+   "applicationLink": "https://himalayas.app/companies/nordic-global/jobs/ehr-application-analyst-ii-government-programs",
+   "guid": "https://himalayas.app/companies/nordic-global/jobs/ehr-application-analyst-ii-government-programs"
+  },
+  {
+   "title": "Oracle Cloud Engineer",
+   "excerpt": "Bright Vision Technologies is a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States.",
+   "companyName": "Bright Vision Technologies",
+   "companySlug": "bright-vision-technologies",
+   "companyLogo": "https://cdn-images.himalayas.app/tillsehd3opuq2p5lraeki82dq3v",
+   "employmentType": "Full Time",
+   "minSalary": 100000,
+   "maxSalary": 150000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Oracle-Cloud-Engineer",
+    "Cloud-Engineer",
+    "Infrastructure-Engineer",
+    "DevOps-Engineer",
+    "Cloud-Solutions-Engineer",
+    "Oracle-Cloud-Infrastructure-Engineer",
+    "Oracle-Engineer",
+    "OCI-Cloud-Engineer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<a href=\"https://himalayas.app/companies/bright-vision-technologies\">Bright Vision Technologies</a> is a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous career growth potential.<br><br><strong>Job Title: </strong>Oracle Cloud Engineer<br><strong>Location: </strong>100% Remote (U.S.)<br><strong>Position Type: </strong>Full-time, Direct W2<br><strong>Salary Range: </strong>$100,000\u2013$150,000 Annually<br><strong>Experience Required:</strong> 6+ years<br><br><strong>Sponsorship: </strong>U.S. Citizens, Green Card Holders, EAD Holders, and H-1B transfer candidates are encouraged to apply. We are unable to sponsor new H-1B visa petitions for this position.<br><h3>Job Summary</h3><p><a href=\"https://himalayas.app/companies/bright-vision-technologies\">Bright Vision Technologies</a> is seeking an experienced <strong>Oracle Cloud Engineer</strong> to design, deploy, and manage secure, scalable Oracle Cloud Infrastructure (OCI) environments. The ideal candidate will have expertise in <strong>OCI, Terraform, Kubernetes (OKE), cloud networking, automation, and DevOps</strong>.</p><h3>Key Responsibilities</h3><ul>\n<li>Design, deploy, and manage Oracle Cloud Infrastructure (OCI) environments.</li>\n<li>Build Infrastructure as Code using <strong>Terraform</strong> and OCI Resource Manager.</li>\n<li>Configure OCI networking, IAM, security, storage, and compute services.</li>\n<li>Deploy and manage <strong>Oracle Kubernetes Engine (OKE)</strong>.</li>\n<li>Build and maintain CI/CD pipelines and cloud automation.</li>\n<li>Implement monitoring, security, disaster recovery, and cost optimization.</li>\n<li>Collaborate with development, database, and infrastructure teams while mentoring junior engineers.</li>\n</ul><h3>Required Qualifications</h3><ul>\n<li>Bachelor's degree in Computer Science, Engineering, or a related field.</li>\n<li>5+ years of cloud engineering experience with strong Oracle Cloud Infrastructure (OCI) expertise.</li>\n<li>Hands-on experience with Terraform, OCI networking, compute, storage, IAM, and database services.</li>\n<li>Experience with Oracle Kubernetes Engine (OKE) and CI/CD pipelines.</li>\n<li>Strong Python and Bash scripting skills.</li>\n<li>Knowledge of cloud security, monitoring, and troubleshooting.</li>\n</ul><h3>Preferred Qualifications</h3><ul>\n<li>Oracle Cloud Infrastructure Architect Professional certification.</li>\n<li>Experience with Exadata Cloud or Autonomous Database.</li>\n<li>Knowledge of multi-cloud environments (AWS, Azure, or GCP) and FinOps.</li>\n</ul><strong>How to Apply</strong><br>Would you like to know more about this opportunity? For immediate consideration, please send your resume to  or contact us at (908) 505-3545. Learn more about <a href=\"https://himalayas.app/companies/bright-vision-technologies\">Bright Vision Technologies</a> at www.bvteck.com.<br><a href=\"https://himalayas.app/companies/bright-vision-technologies\">Bright Vision Technologies</a> is an Equal Opportunity Employer.<p>Equal Employment Opportunity (EEO) Statement</p><p><a href=\"https://himalayas.app/companies/bright-vision-technologies\">Bright Vision Technologies</a> (BV Teck) is committed to equal employment opportunity (EEO) for all employees and applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other protected status as defined by applicable federal, state, or local laws. This commitment extends to all aspects of employment, including recruitment, hiring, training, compensation, promotion, transfer, leaves of absence, termination, layoffs, and recall.</p><p>BV Teck expressly prohibits any form of workplace harassment or discrimination. Any improper interference with employees' ability to perform their job duties may result in disciplinary action up to and including termination of employment.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084381,
+   "expiryDate": 1797268379,
+   "applicationLink": "https://himalayas.app/companies/bright-vision-technologies/jobs/oracle-cloud-engineer-7287287332",
+   "guid": "https://himalayas.app/companies/bright-vision-technologies/jobs/oracle-cloud-engineer-7287287332"
+  },
+  {
+   "title": "HR Services Manager - Turkey & Bulgaria",
+   "excerpt": "Why join Safeguard Global?  We want to help you \u201cWork in Any Way\u201d - that makes time for family, commitments, and life outside, so that you can have the best of both worlds.",
+   "companyName": "Safeguard Global",
+   "companySlug": "safeguard-global",
+   "companyLogo": "https://cdn-images.himalayas.app/ftjox5mwy4byp9syh9nwflrc98xt",
+   "employmentType": "Full Time",
+   "minSalary": 27000,
+   "maxSalary": 27000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Manager"
+   ],
+   "currency": "EUR",
+   "locationRestrictions": [
+    "Bulgaria"
+   ],
+   "timezoneRestrictions": [
+    2
+   ],
+   "categories": [
+    "HR-Services-Manager",
+    "HR-Business-Partner",
+    "HR-Manager",
+    "Employment-Law-Compliance",
+    "HR-Advisory",
+    "People-Services-Manager",
+    "HR-Services-Lead",
+    "HR-Employee-Services-Lead",
+    "HR-Country-Lead"
+   ],
+   "parentCategories": [
+    "Human Resources"
+   ],
+   "description": "<h3>Why join <a href=\"https://himalayas.app/companies/safeguard-global\">Safeguard Global</a>? </h3><p>We want to help you <b>\u201cWork in Any Way</b>\u201d - that makes time for family, commitments, and life outside, so that you can have the best of both worlds. When you own what you do and are driven to deliver, you have the flexibility to decide where and how you work. </p><p>Our roles aren\u2019t just remote and hybrid first\u2014they break free from the traditional ways of doing things, paving a way for <b>A Job That Works for You.</b></p><p><b>The role in a nutshell</b>:</p><p>As an <b>HR Services Manager</b>, you\u2019ll be the trusted HR partner for global clients and workers, providing guidance on <b>local employment legislation, HR practices, and the employee lifecycle</b>. You\u2019ll manage a broad range of HR matters in both <b>Turkey &amp; Bulgaria</b> while ensuring a compliant, high-quality, and positive experience for both clients and workers.</p><h3>How you will make a difference:</h3><ul>\n<li><p>Manage the end-to-end employee lifecycle, including onboarding, contracts, transfers, performance matters, and offboarding, ensuring a smooth and compliant experience.</p></li>\n<li><p>Act as a trusted advisor on local employment law, HR policies, benefits, and market practices, helping clients and workers navigate local requirements.</p></li>\n<li><p>Partner with Payroll, Sales, Client Success, and global teams to provide accurate local HR guidance and seamless service delivery.</p></li>\n<li><p>Manage HR matters and projects independently, ensuring quality, SLA adherence, compliance, and timely resolution.</p></li>\n<li><p>Identify process gaps, risks, and opportunities for improvement, and contribute to continuous improvement initiatives.</p></li>\n<li><p>Build strong relationships with clients and workers, using feedback and market insights to improve service quality, engagement, and satisfaction.. </p></li>\n</ul><h3>What will give you an advantage:</h3><ul>\n<li><p><b>3\u20135 years of HR experience</b> with strong knowledge of local employment legislation (<b>Turkish Labor Law or Bulgarian Labor Law</b>).</p></li>\n<li><p>Degree in <b>HR or a related field</b>; university education preferred.</p></li>\n<li><p>Experience handling a <b>broad range of HR matters independently</b>, with strong problem-solving skills.</p></li>\n<li><p>Fluency in the <b>local language and English</b>.</p></li>\n<li><p>Strong <b>communication, interpersonal, collaboration, and client-service skills</b>.</p></li>\n<li><p>A proactive, detail-oriented, and <b>solution-focused mindset</b>.</p></li>\n</ul><div><p>We are hiring this position across multiple EU countries, compensation varies by hiring location,basesalarystarts from:</p></div><div><h3>Bulgaria: \u20ac27,000</h3></div><h3>Who we are and what we do:</h3><p><a href=\"https://himalayas.app/companies/safeguard-global\">Safeguard Global</a> is\u2026.Global! With offices worldwide, we help 1500+ companies hire, manage, and pay employees in 170+ countries. It's all about people! Join us to meet diverse folks, explore new cultures, and connect with amazing folks from around the globe. </p><p><b>Our Global Benefits</b>\u202f </p><ul>\n<li><p><b>Autonomy &amp; Flexibility (Work in Any Way):</b> Be supported with as much flexibility as possible.\u202f\u202f </p></li>\n<li><p><b>Bonding Leave: </b>Enjoy paid leave to bond with your new family member.\u202f\u202f </p></li>\n<li><p><b>2 Charitable Days:</b> Contribute to causes you believe in.\u202f\u202f </p></li>\n<li><p><b>Reward &amp; Recognition Program: </b>Be rewarded for your success and championing our values.\u202f\u202f </p></li>\n<li><p><b>Corporate bonus/SIP:</b> All Guardians are eligible for our annual bonus scheme or sales incentive plan.\u202f </p></li>\n</ul><p><b>Why become a Guardian:</b>\u202f </p><ul>\n<li><p><b>International Environment:</b> Grow your network internationally and collaborate across the world. Interact, discover cultures, and tap into local expertise.\u202f\u202f </p></li>\n<li><p><b>Our Culture:</b> We emphasize the people factor in everything we do. Our nurturing culture ensures your ideas reach our leaders and your contributions get the recognition they deserve. </p></li>\n<li><p><b>Learning:</b> We support your continuous growth by providing access to 2 learning platforms, where you can learn at your own pace.\u202f </p></li>\n</ul><p><b>Next Steps:</b>\u202f </p><p>To apply, please click on the following link. We wish you the best with your application. Our Guardian promise to you is to keep in touch to arrange the next stage should your application meet the position's requirements, and or a gentle update if you have been unsuccessful at this time.\u202f </p><h3>Welcome to the Future of Work!</h3><p>At <a href=\"https://himalayas.app/companies/safeguard-global\">Safeguard Global</a>, we are committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants and Guardians. </p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084376,
+   "expiryDate": 1797268374,
+   "applicationLink": "https://himalayas.app/companies/safeguard-global/jobs/hr-services-manager-turkey-bulgaria",
+   "guid": "https://himalayas.app/companies/safeguard-global/jobs/hr-services-manager-turkey-bulgaria"
+  },
+  {
+   "title": "Director Sales Enablement",
+   "excerpt": "At Fusion Connect, we\u2019re not just offering jobs \u2014 we\u2019re building careers that empower, inspire, and grow with you.",
+   "companyName": "Fusion Medical Staffing",
+   "companySlug": "fusion-medical-staffing",
+   "companyLogo": "https://cdn-images.himalayas.app/15zbrdio2xdadmf6mk077v1zn65g",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Director"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Sales-Enablement-Director",
+    "Sales-Enablement-Manager",
+    "Revenue-Operations-Director",
+    "Customer-Success-Operations-Manager",
+    "Sales-Operations-Director",
+    "Sr.-Director-Of-Sales-Enablement",
+    "Sales-Enablement-Leader",
+    "Sales-Enablement-Head"
+   ],
+   "parentCategories": [],
+   "description": "<p>At Fusion Connect, we\u2019re not just offering jobs \u2014 we\u2019re building careers that empower, inspire, and grow with you. </p><p>If you're passionate about making an impact, collaborating with forward-thinking teams, and being part of a company that values your voice, you\u2019re in the right place. </p><p>We\u2019re thrilled you\u2019re exploring this opportunity with us \u2014 take a look, imagine the possibilities, and let\u2019s shape the future of connectivity together.</p><h3>Job Description Summary:</h3>The Director, Sales Enablement leads Sales and Customer Experience enablement and training activities for Fusion Connect. The role has oversight for functional onboarding and role-readiness, including product and sales training, sales communications and collateral, and the request-handling processes for Sales and Customer Experience. This role will manage RFP response coordination, customer references, cross-functional sales requests, supports Customer Experience team reporting, account assignment management, and assisting with executive presentations.<h3>Job Description:</h3><p><b>Essential Duties and Responsibilities include the following </b>(other duties may be assigned):</p><ul>\n<li>Manage Sales and Customer Experience new hire enablement and readiness activities, including reviewing role-based learning paths to ensure relevance and maintaining onboarding workbooks.</li>\n<li>Oversee the relevance of Sales and Customer Experience training, partnering with Human Resources on updates, assignments, and additional training outside of new hire training.</li>\n<li>Partner with sales leadership on the new hire cadence, including the initial post-hire onboarding call, weekly check-ins during the first six weeks, and ongoing coaching, as needed.</li>\n<li>Schedule and coordinate live system and tool training, including Salesforce, Quoting, and the Preliminary Pricing Tool, delivering sessions directly or engaging the appropriate subject-matter expert.</li>\n<li>Develop and maintain the product training schedule in partnership with the Product team; determine sales topics to include in training associated with product launches and changes; and review content for accuracy and relevance.</li>\n<li>Participate in product readiness and launch discussions to identify required Sales and Customer Experience communications, training sessions, documentation, or collateral updates.</li>\n<li>Own the creation and distribution of the Weekly Sales Update, incorporating product and marketing announcements, Sales Operations updates, training recaps and schedules, collateral, promotions, process changes, and practical sales tips.</li>\n<li>Partner with Marketing, Product, and Sales Operations to review the Marketing Hub, identify outdated or missing collateral, and align upcoming initiatives and communications.</li>\n<li>Maintain the Sales \u201cWhat to Expect\u201d document library, creating and updating materials for product, process, implementation, and customer-experience changes; review content with Product and Service Delivery quarterly.</li>\n<li>Manage RFP requests through cross-functional review and approval, track stakeholder deliverables, and ensure timely responses.</li>\n<li>Oversee Sales Request Forms and customer reference requests, completing them or routing matters to the appropriate teams, following through on responses, and recording customer reference activity in Salesforce.</li>\n<li>Own recurring and ad hoc Customer Experience performance reporting; validate and reconcile information from Salesforce, Gainsight, surveys, Finance, and operational sources, including churn, retention, renewals, NPS, CSAT, customer engagement, account health, risk, and activity.</li>\n<li>Maintain historical Customer Experience performance information and provide month-over-month, quarter-over-quarter, and year-over-year trend analysis.</li>\n<li>Manage Sales and Customer Experience account assignment processes, including new or unassigned accounts, segmentation and staffing changes, portfolio realignments, and verification of approved Salesforce updates.</li>\n<li>Maintain executive reporting and presentation templates and prepare supporting analysis and materials for leadership meetings as requested.</li>\n<li>Manage, coach, and develop the Sales Trainer, including work priorities, functional training and onboarding assignments, scheduling, content and delivery quality, feedback, and performance management.</li>\n</ul><h3>Knowledge, Skills, and Abilities Requirements:</h3><ul>\n<li>Ability to lead Sales and Customer Experience functional enablement initiatives, manage competing priorities, and drive execution across departments.</li>\n<li>Working knowledge of learning management platforms, such as LinkedIn Learning, and collaboration and content management tools, including SharePoint and Microsoft Teams.</li>\n<li>Advanced proficiency in Microsoft Excel, including pivot tables, formulas, data reconciliation, analysis, and charting; advanced PowerPoint skills for executive-ready presentations.</li>\n<li>Advanced proficiency in Microsoft PowerPoint with demonstrated ability to create polished, executive-ready presentations.</li>\n<li>Working knowledge of Salesforce reporting and the ability to retrieve, analyze, and validate data and reports without system administration responsibility.</li>\n<li>Strong analytical skills, business acumen, and ability to translate complex data into concise reporting and communications.</li>\n<li>Strong project management, prioritization, follow-through, and attention to data and content accuracy.</li>\n<li>Excellent written and verbal communication, cross-functional collaboration, and ability to work with senior and executive leaders.</li>\n<li>Ability to manage competing deadlines independently, resolve information gaps, and handle confidential business, customer, employee, and financial information appropriately.</li>\n</ul><br><h3>Education and/or Experience Requirements:</h3><ul>\n<li>Bachelor\u2019s degree in business, communications, finance, analytics, information systems, or a related field preferred; equivalent relevant professional experience will be considered</li>\n<li>A minimum of five (5) years of experience in sales enablement, sales or revenue operations, Customer Success operations, training and development, or a related function preferred.</li>\n<li>Experience supervising, coaching, and developing direct reports, including setting performance expectations, providing feedback, and managing performance.</li>\n<li>Experience managing projects and coordinating cross-functional initiatives.</li>\n<li>Experience working independently in a remote environment preferred.</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084364,
+   "expiryDate": 1797268363,
+   "applicationLink": "https://himalayas.app/companies/fusion-medical-staffing/jobs/director-sales-enablement",
+   "guid": "https://himalayas.app/companies/fusion-medical-staffing/jobs/director-sales-enablement"
+  },
+  {
+   "title": "Sales Engineer, Biometric Access Control",
+   "excerpt": "Company Overview: SAFR from RealNetworks is a unified ecosystem specializing in face-based computer vision solutions optimized for real-world performance.",
+   "companyName": "RealNetworks",
+   "companySlug": "realnetworks",
+   "companyLogo": "",
+   "employmentType": "Contractor",
+   "minSalary": 40000,
+   "maxSalary": 50000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "EUR",
+   "locationRestrictions": [
+    "Croatia"
+   ],
+   "timezoneRestrictions": [
+    1
+   ],
+   "categories": [
+    "Sales-Engineer",
+    "Solutions-Engineer",
+    "Pre-Sales-Engineer",
+    "Solutions-Consultant",
+    "Technical-Sales-Engineer",
+    "Security-Sales-Engineer",
+    "Biometric-Security-Engineer",
+    "Access-Control-Engineer"
+   ],
+   "parentCategories": [
+    "Sales",
+    "Developer"
+   ],
+   "description": "<p><strong>Company Overview:\u202f </strong><br><br><strong>SAFR\u202f from <a href=\"https://himalayas.app/companies/realnetworks\">RealNetworks</a> </strong>is a unified ecosystem specializing in face-based computer vision solutions optimized for real-world performance. Building on a legacy of digital media expertise and innovation, <a href=\"https://himalayas.app/companies/realnetworks\">RealNetworks</a> has created a new generation of products that employ best-in-class artificial intelligence and machine learning to enhance and secure our daily lives. <br><br><br><strong>Position Overview:\u202f </strong></p><p>Croatia | Remote with regular travel across Europe | Independent contractor engagement | Start: January 7, 2027</p><p>SAFR is seeking a <strong>Sales Engineer </strong>to support the growth of the SAFR\u2122 product line across biometric access control, and surveillance solutions.</p><p>This is a <strong>customer-facing technical role</strong> supporting SAFR\u2019s growth across Europe. You will work closely with the European sales team, distributors, and system integrators to demonstrate the value of SAFR solutions, deliver compelling technical presentations, and lead proof-of-concept deployments that help customers validate the technology in their environments. You will also play an active role in supporting partner enablement and accelerating SAFR SCAN\u2019s penetration across key European markets.</p><p>This role is ideal for someone with a <strong>solid technical foundation </strong>and an interest in developing further their Sales Engineering career, who enjoys working directly with customers, presenting technology solutions, and helping drive opportunities from evaluation to successful close. Candidates with relevant experience in physical security, access control, or video surveillance are particularly encouraged to apply.</p><p>The role is approximately 80% pre-sales support and 20% post-sales technical engagement, ensuring customers have a smooth experience evaluating and deploying SAFR solutions.</p><p><br><strong>What you\u2019ll do:</strong></p><ul>\n<li>Support the European sales team on the technical side of customer opportunities, from discovery through evaluation and close.</li>\n<li>Deliver product demonstrations and technical presentations to customers and partners.</li>\n<li>Design solution architectures that integrate SAFR software and SAFR SCAN with customer security systems, including PACS/VMS platforms, IP cameras, networking, REST APIs and edge deployments.</li>\n<li>Lead proof-of-concept deployments and making sure success criteria are met.</li>\n<li>Troubleshoot technical issues during evaluations and early deployments.</li>\n<li>Partner enablement: integrator training, solution positioning and reference deployments with distributors and system integrators.</li>\n<li>Share field feedback with product and engineering.</li>\n<li>Travel of 30\u201350% across Europe for customer and partner meetings, technical demonstrations, training, and proof-of-concept deployments.</li>\n</ul><strong>Must have:</strong><ul>\n<li>4+ years demonstrated experience in <strong>Sales Engineering, Solutions Engineering, or related customer-facing technical roles</strong>, preferably within physical security, access control, or video surveillance. Relevant hands-on technical expertise and strong customer-facing skills are valued over a specific number of years of experience.</li>\n<li>Strong presentation and communication skills, with the ability to independently deliver technical demonstrations, lead partner workshops, and clearly explain technical solutions to both technical and non-technical audiences.</li>\n<li>Full English proficiency.</li>\n<li>Interest or experience in physical security, access control, video surveillance, or AI/computer vision solutions.</li>\n<li>Comfortable supporting technical evaluations and proof-of-concept deployments with customers.</li>\n<li>Strong problem-solving skills and willingness to learn quickly in a fast-moving environment.</li>\n<li>Ability to collaborate cross-functionally with sales, product, and engineering teams.</li>\n</ul><br><br><strong>Nice to have:</strong><ul>\n<li>Familiarity with Video Management Systems (VMS) such as Genetec, Milestone, Avigilon, or similar platforms.</li>\n<li>Familiarity with Physical Access Control Systems (PACS) such as, Genetec, Avigilon, AMAG, or others including reader/controller integrations, OSDP/Wiegand protocols, and card formats.</li>\n<li>Proficiency in French or German.</li>\n</ul><br>Salary range for this position: 40-50K EUR salary + 15% variable<br><br><em><a href=\"https://himalayas.app/companies/realnetworks\">RealNetworks</a> is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, age, national origin, veteran or disability status. </em><br><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084351,
+   "expiryDate": 1797268349,
+   "applicationLink": "https://himalayas.app/companies/realnetworks/jobs/sales-engineer-biometric-access-control",
+   "guid": "https://himalayas.app/companies/realnetworks/jobs/sales-engineer-biometric-access-control"
+  },
+  {
+   "title": "Acumatica Implementation Lead",
+   "excerpt": "Position Overview:Accordant Company, LLC is seeking an Acumatica Implementation Lead to join our growing, fully remote team.",
+   "companyName": "Accordant Company",
+   "companySlug": "accordant-company",
+   "companyLogo": "",
+   "employmentType": "Full Time",
+   "minSalary": 95000,
+   "maxSalary": 135000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "ERP-Consultant",
+    "Acumatica-Consultant",
+    "Implementation-Lead",
+    "ERP-Administrator",
+    "Systems-Consultant",
+    "ERP-Implementation-Lead"
+   ],
+   "parentCategories": [],
+   "description": "<h3>Position Overview:</h3><p><a href=\"https://himalayas.app/companies/accordant-company\">Accordant Company</a>, LLC is seeking an Acumatica Implementation Lead to join our growing, fully remote team. We are looking for talented individuals who are knowledgeable in our industry, professional in their client interactions, and excited to thrive in a fast-growing company. The Acumatica Implementation Lead will play a critical role in guiding clients through the implementation of Acumatica solutions, ensuring the successful deployment of core financial modules, delivering end-user training, and strengthening our Acumatica practice. </p><h3>Responsibilities:</h3><ul><li>Lead Acumatica system implementations ensuring timely delivery and high client satisfaction. </li></ul><ul><li>Provide comprehensive end-user training and ongoing support post-implementation. </li></ul><ul><li>Collaborate closely with clients, understanding their needs and ensuring all aspects of the system align with their financial workflows. </li></ul><ul><li>Drive the growth of our Acumatica practice, bringing enthusiasm and determination to every project. </li></ul><ul><li>Effectively communicate and share Acumatica knowledge within the team, fostering a learning environment. </li></ul><ul><li>Continuously seek opportunities for process improvement and integration within the Acumatica platform. </li></ul><ul><li>Managing, train, and mentor one dedicated implementation support consultant who will assist with project rollout. </li></ul><ul><li>Manage 4-6 projects concurrently. </li></ul><ul><li>Maintain a minimum billable utilization of 25-30 hours. </li></ul><h3>Skills Required:</h3><ul><li>Ability to build an Acumatica environment from the ground up. </li></ul><ul><li>Successfully completed 10+ Acumatica implementations. </li></ul><ul><li>2+ years of experience in Acumatica implementation as a consultant. </li></ul><ul><li>Proficiency with core financial modules within Acumatica. </li></ul><ul><li>Acumatica Implementation Specialist certification. </li></ul><ul>\n<li>Strong interpersonal and communication skills, comfortable in client-facing roles. </li>\n<li>Proven track record of building successful relationships with clients and team members. </li>\n<li>Detail-oriented with strong problem-solving skills. </li>\n<li>Ability to operate effectively in a remote environment.</li>\n</ul><h3>Additional Preferred Skills</h3><ul><li>Bachelor's degree in accounting or finance. </li></ul><ul><li>Public accounting experience. </li></ul><p>Always Choose Exceptional | Lead with Integrity | Embody Respect and Care Deeply | Embrace Change and Innovation</p><p>Note: Candidates must be authorized to work in the US or Canada; we cannot provide sponsorship at this time.</p>Salary: 95,000-135,000<p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084350,
+   "expiryDate": 1797268348,
+   "applicationLink": "https://himalayas.app/companies/accordant-company/jobs/acumatica-implementation-lead",
+   "guid": "https://himalayas.app/companies/accordant-company/jobs/acumatica-implementation-lead"
+  },
+  {
+   "title": "Account Executive, Sales Team (West Coast Region)",
+   "excerpt": "About Bennie: Bennie () is an employee benefits services and technology firm that helps companies create a healthier workplace.",
+   "companyName": "Bennie",
+   "companySlug": "bennie",
+   "companyLogo": "",
+   "employmentType": "Full Time",
+   "minSalary": 75000,
+   "maxSalary": 90000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Account-Executive",
+    "Sales-Executive",
+    "Sales",
+    "Business-Development",
+    "Benefits-Sales",
+    "Sales:-Account-Executives",
+    "Regional-Account-Executive"
+   ],
+   "parentCategories": [
+    "Sales"
+   ],
+   "description": "<div class=\"content-intro\"><p><img alt=\"\" width=\"800\"></p></div><h3>About <a href=\"https://himalayas.app/companies/bennie\">Bennie</a>: </h3><p><a href=\"https://himalayas.app/companies/bennie\">Bennie</a> () is an employee benefits services and technology firm that helps companies create a healthier workplace. <a href=\"https://himalayas.app/companies/bennie\">Bennie</a> provides services and technology that are beyond what growing companies typically receive, yet exactly what they need. </p><p><a href=\"https://himalayas.app/companies/bennie\">Bennie</a> has built the ultimate benefits platform that connects disparate systems across the benefits supply chain to deliver a complete experience for employees, employers, and partners. <a href=\"https://himalayas.app/companies/bennie\">Bennie</a>\u2019s technology, benefit plans, and service model are designed to enable employers and their employees to experience best-in-class outcomes that reduce overall health plan costs. <a href=\"https://himalayas.app/companies/bennie\">Bennie</a>\u2019s team members use the platform and its data to supplement their market knowledge and bring innovative solutions to <a href=\"https://himalayas.app/companies/bennie\">Bennie</a>\u2019s customers.  </p><p><a href=\"https://himalayas.app/companies/bennie\">Bennie</a> is headquartered in Stamford, CT, and is a remote-first company with employees across the U.S.</p><h3>Core Values at <a href=\"https://himalayas.app/companies/bennie\">Bennie</a>\n</h3><p>As an organization, we value our team members who are <strong>Optimistic</strong>, <strong>Accountable</strong>, <strong>Thoughtful</strong>, and <strong>Healthy</strong>. We believe these values, known as our <strong>O.A.T.H.</strong>, are essential for our collective success. The ideal candidate for this role will embody these values by:</p><ul>\n<li>Maintaining a <strong>positive attitude</strong> throughout our journey of building our company.</li>\n<li>Being <strong>responsible for the quality</strong> of their work and for meeting their goals.</li>\n<li>\n<strong>Respecting our differences</strong> and looking out for one another.</li>\n<li>Believing in living<strong>complete lives that balance our work and personal time.</strong>\n</li>\n</ul><h3>About the Role:</h3><p>The Account Executive role will focus on finding and selling net new clients to our brokerage book of business in the West Coast region. You\u2019ll manage the entire sales cycle, from prospecting to closing, leveraging the <a href=\"https://himalayas.app/companies/bennie\">Bennie</a> lead generation team, our business development partners, and internal and inbound prospects. You will be responsible for building and fostering relationships with prospects, with our internal consulting team, and a variety of external partners that we work closely with. </p><h3><strong>Responsibilities include:</strong></h3><h3><strong>You will: </strong></h3><ul>\n<li>Outbound prospecting via email, LinkedIn, phone, etc.</li>\n<li>Ability to target specific-sized companies by employee count, gross revenue, industry vertical, geography, or other means</li>\n<li>Build and nurture business relationships to generate new business</li>\n<li>Prepare and present Marketing, Analysis, and Recommendations</li>\n<li>Prepare and present product demonstrations both internally and externally</li>\n<li>Attend and participate in Finalist Meetings with the <a href=\"https://himalayas.app/companies/bennie\">Bennie</a> Team and Prospects/Customers</li>\n<li>Perform outbound activities to build a revenue pipeline</li>\n<li>Qualify inbound leads</li>\n<li>Target key decision makers, determine buying readiness and timelines</li>\n<li>Capture and manage information/data/metrics in our Salesforce CRM system</li>\n<li>Attend trade shows, events, and conferences</li>\n<li>Network with Market influencers, other account Executives, Consultants and Partners</li>\n</ul><h3><strong>Requirements:</strong></h3><h3>Must have: </h3><ul>\n<li>2-5 years of sales experience</li>\n<li>Experience in the benefits market and knowledge to be able to speak to large groups on their health benefit programs</li>\n<li>Licensed in Life and Health Insurance (or willing to get licensed)</li>\n<li>Proven experience in accurately forecasting and hitting revenue targets</li>\n<li>Desire to work in a fast-paced startup environment</li>\n<li>Strong work ethic, integrity, and desire to succeed in a work from home environment</li>\n<li>Adaptability to new initiatives</li>\n<li>CRM Experience </li>\n</ul><h3>Nice to have:</h3><ul>\n<li>Previous experience selling software (SaaS), HRIS/HCM software, and/or selling into HR</li>\n<li>Strong interest in the technology sector</li>\n</ul><div class=\"editable-field-control\"><div class=\"collapsed-field\"><div class=\"collapsed-field-text\">\n<h3>Compensation &amp; Benefits:</h3>\n<p>We offer a competitive salary for this fully remote position, commensurate with experience and qualifications. The estimated annual salary range for this role is <strong>USD75,000 to USD90,000</strong>* and <strong>Uncapped Commissions on Sold Business: OTE $175k.</strong></p>\n<p><em>*Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.</em></p>\n<p><em>Please note that the compensation details listed above reflect the base salary only, and do not include incentive pay, equity, or benefits. <a href=\"https://himalayas.app/companies/bennie\">Bennie</a> offers a total rewards package that includes stock options and employee benefits for full-time employees. </em></p>\n<p>Our total rewards package includes the following:</p>\n<ul>\n<li>\n<strong>Flexible Time Off:</strong> We have a flexible vacation policy and offer paid company holidays</li>\n<li>\n<strong>Remote-first environment:</strong> <a href=\"https://himalayas.app/companies/bennie\">Bennie</a> is 100% remote (must be based in the US)</li>\n<li><strong>Comprehensive Health Benefits </strong></li>\n<li>\n<strong>Stock Options:</strong> All full-time employees are granted stock options </li>\n<li>\n<strong>Remote Work Stipend:</strong> A $1,000 WFH Stipend is paid within your first 60 days of employment.</li>\n<li><strong>Paid Parental &amp; Bonding Leave</strong></li>\n<li><strong>Employee Referral Bonus Program</strong></li>\n</ul>\n<h4><strong><a href=\"https://himalayas.app/companies/bennie\">Bennie</a> is an Equal Opportunity Employer</strong></h4>\n<p><a href=\"https://himalayas.app/companies/bennie\">Bennie</a> is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.</p>\n</div></div></div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084339,
+   "expiryDate": 1797268337,
+   "applicationLink": "https://himalayas.app/companies/bennie/jobs/account-executive-sales-team-west-coast-region",
+   "guid": "https://himalayas.app/companies/bennie/jobs/account-executive-sales-team-west-coast-region"
+  },
+  {
+   "title": "PMO Specialist with German",
+   "excerpt": "Our clients are leading institutions in the banking sector, committed to being a reliable financial partner for individuals and businesses.",
+   "companyName": "Accesa & RaRo",
+   "companySlug": "accesa-raro",
+   "companyLogo": "https://cdn-images.himalayas.app/t4n0s69sh3thlf07i68jwd37gd7z",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Canada"
+   ],
+   "timezoneRestrictions": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3.5
+   ],
+   "categories": [
+    "PMO-Specialist",
+    "Project-Coordinator",
+    "Project-Management-Specialist",
+    "PMO-Coordinator",
+    "Project-Assistant",
+    "PMO-Professional"
+   ],
+   "parentCategories": [
+    "Operations"
+   ],
+   "description": "<p>Our clients are leading institutions in the banking sector, committed to being a reliable financial partner for individuals and businesses. They focus on delivering innovative banking solutions, ensuring financial stability, and supporting sustainable economic growth.</p><h3>The role includes:</h3><ul>\n<li>Supporting the Project Manager in day-to-day project coordination and governance</li>\n<li>Managing project documentation and SharePoint structures</li>\n<li>Preparing management presentations and project reporting</li>\n<li>Coordinating project meetings, workshops, and follow-up activities</li>\n<li>Facilitating collaboration between business and IT teams</li>\n<li>Tracking actions, decisions, and project progress</li>\n<li>Supporting stakeholder communication and ensuring transparency across the project</li>\n<li>Fluent in written and spoken English, German level C1</li>\n</ul><h3>Main responsibilities:</h3><ul>\n<li>Update the current-month payment and forecast files accurately and within the agreed reporting timeline, ensuring that reliable financial information is available for the CIO meeting.</li>\n<li>Ensure the accurate and timely upload of customer contract documents and initiate the signature process by assigning them to the appropriate project stakeholders.</li>\n<li>Verify received invoices for approval and, once the required approval is confirmed, accurately initiate the payment process within the agreed timeline.</li>\n</ul><p>As a people-first organisation, we believe diversity strengthens our teams and drives innovation. All employment decisions are based on merit, skills, and performance, without discriminating based on any personal characteristic. This reinforces our commitment to providing an inclusive and respectful workplace.</p><h3>Must Have</h3><ul>\n<li>Regular use of AI tools to improve productivity, automate or reduce repetitive work, support decision-making, and deliver higher-quality outcomes.</li>\n<li>Ability to use AI tools responsibly by structuring effective prompts, critically validating outputs, understanding limitations, and taking ownership of the final result.</li>\n<li>German level C1</li>\n</ul><h3>The ideal candidate brings:</h3><ul>\n<li>Extensive PMO or project management experience in complex IT or transformation environments</li>\n<li>Strong organizational and German communication skills</li>\n<li>Experience working with both business and IT stakeholders</li>\n<li>Excellent Microsoft 365 knowledge, particularly SharePoint, PowerPoint, Teams, and Excel</li>\n<li>A proactive, structured, and hands-on approach</li>\n<li>Fluent in written and spoken English and German </li>\n</ul><h3>At Accesa you can</h3><p>Enjoy our holistic benefits program that covers the four pillars that we believe come together to support our wellbeing, covering social, physical, emotional wellbeing, as well as work-life fusion.</p><ul>\n<li>Physical Wellbeing: Our wellbeing program includes medical benefits, gym support, and personalised fitness options for an active lifestyle, complemented by team events and the Healthy Habits Club.</li>\n<li>Work-Life Fusion: In very dynamic industries such as IT, the line between our professional and personal lives can quickly become blurred. Having a one-size-fits-one approach gives us the flexibility to define the work-life dynamic that works for us.</li>\n<li>Emotional Wellbeing: We believe that to maintain our overall health, we need to invest in our mental wellbeing just as much as we do in our physical health, social connections or in achieving work-life balance.</li>\n<li>Social Wellbeing: As a growing community in a hybrid environment, we want to ensure we remain connected not just by the great work we do every day but through our passions and interests.</li>\n</ul><p><strong>Company Description </strong><br>Accesa is a leading technology company headquartered in Cluj-Napoca, with offices in Oradea and 20 years of experience in turning business challenges into opportunities and growth.</p><p>A value-driven organisation, it has established itself as a partner of choice for major brands in Retail, Manufacturing, Finance, and Banking. It covers the complete digital evolution journey of its customers, from ideation and requirements setup to software development and managed services solutions.</p><p>With more than 1,200 IT professionals, Accesa also has a fast-growing footprint, establishing itself as an employer of choice for IT professionals who are passionate about problem-solving through technology. Coming together in strong tech teams with a customer-centric approach, they enable businesses to grow, delivering value for our clients, partners, industry, and community.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084297,
+   "expiryDate": 1797268295,
+   "applicationLink": "https://himalayas.app/companies/accesa-raro/jobs/pmo-specialist-with-german",
+   "guid": "https://himalayas.app/companies/accesa-raro/jobs/pmo-specialist-with-german"
+  },
+  {
+   "title": "Telecaller - Marathi (Eaze)",
+   "excerpt": "Role : Telecaller Location: Work from home Department: EazeEmployment Type: Contractual About Lokal In 2018, we began with a WhatsApp group with a simple hypothesis: people in tier-2/3 towns weren\u2019t really using the internet meaningfully yet.",
+   "companyName": "Lokal",
+   "companySlug": "lokal",
+   "companyLogo": "https://cdn-images.himalayas.app/8x418ax8wprpshr0fa6jh35tcivb",
+   "employmentType": "Contractor",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Entry-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "India"
+   ],
+   "timezoneRestrictions": [
+    5.5
+   ],
+   "categories": [
+    "Telecaller",
+    "Call-Center-Representative",
+    "BPO-Executive",
+    "Customer-Service",
+    "Telecaller-Customer-Support-Executive"
+   ],
+   "parentCategories": [
+    "Customer Service"
+   ],
+   "description": "<p><strong>Role : Telecaller </strong></p><h3><strong>Location: Work from home </strong></h3><h3><strong>Department: Eaze</strong></h3><p><strong>Employment Type: Contractual</strong></p><p><strong>About <a href=\"https://himalayas.app/companies/lokal\">Lokal</a></strong></p><p><strong>In 2018, we began with a WhatsApp group with a simple hypothesis: people in tier-2/3 towns weren\u2019t really using the internet meaningfully yet. We believed that if we started with local content in their own language, they\u2019d come back every day; once there was a habit and trust, that same space could naturally grow into classifieds and, eventually, something they used for almost everything online. This spark became <a href=\"https://himalayas.app/companies/lokal\">Lokal</a>. Our first instinct was to put everything in one place &amp; one app - local updates, classifieds, jobs, matrimony and more. It worked, till it stopped working. Users gave us the insight - when one use case outweighs the others, everything else seems like noise. We listened. Like how Craigslist quietly seeded a generation of focused companies &amp; marketplaces, we began unbundling and verticalising.</strong></p><p><strong>Today, <a href=\"https://himalayas.app/companies/lokal\">Lokal</a> is a house of focused apps, many products, one mission:<br>to connect Tier-2/3+ India to the Knowledge, opportunities, tools and experts they\u2019ve always deserved.</strong></p><p><strong>We now operate dozens of live apps across categories like:</strong></p><ul><ul>\n<li><strong>Edutainment &amp; Skill Learning \u2013 practical skills and learning in regional languages (GyanTV)</strong></li>\n<li><strong>Matrimonial Matchmaking \u2013 hyperlocal, compatibility-first partner search (<a href=\"https://himalayas.app/companies/lokal\">Lokal</a> Matrimony)</strong></li>\n<li><strong>Agri Consulting \u2013 farmer-first advisory in local languages (Agri<a href=\"https://himalayas.app/companies/lokal\">Lokal</a>)</strong></li>\n<li><strong>Local Jobs \u2013 blue- and grey-collar opportunities close to home (<a href=\"https://himalayas.app/companies/lokal\">Lokal</a> Jobs, Sahi Jobs)</strong></li>\n<li><strong>Social &amp; Community \u2013 Place to find &amp; post social updates (<a href=\"https://himalayas.app/companies/lokal\">Lokal</a> app)</strong></li>\n<li><strong>Emotional Well-being &amp; Peer Support \u2013 safe spaces to talk and feel heard (Dostt &amp; Eaze)</strong></li>\n<li><strong>Astrology &amp; Guidance \u2013 instant access to trusted Astrologers via chat and voice (Astro<a href=\"https://himalayas.app/companies/lokal\">Lokal</a>)</strong></li>\n<li><strong>Advisory Services \u2013 early bets in legal help, financial guidance, career counselling, and more</strong></li>\n</ul></ul><p><strong>Under the hood, <a href=\"https://himalayas.app/companies/lokal\">Lokal</a> is a discovery and access platform: local-language internet + deep Bharat insight+ AI. When someone opens a product we\u2019ve built, they don\u2019t wade through clutter; they get a straight line to what they came for.</strong></p><p><strong>This is the story new teammates walk into:<br>a company that started as a whatsapp group, became a family of focused apps, and kept one belief at the centre \u2014 <strong>access changes lives</strong>. <br><strong><br>We ship fast. We learn fast. We build for Bharat.</strong></strong></p><p><strong>We are backed by leading global and domestic investors including Y Combinator, Sony, Global Brain, India Quotient, and 3one4 Capital. </strong></p><h3><strong>Role Overview :</strong></h3><p><strong>Eaze is a sister app of lokal where Eaze is an emotional wellness platform where you can connect and talk with experienced wellness buddies, who empathize with your experiences and will help you to feel good within minutes. We're looking for a skilled individual for the role of Onboarding and Engagement Manager, to handle the recruitment, training, and onboarding of our wellness buddies and be responsible for their performance and development during their tenure with the platform. </strong></p><h3><strong>Key Responsibilities:</strong></h3><ul>\n<li><strong>Make outbound calls to potential and existing Wellness buddies  to inform them about products and services.</strong></li>\n<li><strong>Follow up on leads generated through various marketing campaigns.</strong></li>\n<li><strong>Maintain detailed records of host interactions and transactions.</strong></li>\n<li><strong>Achieve daily/weekly/monthly call and conversion targets.</strong></li>\n<li><strong>Provide accurate and timely information to Wellness buddy .</strong></li>\n<li><strong>Stay updated with the latest products, services, and promotional offers.</strong></li>\n<li><strong>Train &amp; Onboarding new Wellness buddy  as per Guidelines of App.</strong></li>\n</ul><h3><strong>Requirements</strong></h3><ul>\n<li><strong>Bachelor\u2019s degree. </strong></li>\n<li><strong>Proven experience as a Telecaller or in a similar role.</strong></li>\n<li><strong>Excellent verbal communication skills in<strong> Marathi &amp; Must be fluent in English (Must know Read, Write and Speak)</strong></strong></li>\n<li><strong>Ability to handle Host rejection and remain patient.</strong></li>\n<li><strong>Basic knowledge of computer operations, CRM &amp; Excel. </strong></li>\n<li><strong>Strong listening and negotiation skills with a positive attitude and ability to work in a team.</strong></li>\n</ul><p></p><h3><strong>Why Join Us?</strong></h3><strong>We\u2019re scaling fast with strong fundamentals, on a mission to empower millions through AI and access. At <a href=\"https://himalayas.app/companies/lokal\">Lokal</a>, you\u2019ll take ownership from day one, build for real impact, and help redefine the roadmap of how Bharat connects to opportunities, knowledge, and experts. <p></p></strong><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084270,
+   "expiryDate": 1797268269,
+   "applicationLink": "https://himalayas.app/companies/lokal/jobs/telecaller-marathi-eaze",
+   "guid": "https://himalayas.app/companies/lokal/jobs/telecaller-marathi-eaze"
+  },
+  {
+   "title": "Security Analyst - Argentina",
+   "excerpt": "\ud83c\udf31Are you a bright, motivated self-starter?  \ud83d\udca1 Would you enjoy working in a dynamic and collaborative team, building and innovating on your ideas?",
+   "companyName": "Senseon",
+   "companySlug": "senseon",
+   "companyLogo": "https://cdn-images.himalayas.app/0p002ah49hvqli1zi2ktaggo76kh",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Argentina"
+   ],
+   "timezoneRestrictions": [
+    -3
+   ],
+   "categories": [
+    "Security-Analyst",
+    "SOC-Analyst",
+    "Cybersecurity-Analyst",
+    "Information-Security-Analyst",
+    "Analista-De-Seguridad",
+    "IT-Security-Analyst",
+    "Systems-Security-Analyst",
+    "Technical-Security-Analyst"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<p>\ud83c\udf31Are you a bright, motivated self-starter? \ud83d\udca1 Would you enjoy working in a dynamic and collaborative team, building and innovating on your ideas? \ud83d\ude80 Do you want to be part of an exciting, fast-moving environment at the forefront of cybersecurity technology? \ud83d\udc49 If the answer is yes, then keep reading!</p><p>At SenseOn, our mission is to design and build the security architecture of the future. We provide our customers with the most comprehensive defence against cybersecurity threats; for every user and asset in an organisation, wherever the location. Since our founding in 2017, we've been working hard to make a difference in our industry, receiving great recognition for our work, and we're now starting to scale. We are looking for innovative and driven individuals who want to make an impact and enhance our momentum.</p><h3>Requirements</h3><p>SenseOn operates a global, 24/7 follow-the-sun Security Operations Centre (SOC) to provide continuous, world-class protection for our customers. We are seeking a Security Analyst to join our global team to provide robust, round the clock support internally and for our customers. This is an excellent opportunity for someone with existing cybersecurity experience seeking to develop in a blue-team role.</p><ul>\n<li>Working together with the team to cover a 7 day shift pattern.</li>\n<li>Responding to and investigating security alerts on the SenseOn Platform</li>\n<li>Analysing logs and traffic patterns.</li>\n<li>Taking ownership for case and Incident management, including first-line support</li>\n<li>Generating an excellent calibre of customer facing security reports</li>\n<li>Taking initiative and threat hunting on customer and company environments</li>\n<li>Assisting in the creation of threat detection analytics</li>\n<li>Acting as an escalation point and effectively supporting all customers.</li>\n<li>Providing platform training and walkthroughs for customers</li>\n</ul><h3>Location, Language, and Shift Requirements:</h3><ul>\n<li>This role is only available to applicants currently based in Argentina with a right to work. A location of Buenos Aires is preferred.</li>\n<li>This role requires shift work, with a mixture of morning/day and day/evening shifts. No night shifts.</li>\n<li>The applicant must have good English language skills (written and verbal).</li>\n<li>Applications and CVs will only be considered if they are submitted in English.</li>\n</ul><h3>Experience:</h3><ul>\n<li>Either 1-2 years of experience within cyber security OR</li>\n<li>Degree in a relevant cyber security field OR</li>\n<li>Previous networking experience with some exposure to cyber security</li>\n</ul><h3>Soft skills:</h3><ul>\n<li>Great analytical skills in a data rich environment, attention to detail and the ability to collaborate Ability to structure and prioritise in a high volume, fast-paced environment and drive work to completion.</li>\n<li>You are a team player, with a strong sense of purpose and high integrity.</li>\n<li>You are a self starter who enjoys to work autonomously and as part of a team</li>\n<li>You are tenacious, curious and passionate and equally as important, you bring humility and empathy in your approach.</li>\n<li>Can adapt and embrace change</li>\n</ul><h3>Benefits</h3><h3>What we\u2019ll offer you: </h3><ul>\n<li>Competitive salary</li>\n<li>Unlimited holiday allowance</li>\n<li>Bi-annual career progression review </li>\n<li>Learning and development investment (certs, conferences, etc)</li>\n<li>Work MacBook </li>\n</ul><h3>Belong at SenseOn:</h3><p>At SenseOn, we define Talent as employees who are \u2764\ufe0f customer obsessed, \ud83c\udf1f pursuing excellence. They are \ud83e\udd81 courageous, \ud83e\uddb8\u200d\u2640\ufe0f\ud83e\uddb8\ud83c\udffd\u200d\u2642\ufe0f good people, doing good things, powering our \ud83d\ude80 rocketship. If this resonates with you, then you will always belong. Nothing else matters. We are an Equal Opportunity Employer and do not discriminate against any qualified employee or applicant. Difference is what makes us stronger.</p><p>Prior to the next stage in our recruitment process, please don\u2019t hesitate to confidentially let us know if you require any support to allow you to fully participate in our process</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084242,
+   "expiryDate": 1797268240,
+   "applicationLink": "https://himalayas.app/companies/senseon/jobs/security-analyst-argentina",
+   "guid": "https://himalayas.app/companies/senseon/jobs/security-analyst-argentina"
+  },
+  {
+   "title": "Ingeniero/a Software Java (100% teletrabajo)",
+   "excerpt": "We are knowmad mood! Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda.",
+   "companyName": "knowmad mood",
+   "companySlug": "knowmad-mood",
+   "companyLogo": "https://cdn-images.himalayas.app/w4dng2jslpmos7qp41y2g696ynts",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Spain"
+   ],
+   "timezoneRestrictions": [
+    0,
+    1
+   ],
+   "categories": [
+    "Java-Developer",
+    "Software-Engineer",
+    "Backend-Engineer",
+    "Software-Developer",
+    "Analista-Programador",
+    "Remote-Java-Developer",
+    "Java-Software-Engineer",
+    "Remote-Mid-Level-Java-Developer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3>We are <a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a>!</h3><p>Somos una compa\u00f1\u00eda l\u00edder en transformaci\u00f3n digital, en constante evoluci\u00f3n y a la vanguardia de la tecnolog\u00eda. Nacimos para provocar un cambio real a trav\u00e9s de la innovaci\u00f3n y el desarrollo sostenible, con la misi\u00f3n de aportar valor a los clientes e impulsar nuestro talento.</p><p>Formado por m\u00e1s de 3.000 personas creativas, digitales e innovadoras conectadas a un prop\u00f3sito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptaci\u00f3n a las necesidades de nuestros clientes y del mercado, a la vez que proporciona valor, visi\u00f3n, creatividad, expertise, profesionalidad y pasi\u00f3n por la tecnolog\u00eda en cada proyecto.</p><p>Los valores que marcan nuestro rumbo y nos gu\u00edan hacia la excelencia son la colaboraci\u00f3n, la innovaci\u00f3n, el compromiso, la diversi\u00f3n y la confianza.</p><p>A trav\u00e9s de esta oportunidad participar\u00e1s en desarrollos de proyectos trabajando con entornos tecnol\u00f3gicos actualizados, asumiendo un rol de <strong>desarrollador/a o analista programador/a Java con modalidad 100% teletrabajo.</strong></p><h3>Para hacer match...</h3><p>Experiencia s\u00f3lida en <strong>Java, Spring Boot y microservicios</strong>.</p><p>Experiencia desarrollando con Java a partir de la versi\u00f3n 8 (preferentemente <strong>Java 17/21</strong>).</p><p>Experiencia trabajando con BBDD relacionales y no relacionales.</p><p>Valorable experiencia en entornos cloud (AWS, Azure...)</p><p>Valorable experiencia trabajando con colas (<strong>Kafka preferible</strong>).</p><p>Experiencia con test unitarios, integraci\u00f3n.</p><p>Experiencia trabajando bajo un <strong>marco de metodolog\u00eda agil</strong>.</p><h3>\u00bfCu\u00e1les son nuestros prop\u00f3sitos para ti?</h3><p>\u2764\ufe0f<strong>Apoyarte en tu crecimiento profesional</strong></p><p>Formaciones: si bien quieres acceder a formaciones t\u00e9cnicas en habilidades o idiomas, tenemos a tu disposici\u00f3n certificaciones oficiales, Udemy Business, TechDays, Meetups, calendario de formaciones que puedes visualizar AQU\u00cd</p><p>\ud83e\udde1<strong>Promover en conjunto la salud, el bienestar y \u00a1El buen ambiente!</strong></p><p>Trabaja con nosotros con modalidad 100% remota con contrato indefinido.</p><p>26 d\u00edas de descanso (22 d\u00edas vacaciones, 2 d\u00edas de libre disposici\u00f3n y 24 y 31 diciembre festivos por defecto).</p><p>Horario: 8.30 a 18h ( flexible) L-J y V 8 a 15h e Intensiva de Verano Julio y Agosto de 8 a 15h.</p><p>Actividades de Teambuilding: nos gusta divertirnos y estar en contacto con nuestros.</p><p>S\u00e9 embajador de nuestra marca, a trav\u00e9s de nuestro plan amigo.</p><p>Kudos: fomentamos una cultura de feedback y reconocimiento.</p><p>Plan de retribuci\u00f3n flexible (seguro m\u00e9dico, transporte, tickets guarder\u00eda, tickets restaurante).</p><p>\ud83d\udc9b<strong>Ser part\u00edcipes de tus momentos m\u00e1s especiales</strong></p><p>Sorpresas: Tendr\u00e1s alguna sorpresa asegurada durante el a\u00f1o (aniversario de trabajo, cumplea\u00f1os, nacimientos..).</p><h3>\u00bfTe gustar\u00eda ser part\u00edcipe de nuestra evoluci\u00f3n?</h3><p>Para estar al corriente de nuestras novedades s\u00edguenos aqu\u00ed -&gt;<a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></p><p><em>En</em><strong><em><a href=\"https://himalayas.app/companies/knowmad-mood\">knowmad mood</a></em></strong><em>nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminaci\u00f3n en todos nuestros procesos de selecci\u00f3n.</em></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792084195,
+   "expiryDate": 1797268194,
+   "applicationLink": "https://himalayas.app/companies/knowmad-mood/jobs/ingeniero-a-software-java-100-teletrabajo",
+   "guid": "https://himalayas.app/companies/knowmad-mood/jobs/ingeniero-a-software-java-100-teletrabajo"
+  }
+ ]
+}

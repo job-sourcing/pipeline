@@ -1,0 +1,112 @@
+[
+  {
+    "status": 401,
+    "size": 1675,
+    "duration_s": 0.03,
+    "challenges": [],
+    "blocked": false,
+    "job_markers_found": [],
+    "has_job_content": false,
+    "title": "Authenticating...",
+    "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Authenticating...</title>\n  <style>html{visibility: hidden; background:#fff;}</style>\n  <script>\n    (function() {\n      var targetBase = \"https://www.indeed.com/account/login?branding=login-required&from=bot-detection-anonymous&continue=\";\n      function go(ra",
+    "name": "indeed",
+    "mode": "plain_cffi",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote"
+  },
+  {
+    "status": 200,
+    "size": 274347,
+    "duration_s": 0.99,
+    "challenges": [
+      "captcha",
+      "sign in to view more jobs"
+    ],
+    "blocked": true,
+    "job_markers_found": [
+      "base-search-card__title",
+      "urn:li:jobPosting",
+      "job-search-card"
+    ],
+    "has_job_content": true,
+    "title": "Software Engineer Jobs in United States (11,000+ Open Roles) | LinkedIn",
+    "preview": "<!DOCTYPE html>\n\n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    <html lang=\"en\">\n      <head>\n        <meta name=\"pageKey\" conte",
+    "name": "linkedin",
+    "mode": "plain_cffi",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=software%20engineer"
+  },
+  {
+    "status": 403,
+    "size": 241148,
+    "duration_s": 0.05,
+    "challenges": [
+      "cloudflare",
+      "humans only",
+      "captcha"
+    ],
+    "blocked": true,
+    "job_markers_found": [],
+    "has_job_content": false,
+    "title": "Security | Glassdoor",
+    "preview": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <title>Security | Glassdoor</title>\n    <meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#0caa41\" />\n    <meta name=\"robo",
+    "name": "glassdoor",
+    "mode": "plain_cffi",
+    "url": "https://www.glassdoor.com/Job/jobs.htm"
+  },
+  {
+    "status": 200,
+    "size": 1643001,
+    "duration_s": 55.1,
+    "challenges": [
+      "captcha"
+    ],
+    "blocked": true,
+    "job_markers_found": [
+      "data-jk=",
+      "jobTitle"
+    ],
+    "has_job_content": true,
+    "title": "Flexible Software Engineer Jobs \u2013 Apply Today to Work From Home in Remote (August 25, 2026) | Indeed",
+    "preview": "<html dir=\"ltr\" lang=\"en\" class=\"js-focus-visible\" data-js-focus-visible=\"\"><head>\n    <link rel=\"shortcut icon\" href=\"/images/favicon.ico\">\n    <title>Flexible Software Engineer Jobs \u2013 Apply Today to Work From Home in Remote (August 25, 2026) | Indeed</title>\n    <meta http-equiv=\"content-type\" con",
+    "name": "indeed",
+    "mode": "zenrows",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote"
+  },
+  {
+    "status": 200,
+    "size": 287901,
+    "duration_s": 2.3,
+    "challenges": [
+      "captcha",
+      "sign in to view more jobs"
+    ],
+    "blocked": true,
+    "job_markers_found": [
+      "base-search-card__title",
+      "urn:li:jobPosting",
+      "job-search-card"
+    ],
+    "has_job_content": true,
+    "title": "Software Engineer Jobs in United States (1,000+ Open Roles) | LinkedIn",
+    "preview": "<!DOCTYPE html>\n\n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    <html lang=\"en\">\n      <head>\n        <meta name=\"pageKey\" conte",
+    "name": "linkedin",
+    "mode": "zenrows",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=software%20engineer"
+  },
+  {
+    "status": 200,
+    "size": 588118,
+    "duration_s": 8.4,
+    "challenges": [
+      "cloudflare",
+      "captcha"
+    ],
+    "blocked": true,
+    "job_markers_found": [],
+    "has_job_content": false,
+    "title": "Recommended Jobs For You | Glassdoor Job Search",
+    "preview": "<html lang=\"en\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" xmlns:og=\"http://opengraph.org/schema/\"><head><script async=\"\" src=\"https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum-slim.js\"></script><script async=\"\" src=\"//www.googletagmanager.com/gtm.js?id=GTM-PST2JZ&amp;l=gdGlobals\"></scrip",
+    "name": "glassdoor",
+    "mode": "zenrows",
+    "url": "https://www.glassdoor.com/Job/jobs.htm"
+  }
+]

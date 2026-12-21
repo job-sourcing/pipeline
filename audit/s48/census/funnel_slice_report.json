@@ -1,0 +1,77 @@
+{
+ "task": "S48-C the first measured funnel slice (rank-top 100)",
+ "generated": "2026-10-27T23:40:16Z",
+ "pool": {
+  "master_rows": 245545,
+  "clear": 233668,
+  "clear_with_phone": 233427,
+  "ca_hire_capable_with_class": 113432,
+  "ca_hire_capable_by_business_type": {
+   "Corporation": 73227,
+   "Sole Owner": 31475,
+   "Limited Liability": 7272,
+   "Partnership": 1303,
+   "JointVenture": 153,
+   "": 2
+  },
+  "ca_clear_phone_by_business_type": {
+   "Sole Owner": 105923,
+   "Corporation": 104513,
+   "Limited Liability": 11507,
+   "Partnership": 3255,
+   "JointVenture": 391,
+   "": 2
+  }
+ },
+ "ranked": 102,
+ "searched_n": 102,
+ "stage_counts": {
+  "domain_null": 65,
+  "careers_page": 19,
+  "ats_board": 5,
+  "no_site": 10,
+  "probed": 3
+ },
+ "search_hit_rate": 0.363,
+ "probe_yield": 0.649,
+ "probe_yield_identity_validated": 0.514,
+ "end_to_end_board_yield": 0.235,
+ "blocked_n": 0,
+ "blocked_rate": 0.0,
+ "identity": {
+  "n_measured": 37,
+  "matched": 24,
+  "mismatched": 13,
+  "match_rate": 0.649
+ },
+ "identity_match_rate": 0.649,
+ "pick_confidence_found": {
+  "high": 26,
+  "medium": 11
+ },
+ "directory_domination_domain_null": {
+  "empty_results": 5,
+  "all_directory_or_aggregator": 5,
+  "below_threshold_with_candidates": 55
+ },
+ "probe_verdicts": {
+  "careers_page": 19,
+  "ats_board": 5,
+  "none_found": 10,
+  "direct_apply": 3
+ },
+ "probe_n": 37,
+ "ats_detected": [
+  "adp",
+  "bamboohr",
+  "ukg/ultipro",
+  "workable",
+  "workday"
+ ],
+ "fc_spend": {
+  "probe_leg_per_record": 49,
+  "part1_probe_per_record": 40,
+  "fleet_delta_measured": 49
+ },
+ "fc_spend_probe_est": 49
+}

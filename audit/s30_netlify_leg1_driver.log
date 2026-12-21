@@ -1,0 +1,18 @@
+[00:09:23] driver start: site=43b83851-4eed-46b9-8596-16b0cc70f592 branch=leg1 zip=/tmp/leg1.zip key_line=5 (token redacted)
+[00:09:24] site ok: name=js-fleet-01 state=current account=cafesoleil319 default_branch=None
+[00:09:25] lane check: existing builds=0
+[00:09:25] trigger: POST /sites/43b83851-4eed-46b9-8596-16b0cc70f592/builds?branch=leg1&title=s30-netlify-leg1-task3 body=3967B application/zip
+[00:09:26] trigger -> HTTP 200 ratelimit_remaining=496
+[00:09:26] trigger response: {"id": "6acad3b6ad3673b9749cabd8", "deploy_id": "6acad3b6ad3673b9749cabda", "sha": null, "done": false, "error": null, "created_at": "2026-10-11T00:09:26.388Z", "deploy_state": "new", "deploy_pending_review_reason": "", "strict_contributor_verification_failure": false}
+[00:09:26] build_id=6acad3b6ad3673b9749cabd8 deploy_id=6acad3b6ad3673b9749cabda
+[00:09:27] GUARD: deploy 6acad3b6ad3673b9749cabda context='branch-deploy' (required: branch-deploy|deploy-preview)
+[00:09:28] deploy state: new (context=branch-deploy, deploy_source=api)
+[00:22:57] deploy state: building (context=branch-deploy, deploy_source=api)
+[00:23:11] deploy state: ready (context=branch-deploy, deploy_source=api)
+[00:23:11] deploy READY: {"id": "6acad3b6ad3673b9749cabda", "state": "ready", "context": "branch-deploy", "branch": "leg1", "title": "s30-netlify-leg1-task3", "deploy_source": "api", "build_id": "6acad3b6ad3673b9749cabd8", "deploy_time": 9, "created_at": "2026-10-11T00:09:26.312Z", "ssl_url": "https://js-fleet-01.netlify.app", "deploy_ssl_url": "https://leg1--js-fleet-01.netlify.app", "deploy_url": "http://leg1--js-fleet-01.netlify.app", "url": "http://js-fleet-01.netlify.app", "has_source_zip": true}
+[00:23:11] harvest: GET https://leg1--js-fleet-01.netlify.app/results.json
+[00:23:12] HARVEST OK: 11917B -> /home/z/research/audit/s30_netlify_leg1_results.json
+[00:23:12] counts: {"total": 20, "attempted": 20, "ok200": 20, "errors": 0}
+[00:23:12] build env: site=js-fleet-01 deploy_id=6acad3b6ad3673b9749cabda branch=leg1 context=branch-deploy
+[00:23:12] egress witness: {"ip":"77.113.76.211"}
+[00:23:12] driver done

@@ -1,0 +1,1403 @@
+{
+ "task": "S47-E census bridge Phase 1 \u2014 coverage denominator",
+ "generated": "2026-10-27",
+ "method": {
+  "numerator": "distinct CA-loc'd companies among the harvest's head-lined rolled set (state via the cslb-match.py st() regex; first-seen loc \u2014 the any-location variant is the upper bracket)",
+  "denominator": "the canon enumerate_cslb.py cuts, replicated bit-for-bit and cross-checked",
+  "name_join_caveat": "the join is a WEAK instrument \u2014 S44-R2 measured the harvest\u2194CSLB name-join at ~7%; trade-name \u2194 person-name licensing caps matching at ~60% (86,348 of 233,427 = 37% person-shaped sole-owner licenses can never match a harvest trade name)"
+ },
+ "numerator": {
+  "harvest_ran_at": "2026-10-27T23:07:10Z",
+  "kept_rows": 14915,
+  "headlined_raw_recomputed": 6444,
+  "headlined_raw_artifact": 6444,
+  "headlined_unique_recomputed": 3982,
+  "headlined_unique_artifact": 3982,
+  "distinct_companies_normalized": 3016,
+  "distinct_companies_raw_strings": 3104,
+  "ca_rows_first_loc": 406,
+  "ca_companies_first_loc": 321,
+  "ca_rows_any_loc": 418,
+  "ca_companies_any_loc": 329,
+  "state_unattributed_rows": 66,
+  "ca_county_rows_mapped": 403,
+  "ca_rows_unmapped_county": 3,
+  "ca_rows_unmapped_detail": [
+   [
+    "<no city>",
+    3
+   ]
+  ]
+ },
+ "numerator_ca_county_distribution_top12": [
+  [
+   "Los Angeles",
+   101
+  ],
+  [
+   "San Diego",
+   41
+  ],
+  [
+   "Orange",
+   39
+  ],
+  [
+   "Santa Clara",
+   39
+  ],
+  [
+   "San Bernardino",
+   29
+  ],
+  [
+   "Sacramento",
+   27
+  ],
+  [
+   "Solano",
+   15
+  ],
+  [
+   "San Francisco",
+   14
+  ],
+  [
+   "Contra Costa",
+   12
+  ],
+  [
+   "Fresno",
+   12
+  ],
+  [
+   "Riverside",
+   11
+  ],
+  [
+   "Alameda",
+   11
+  ]
+ ],
+ "denominator": {
+  "rows_total": 245545,
+  "clear_status": 233668,
+  "phone_bearing": 245291,
+  "clear_with_phone": 233427,
+  "hire_capable": 118773,
+  "person_shaped": 86348,
+  "by_trade_membership": {
+   "C-20": [
+    11644,
+    11632
+   ],
+   "C-36": [
+    17591,
+    8584
+   ],
+   "D-*": [
+    20185,
+    13332
+   ]
+  },
+  "by_county_top12": [
+   [
+    "Los Angeles",
+    47599
+   ],
+   [
+    "San Diego",
+    20741
+   ],
+   [
+    "Orange",
+    19344
+   ],
+   [
+    "Riverside",
+    15817
+   ],
+   [
+    "San Bernardino",
+    10718
+   ],
+   [
+    "Sacramento",
+    9499
+   ],
+   [
+    "Santa Clara",
+    9420
+   ],
+   [
+    "Contra Costa",
+    7276
+   ],
+   [
+    "Alameda",
+    7256
+   ],
+   [
+    "Ventura",
+    6304
+   ],
+   [
+    "Sonoma",
+    5373
+   ],
+   [
+    "San Mateo",
+    4589
+   ]
+  ],
+  "master_last_update_max": "2026-10-22",
+  "city2county_map_size": 1393
+ },
+ "coverage": {
+  "ca_companies_first_loc": 321,
+  "vs_clear_status": 0.137,
+  "vs_clear_with_phone": 0.138,
+  "vs_hire_capable": 0.27,
+  "upper_bracket_any_loc": 329
+ },
+ "canon_cross_check": {
+  "canon_clear_with_phone": 233427,
+  "canon_hire_capable": 118773,
+  "recomputed_clear_with_phone": 233427,
+  "recomputed_hire_capable": 118773,
+  "canon_match": true
+ },
+ "harvest_crossmatch": {
+  "harvest_companies_raw": 3088,
+  "harvest_companies_normalized": 3016,
+  "matches": [
+   {
+    "license_no": "1006010",
+    "business_name": "YWR FIRE PROTECTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1042403",
+    "business_name": "ACCO-WILSON, INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "494277",
+    "business_name": "REYES ENGINEERING CORP",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "950443",
+    "business_name": "GEO H WILSON MECHANICAL CONTRACTORS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1042456",
+    "business_name": "KLEIN CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "120696",
+    "business_name": "ACCO ENGINEERED SYSTEMS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "593113",
+    "business_name": "LIGHTHART CORPORATION THE",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1018933",
+    "business_name": "D V B E MECHANICAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1048500",
+    "business_name": "STONEHAMMER CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "469845",
+    "business_name": "JOH HARRY H CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "572986",
+    "business_name": "FREDRICK TOWERS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "656826",
+    "business_name": "WILNER PLUMBING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "659142",
+    "business_name": "MTM CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "853358",
+    "business_name": "T I INDUSTRY CORPORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "862299",
+    "business_name": "SAMWON CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "921499",
+    "business_name": "ALL AMERICAN BUILDING SERVICES",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "933034",
+    "business_name": "ALL IN ONE ELECTRIC INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "990937",
+    "business_name": "ANKOR ASSOCIATES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1019385",
+    "business_name": "H H J CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1049754",
+    "business_name": "AES INDUSTRIAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1130323",
+    "business_name": "WENFENG GENERAL ENGINEERING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "583829",
+    "business_name": "SPIRA-LOC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "460213",
+    "business_name": "UNIVERSITY MECHANICAL & ENGINEERING CONTRACTORS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "583838",
+    "business_name": "UNIVERSITY INDUSTRIAL SERVICES",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "292431",
+    "business_name": "STRONG CONSTRUCTION CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "957287",
+    "business_name": "AHRENS MECHANICAL",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "967347",
+    "business_name": "SOUTHWEST CONSTRUCTION SERVICES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "290497",
+    "business_name": "ECO SERVICES",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "477564",
+    "business_name": "MERZ CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "262349",
+    "business_name": "WEST COAST AIR CONDITIONING COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "825022",
+    "business_name": "HORIZONS CONSTRUCTION COMPANY INTERNATIONAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "556812",
+    "business_name": "SERVICE FIRST",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "738568",
+    "business_name": "ORANGE COUNTY SANDBAGGER",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1066318",
+    "business_name": "TRANE U S INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "114040",
+    "business_name": "SOUTHLAND INDUSTRIES",
+    "exact_string_match": true,
+    "normalized_match": true
+   },
+   {
+    "license_no": "162382",
+    "business_name": "MURRAY COMPANY",
+    "exact_string_match": true,
+    "normalized_match": true
+   },
+   {
+    "license_no": "411173",
+    "business_name": "MCCARTHY BUILDING COMPANIES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "611215",
+    "business_name": "MESA ENERGY SYSTEMS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "427352",
+    "business_name": "INTERSTATE DECISIVE CONTRACTOR-I D C",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "177271",
+    "business_name": "MC DONALD O C CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1052421",
+    "business_name": "FUSE HVAC REFRIGERATION ELECTRICAL & PLUMBING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1061699",
+    "business_name": "CALISUN ROOFING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1075734",
+    "business_name": "SQUARE THREE INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "422478",
+    "business_name": "ENVIRONMENTAL SYSTEMS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "520449",
+    "business_name": "DE BELLA MECHANICAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "618395",
+    "business_name": "SCHAPER CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "419626",
+    "business_name": "SPEC CONSTRUCTION CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "975448",
+    "business_name": "OAKRIDGE CONSTRUCTION & ENERGY",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1057266",
+    "business_name": "A M E ROOFING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "927373",
+    "business_name": "S T L FABRICATION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "968356",
+    "business_name": "B C M GROUP INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1001396",
+    "business_name": "JN CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "311454",
+    "business_name": "AIRCO MECHANICAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "178385",
+    "business_name": "LAWSON MECHANICAL CONTRACTORS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "365598",
+    "business_name": "EFFICIENT ENERGY SOLUTIONS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "162634",
+    "business_name": "VILLARA BUILDING SYSTEMS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "608005",
+    "business_name": "RAPID FIRST PLUMBING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "726129",
+    "business_name": "BELL BROS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "329632",
+    "business_name": "BENICIA PLUMBING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1019403",
+    "business_name": "SILVERMARK CONSTRUCTION SERVICES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1033009",
+    "business_name": "THE FIXALL CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "795570",
+    "business_name": "AREMTECH INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "687041",
+    "business_name": "O'KEEFFE MECHANICAL CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "91594",
+    "business_name": "ANDERSON ROWE & BUCKLEY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "761659",
+    "business_name": "N V  HEATHORN CO",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "866797",
+    "business_name": "U S T TESTING SERVICES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "812232",
+    "business_name": "MATRIX HG INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "834679",
+    "business_name": "STRATEGIC MECHANICAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "492481",
+    "business_name": "B & L MECHANICAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1011887",
+    "business_name": "GRAYARMOR INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "789552",
+    "business_name": "CARDANI JACK CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "544777",
+    "business_name": "PACE SETTER PLUMBING CORPORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "711834",
+    "business_name": "LOYD M W INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "951234",
+    "business_name": "C E M CONSTRUCTION CORPORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "395715",
+    "business_name": "WINTER RANDAL G CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "758056",
+    "business_name": "GENESIS STONEWORKS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1032775",
+    "business_name": "INNOVATIVE PLAYGROUNDS COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1052290",
+    "business_name": "HILLSIDE GENERAL CONSTRUCTION AND ELECTRICAL COMPANY",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1061257",
+    "business_name": "LEGION BUILDERS GROUP",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "725052",
+    "business_name": "CALTRON CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "939545",
+    "business_name": "POOL AND SPA BUILDERS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1029948",
+    "business_name": "SO CAL SEWER & WATER",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "245451",
+    "business_name": "UNITED RIGGERS & ERECTORS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "276469",
+    "business_name": "VALVERDE CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "776616",
+    "business_name": "MARTINEZ LANDSCAPE CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "953032",
+    "business_name": "LOS ANGELES CONSERVATION CORPS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1012362",
+    "business_name": "5 STAR BUILDERS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1054237",
+    "business_name": "PEREZ CONSTRUCTION & PIPELINES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1055529",
+    "business_name": "J N BUILDS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1097923",
+    "business_name": "V3 CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1114083",
+    "business_name": "HK ZONE CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "785271",
+    "business_name": "BANNING AND SON INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "781374",
+    "business_name": "TIMELESS DEVELOPMENT",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "708231",
+    "business_name": "JAUREGUI & CULVER INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "767502",
+    "business_name": "HARBOR BAY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1054091",
+    "business_name": "SAN DIEGO BACKFLOW TESTING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1058353",
+    "business_name": "BUILD MASTERS CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "345883",
+    "business_name": "SUMAC DEVELOPMENT INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "926376",
+    "business_name": "SDFR SAN DIEGO FLOOD RESTORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1017228",
+    "business_name": "PROBUILD CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "490382",
+    "business_name": "AMTEK CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "976449",
+    "business_name": "AMERICAN RESTORE INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1053447",
+    "business_name": "ELEGANT CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "492862",
+    "business_name": "MARINA LANDSCAPE INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "769921",
+    "business_name": "BROWNCO CONSTRUCTION COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1100392",
+    "business_name": "FORMA ENGINEERING & CONTRACTING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1127987",
+    "business_name": "BUILTECK CO",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "884124",
+    "business_name": "H B A INCORPORATED",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "229798",
+    "business_name": "VISO JAMES J ENGINEERING INCORPORATED",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "877352",
+    "business_name": "LINK CORPORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "576785",
+    "business_name": "CALIFORNIA PLUS ENGINEERING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "835608",
+    "business_name": "MICHAEL ROBERTS CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "643458",
+    "business_name": "DRAIN DOCTOR INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "885711",
+    "business_name": "CALWEST CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "971016",
+    "business_name": "TRENCHFREE INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1063451",
+    "business_name": "ABLE PLUMBING SEWER AND DRAIN",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "591767",
+    "business_name": "CARAWAY CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "467234",
+    "business_name": "PRO - CRAFT CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "670334",
+    "business_name": "STEVEN L RAFFAELLI CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "605414",
+    "business_name": "REUTGEN WILLIAM K INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "868794",
+    "business_name": "NORFORK INCORPORATED",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "927544",
+    "business_name": "KASA CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "853669",
+    "business_name": "AMERICA'S DREAM HOMEWORKS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1068644",
+    "business_name": "ABSOLUTE PRECISION CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1028975",
+    "business_name": "ELITE SERVICE EXPERTS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1037310",
+    "business_name": "RAPID DISASTER SOLUTIONS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "826549",
+    "business_name": "OLDER HOME SPECIALISTS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "905488",
+    "business_name": "MAXIMUS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1056871",
+    "business_name": "FOUR EDGES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "760750",
+    "business_name": "UNDERGROUND CONSTRUCTION CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "410323",
+    "business_name": "NORTH BAY PLUMBING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "811425",
+    "business_name": "AMHERST ASSOCIATES CONSTRUCTION MANAGEMENT INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "487320",
+    "business_name": "ASPEN CONTRACTORS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "668616",
+    "business_name": "ALPHA BAY BUILDERS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1051682",
+    "business_name": "WEST COAST WATERPROOFERS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "711024",
+    "business_name": "MEADOWS A CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1079152",
+    "business_name": "K&K CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "804717",
+    "business_name": "MARK WOODLEY FIRE PROTECTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "972256",
+    "business_name": "EAGLE FIRE AND WATER RESTORATION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1043233",
+    "business_name": "ITALISH REMODELING & CUSTON CABINETRY",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "896113",
+    "business_name": "SANZ CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "869505",
+    "business_name": "DASH CONSTRUCTION COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "246274",
+    "business_name": "MARTIN BROS/MARCOWALL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "741322",
+    "business_name": "GRAFFITI CONTROL SYSTEMS",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "723122",
+    "business_name": "BARNEY'S ELECTRIC CORP",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "729357",
+    "business_name": "FISTES A J CORPORATION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "776708",
+    "business_name": "GOLDEN GATE CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "888905",
+    "business_name": "MAIER INTERNATIONAL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1051566",
+    "business_name": "CALI BUILDERS & CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1143333",
+    "business_name": "CHROMA COATINGS & CONSTRUCTION CORP",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "777521",
+    "business_name": "CHRIS CLEONI PAINTING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "836664",
+    "business_name": "TECHNION CONTRACTORS T C I INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "883027",
+    "business_name": "GENESIS FLOOR COVERING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "977166",
+    "business_name": "FOOTHILL LOCK & KEY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "977893",
+    "business_name": "NEW IMAGE LANDSCAPING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1003747",
+    "business_name": "ALL LEVEL INSTALLATIONS OF FINISH CARPENTRY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1014539",
+    "business_name": "A & E CONSTRUCTION & PAINTING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1051641",
+    "business_name": "PACIFIC TIDE CONSTRUCTION",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1072736",
+    "business_name": "CALIBER RESTORATIONS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "988588",
+    "business_name": "D L G CONTRACTORS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "756254",
+    "business_name": "CUSTOM POOLS & LANDSCAPING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "857561",
+    "business_name": "BAJA PACIFIC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "940729",
+    "business_name": "HAMILTON - PACIFIC INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "377869",
+    "business_name": "O'NEILL M KEVIN CONSTRUCTION COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "392277",
+    "business_name": "JOHNSON FINCH & MCCLURE CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "824455",
+    "business_name": "BLUE PACIFIC ENGINEERING CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "657790",
+    "business_name": "MNG ENGINEERING & MAINTENANCE INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "877824",
+    "business_name": "CARL RAYMOND COMPANY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "104881",
+    "business_name": "RAYMOND GEORGE M CO",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1133002",
+    "business_name": "RCR TRAFFIC SPECIALIST",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "307786",
+    "business_name": "RAYMOND - NORTHERN CALIFORNIA INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "986959",
+    "business_name": "S D C ENGINEERING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "243645",
+    "business_name": "RAYMOND-SOUTHERN CALIFORNIA INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1163241",
+    "business_name": "MASSFRAME SOLUTIONS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "299880",
+    "business_name": "ALBANESE JOSEPH J INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "336095",
+    "business_name": "DALEY'S DRYWALL AND TAPING INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "391987",
+    "business_name": "R & S ERECTION OF SANTA CLARA COUNTY INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "614200",
+    "business_name": "MAGNUM DRYWALL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "831883",
+    "business_name": "ALUMAWALL INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "901386",
+    "business_name": "PHASE-TECH CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1007814",
+    "business_name": "CARDENAS J INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "405281",
+    "business_name": "INLAND BUILDING CONSTRUCTION COMPANIES INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "304198",
+    "business_name": "RIDLEY HOWARD CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "597267",
+    "business_name": "CALIFORNIA LANDSCAPE & DESIGN INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "799386",
+    "business_name": "ARAGON CONSTRUCTION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "549999",
+    "business_name": "YANCEY TOM COMPANY THE",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "165793",
+    "business_name": "YANCEY COMPANY",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "714569",
+    "business_name": "YANCEY HOME IMPROVEMENTS INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "815286",
+    "business_name": "ALCAL SPECIALTY CONTRACTING INC",
+    "exact_string_match": true,
+    "normalized_match": true
+   },
+   {
+    "license_no": "229210",
+    "business_name": "B T MANCINI CO INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "669206",
+    "business_name": "ENVIRONMENTAL AQUA",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "912988",
+    "business_name": "MORGAN FENCE AND AWNING",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "1072371",
+    "business_name": "H OF C FLOORING AND DESIGN",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "628422",
+    "business_name": "UNITED CALIFORNIA GLASS & DOOR",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "916641",
+    "business_name": "UNITED CALIFORNIA ACCESS & SECURITY",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "380124",
+    "business_name": "WATERTIGHT RESTORATION INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "92",
+    "business_name": "SWINERTON BUILDERS",
+    "exact_string_match": true,
+    "normalized_match": true
+   },
+   {
+    "license_no": "199902",
+    "business_name": "CONCO",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "976218",
+    "business_name": "HBC ENTERPRISES",
+    "exact_string_match": false,
+    "normalized_match": false
+   },
+   {
+    "license_no": "621866",
+    "business_name": "KROEKER INC",
+    "exact_string_match": false,
+    "normalized_match": false
+   }
+  ],
+  "exact_string_matches": 4,
+  "normalized_matches": 4,
+  "normalized_union": 4
+ },
+ "top10_counties_harvest_bridged": [
+  "Los Angeles",
+  "San Diego",
+  "Orange",
+  "Santa Clara",
+  "San Bernardino",
+  "Sacramento",
+  "Solano",
+  "San Francisco",
+  "Contra Costa",
+  "Fresno"
+ ],
+ "top10_counties_cslb_own": [
+  "Los Angeles",
+  "San Diego",
+  "Orange",
+  "Riverside",
+  "San Bernardino",
+  "Sacramento",
+  "Santa Clara",
+  "Contra Costa",
+  "Alameda",
+  "Ventura"
+ ]
+}

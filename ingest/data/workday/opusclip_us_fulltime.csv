@@ -1,4 +1,57 @@
 ﻿reqId,title,company,hiringOrg,timeType,postedOn,startDate,postingAgeDays,primaryLocation,nLocations,locations,remoteFlag,stateCodes,country,questionnaireId,similarJobsCount,description,descriptionLength,url,detailError,linkedinUrl,linkedinPostedDate,numApplicants,applicantLabel,dateDeltaDays,corroborationStatus,matchMethod,firstSeenDate,corroboratedOn,dumpDate,endDate,daysOnMarket,daysOnMarketBasis,censored,repostCount,lastResetDate,applicationDeadline,daysLeftToApply,workerSubType,jobFamilyGroup,earliestEvidenceDate,crossSourceRepostEvidence,applicantCensored,h1bFilings,h1bWageP25,h1bWageP50,h1bWageP75,h1bMatchBasis,h1bMatchTitle
+4492775524,AI Research Intern,OpusClip,OpusClip,,Posted Today,,,"California, United States",1,"California, United States",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
+We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
+We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
+Check out our latest coverage by Business Insider featuring our product and funding milestones, and our recognition as one of The Information's 50 Most Promising Startups in 2024.
+Headquartered In Mountain View, We Are a Team Of 100 Passionate And Experienced AI Enthusiasts And Video Experts, Driven By Our Core Values
+Be a Champion Team
+Prioritize Ruthlessly
+Ship fast, Quality Follows
+Obsess over customers
+Be a part of this exciting journey with us!
+About The Role
+We're looking for an AI Research Intern to join our AI team and explore cutting-edge research across multimodal AI, LLMs, computer vision, speech, and agent systems.
+You'll work across OpusClip, AgentOpus, and our next-generation AI products , collaborating closely with AI researchers and engineers to investigate emerging technologies, build research prototypes, and ship features used by millions of creators worldwide.
+What You'll Do
+AI Research & Model Development
+Research and develop deep learning models in one or more of the following areas, depending on product priorities:
+LLM post-training / decision model training
+Multimodal understanding and generation
+Computer vision
+Applied AI Engineering
+Build AI-powered product features by integrating frontier foundation models into production systems through prompt and context engineering strategies and Agent workflows (e.g., using LangChain, RAG frameworks).
+Collaborate with product and engineering teams to rapidly prototype and ship new AI capabilities across OpusClip and AgentOpus.
+Model Evaluation & Benchmarking
+Design scalable evaluation pipelines for multimodal AI systems.
+Develop domain-specific benchmarks using automated evaluation methods (e.g. LLM-as-a-Judge) together with task-specific visual, audio, and language quality metrics.
+Stay at the Frontier
+Keep up with the latest AI research and open-source developments.
+Reproduce state-of-the-art research and translate new advances into production-ready systems.
+Basic Qualifications
+What We're Looking For
+Education: Currently pursuing or recently completing a Master's degree in Computer Science, Artificial Intelligence, Mathematics, or a related field.
+Deep Learning Foundation: Solid understanding of Transformer architecture and Attention mechanisms; familiarity with mainstream generative model families (GANs, diffusion models, autoregressive models).
+Media Processing: Familiarity with media processing fundamentals (video and/or audio — e.g., ffmpeg, codecs, signal processing basics).
+Coding Skills: Strong programming skills in Python. Familiarity with Linux development environments, Git, and data structures.
+Fluent in English with strong technical reading and writing skills, including the ability to read research papers and write technical documentation.
+Hands-on Experience In One Or More Of The Following
+LLM fine-tuning: SFT, RLHF / DPO, LoRA / PEFT, or post-training of open-source models.
+Computer Vision (especially low-level vision): e.g., Real-ESRGAN, SwinIR, BasicVSR++, or diffusion-based SR; NTIRE / AIM challenge participation.
+Preferred Qualifications
+Experience building Agent Systems or LLM-powered product features with frontier-model APIs (e.g., ChatGPT, Claude, Gemini) . This role contributes to both OpusClip and AgentOpus products.
+Familiarity with TypeScript is a bonus, helpful for shipping product features.
+Ownership & execution: Involvement in projects from inception to completion, with strong coding fundamentals; open-source contributions are a plus.
+Research breadth: Academic background or interest in adjacent areas — video understanding and generation, multimodal systems, agents, and model evaluation / benchmarking.
+Publications: Involvement or interest in academic research, with a focus on top-tier venues like CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ICASSP, Interspeech, AAAI, MM, TIP, TPAMI, ACL, EMNLP etc.
+Why Join OpusClip?
+Build AI products used by millions of creators worldwide.
+Work on cutting-edge multimodal AI, spanning LLMs, computer vision, speech, and AI agents.
+Own projects end-to-end, from research and experimentation to production deployment.
+Collaborate closely with experienced AI researchers and engineers in a fast-moving startup environment.
+Opportunity to publish research while solving real-world AI problems with meaningful product impact.
+Flexible remote/on-site internship (3 days/week required, 4+ days/week preferred).
+EEO
+OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5741,https://www.linkedin.com/jobs/view/4492775524,,,,,,,not_checked,,2026-11-20,,2026-12-16,,,,true,0,,,,,,,,,,,,,,
 4493276146,AI Product Manager,OpusClip,OpusClip,,Posted Today,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -43,7 +96,7 @@ Compensation
 We offer competitive base range of $220,000 – $280,000, a performance bonus ranging from $18,333 – $70,000, and equity with great upside.
 EEO
 OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $220,000 - $280,000",8437,https://www.linkedin.com/jobs/view/4493276146,,,,,,,not_checked,,2026-11-21,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+Compensation Range: $220,000 - $280,000",8437,https://www.linkedin.com/jobs/view/4493276146,,,,,,,not_checked,,2026-11-21,,2026-12-16,,,,true,0,,,,,,,,,,,,,,
 4494472437,Staff / Senior Growth Product Manager,OpusClip,OpusClip,,Posted Today,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -85,7 +138,7 @@ You'd rather build features than move metrics
 You prefer to keep marketing at arm's length
 EEO
 OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
-Compensation Range: $200,000 - $270,000",5037,https://www.linkedin.com/jobs/view/4494472437,,,,,,,not_checked,,2026-11-25,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+Compensation Range: $200,000 - $270,000",5037,https://www.linkedin.com/jobs/view/4494472437,,,,,,,not_checked,,2026-11-25,,2026-12-16,,,,true,0,,,,,,,,,,,,,,
 4500625800,Chief of Staff Intern,OpusClip,OpusClip,,Posted 2 Days Ago,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
@@ -138,8 +191,8 @@ Duration: Year-round availability strongly preferred.
 Time Commitment: Minimum 20 hours per week during the academic year, with full-time availability during the summer preferred.
 Start Date: Flexible; immediate availability preferred.
 EEO
-OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5642,https://www.linkedin.com/jobs/view/4500625800,,,,,,,not_checked,,2026-12-11,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
-4503340151,Product Manager Intern,OpusClip,OpusClip,,Posted Today,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
+OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5642,https://www.linkedin.com/jobs/view/4500625800,,,,,,,not_checked,,2026-12-11,,2026-12-16,,,,true,0,,,,,,,,,,,,,,
+4492761885,AI Research Intern,OpusClip,OpusClip,,Posted 26 Days Ago,,,"Mountain View, CA",1,"Mountain View, CA",false,,United States,,0,"🎨 OpusClip is the world's No.1 AI video agent, built for authenticity on social media.
 We envision a world where everyone can authentically share their story through video, with no expertise needed. Within just 18 months of our launch, over 20 million creators and businesses have used OpusClip to enhance their social presence.
 We have raised $50 million in total funding and are fortunate to have some of the most supportive investors, including SoftBank Vision Fund, DCM Ventures, Millennium New Horizons, Fellows Fund, AI Grant, Jason Lemkin (SaaStr), Samsung Next, GTMfund, Alumni Ventures, and many more.
 Check out our latest coverage by Business Insider featuring our product and funding milestones, and our recognition as one of The Information's 50 Most Promising Startups in 2024.
@@ -149,21 +202,46 @@ Own the outcome
 Lead with quality and taste
 Prioritize ruthlessly
 Be a part of this exciting journey with us!
-What we are looking for
-We’re hiring a Product Manager Intern to join the AI Producer team, which is building our new AI video editing agent. You’ll report to a Senior Product Manager and help the team test, launch, and improve features. Along the way, you’ll work with product, design, and engineering, and get hands-on product experience at a fast-moving AI startup.
-What you’ll do
-Write product specs and ship features, from idea to launch.
-Test AI feature quality: run test cases and blind tests, and flag what needs to be improved.
-Query data from Mixpanel to answer product questions and track how launches perform.
-Help with user research: recruit and interview users, and summarize learnings for the team.
-Review user feedback and bad cases, and help find what caused each issue.
-Work day to day with PMs, designers, and engineers in Mountain View and Shanghai.
-Must Haves
-Able to work from our Mountain View office 5 days a week.
-Ability to communicate clearly in English.
-Detail-oriented, with high standards for your work.
-Comfortable using AI tools (ChatGPT, Claude, Claude Code) to research, analyze data, and vibe-code prototypes.
-Comfortable with data (Mixpanel, SQL, or spreadsheets).
-Good taste in video and social content.
+About The Role
+We're looking for an AI Research Intern to join our AI team and explore cutting-edge research across multimodal AI, LLMs, computer vision, speech, and agent systems.
+You'll work across OpusClip, AgentOpus, and our next-generation AI products , collaborating closely with AI researchers and engineers to investigate emerging technologies, build research prototypes, and ship features used by millions of creators worldwide.
+What You'll Do
+AI Research & Model Development
+Research and develop deep learning models in one or more of the following areas, depending on product priorities:
+LLM post-training / decision model training
+Multimodal understanding and generation
+Computer vision
+Applied AI Engineering
+Build AI-powered product features by integrating frontier foundation models into production systems through prompt and context engineering strategies and Agent workflows (e.g., using LangChain, RAG frameworks).
+Collaborate with product and engineering teams to rapidly prototype and ship new AI capabilities across OpusClip and AgentOpus.
+Model Evaluation & Benchmarking
+Design scalable evaluation pipelines for multimodal AI systems.
+Develop domain-specific benchmarks using automated evaluation methods (e.g. LLM-as-a-Judge) together with task-specific visual, audio, and language quality metrics.
+Stay at the Frontier
+Keep up with the latest AI research and open-source developments.
+Reproduce state-of-the-art research and translate new advances into production-ready systems.
+Basic Qualifications
+What We're Looking For
+Education: Currently pursuing or recently completing a Master's degree in Computer Science, Artificial Intelligence, Mathematics, or a related field.
+Deep Learning Foundation: Solid understanding of Transformer architecture and Attention mechanisms; familiarity with mainstream generative model families (GANs, diffusion models, autoregressive models).
+Media Processing: Familiarity with media processing fundamentals (video and/or audio — e.g., ffmpeg, codecs, signal processing basics).
+Coding Skills: Strong programming skills in Python. Familiarity with Linux development environments, Git, and data structures.
+Fluent in English with strong technical reading and writing skills, including the ability to read research papers and write technical documentation.
+Hands-on Experience In One Or More Of The Following
+LLM fine-tuning: SFT, RLHF / DPO, LoRA / PEFT, or post-training of open-source models.
+Computer Vision (especially low-level vision): e.g., Real-ESRGAN, SwinIR, BasicVSR++, or diffusion-based SR; NTIRE / AIM challenge participation.
+Preferred Qualifications
+Experience building Agent Systems or LLM-powered product features with frontier-model APIs (e.g., ChatGPT, Claude, Gemini) . This role contributes to both OpusClip and AgentOpus products.
+Familiarity with TypeScript is a bonus, helpful for shipping product features.
+Ownership & execution: Involvement in projects from inception to completion, with strong coding fundamentals; open-source contributions are a plus.
+Research breadth: Academic background or interest in adjacent areas — video understanding and generation, multimodal systems, agents, and model evaluation / benchmarking.
+Publications: Involvement or interest in academic research, with a focus on top-tier venues like CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ICASSP, Interspeech, AAAI, MM, TIP, TPAMI, ACL, EMNLP etc.
+Why Join OpusClip?
+Build AI products used by millions of creators worldwide.
+Work on cutting-edge multimodal AI, spanning LLMs, computer vision, speech, and AI agents.
+Own projects end-to-end, from research and experimentation to production deployment.
+Collaborate closely with experienced AI researchers and engineers in a fast-moving startup environment.
+Opportunity to publish research while solving real-world AI problems with meaningful product impact.
+Flexible remote/on-site internship (3 days/week required, 4+ days/week preferred).
 EEO
-OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",3037,https://www.linkedin.com/jobs/view/4503340151,,,,,,,not_checked,,2026-12-19,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+OpusClip is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristics. OpusClip considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Opus Clip is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",5740,https://www.linkedin.com/jobs/view/4492761885,,,,,,,not_checked,,2026-11-20,,2026-12-16,,,,true,0,,,,,,,,,,,,,,

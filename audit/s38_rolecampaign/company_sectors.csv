@@ -1,0 +1,664 @@
+companyKey,company,rows,sector,is_tech_pm_employer,inferred,note
+nvidia,NVIDIA,57,hardware/electronics,mixed,known,GPU/AI silicon; also software platform PMs
+netflix,Netflix,30,media/entertainment/publishing,true,known,streaming entertainment; PM roles are software product roles
+anthropic,anthropic,22,software/internet,true,known,AI lab (Claude)
+airwallex,airwallex,21,payments/fintech,true,known,cross-border payments platform
+openai,openai,16,software/internet,true,known,AI lab
+lenovo,Lenovo,14,hardware/electronics,mixed,known,PC OEM; mostly hardware PMs
+coinbase,Coinbase,11,payments/fintech,true,known,crypto exchange
+kforce-technology-staffing,Kforce Technology Staffing,10,staffing/recruiting/agencies,false,known,IT staffing (repost class)
+bny,BNY,8,banking/financial-services,mixed,known,bank; large tech/product org (BNY)
+amazon-web-services-aws,Amazon Web Services (AWS),7,software/internet,true,known,AWS cloud
+talently,Talently,7,staffing/recruiting/agencies,false,pattern,talent/recruiting name; PM rows likely reposts
+okx,okx,6,payments/fintech,true,known,crypto exchange
+trinet,Trinet,6,software/internet,true,known,PEO with SaaS platform (HR)
+oracle,Oracle,6,software/internet,true,known,enterprise software
+eliassen-group,Eliassen Group,6,staffing/recruiting/agencies,false,known,IT staffing/consulting
+brooksource,Brooksource,6,staffing/recruiting/agencies,false,known,IT staffing (Aston Carter/Insight Global style)
+bytedance,bytedance,5,software/internet,true,known,TikTok parent; consumer apps
+google,Google,5,software/internet,true,known,internet giant
+motion-recruitment,Motion Recruitment,5,staffing/recruiting/agencies,false,known,IT staffing
+athenahealth,Athenahealth,5,medical-devices/healthtech-equipment,true,known,EHR/practice SaaS
+vanguard,Vanguard,5,banking/financial-services,mixed,known,asset mgmt; digital product org
+confidential,Confidential,4,unknown,unknown,pattern,confidential employer
+tp-link-usa-corp,tp-link-usa-corp,4,hardware/electronics,mixed,known,networking gear + apps
+trans-union-llc,Trans Union LLC,4,software/internet,mixed,known,credit bureau / data analytics (TransUnion)
+harnham,Harnham,4,staffing/recruiting/agencies,false,known,data/AI recruiting
+webull,Webull,4,payments/fintech,true,known,retail trading platform
+software-guidance-assistance,Software Guidance & Assistance,4,staffing/recruiting/agencies,false,known,SGA IT staffing
+rachio,Rachio,3,hardware/electronics,mixed,known,smart sprinkler IoT + app
+motion-recruitment-partners-llc,"Motion Recruitment Partners, LLC",3,staffing/recruiting/agencies,false,known,IT staffing
+flywire,Flywire,3,payments/fintech,true,known,cross-border payments (edu/healthcare)
+transunion,TransUnion,3,software/internet,mixed,known,credit bureau / data analytics (TransUnion)
+lexisnexis,LexisNexis,3,media/entertainment/publishing,mixed,known,legal/risk info & data (RELX)
+microsoft-corporation,Microsoft Corporation,3,software/internet,true,known,software giant
+ispace-inc,"iSpace, Inc",3,staffing/recruiting/agencies,false,known,IT staffing (GA firm; not lunar ispace)
+microsoft,Microsoft,3,software/internet,true,known,software giant
+randstad-digital,Randstad Digital,3,staffing/recruiting/agencies,false,known,IT staffing (Randstad)
+databricks,Databricks,3,software/internet,true,known,data/AI platform
+mmd-services,MMD Services,3,staffing/recruiting/agencies,false,known,staffing services
+agile-resources-inc,"Agile Resources, Inc.",3,staffing/recruiting/agencies,false,known,IT staffing
+riotgames,riotgames,3,media/entertainment/publishing,true,known,game developer
+theboss-us,TheBoss.us,3,software/internet,unknown,pattern,job board; PM rows likely reposts
+flyra,Flyra,3,unknown,unknown,pattern,no signal
+healerz,healerz,3,medical-devices/healthtech-equipment,unknown,pattern,health name; likely digital health
+success-matcher-recruitment,Success Matcher Recruitment,3,staffing/recruiting/agencies,false,known,recruiting
+hca-healthcare,HCA Healthcare,3,healthcare-providers/payers,mixed,known,hospital operator; large IT&S product org
+genscript,genscript,3,pharma/biotech/life-sciences,false,known,life-science reagents/CRO services
+optomi,Optomi,3,staffing/recruiting/agencies,false,known,IT staffing
+established-search,Established Search,2,staffing/recruiting/agencies,false,known,executive search
+curana-health,Curana Health,2,healthcare-providers/payers,mixed,known,value-based senior care org
+paxos,Paxos,2,payments/fintech,true,known,stablecoin/tokenization
+cypress-hcm,Cypress HCM,2,staffing/recruiting/agencies,false,known,IT staffing
+simplify-alpha,Simplify Alpha™,2,banking/financial-services,unknown,pattern,alpha/quant name; uncertain
+comcate,Comcate,2,software/internet,true,pattern,civic-engagement SaaS (uncertain)
+pulselight,Pulselight,2,unknown,unknown,pattern,no signal
+beacon-biosignals,Beacon Biosignals,2,medical-devices/healthtech-equipment,true,known,EEG neurology AI
+juno-search-partners,Juno Search Partners,2,staffing/recruiting/agencies,false,known,recruiting
+1password,1Password,2,software/internet,true,known,password/security software
+constructor-labs,Constructor Labs,2,software/internet,unknown,pattern,software name; possibly bootcamp
+workiva,Workiva,2,software/internet,true,known,compliance/reporting SaaS
+addepar,Addepar,2,software/internet,true,known,wealth platform (fintech software)
+amazon,Amazon,2,retail-chains/e-commerce-physical,mixed,known,e-comm + AWS conglomerate; most PM roles digital
+midea,midea,2,hardware/electronics,false,known,home appliances
+haier,Haier,2,hardware/electronics,false,known,home appliances
+techtronic-industries,Techtronic Industries,2,hardware/electronics,false,known,power tools (Ryobi/Milwaukee)
+judge-group-inc,"Judge Group, Inc.",2,staffing/recruiting/agencies,false,known,IT staffing/consulting
+supplyhouse,SupplyHouse,2,retail-chains/e-commerce-physical,true,known,plumbing/HVAC e-commerce
+govcio,GovCIO,2,consulting/professional-services,mixed,known,gov IT services contractor
+amazon-web-services-inc,"Amazon Web Services, Inc.",2,software/internet,true,known,AWS cloud
+barclays,Barclays,2,banking/financial-services,mixed,known,bank w/ tech division
+mitchell-martin-inc,"Mitchell Martin, Inc.",2,staffing/recruiting/agencies,false,known,IT/health staffing
+michael-page,Michael Page,2,staffing/recruiting/agencies,false,known,recruiting firm (Page Group)
+fanatics,Fanatics,2,retail-chains/e-commerce-physical,true,known,sports commerce; digital commerce PMs
+bold,Bold,2,unknown,unknown,pattern,ambiguous name
+fuze-health,Fuze Health,2,medical-devices/healthtech-equipment,unknown,pattern,health name; uncertain
+sage,Sage,2,software/internet,true,known,accounting/ERP software
+adp,ADP,2,software/internet,true,known,payroll/HCM SaaS + services
+unitedhealth-group,UnitedHealth Group,2,healthcare-providers/payers,mixed,known,UHC + Optum; large software platform teams
+ibm,IBM,2,software/internet,true,known,enterprise software+services
+procter-gamble,PROCTER & GAMBLE,2,CPG/consumer-goods,false,known,CPG giant
+alined-consulting-group,Alined Consulting Group,2,consulting/professional-services,false,known,IT consulting/staffing
+intellian-technologies,Intellian Technologies,2,hardware/electronics,false,known,satellite antennas
+quest-diagnostics,Quest Diagnostics,2,healthcare-providers/payers,mixed,known,diagnostics lab services; informatics teams
+delta-electronics-americas,Delta Electronics Americas,2,hardware/electronics,false,known,power/thermal electronics
+salesforce,Salesforce,2,software/internet,true,known,CRM SaaS
+aptara-inc,"Aptara, Inc.",2,media/entertainment/publishing,unknown,known,publishing/edtech content services
+affirm,Affirm,2,payments/fintech,true,known,BNPL
+fct,FCT,2,unknown,unknown,pattern,ambiguous acronym
+cisco,Cisco,2,hardware/electronics,mixed,known,networking HW+SW; many software PM roles
+celerdata,CelerData,2,software/internet,true,known,analytics database (StarRocks)
+interra-health,Interra Health,2,medical-devices/healthtech-equipment,unknown,pattern,wellness/health services (name)
+recidiviz,Recidiviz,2,software/internet,true,known,criminal-justice data platform (nonprofit)
+outscout,OutScout,2,staffing/recruiting/agencies,false,known,tech recruiting
+finite-state,Finite State,2,software/internet,true,known,IoT/OT security
+martyn-bassett-associates,Martyn Bassett Associates,2,staffing/recruiting/agencies,false,known,tech recruiting (Toronto)
+stealth-startup,Stealth Startup,2,software/internet,unknown,pattern,stealth employer; likely tech startup
+housecall-pro,Housecall Pro,2,software/internet,true,known,home-services SaaS
+penn-interactive-ventures,Penn Interactive Ventures,2,media/entertainment/publishing,true,known,sportsbook/interactive gaming (ESPN Bet)
+obin-ai,Obin AI,2,software/internet,true,pattern,AI startup (name)
+verisk,Verisk,2,software/internet,mixed,known,insurance data analytics
+caselle,Caselle,2,software/internet,true,known,local-government software
+finario,Finario,2,software/internet,true,known,financial planning software (fintech SaaS)
+blackrock,BlackRock,2,banking/financial-services,mixed,known,asset mgmt; Aladdin software platform
+pi-ata-rent,Piñata Rent,2,software/internet,true,known,renter-rewards fintech/proptech app
+mattermore,MatterMore,2,unknown,unknown,pattern,no signal
+ac-lion-digital-executive-search,AC Lion Digital Executive Search,2,staffing/recruiting/agencies,false,known,executive search
+digital-harbor-inc,"DIGITAL HARBOR, Inc.",2,software/internet,true,known,risk/compliance software
+a-vinyl-bar-in-shibuya,a vinyl bar in shibuya,2,restaurants/hospitality,false,pattern,bar; PM rows are almost certainly spam/artifacts
+servicenow,ServiceNow,2,software/internet,true,known,workflow SaaS
+xenon-arc,Xenon arc,2,software/internet,mixed,known,B2B digital commerce platform for industrials
+the-sage-group,The Sage Group,2,staffing/recruiting/agencies,false,known,recruiting
+talent-software-services,TALENT Software Services,2,staffing/recruiting/agencies,false,known,IT staffing
+w-talent,W Talent,2,staffing/recruiting/agencies,false,known,recruiting
+outdoor-holding-company,Outdoor Holding Company,2,unknown,unknown,pattern,vague name
+jsr-tech-consulting,JSR Tech Consulting,2,consulting/professional-services,false,known,IT consulting
+epson-america-inc,"Epson America, Inc.",2,hardware/electronics,mixed,known,printers/imaging; some software
+early-warning-services-llc,"Early Warning Services, LLC",2,payments/fintech,true,known,Zelle operator (bank-owned fintech)
+global-partners,Global Partners,2,energy/utilities,false,known,fuel distribution / convenience stores
+techno-comp-inc,"Techno-Comp, Inc.",2,staffing/recruiting/agencies,false,known,IT staffing
+caci-international-inc,CACI International Inc,2,consulting/professional-services,mixed,known,defense/gov IT services
+a-o-smith,A.O. Smith,2,manufacturing/industrial,false,known,water heaters
+apex-systems,Apex Systems,2,staffing/recruiting/agencies,false,known,IT staffing (ASGN)
+photon,Photon,2,consulting/professional-services,mixed,known,digital agency / IT consulting
+infor,Infor,2,software/internet,true,known,ERP software
+j-p-morgan,J.P. Morgan,2,banking/financial-services,mixed,known,bank; business PMs AND software/PayTech PMs
+avis-budget-group,Avis Budget Group,2,travel,mixed,known,car rental; app/digital PMs exist
+iris-software-inc,"IRIS Software, Inc.",2,staffing/recruiting/agencies,false,known,IT staffing (NJ; not UK IRIS software)
+yibi-group-global-manufacturing-partner-for-luxury-jewelry-leather-goods-hardware,Yibi Group | Global Manufacturing Partner for Luxury Jewelry & Leather Goods Hardware,2,manufacturing/industrial,false,known,luxury jewelry/leather hardware mfg
+epic-placements,Epic Placements,2,staffing/recruiting/agencies,false,known,recruiting
+new-york-technology-partners,New York Technology Partners,2,staffing/recruiting/agencies,false,known,IT staffing
+insight-global,Insight Global,2,staffing/recruiting/agencies,false,known,staffing repost class; real employer unknown
+kanini,KANINI,2,consulting/professional-services,mixed,known,software product engineering services
+xiaohongshu,Xiaohongshu,2,software/internet,true,known,RED social-commerce app
+robots-and-pencils,Robots and Pencils,1,consulting/professional-services,mixed,known,app development consultancy
+lastpass,LastPass,1,software/internet,true,known,password/security software
+dataworks,Dataworks,1,software/internet,unknown,pattern,data software name
+boulevard,Boulevard,1,software/internet,true,known,spa/salon SaaS
+pantheon-united-states-of-america-remote,Pantheon - United States of America Remote,1,software/internet,true,known,web platform (Pantheon)
+pplsi,PPLSI,1,consulting/professional-services,mixed,known,LegalShield legal service plans
+vanta,Vanta,1,software/internet,true,known,compliance SaaS
+prizepicks,PrizePicks,1,media/entertainment/publishing,true,known,daily fantasy sports app
+spectro-cloud,Spectro Cloud,1,software/internet,true,known,Kubernetes management
+rocket-companies,Rocket Companies,1,banking/financial-services,true,known,mortgage fintech (Quicken/Rocket); large software org
+smile-digital-health,Smile Digital Health,1,medical-devices/healthtech-equipment,true,known,FHIR health data platform
+samsara,Samsara,1,software/internet,mixed,known,IoT telematics platform (HW+SW)
+sun-king,Sun King,1,energy/utilities,mixed,known,off-grid solar devices + PAYG software
+aidoos,Aidoos,1,software/internet,unknown,pattern,software services name
+recruiting-from-scratch,Recruiting from Scratch,1,staffing/recruiting/agencies,false,known,recruiting
+fluxon,Fluxon,1,consulting/professional-services,mixed,known,software product studio
+blue-rose-research,Blue Rose Research,1,consulting/professional-services,false,known,political research firm
+qase,Qase,1,software/internet,true,known,test management SaaS
+the-art-of-education,The Art of Education,1,education/edtech,mixed,known,online teacher PD
+bnberry,Bnberry,1,software/internet,unknown,pattern,likely vacation-rental SaaS (name)
+baylor-genetics,Baylor Genetics,1,pharma/biotech/life-sciences,mixed,known,clinical genetics diagnostics
+autonation-mobile-service,AutoNation Mobile Service,1,retail-chains/e-commerce-physical,mixed,known,auto dealer group (mobile svc); digital teams
+openlane,Openlane,1,software/internet,true,known,digital auto-auction marketplace
+teachable,Teachable,1,education/edtech,true,known,course-platform SaaS (Hotmart)
+digible-inc,Digible Inc,1,consulting/professional-services,mixed,known,mortgage digital marketing agency
+warner-music,Warner Music,1,media/entertainment/publishing,mixed,known,music label; digital product teams exist
+virtual-vocations-inc,Virtual Vocations Inc,1,software/internet,unknown,pattern,job board; reposts likely
+rainfocus,Rainfocus,1,software/internet,true,known,event SaaS
+starrez,Starrez,1,software/internet,true,known,campus housing SaaS
+zip-co-limited,Zip Co Limited,1,payments/fintech,true,known,BNPL
+veriff,Veriff,1,software/internet,true,known,identity verification
+senior-software-engineer-typescript-backend-ai-ml,Senior Software Engineer (Typescript / Backend) - AI/ML,1,unknown,unknown,pattern,"job-title artifact (arbeitnow), not a real company"
+ss-c,SS&C,1,software/internet,true,known,fund accounting software+services
+minerva-project-inc,"Minerva Project, Inc.",1,education/edtech,true,known,university platform
+veeam-software,Veeam Software,1,software/internet,true,known,data protection software
+humana,Humana,1,healthcare-providers/payers,mixed,known,payer; digital platform teams
+cimpress,Cimpress,1,retail-chains/e-commerce-physical,mixed,known,mass-customization printing e-comm (Vistaprint)
+massmutual-ventures,MassMutual Ventures,1,banking/financial-services,unknown,known,corporate VC arm
+cvs-health,CVS Health,1,healthcare-providers/payers,mixed,known,pharmacy + payer; digital teams
+committee-for-children,Committee for Children,1,education/edtech,mixed,known,SEL curriculum nonprofit
+snapsheet,Snapsheet,1,software/internet,true,known,insurtech claims SaaS
+litify,Litify,1,software/internet,true,known,legal SaaS
+gitlab,GitLab,1,software/internet,true,known,DevOps platform
+strategic-education-inc,"Strategic Education, Inc.",1,education/edtech,mixed,known,for-profit universities (Capella/UOPX)
+coats,Coats,1,manufacturing/industrial,false,known,industrial thread
+redwood-logistics,Redwood Logistics,1,logistics/shipping,mixed,known,3PL with tech platform
+jobicy,Jobicy,1,software/internet,unknown,pattern,job board; PM rows likely reposts
+ascertain,Ascertain,1,unknown,unknown,pattern,no signal
+virtuozzo,Virtuozzo,1,software/internet,true,known,cloud/virtualization software
+fluence,Fluence,1,energy/utilities,mixed,known,battery storage + EMS software
+euronet-worldwide-inc,"Euronet Worldwide, Inc.",1,payments/fintech,true,known,payments processing network
+rentvine,Rentvine,1,software/internet,true,known,property mgmt SaaS
+slate-auto,Slate Auto,1,automotive/aerospace/defense,mixed,known,EV startup (Bezos-backed)
+lively-inc,"Lively, Inc.",1,payments/fintech,true,known,HSA fintech
+spotme,SpotMe,1,software/internet,true,known,event engagement app
+veeva-systems-inc,"Veeva Systems, Inc.",1,software/internet,true,known,life-sciences SaaS
+steadily-insurance-company,Steadily Insurance Company,1,insurance,true,known,landlord insurtech
+af-group,AF - Group,1,insurance,mixed,known,workers-comp insurer
+akamai-career-site,Akamai Career Site,1,software/internet,true,known,CDN/security (careers alias)
+infuse,INFUSE,1,consulting/professional-services,mixed,known,demand-gen marketing agency
+collectors,Collectors,1,retail-chains/e-commerce-physical,mixed,known,collectibles grading/marketplace (PSA)
+dandy,Dandy,1,medical-devices/healthtech-equipment,mixed,known,digital dentistry (3D printing)
+akamai,Akamai,1,software/internet,true,known,CDN/security
+umr,UMR,1,healthcare-providers/payers,mixed,known,UnitedHealthcare TPA
+vida-health,Vida Health,1,medical-devices/healthtech-equipment,true,known,chronic-care digital health
+euronet,Euronet,1,payments/fintech,true,known,payments processing network
+modivcare,ModivCare,1,healthcare-providers/payers,mixed,known,NEMT/care logistics services
+upwork,Upwork,1,software/internet,true,known,freelance marketplace
+te-connectivity-ltd,TE Connectivity Ltd.,1,manufacturing/industrial,false,known,connectors/sensors
+finboa-inc,FINBOA Inc,1,software/internet,true,known,banking back-office SaaS
+medela,Medela,1,medical-devices/healthtech-equipment,false,known,medical devices (breast pumps/suction)
+watchmaker-genomics,Watchmaker Genomics,1,pharma/biotech/life-sciences,false,known,genomics enzymes
+first-american-financial-corporation,First American Financial Corporation,1,insurance,mixed,known,title insurance + property data
+ziprecruiter,ZipRecruiter,1,software/internet,true,known,job marketplace; real software product org
+the-realreal,The RealReal,1,retail-chains/e-commerce-physical,true,known,luxury resale marketplace
+pinterest,Pinterest,1,software/internet,true,known,social platform
+circle,Circle,1,payments/fintech,true,known,USDC stablecoin issuer
+tp-link,TP-Link,1,hardware/electronics,mixed,known,networking gear + apps
+par-technology,PAR Technology,1,software/internet,mixed,known,restaurant POS (HW+SaaS)
+logicmonitor,LogicMonitor,1,software/internet,true,known,observability SaaS
+lyft,Lyft,1,software/internet,true,known,ride-hailing marketplace
+vits-consulting-corp,VITS Consulting Corp,1,consulting/professional-services,false,known,IT consulting
+micron-technology-inc,"Micron Technology, Inc.",1,hardware/electronics,mixed,known,memory chips; mostly HW PMs
+waters-corporation,Waters Corporation,1,medical-devices/healthtech-equipment,false,known,analytical lab instruments
+grubhub,Grubhub,1,software/internet,true,known,food-delivery marketplace
+amazon-development-center-u-s-inc,"Amazon Development Center U.S., Inc.",1,software/internet,true,known,Amazon tech entity
+amazon-data-services-inc,"Amazon Data Services, Inc.",1,software/internet,true,known,AWS infrastructure entity
+beazley-security,Beazley Security,1,insurance,mixed,known,insurer's cyber services arm
+crypto-com,CRYPTO.com,1,payments/fintech,true,known,crypto platform
+skillable,Skillable,1,software/internet,true,known,IT labs SaaS
+domaintools,DomainTools,1,software/internet,true,known,threat intel
+lumen-solutions-group-inc,Lumen Solutions Group Inc.,1,consulting/professional-services,false,known,IT services (not Lumen telecom)
+sapience-ai-corporation,Sapience AI Corporation,1,software/internet,true,pattern,AI in name; startup
+zeitview,Zeitview,1,software/internet,true,known,drone/aerial inspection AI
+xometry,Xometry,1,software/internet,true,known,on-demand manufacturing marketplace
+autonation,AutoNation,1,retail-chains/e-commerce-physical,mixed,known,auto dealer group; digital retail teams
+intermountain-health,Intermountain Health,1,healthcare-providers/payers,mixed,known,health system; digital teams
+pitney-bowes,Pitney Bowes,1,logistics/shipping,mixed,known,shipping/postage technology
+nutanix,Nutanix,1,software/internet,true,known,cloud infra
+fetch-package,Fetch Package,1,logistics/shipping,mixed,known,package management services for multifamily
+cancer-iq,Cancer IQ,1,medical-devices/healthtech-equipment,true,known,cancer risk SaaS
+mclane-company,McLane Company,1,logistics/shipping,false,known,wholesale distributor (Berkshire)
+hopper,Hopper,1,travel,true,known,travel booking/fintech app
+g3-business-services-llc,G3 Business Services LLC,1,consulting/professional-services,unknown,pattern,business services (name)
+lpl-financial,LPL Financial,1,banking/financial-services,mixed,known,broker-dealer/RIA
+celigo,Celigo,1,software/internet,true,known,iPaaS
+mercer-advisors,Mercer Advisors,1,banking/financial-services,mixed,known,wealth management
+critical-river-inc,"Critical River, Inc.",1,consulting/professional-services,false,known,IT consulting
+icube-solutions,iCUBE Solutions,1,consulting/professional-services,false,known,IT services
+doordash,DoorDash,1,software/internet,true,known,delivery marketplace
+arctic-wolf-networks,Arctic Wolf Networks,1,software/internet,true,known,security (MDR)
+northwestern-memorial-hospital,Northwestern Memorial Hospital,1,healthcare-providers/payers,mixed,known,academic medical center; digital teams
+kualico,KualiCo,1,software/internet,true,known,higher-ed SaaS (Kuali)
+torq,Torq,1,software/internet,true,known,security automation
+steps-talent-llc,"STEPS TALENT, LLC",1,staffing/recruiting/agencies,false,known,staffing
+general-motors,General Motors,1,automotive/aerospace/defense,mixed,known,automaker; software platforms (Ultifi/OnStar)
+clickhouse,ClickHouse,1,software/internet,true,known,database
+stream,Stream,1,software/internet,true,known,chat/activity SDKs
+prime-video-amp-amazon-mgm-studios,Prime Video &amp; Amazon MGM Studios,1,media/entertainment/publishing,true,known,Amazon streaming/studios; digital PM roles
+clean-harbors,Clean Harbors,1,energy/utilities,mixed,known,environmental/hazmat services
+6sense,6sense,1,software/internet,true,known,B2B marketing SaaS
+smartsheet,Smartsheet,1,software/internet,true,known,work management SaaS
+align-executive-search,ALIGN Executive Search,1,staffing/recruiting/agencies,false,known,executive search
+frank-darling,Frank Darling,1,retail-chains/e-commerce-physical,mixed,known,DTC jewelry e-comm
+forerunner,FORERUNNER,1,software/internet,true,known,flood-risk mapping SaaS
+bosch,Bosch,1,manufacturing/industrial,mixed,known,diversified industrial/auto supplier; software divisions
+amazon-kuiper-commercial-services-llc,Amazon Kuiper Commercial Services LLC,1,telecom,mixed,known,Project Kuiper LEO satellite broadband
+steps-talent,STEPS Talent,1,staffing/recruiting/agencies,false,known,staffing
+aalberts-integrated-piping-systems,Aalberts integrated piping systems,1,manufacturing/industrial,false,known,piping systems manufacturer
+kpg99-inc,KPG99 INC,1,staffing/recruiting/agencies,false,known,IT staffing
+korn-ferry,Korn Ferry,1,consulting/professional-services,false,known,leadership consulting/recruiting
+zaddy-solutions,Zaddy Solutions,1,consulting/professional-services,unknown,pattern,services name; likely IT services
+atrium,Atrium,1,unknown,unknown,pattern,ambiguous (Atrium staffing vs legal tech)
+specialty-capital,Specialty Capital,1,banking/financial-services,unknown,pattern,finance name
+group-1001,Group 1001,1,insurance,mixed,known,insurance holding (Clearcover insurtech)
+coforge,Coforge,1,consulting/professional-services,mixed,known,IT services (ex-NIIT)
+the-caler-group,The Caler Group,1,staffing/recruiting/agencies,false,known,recruiting
+epm-scientific,EPM Scientific,1,staffing/recruiting/agencies,false,known,life-sciences recruiting
+modesens,ModeSens,1,software/internet,true,known,fashion shopping aggregator
+pts-advance,PTS Advance,1,staffing/recruiting/agencies,false,known,energy/engineering staffing
+seaglass-it,SeaGlass IT,1,consulting/professional-services,false,known,IT services
+stealth-ai-startup,Stealth AI Startup,1,software/internet,true,pattern,stealth AI startup (name)
+media-recruiting-group,Media Recruiting Group,1,staffing/recruiting/agencies,false,known,media recruiting
+reprotech,REPROTECH®,1,pharma/biotech/life-sciences,false,known,reproductive genetics services
+incedo-inc,Incedo Inc.,1,consulting/professional-services,mixed,known,IT services
+wrike,Wrike,1,software/internet,true,known,work management SaaS
+semify,Semify,1,consulting/professional-services,mixed,known,digital marketing services
+skylight,Skylight,1,unknown,unknown,pattern,ambiguous
+foodsmart,Foodsmart,1,medical-devices/healthtech-equipment,true,known,food-as-medicine digital nutrition care
+give-interactive,Give Interactive,1,software/internet,unknown,pattern,interactive/digital agency name
+smartly,Smartly,1,software/internet,true,pattern,likely Smartly.io ad automation
+ramp-talent,Ramp Talent,1,staffing/recruiting/agencies,false,known,recruiting arm
+snapcode-inc,SnapCode Inc,1,software/internet,unknown,pattern,software name
+hexacorp,Hexacorp,1,consulting/professional-services,false,known,IT services
+agility-partners,Agility Partners,1,staffing/recruiting/agencies,false,known,IT staffing
+imedview-inc,"Imedview, Inc",1,medical-devices/healthtech-equipment,unknown,pattern,health imaging name
+google-deepmind,Google DeepMind,1,software/internet,true,known,AI lab
+uber,Uber,1,software/internet,true,known,mobility/delivery marketplace
+luxer-one,Luxer One®,1,hardware/electronics,mixed,known,package lockers + SaaS
+deloitte,Deloitte,1,consulting/professional-services,mixed,known,Big 4; digital/product consulting roles
+kong,KONG,1,software/internet,true,known,API platform
+dealeron-inc,"DealerOn, Inc.",1,software/internet,true,known,auto-dealer marketing SaaS
+northwestern-medicine,Northwestern Medicine,1,healthcare-providers/payers,mixed,known,academic medical center; digital teams
+smb-recruiting,SMB Recruiting,1,staffing/recruiting/agencies,false,known,recruiting
+oura,oura,1,hardware/electronics,mixed,known,health wearable + app/data
+venture-up,Venture Up,1,staffing/recruiting/agencies,false,pattern,staffing (name)
+taxo,TAXO,1,software/internet,unknown,pattern,tax-automation name; uncertain
+amazon-com-services-llc,Amazon.com Services LLC,1,retail-chains/e-commerce-physical,mixed,known,Amazon core employment entity
+hudson-talent-solutions,Hudson Talent Solutions,1,staffing/recruiting/agencies,false,known,staffing
+penn-medicine,Penn Medicine,1,healthcare-providers/payers,mixed,known,academic medical center; digital teams
+rocketrez-inc,RocketRez Inc,1,software/internet,true,known,attractions ticketing SaaS
+integrichain,IntegriChain,1,software/internet,true,known,pharma commercial data SaaS
+accelerate-learning-inc,Accelerate Learning Inc.,1,education/edtech,mixed,known,STEM curriculum (digital)
+alianza-inc,"Alianza, Inc.",1,software/internet,true,known,cloud communications SaaS
+act,ACT,1,education/edtech,mixed,known,ACT testing org; digital products
+built-technologies,Built Technologies,1,software/internet,true,known,construction lending SaaS
+oportun,Oportun,1,banking/financial-services,true,known,consumer fintech lender
+thyme-care,Thyme Care,1,healthcare-providers/payers,mixed,known,cancer care navigation services
+genesis10,Genesis10,1,staffing/recruiting/agencies,false,known,IT staffing
+cyberobotix,Cyberobotix,1,hardware/electronics,unknown,pattern,robotics name
+everpure-inc,"Everpure, Inc.",1,manufacturing/industrial,false,known,water filtration systems
+petadata,PETADATA,1,consulting/professional-services,false,known,data analytics services
+mroads,MRoads,1,software/internet,unknown,pattern,HR/interview tech (name)
+ad-hoc,Ad Hoc,1,consulting/professional-services,true,known,gov digital services (Ad Hoc LLC)
+wood-mackenzie,Wood Mackenzie,1,consulting/professional-services,mixed,known,energy research/data
+seven-starling,Seven Starling,1,medical-devices/healthtech-equipment,true,known,maternal mental health digital care
+cobalt,Cobalt,1,software/internet,true,pattern,pentest security (likely cobalt.io)
+nextpower,Nextpower,1,energy/utilities,unknown,pattern,solar/energy name
+lattice,Lattice,1,software/internet,true,known,HR SaaS
+faradayfuture,faradayfuture,1,automotive/aerospace/defense,mixed,known,EV startup
+vesync,VeSync,1,hardware/electronics,mixed,known,smart-home devices (Levoit/Cosori) + app
+it-supply-corp-erp,IT Supply Corp & ERP,1,consulting/professional-services,unknown,pattern,IT services (name)
+joyson-safety-systems,Joyson Safety Systems,1,automotive/aerospace/defense,false,known,auto safety systems mfg
+cogitativo,Cogitativo,1,consulting/professional-services,mixed,known,healthcare data science services
+capital-one,Capital One,1,banking/financial-services,mixed,known,tech-forward bank; many software PMs
+crisis-prevention-institute,Crisis Prevention Institute,1,education/edtech,mixed,known,de-escalation training org
+abacus-insights,Abacus Insights,1,medical-devices/healthtech-equipment,true,known,healthcare data platform
+salv,Salv,1,software/internet,true,known,fintech AML SaaS
+cme-corp,CME Corp.,1,unknown,unknown,pattern,ambiguous (not necessarily CME Group)
+wheelhouse,Wheelhouse,1,software/internet,unknown,pattern,analytics name; uncertain
+prefect,Prefect,1,software/internet,true,known,data orchestration
+structured,Structured,1,software/internet,unknown,pattern,likely app/software (name)
+may-mobility,May Mobility,1,automotive/aerospace/defense,mixed,known,autonomous shuttles
+tucuvi,Tucuvi,1,medical-devices/healthtech-equipment,true,known,clinical voice AI (EU)
+redfish-recruiting,Redfish Recruiting,1,staffing/recruiting/agencies,false,known,recruiting
+hour-consulting,Hour Consulting,1,consulting/professional-services,false,known,consulting
+spellbook,Spellbook,1,software/internet,true,known,legal AI software
+kimaru,Kimaru,1,staffing/recruiting/agencies,false,known,recruiting
+kimaru-talent,KIMARU Talent,1,staffing/recruiting/agencies,false,known,recruiting
+creative-people-inc,Creative People Inc,1,staffing/recruiting/agencies,false,known,creative staffing
+rockstar,Rockstar,1,media/entertainment/publishing,unknown,pattern,ambiguous; likely Rockstar Games (interactive entertainment)
+chalice,Chalice,1,software/internet,unknown,pattern,adtech/analytics name; uncertain
+weaviate,Weaviate,1,software/internet,true,known,vector database
+cohere-health,Cohere Health,1,medical-devices/healthtech-equipment,true,known,prior-auth healthcare SaaS
+seen,Seen.,1,unknown,unknown,pattern,ambiguous
+oxenham-group,Oxenham Group,1,staffing/recruiting/agencies,false,known,executive search
+fintech-executive-search-consultants,Fintech Executive Search Consultants,1,staffing/recruiting/agencies,false,known,fintech executive search
+driftrock,Driftrock,1,software/internet,true,known,ad/sales marketing SaaS
+brighthire,BrightHire,1,software/internet,true,known,interview intelligence SaaS
+1872-consulting,1872 Consulting,1,staffing/recruiting/agencies,false,known,recruiting
+archive-resale,Archive Resale,1,software/internet,true,pattern,resale commerce tech (name)
+ruby-labs,Ruby Labs,1,software/internet,true,known,consumer app startup studio
+higher-people,Higher People,1,staffing/recruiting/agencies,false,known,recruiting
+fabulous-inc,Fabulous Inc,1,software/internet,true,pattern,behavioral-science app (likely The Fabulous)
+eli-inc,ELI Inc,1,unknown,unknown,pattern,no signal
+localstack-inc,LocalStack Inc,1,software/internet,true,known,cloud dev tooling
+snoutplans,Snoutplans,1,unknown,unknown,pattern,pet-related name
+viseven,Viseven,1,consulting/professional-services,mixed,known,pharma digital content agency
+hansell-tierney,Hansell Tierney,1,staffing/recruiting/agencies,false,known,recruiting (Seattle)
+hire-level-consulting-inc,Hire Level Consulting Inc,1,staffing/recruiting/agencies,false,known,recruiting
+seattle-corporate-search,Seattle Corporate Search,1,staffing/recruiting/agencies,false,known,executive search
+wand-corporation,WAND Corporation,1,software/internet,mixed,known,restaurant digital signage (HW+SW)
+1001-amgen-inc,1001 Amgen Inc.,1,pharma/biotech/life-sciences,mixed,known,biopharma; mostly brand/business PMs
+axon-networks,AXON Networks,1,software/internet,unknown,pattern,networking name (not Axon tasers)
+genentech,Genentech,1,pharma/biotech/life-sciences,mixed,known,"biopharma; mostly business PMs, some digital"
+alternative-payments,Alternative Payments,1,payments/fintech,true,pattern,payments (name)
+clinically-ai,Clinically AI,1,medical-devices/healthtech-equipment,true,pattern,healthcare AI (name)
+archive-home,Archive Home,1,retail-chains/e-commerce-physical,unknown,pattern,home goods name; likely resale
+brigit,Brigit,1,payments/fintech,true,known,consumer finance app
+the-people-brand,The People Brand,1,consulting/professional-services,false,known,branding/marketing services
+waystation-ai,Waystation AI,1,software/internet,true,pattern,AI startup (name)
+epsilon-strategy-insights,Epsilon Strategy & Insights,1,consulting/professional-services,unknown,pattern,strategy/research name
+uare-ai,Uare.ai,1,software/internet,true,pattern,AI startup (name)
+impact-scale,Impact Scale,1,unknown,unknown,pattern,no signal
+range,Range,1,unknown,unknown,pattern,ambiguous (fintech app or team app)
+ditto,Ditto,1,software/internet,true,known,edge sync SDKs
+bazaarvoice,Bazaarvoice,1,software/internet,true,known,reviews/UGC SaaS
+goanimate,GoAnimate,1,software/internet,true,known,animation SaaS (Vyond)
+mural-group,Mural Group,1,software/internet,mixed,pattern,likely Mural whiteboard SaaS (or agency)
+aaa,AAA,1,insurance,mixed,known,auto club/insurer federation; digital org
+fingerpaint,Fingerpaint,1,consulting/professional-services,mixed,known,healthcare marketing agency
+imply,Imply,1,software/internet,true,known,Druid analytics
+qualio,Qualio,1,software/internet,true,known,life-sciences QMS SaaS
+canary-technologies,Canary Technologies,1,software/internet,true,known,hotel tech SaaS
+payoneer,Payoneer,1,payments/fintech,true,known,B2B cross-border payments
+snout,Snout,1,unknown,unknown,pattern,pet-related name
+vorys-sater-seymour-and-pease-llp,"Vorys, Sater, Seymour and Pease LLP",1,consulting/professional-services,false,known,law firm
+osteocentric-technologies,OsteoCentric Technologies,1,medical-devices/healthtech-equipment,false,known,orthopedic devices
+harrison-clarke,Harrison Clarke,1,staffing/recruiting/agencies,false,known,tech recruiting
+supplyhouse-com,SupplyHouse.com,1,retail-chains/e-commerce-physical,true,known,plumbing/HVAC e-commerce
+bobtail,Bobtail,1,payments/fintech,true,known,freight payments/factoring
+tempo-communications,Tempo Communications,1,telecom,unknown,pattern,comms field services (uncertain)
+siemens,Siemens,1,manufacturing/industrial,mixed,known,industrial giant; large software arm
+eagleview,EagleView,1,software/internet,true,known,geospatial imagery analytics
+datacore-france,DataCore France,1,software/internet,true,known,storage software (FR entity)
+squarespace,Squarespace,1,software/internet,true,known,website builder SaaS
+smithrx,SmithRx,1,healthcare-providers/payers,true,known,digital PBM
+purple-squirrel-enterprises,Purple Squirrel Enterprises,1,staffing/recruiting/agencies,false,known,recruiting
+advancedmd,AdvancedMD,1,medical-devices/healthtech-equipment,true,known,practice EHR SaaS
+akamai-technologies,Akamai Technologies,1,software/internet,true,known,CDN/security
+tenna,Tenna,1,software/internet,mixed,known,construction IoT SaaS
+vehicle-service-group,Vehicle Service Group,1,manufacturing/industrial,false,known,vehicle lifts manufacturer
+transgrid-energy,TransGrid Energy,1,energy/utilities,unknown,pattern,energy name
+speridian-technologies,Speridian Technologies,1,consulting/professional-services,false,known,IT services
+autodesk,Autodesk,1,software/internet,true,known,design software
+kelly-services,Kelly Services,1,staffing/recruiting/agencies,false,known,staffing
+code-and-theory,Code and Theory,1,consulting/professional-services,mixed,known,digital agency
+motional,Motional,1,automotive/aerospace/defense,mixed,known,autonomous vehicles (Hyundai/Aptiv)
+atlassian,Atlassian,1,software/internet,true,known,dev/collab software
+perry-weather,Perry Weather,1,software/internet,true,known,weather safety SaaS/IoT
+tko,TKO,1,media/entertainment/publishing,mixed,known,UFC/WWE owner; digital teams exist
+ensemble-health-partners,Ensemble Health Partners,1,healthcare-providers/payers,mixed,known,revenue-cycle services
+innovid,Innovid,1,software/internet,true,known,ad analytics SaaS
+ambyint,Ambyint,1,energy/utilities,mixed,known,oilfield AI/optimization
+jpmorganchase,JPMorganChase,1,banking/financial-services,mixed,known,bank; business PMs AND software/PayTech PMs
+powerschool,PowerSchool,1,education/edtech,true,known,K-12 SIS SaaS
+kds-strategic-search-group,KDS Strategic Search Group,1,staffing/recruiting/agencies,false,known,recruiting
+jcw-group,JCW Group,1,staffing/recruiting/agencies,false,known,finance/tech recruiting
+biotalent,BioTalent,1,staffing/recruiting/agencies,false,known,life-sciences staffing
+ibs-software,IBS Software,1,software/internet,true,known,travel SaaS
+sterling-capital-management-llc,Sterling Capital Management LLC,1,banking/financial-services,mixed,known,asset management
+jobot,Jobot,1,staffing/recruiting/agencies,false,known,staffing
+irys,Irys,1,software/internet,unknown,pattern,data/web3 (uncertain)
+oakridge-staffing,Oakridge Staffing,1,staffing/recruiting/agencies,false,known,staffing
+fild-search-llc,"FILD Search, LLC",1,staffing/recruiting/agencies,false,known,recruiting
+producto,Producto,1,consulting/professional-services,unknown,pattern,product services name; uncertain
+triple-whale,Triple Whale,1,software/internet,true,known,e-comm analytics
+aiaec,Aiaec,1,unknown,unknown,pattern,no signal
+teladoc-health,Teladoc Health,1,healthcare-providers/payers,mixed,known,telehealth provider; digital product org
+deepgram,Deepgram,1,software/internet,true,known,speech AI
+shutterstock,Shutterstock,1,media/entertainment/publishing,true,known,stock imagery marketplace
+paessler-gmbh,Paessler GmbH,1,software/internet,true,known,PRTG monitoring software
+office-of-technology-and-innovation,Office of Technology and Innovation,1,government/public-sector,mixed,known,NYC government tech agency
+order-co,Order.co,1,software/internet,true,known,restaurant procurement SaaS
+grainger,Grainger,1,retail-chains/e-commerce-physical,mixed,known,industrial MRO distributor; strong e-comm/digital org
+applied-systems,Applied Systems,1,software/internet,true,known,insurance agency SaaS
+sharp-performance,Sharp Performance,1,unknown,unknown,pattern,no signal
+indeed,Indeed,1,software/internet,true,known,job marketplace; real software product org
+courier-health,Courier Health,1,medical-devices/healthtech-equipment,true,known,clinical trial supply SaaS
+acumatica,Acumatica,1,software/internet,true,known,ERP SaaS
+achieve,Achieve,1,banking/financial-services,mixed,known,digital lender (debt consolidation)
+pwc,PwC,1,consulting/professional-services,mixed,known,Big 4; digital/product consulting roles
+marketsphere-unclaimed-property-specialists,MarketSphere Unclaimed Property Specialists,1,consulting/professional-services,false,known,unclaimed property services
+rapid7,Rapid7,1,software/internet,true,known,security software
+techbootcamp-com,TechBootcamp.com,1,education/edtech,unknown,pattern,bootcamp name (tech education)
+zeta-global,Zeta Global,1,software/internet,true,known,marketing SaaS
+todaytix-group,TodayTix Group,1,media/entertainment/publishing,true,known,theater ticketing app
+yext,Yext,1,software/internet,true,known,search SaaS
+splitero,Splitero,1,payments/fintech,mixed,known,legal-fee financing fintech
+mattson-technology,Mattson Technology,1,hardware/electronics,false,known,semiconductor fab equipment
+bitdeer-technologies-group,Bitdeer Technologies Group,1,payments/fintech,mixed,known,crypto mining/cloud
+hisense-usa,Hisense USA,1,hardware/electronics,mixed,known,TVs/appliances; smart TV software
+omnivision,OmniVision,1,hardware/electronics,mixed,known,image sensors (chips)
+skyworth,Skyworth,1,hardware/electronics,mixed,known,TVs/electronics
+carina,Carina,1,unknown,unknown,pattern,no signal
+ad-hoc-llc,Ad Hoc LLC,1,consulting/professional-services,true,known,gov digital services (Ad Hoc LLC)
+outside,Outside,1,media/entertainment/publishing,mixed,known,outdoor media/publishing (Outside Inc)
+hug,HUG,1,unknown,unknown,pattern,no signal
+wellinks-inc,"Wellinks, Inc.",1,medical-devices/healthtech-equipment,unknown,pattern,MSK/PT digital health (name)
+eleks,Eleks,1,consulting/professional-services,mixed,known,software engineering firm
+united-software-group,United Software Group,1,staffing/recruiting/agencies,false,known,IT staffing
+empower-annuity-insurance-company-of-america,Empower Annuity Insurance Company of America,1,insurance,mixed,known,Empower retirement; big digital org
+bask-health,Bask Health,1,medical-devices/healthtech-equipment,true,pattern,digital health (name)
+inficare,Inficare,1,consulting/professional-services,false,known,IT services
+echo-it-solutions,Echo IT Solutions,1,consulting/professional-services,false,known,IT services
+procyon-ts,Procyon TS,1,consulting/professional-services,false,known,IT services
+lineten,Lineten,1,software/internet,unknown,pattern,events software (uncertain)
+nash,Nash,1,software/internet,true,known,gig-workforce ops platform
+wpp,Wpp,1,consulting/professional-services,mixed,known,ad agency holding company
+jd-com,JD.com,1,retail-chains/e-commerce-physical,mixed,known,e-commerce/logistics giant (JD.com)
+united-imaging,United Imaging,1,medical-devices/healthtech-equipment,mixed,known,medical imaging equipment + AI
+vsolvit,VSolvit,1,consulting/professional-services,false,known,IT services
+stord,Stord,1,logistics/shipping,mixed,known,tech-enabled 3PL fulfillment
+edify-technologies-inc,"Edify Technologies, Inc.",1,software/internet,unknown,pattern,likely contact-center SaaS (uncertain)
+horizontal-talent,Horizontal Talent,1,staffing/recruiting/agencies,false,known,staffing
+m9-solutions,M9 Solutions,1,consulting/professional-services,mixed,known,IT/healthcare IT consulting
+viasat,viasat,1,telecom,mixed,known,satellite communications
+viasat-inc,"Viasat, Inc.",1,telecom,mixed,known,satellite communications
+london-stock-exchange-group,London Stock Exchange Group,1,banking/financial-services,mixed,known,exchange/market data (LSEG)
+starbucks,Starbucks,1,restaurants/hospitality,mixed,known,coffee chain; large digital product org
+cargill,Cargill,1,CPG/consumer-goods,false,known,agribusiness/food ingredients
+enfec-llc,ENFEC LLC,1,unknown,unknown,pattern,no signal
+hire-it-people,Hire IT People,1,staffing/recruiting/agencies,false,known,IT staffing
+splash-financial,Splash Financial,1,payments/fintech,true,known,student loan fintech
+voyager-technologies-inc,"Voyager Technologies, Inc.",1,automotive/aerospace/defense,mixed,known,space/defense (Voyager Space)
+obie,OBIE,1,insurance,true,known,landlord insurtech
+wva,WVA,1,unknown,unknown,pattern,no signal
+hexaware-technologies-inc,"Hexaware Technologies, Inc",1,consulting/professional-services,mixed,known,IT services
+innova-solutions-inc,"Innova Solutions, Inc",1,staffing/recruiting/agencies,false,known,IT staffing/services
+typeform,Typeform,1,software/internet,true,known,forms SaaS
+the-ceres-group,The Ceres Group,1,staffing/recruiting/agencies,false,known,recruiting
+caraway-home,Caraway Home,1,CPG/consumer-goods,mixed,known,DTC cookware brand
+security-benefit,Security Benefit,1,insurance,mixed,known,retirement annuities
+acunor-infotech,Acunor Infotech,1,consulting/professional-services,false,known,IT/QA services
+infovision-inc,"InfoVision, Inc.",1,consulting/professional-services,false,known,IT services
+apn-consulting-inc,APN Consulting Inc,1,staffing/recruiting/agencies,false,known,IT staffing
+seek-thermal-inc,"Seek Thermal, Inc",1,hardware/electronics,mixed,known,thermal imaging cameras
+hard-rock-international,Hard Rock International,1,restaurants/hospitality,mixed,known,casinos/restaurants; digital teams
+verifone,VeriFone,1,payments/fintech,mixed,known,POS terminals + payments software
+hmg-america,HMG America,1,staffing/recruiting/agencies,false,known,IT staffing
+wellthy,Wellthy,1,medical-devices/healthtech-equipment,mixed,known,care concierge services + software
+peterson-technology-partners,Peterson Technology Partners,1,staffing/recruiting/agencies,false,known,IT recruiting
+tech-tammina,TECH Tammina,1,consulting/professional-services,false,known,IT services
+fanduel,FanDuel,1,media/entertainment/publishing,true,known,online sportsbook/DFS
+naviam,Naviam,1,unknown,unknown,pattern,no signal
+merican-inc,Merican Inc,1,unknown,unknown,pattern,no signal
+zanda-health,Zanda Health,1,medical-devices/healthtech-equipment,true,known,allied-health practice SaaS
+toshiba-global-commerce-solutions,Toshiba Global Commerce Solutions,1,hardware/electronics,mixed,known,retail POS systems
+portside-inc,"Portside, Inc.",1,software/internet,true,known,aviation software
+levi-strauss,Levi Strauss,1,CPG/consumer-goods,false,known,apparel brand
+continental-finance-company-llc,"Continental Finance Company, LLC",1,banking/financial-services,mixed,known,credit card issuer
+echostar-corporation,EchoStar Corporation,1,telecom,mixed,known,satellite (Dish/Hughes)
+global-finishing-solutions-llc,"Global Finishing Solutions, LLC.",1,manufacturing/industrial,false,known,paint finishing booths
+vercel,Vercel,1,software/internet,true,known,web dev platform
+calm-com,Calm.com,1,software/internet,true,known,mental wellness consumer app
+softratech-llc,Softratech LLC,1,consulting/professional-services,false,known,IT services
+newsbreak,Newsbreak,1,media/entertainment/publishing,true,known,news aggregator app; software PM roles
+servit-consulting-llc,ServIT Consulting LLC,1,consulting/professional-services,false,known,IT services
+pro-integrate,Pro Integrate,1,staffing/recruiting/agencies,false,known,staffing
+hirekeyz,Hirekeyz,1,staffing/recruiting/agencies,false,known,staffing
+acadia-technologies-inc,"Acadia Technologies, Inc.",1,consulting/professional-services,unknown,pattern,likely IT services
+3e,3E,1,software/internet,true,known,EHS compliance data/software
+westinghouse-electric-usa,Westinghouse Electric - USA,1,energy/utilities,mixed,known,nuclear power + digital
+gc-america,GC America,1,medical-devices/healthtech-equipment,false,known,dental materials/devices (GC Corp)
+immersivetouch,ImmersiveTouch,1,medical-devices/healthtech-equipment,mixed,known,VR surgical technology
+robert-half,Robert Half,1,staffing/recruiting/agencies,false,known,staffing/accounting
+atlantic-partners-corporation,Atlantic Partners Corporation,1,staffing/recruiting/agencies,false,known,IT staffing
+groupa,GroupA,1,unknown,unknown,pattern,no signal
+champ,CHAMP,1,software/internet,unknown,pattern,possibly CHAMP Cargosystems (air cargo software)
+delta-light-group-north-america,Delta Light Group North America,1,manufacturing/industrial,false,known,architectural lighting
+pave-finance,Pave Finance,1,payments/fintech,unknown,pattern,finance app name
+protrustee-inc,"ProTrustee, Inc.",1,banking/financial-services,unknown,pattern,trustee name; uncertain
+oldcastle-apg,Oldcastle APG,1,manufacturing/industrial,false,known,building products (CRH)
+headfarmer,Headfarmer,1,staffing/recruiting/agencies,false,known,recruiting
+wild-marketing-group,Wild Marketing Group,1,consulting/professional-services,false,known,marketing agency
+associate-staffing,Associate Staffing,1,staffing/recruiting/agencies,false,known,staffing
+gator-co-gator-cases-cableworks-frameworks-rackworks-levy-s-music-accessories,"Gator Co. - Gator Cases, Cableworks, Frameworks, Rackworks, Levy's Music Accessories",1,manufacturing/industrial,false,known,musical instrument cases/accessories mfg
+evona,EVONA,1,staffing/recruiting/agencies,false,known,aerospace/defense recruiting
+angove-partners,Angove Partners,1,staffing/recruiting/agencies,false,known,recruiting
+titl,Titl,1,unknown,unknown,pattern,title/insurance tech name; uncertain
+software-guidance-assistance-inc,"Software Guidance & Assistance, Inc. ",1,staffing/recruiting/agencies,false,known,SGA IT staffing
+calnetix-technologies,Calnetix Technologies,1,hardware/electronics,false,known,high-speed machinery/flywheels
+pella-corporation,Pella Corporation,1,manufacturing/industrial,false,known,windows manufacturer
+lhh,LHH,1,staffing/recruiting/agencies,false,known,talent solutions (Adecco)
+madison-davis-llc,"Madison-Davis, LLC",1,staffing/recruiting/agencies,false,known,financial services recruiting
+sage-dining-services,SAGE Dining Services,1,restaurants/hospitality,false,known,contract dining services
+interstate-batteries-all-battery-center,Interstate Batteries - All Battery Center,1,manufacturing/industrial,false,known,battery mfr/distributor
+wss-associates,WSS Associates,1,unknown,unknown,pattern,no signal
+radians,Radians,1,manufacturing/industrial,false,known,PPE/safety products
+abacus-business-computer,Abacus Business Computer,1,consulting/professional-services,false,pattern,IT services (name)
+capgemini,Capgemini,1,consulting/professional-services,mixed,known,IT consulting
+tdk-aisight,TDK AIsight,1,hardware/electronics,mixed,known,sensors (TDK)
+summit-group-solutions-llc,"Summit Group Solutions, LLC",1,staffing/recruiting/agencies,false,known,staffing
+ptr-global,PTR Global,1,staffing/recruiting/agencies,false,known,IT staffing
+the-carrera-agency,The Carrera Agency,1,staffing/recruiting/agencies,false,known,recruiting agency
+gravity-it-resources,Gravity IT Resources,1,staffing/recruiting/agencies,false,known,IT staffing
+access-data-consulting-corporation,Access Data Consulting Corporation,1,consulting/professional-services,false,known,IT staffing/consulting
+nsabp-foundation-inc,NSABP Foundation Inc.,1,pharma/biotech/life-sciences,mixed,known,cancer clinical-trials nonprofit
+calculated-hire,Calculated Hire,1,staffing/recruiting/agencies,false,known,staffing
+compri-consulting,Compri Consulting,1,consulting/professional-services,false,known,IT consulting/staffing
+innovative-systems-group,Innovative Systems Group,1,staffing/recruiting/agencies,false,known,IT staffing
+the-judge-group,The Judge Group,1,staffing/recruiting/agencies,false,known,IT staffing/consulting
+mastech,Mastech,1,staffing/recruiting/agencies,false,known,IT staffing
+moodys-northwest-consulting,Moodys Northwest Consulting,1,staffing/recruiting/agencies,false,known,staffing (not Moody's ratings)
+stellent-it-llc,Stellent IT LLC,1,staffing/recruiting/agencies,false,known,IT staffing
+synechron,Synechron,1,consulting/professional-services,mixed,known,fintech IT consulting
+xaxis-solutions,Xaxis Solutions,1,staffing/recruiting/agencies,false,known,IT staffing (not GroupM Xaxis)
+tech-observer,Tech Observer,1,consulting/professional-services,false,known,IT services/staffing
+bradesco-bank,Bradesco Bank,1,banking/financial-services,mixed,known,Brazilian bank (US arm)
+best-version-media,Best Version Media,1,media/entertainment/publishing,mixed,known,community magazines (franchise)
+imagine-learning,Imagine Learning,1,education/edtech,mixed,known,digital curriculum (Weld North)
+stripe,Stripe,1,payments/fintech,true,known,payments infrastructure
+regal-rexnord,Regal Rexnord,1,manufacturing/industrial,false,known,industrial powertrain
+hirewell,Hirewell,1,staffing/recruiting/agencies,false,known,recruiting
+michigan-farm-bureau,Michigan Farm Bureau,1,insurance,mixed,known,Farm Bureau insurer
+infodyne-solutions,Infodyne Solutions,1,consulting/professional-services,false,pattern,IT services (name)
+brandrank-ai,BrandRank.ai,1,software/internet,true,pattern,AI company (name)
+shutterfly,Shutterfly,1,retail-chains/e-commerce-physical,mixed,known,personalized photo products e-comm
+bloomberg,Bloomberg,1,media/entertainment/publishing,mixed,known,financial news/data (Terminal); many software PM roles
+expel,Expel,1,software/internet,true,known,security (MDR)
+logicplanet-inc,"Logicplanet, Inc.",1,staffing/recruiting/agencies,false,known,IT staffing
+actalent,Actalent,1,staffing/recruiting/agencies,false,known,engineering/science staffing
+sharpatoms,SharpAtoms,1,unknown,unknown,pattern,no signal
+acunor,Acunor,1,consulting/professional-services,false,known,IT/QA services
+hub-group,Hub Group,1,logistics/shipping,mixed,known,intermodal 3PL
+akkodis,Akkodis,1,consulting/professional-services,mixed,known,engineering/tech consulting (Adecco)
+pyramid-consulting-inc,"Pyramid Consulting, Inc",1,staffing/recruiting/agencies,false,known,IT staffing
+dolphin-solutions-inc,Dolphin Solutions Inc,1,consulting/professional-services,unknown,pattern,IT services (uncertain)
+braun-corporation,Braun Corporation,1,manufacturing/industrial,false,known,wheelchair vans (BraunAbility)
+abc-fitness,ABC Fitness,1,software/internet,true,known,fitness club SaaS
+mantech,MANTECH,1,consulting/professional-services,mixed,known,defense/gov IT services
+mastech-digital,Mastech Digital,1,staffing/recruiting/agencies,false,known,IT staffing
+sts-technical-services,STS Technical Services,1,staffing/recruiting/agencies,false,known,industrial/technical staffing
+swoon,Swoon,1,staffing/recruiting/agencies,false,known,staffing
+certitude-business-solutions-llc,Certitude Business solutions llc,1,consulting/professional-services,false,known,business/IT services
+mindlance,Mindlance,1,staffing/recruiting/agencies,false,known,IT staffing
+newt-global,Newt Global,1,consulting/professional-services,false,known,IT services
+rivi-consulting-group,Rivi Consulting Group,1,consulting/professional-services,false,known,IT consulting
+v-soft-consulting-group-inc,"V-Soft Consulting Group, Inc.",1,staffing/recruiting/agencies,false,known,IT staffing
+optimum,Optimum,1,telecom,mixed,known,cable ISP (Altice); product org
+prc-saltillo,PRC-SALTILLO,1,medical-devices/healthtech-equipment,false,known,AAC speech devices
+book-of-the-month,Book of the Month,1,media/entertainment/publishing,mixed,known,book subscription club
+redzone,REDZONE,1,software/internet,true,known,manufacturing workforce SaaS
+booz-allen-hamilton,Booz Allen Hamilton,1,consulting/professional-services,mixed,known,gov/defense consulting
+simply-business,Simply Business,1,insurance,true,known,digital insurance distribution
+ox-group-global,OX Group Global,1,unknown,unknown,pattern,no signal
+simpro-software,Simpro Software,1,software/internet,true,known,trade contractor SaaS
+buckhorn-inc,Buckhorn Inc,1,manufacturing/industrial,false,known,reusable packaging
+raft,Raft,1,consulting/professional-services,true,known,gov digital services (software)
+prokatchers-llc,ProKatchers LLC,1,staffing/recruiting/agencies,false,known,healthcare/IT staffing
+t-mobile,T-Mobile,1,telecom,mixed,known,carrier; plan/business PMs + app PMs
+thermon,Thermon,1,manufacturing/industrial,false,known,process heating
+lem-products,LEM Products,1,manufacturing/industrial,false,known,food processing equipment
+accion-labs,Accion Labs,1,staffing/recruiting/agencies,false,known,IT staffing
+rivi-consulting-group-l-l-c,RiVi Consulting Group L.L.C,1,consulting/professional-services,false,known,IT consulting
+addison-group,Addison Group,1,staffing/recruiting/agencies,false,known,staffing
+hiretalent,HireTalent,1,staffing/recruiting/agencies,false,known,staffing
+dsm-h-consulting,DSM-H Consulting,1,consulting/professional-services,false,known,IT consulting
+vdart-inc,"VDart, Inc.",1,staffing/recruiting/agencies,false,known,IT staffing
+elend,eLend,1,banking/financial-services,mixed,known,mortgage fintech
+ollie-s-bargain-outlet,Ollie's Bargain Outlet,1,retail-chains/e-commerce-physical,false,known,closeout retail chain
+travel-leisure-co,Travel + Leisure Co.,1,travel,mixed,known,timeshare/vacation club; digital teams
+berkeley-research-group-llc,"Berkeley Research Group, LLC",1,consulting/professional-services,mixed,known,expert/litigation consulting
+covera-health,Covera Health,1,medical-devices/healthtech-equipment,true,known,radiology quality analytics
+hubbell,Hubbell,1,manufacturing/industrial,false,known,electrical products
+cabi-llc,"CAbi, LLC",1,CPG/consumer-goods,false,known,direct-sales apparel brand
+omron-automation,Omron Automation,1,manufacturing/industrial,false,known,factory automation equipment
+kgs-llc,KGS LLC,1,consulting/professional-services,false,known,gov services contractor
+ledgent-technology,Ledgent Technology,1,staffing/recruiting/agencies,false,known,IT staffing
+nisum,Nisum,1,consulting/professional-services,mixed,known,digital/tech consulting
+widescope-consulting-and-contracting-services,Widescope Consulting and Contracting Services,1,staffing/recruiting/agencies,false,known,IT contracting
+peoplentech,PeopleNTech,1,consulting/professional-services,false,known,IT training/staffing
+strategic-resources-international,Strategic Resources International,1,staffing/recruiting/agencies,false,known,staffing
+saicon-consultants-inc,Saicon Consultants Inc.,1,staffing/recruiting/agencies,false,known,IT staffing
+methodhub,MethodHub,1,consulting/professional-services,false,known,IT services
+bill,BILL,1,payments/fintech,true,known,AP/AR automation SaaS
+general-motors-gm,General Motors (GM),1,automotive/aerospace/defense,mixed,known,automaker; software platforms
+spark,Spark,1,unknown,unknown,pattern,ambiguous (telecom NZ / agency / app)
+productwind,ProductWind,1,software/internet,unknown,pattern,e-comm software name; uncertain
+pella,Pella,1,manufacturing/industrial,false,known,windows manufacturer
+burtch-works,Burtch Works,1,staffing/recruiting/agencies,false,known,data/analytics recruiting
+penn-plax,Penn-Plax,1,CPG/consumer-goods,false,known,pet products manufacturer
+biwin-technology,BIWIN TECHNOLOGY,1,hardware/electronics,mixed,known,flash storage modules
+the-brixton-group,The Brixton Group,1,staffing/recruiting/agencies,false,known,recruiting
+stellus-rx-llc,Stellus Rx LLC,1,healthcare-providers/payers,unknown,pattern,pharmacy services (name)
+hillsdale-college,Hillsdale College,1,education/edtech,false,known,liberal arts college
+cox-little-company,Cox-Little & Company,1,unknown,unknown,pattern,no signal
+lorven-technologies-inc,"Lorven Technologies, Inc.",1,staffing/recruiting/agencies,false,known,IT staffing
+thomson-reuters,Thomson Reuters,1,media/entertainment/publishing,mixed,known,legal/tax info & data; many software PM roles
+bitsight,Bitsight,1,software/internet,true,known,security ratings
+doss,DOSS,1,real-estate/prop-services,unknown,pattern,AI housing/proptech (name); uncertain
+united-imaging-north-america,United Imaging North America,1,medical-devices/healthtech-equipment,mixed,known,medical imaging equipment + AI
+tripcom,tripcom,1,travel,true,known,OTA (Trip.com)
+ecoflow,EcoFlow (US),1,hardware/electronics,mixed,known,portable power/solar + app
+weichai-america,Weichai America,1,automotive/aerospace/defense,false,known,engines/powertrain (Weichai)
+gotion,gotion,1,automotive/aerospace/defense,false,known,EV batteries (Gotion High-tech)
+cresta,Cresta,1,software/internet,true,known,contact-center AI
+best-friend-finance,Best Friend Finance,1,payments/fintech,unknown,pattern,pet financing name
+american-red-cross,American Red Cross,1,government/public-sector,mixed,known,humanitarian nonprofit; no clean bucket
+populus-health-technologies,Populus Health Technologies,1,medical-devices/healthtech-equipment,true,pattern,health tech (name)
+tencent,Tencent,1,software/internet,true,known,internet conglomerate (games/social/fintech)

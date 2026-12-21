@@ -1,0 +1,1810 @@
+{
+ "org": {
+  "id": "yintong",
+  "name": "连连支付",
+  "logo": "https://public-cdn.mokahr.com/yintong/196e7bf2-1b1d-4b60-af38-119be29ddf5e.jpg",
+  "displayName": "",
+  "openWebsiteFooter": 0,
+  "openStoreInterview": null,
+  "authRecommenderByEmail": 1,
+  "authRecommenderByMobile": 0,
+  "recommenderInviteCode": null,
+  "dingdingCorpId": null,
+  "intro": null,
+  "siteId": 45487,
+  "type": "social",
+  "siteName": "官网",
+  "applyShareTitle": null,
+  "applyShareLogo": "https://moka-public.oss-cn-beijing.aliyuncs.com/yintong/f18b647414c644408cb5f72484f7e6ec.jpg",
+  "applyShareSubtitle": null,
+  "jobDepartmentShow": 1,
+  "jobFieldVisbility": "{\"发布时间\":false,\"所属部门\":false,\"职位类别\":true,\"工作经验\":true,\"招聘人数\":false,\"职位性质\":false,\"薪资范围\":false,\"__customs__\":[],\"职位级别\":false,\"学历要求\":false}",
+  "webSettings": {
+   "nav": {
+    "template": "fullscreen",
+    "logoHeight": 48,
+    "mainTitleEnable": true,
+    "mainTitleColor": "#ffffff",
+    "mainTitleWeight": "bold",
+    "videos": [
+     {
+      "enablePoster": true,
+      "url": "https://public-cdn.mokahr.com/yintong/e6897f64df8b4e0eb392d1c055d939c3.mp4?Expires=3801552341&OSSAccessKeyId=LTAIoEXIQWCGUAZO&Signature=xWzH5CvCI9Ogx8V90e7%2BTRV9xJE%3D&timestamp=1654068694154"
+     }
+    ],
+    "type": "Nav",
+    "title": "导航栏模块",
+    "searchPresentType": "float",
+    "subtitleHidden": true,
+    "paddingBottom": "0",
+    "bgColor": "#ffffff",
+    "secondaryLogoHeight": 48,
+    "hasBg": true,
+    "textActiveColor": "#FFFFFF",
+    "logo": {
+     "width": 3053,
+     "url": "https://public-cdn.mokahr.com/yintong/a54bf5be-62c1-4688-a5c5-6f5d440dc0a8.jpg",
+     "height": 825
+    },
+    "paddingTop": "0",
+    "menus": [
+     {
+      "id": "Nav",
+      "type": "module",
+      "title": "首页"
+     },
+     {
+      "id": "2584606015",
+      "type": "module",
+      "title": "关于我们"
+     },
+     {
+      "id": "7278153489",
+      "type": "module",
+      "title": "全球化布局"
+     },
+     {
+      "id": "6247320673",
+      "type": "module",
+      "title": "连连生活"
+     },
+     {
+      "id": "3727315073",
+      "type": "module",
+      "title": "办公环境"
+     }
+    ],
+    "bannerPresentType": "fullscreen",
+    "secondaryTextActiveColor": "#FFFFFF",
+    "secondaryTextColor": "#FFFFFF",
+    "secondaryBgColor": "#ffffff",
+    "subtitleWeight": "normal",
+    "images": [
+     {
+      "width": 5333,
+      "url": "https://public-cdn.mokahr.com/yintong/2ea4c2d6-7e1d-479b-96fb-a07dd3d6a161.jpeg",
+      "height": 2222
+     }
+    ],
+    "bannerContentType": "video",
+    "textColor": "#4d4d4d",
+    "subtitleEnable": false,
+    "subtitleColor": "#FFFFFF",
+    "mainTitleHidden": false,
+    "mainTitle": "加入连连   惊喜连连",
+    "subtitle": "副标题"
+   },
+   "moduleEntries": {
+    "2024309704": {
+     "paddingBottom": "20",
+     "bgColor": "",
+     "cardCount": 7,
+     "paddingTop": "20",
+     "type": "Jigsaw",
+     "title": "拼图模块",
+     "items": [
+      {
+       "maskTransparency": "0",
+       "maskColor": "#246FEC",
+       "title": "员工成长",
+       "bgUrl": {
+        "width": 6000,
+        "url": "https://public-cdn.mokahr.com/yintong/57f9431a-8fe2-4b34-9374-3be6418b6e98.jpeg",
+        "height": 3300
+       },
+       "desc": "“连连说”是公司为员工专属打造的个人学习成长交流分享平台。通过分享交换知识，传递能量，激发创新"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#25B4D3",
+       "title": "兴趣派",
+       "bgUrl": {
+        "width": 667,
+        "url": "https://public-cdn.mokahr.com/yintong/f8c7c59e-6e18-4ee9-8f3a-ea9d71132e33.jpeg",
+        "height": 379
+       },
+       "desc": "工作之余还可以放松身心，锻炼身体"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#FF9E3D",
+       "title": "暖心福利",
+       "bgUrl": {
+        "url": "https://public-cdn.mokahr.com/yintong/499d98f1-4f47-4c84-9f3c-0541bdd49485.jpeg",
+        "width": 4032,
+        "height": 3024
+       },
+       "desc": "免费下午茶、免费夜宵，给工作补充能量，满足你的胃"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#8AD115",
+       "title": "悠长假期",
+       "bgUrl": {
+        "width": 5760,
+        "url": "https://public-cdn.mokahr.com/yintong/8c2e9332-cd3c-4b24-a525-65f7aaf1c4af.jpeg",
+        "height": 3840
+       },
+       "desc": "夫妻育儿假、独生子女陪护父母假等给家人多一些陪伴。"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#A3A5A7",
+       "title": "欢乐节日",
+       "bgUrl": {
+        "width": 565,
+        "url": "https://public-cdn.mokahr.com/yintong/98b9f39f-4877-4e31-b31f-50646ee741bf.jpeg",
+        "height": 340
+       },
+       "desc": "节日活动，应有尽有，仪式感满满~"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#968C83",
+       "title": "健康保障",
+       "bgUrl": {
+        "width": 5574,
+        "url": "https://public-cdn.mokahr.com/yintong/4b5df52d-ce41-4d3d-8e54-5259f3e09b9b.jpeg",
+        "height": 3716
+       },
+       "desc": "商业保险、子女医疗险、年度体检等 为你和家人的健康保驾护航。"
+      },
+      {
+       "maskTransparency": "0",
+       "maskColor": "#C345DC",
+       "title": "社会责任",
+       "bgUrl": {
+        "width": 823,
+        "url": "https://public-cdn.mokahr.com/yintong/b503a671-cafb-427a-96d2-94800e8c21f4.jpeg",
+        "height": 414
+       },
+       "desc": "连连公益基金会是由连连数字发起设立的非公募基金会，致力于践行服务国家、回馈社会的理念，定期开展帮助老人、残疾儿童及知识扶贫等公益慈善活动。"
+      }
+     ]
+    },
+    "2584606015": {
+     "mainTitleEnable": true,
+     "subtitleWeight": "normal",
+     "mainTitleColor": "#292C32",
+     "mainTitleWeight": "bold",
+     "title": "关于我们",
+     "mainTitleAlign": "center",
+     "type": "Title",
+     "subtitleHidden": true,
+     "subtitleEnable": false,
+     "subtitleColor": "#89909E",
+     "paddingBottom": "20",
+     "bgColor": "",
+     "mainTitleHidden": false,
+     "mainTitle": "关于我们",
+     "subtitleAlign": "center",
+     "subtitle": "副标题",
+     "titleGap": 24,
+     "mainTitleSize": 40,
+     "subtitleSize": 20,
+     "paddingTop": "40",
+     "id": "2584606015"
+    },
+    "3619746523": {
+     "paddingBottom": "0",
+     "bgColor": "",
+     "imagePresentType": "fixed",
+     "imageInfo": {
+      "width": 1202,
+      "url": "https://public-cdn.mokahr.com/yintong/1f394591-e0c2-46b4-980e-0b950c67a9a0.png",
+      "height": 475
+     },
+     "paddingTop": "0",
+     "id": "3619746523",
+     "title": "单图模块",
+     "type": "Image"
+    },
+    "3727315073": {
+     "mainTitleEnable": true,
+     "subtitleWeight": "normal",
+     "mainTitleColor": "#292C32",
+     "mainTitleWeight": "bold",
+     "type": "Title",
+     "title": "办公环境",
+     "mainTitleAlign": "center",
+     "subtitleHidden": true,
+     "subtitleEnable": false,
+     "subtitleColor": "#89909E",
+     "paddingBottom": "20",
+     "bgColor": "",
+     "mainTitleHidden": false,
+     "mainTitle": "办公环境",
+     "subtitleAlign": "center",
+     "subtitle": "副标题",
+     "titleGap": 24,
+     "mainTitleSize": 40,
+     "subtitleSize": 20,
+     "paddingTop": "40"
+    },
+    "7278153489": {
+     "mainTitleEnable": true,
+     "subtitleWeight": "normal",
+     "mainTitleColor": "#292C32",
+     "mainTitleWeight": "bold",
+     "title": "全球化布局",
+     "mainTitleAlign": "center",
+     "type": "Title",
+     "subtitleHidden": true,
+     "subtitleEnable": false,
+     "subtitleColor": "#4d4d4d",
+     "paddingBottom": "20",
+     "bgColor": "",
+     "mainTitleHidden": false,
+     "mainTitle": "全球化布局",
+     "subtitleAlign": "center",
+     "subtitle": "",
+     "titleGap": 24,
+     "mainTitleSize": 40,
+     "subtitleSize": 16,
+     "paddingTop": "40",
+     "id": "7278153489"
+    },
+    "8851080291": {
+     "showShadow": true,
+     "type": "JobList",
+     "title": "职位列表",
+     "textColor": "#000000",
+     "displayType": "zhineng",
+     "paddingBottom": "20",
+     "sortedJobs": {
+      "zhinengs": [
+       {
+        "count": 4,
+        "label": "技术类",
+        "value": "9627",
+        "isShow": true
+       },
+       {
+        "count": 6,
+        "label": "产品类",
+        "value": "9628",
+        "isShow": true
+       },
+       {
+        "count": 5,
+        "label": "运营类",
+        "value": "9630",
+        "isShow": true
+       },
+       {
+        "count": 4,
+        "label": "市场类",
+        "value": "9631",
+        "isShow": true
+       },
+       {
+        "count": 22,
+        "label": "销售类",
+        "value": "9633",
+        "isShow": true
+       },
+       {
+        "count": 1,
+        "label": "客服类",
+        "value": "109372",
+        "isShow": true
+       },
+       {
+        "count": 1,
+        "label": "设计类",
+        "value": "9629",
+        "isShow": true
+       },
+       {
+        "count": 7,
+        "label": "职能类",
+        "value": "9632",
+        "isShow": true
+       }
+      ]
+     },
+     "subTitle": "",
+     "bgColor": "#FFFFFF",
+     "hasBg": false,
+     "cardBgColor": "#009ce0",
+     "zhinengBgUrls": {
+      "9627": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/d7b5d8f2-492b-44e5-87e7-2dc6fece1ce9.jpeg",
+       "height": 499
+      },
+      "9628": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/07003687-fe6c-4ba3-ac52-a17a4d0b76ce.jpeg",
+       "height": 499
+      },
+      "9629": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/f48478da-d756-4028-bf39-2c19e4ed3882.jpeg",
+       "height": 499
+      },
+      "9630": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/6d82b244-99f0-4353-bccb-a4ce6a38de6d.jpeg",
+       "height": 499
+      },
+      "9631": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/e1b82e18-12f0-410e-bfe8-544a3debc506.jpeg",
+       "height": 499
+      },
+      "9632": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/90357683-11ba-4d78-879a-959f953ae68b.jpeg",
+       "height": 499
+      },
+      "9633": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/20dca12b-a705-43ee-939b-fd94afab7662.jpeg",
+       "height": 499
+      },
+      "109372": {
+       "width": 1583,
+       "url": "https://public-cdn.mokahr.com/yintong/01db6ed1-27e5-41ef-8655-995affd8f7d6.jpeg",
+       "height": 499
+      }
+     },
+     "paddingTop": "20",
+     "jobFilter": {},
+     "items": []
+    },
+    "4617370494": {
+     "paddingBottom": "20",
+     "bgColor": "",
+     "imagePresentType": "original",
+     "imageInfo": {
+      "url": "https://public-cdn.mokahr.com/yintong/a8006df9-9240-4684-b10c-ee9c9396c91e.png",
+      "width": 2880,
+      "height": 600
+     },
+     "paddingTop": "0",
+     "id": "4617370494",
+     "title": "单图模块副本副本",
+     "type": "Image"
+    },
+    "7032741223": {
+     "mainTitleEnable": true,
+     "subtitleWeight": "normal",
+     "mainTitleColor": "#292C32",
+     "mainTitleWeight": "bold",
+     "type": "Title",
+     "title": "招聘职位副本",
+     "mainTitleAlign": "center",
+     "subtitleHidden": true,
+     "subtitleEnable": false,
+     "subtitleColor": "#89909E",
+     "paddingBottom": "20",
+     "bgColor": "",
+     "mainTitleHidden": false,
+     "mainTitle": "招聘职位",
+     "subtitleAlign": "center",
+     "subtitle": "副标题",
+     "titleGap": 24,
+     "mainTitleSize": 40,
+     "subtitleSize": 20,
+     "paddingTop": "40",
+     "id": "7032741223"
+    },
+    "6245425591": {
+     "paddingBottom": "20",
+     "bgColor": "",
+     "columnCount": 1,
+     "paddingTop": "0",
+     "id": "6245425591",
+     "title": "文本模块",
+     "type": "Rich",
+     "items": [
+      {
+       "content": "<p class=\"ql-align-center\"><strong class=\"ql-size-20px\">全球办公地点：</strong>中国大陆 | 中国香港 | 新加坡 | 印度尼西亚 | 越南<span class=\"ql-size-14px\"> | </span>泰国 | 美国 | 英国 | 卢森堡 | 巴西 | 迪拜</p>"
+      }
+     ]
+    },
+    "6247320673": {
+     "mainTitleEnable": true,
+     "subtitleWeight": "normal",
+     "mainTitleColor": "#292C32",
+     "mainTitleWeight": "bold",
+     "title": "连连生活",
+     "mainTitleAlign": "center",
+     "type": "Title",
+     "subtitleHidden": true,
+     "subtitleEnable": false,
+     "subtitleColor": "#89909E",
+     "paddingBottom": "20",
+     "bgColor": "",
+     "mainTitleHidden": false,
+     "mainTitle": "连连生活",
+     "subtitleAlign": "center",
+     "subtitle": "副标题",
+     "titleGap": 24,
+     "mainTitleSize": 40,
+     "subtitleSize": 20,
+     "paddingTop": "40",
+     "id": "6247320673"
+    },
+    "8026560386": {
+     "paddingBottom": "20",
+     "bgColor": "",
+     "imagePresentType": "original",
+     "imageInfo": {
+      "width": 7779,
+      "url": "https://public-cdn.mokahr.com/yintong/45ed7804-fcd5-419d-b89e-bf8239ffcab5.jpeg",
+      "height": 1517
+     },
+     "paddingTop": "0",
+     "id": "8026560386",
+     "title": "单图模块",
+     "type": "Image"
+    },
+    "5012478485": {
+     "template": "fullscreen",
+     "logoHeight": 48,
+     "mainTitleEnable": true,
+     "mainTitleColor": "#ffffff",
+     "mainTitleWeight": "bold",
+     "videos": [
+      {
+       "enablePoster": true,
+       "url": "https://public-cdn.mokahr.com/yintong/e6897f64df8b4e0eb392d1c055d939c3.mp4?Expires=3801552341&OSSAccessKeyId=LTAIoEXIQWCGUAZO&Signature=xWzH5CvCI9Ogx8V90e7%2BTRV9xJE%3D&timestamp=1654068694154"
+      }
+     ],
+     "type": "PrimeBanner",
+     "title": "banner模块",
+     "searchPresentType": "float",
+     "subtitleHidden": true,
+     "paddingBottom": "0",
+     "bgColor": "#ffffff",
+     "secondaryLogoHeight": 48,
+     "showSearch": true,
+     "hasBg": true,
+     "textActiveColor": "#FFFFFF",
+     "logo": {
+      "width": 3053,
+      "url": "https://public-cdn.mokahr.com/yintong/a54bf5be-62c1-4688-a5c5-6f5d440dc0a8.jpg",
+      "height": 825
+     },
+     "paddingTop": "0",
+     "menus": [
+      {
+       "id": "Nav",
+       "type": "module",
+       "title": "首页"
+      },
+      {
+       "id": "2584606015",
+       "type": "module",
+       "title": "关于我们"
+      },
+      {
+       "id": "7278153489",
+       "type": "module",
+       "title": "全球化布局"
+      },
+      {
+       "id": "6247320673",
+       "type": "module",
+       "title": "连连生活"
+      },
+      {
+       "id": "3727315073",
+       "type": "module",
+       "title": "办公环境"
+      }
+     ],
+     "bannerPresentType": "fullscreen",
+     "secondaryTextActiveColor": "#FFFFFF",
+     "secondaryTextColor": "#FFFFFF",
+     "secondaryBgColor": "#ffffff",
+     "subtitleWeight": "normal",
+     "images": [
+      {
+       "width": 5333,
+       "url": "https://public-cdn.mokahr.com/yintong/2ea4c2d6-7e1d-479b-96fb-a07dd3d6a161.jpeg",
+       "height": 2222
+      }
+     ],
+     "bannerContentType": "video",
+     "textColor": "#4d4d4d",
+     "subtitleEnable": false,
+     "subtitleColor": "#FFFFFF",
+     "mainTitleHidden": false,
+     "mainTitle": "加入连连   惊喜连连",
+     "subtitle": "副标题"
+    }
+   },
+   "moduleIds": [
+    "5012478485",
+    "7032741223",
+    "8851080291",
+    "2584606015",
+    "4617370494",
+    "7278153489",
+    "3619746523",
+    "6245425591",
+    "6247320673",
+    "2024309704",
+    "3727315073",
+    "8026560386"
+   ],
+   "homePageId": "home",
+   "homeTitle": "首页",
+   "hideNav": false,
+   "navType": "float",
+   "bgColor": "#FFFFFF",
+   "btnColor": "#F4F4F5",
+   "btnBgColor": "#0C8CF6",
+   "jobListTitle": "职位列表",
+   "jobListHideNav": false,
+   "jobListNavType": "independent",
+   "jobListBgColor": "#F2F2F4",
+   "jobListBtnColor": "#F4F4F5",
+   "jobListBtnBgColor": "#0C8CF6",
+   "jobListCardRadius": 0,
+   "jobListButtonRadius": 8,
+   "eventListTitle": "活动列表",
+   "eventListHideNav": false,
+   "eventListNavType": "independent",
+   "eventListBgColor": "#F4F6FB",
+   "eventListBtnColor": "#F4F4F5",
+   "eventListBtnBgColor": "#0C8CF6",
+   "eventListButtonRadius": 300
+  },
+  "mobileSettings": "{\"moduleIds\":[\"2799734526\",\"3915342366\",\"6019209579\",\"8851080291\",\"2584606015\",\"5158972692\",\"4617370494\",\"7278153489\",\"3619746523\",\"4012934211\",\"6247320673\",\"9450721478\",\"3727315073\",\"0485014341\"],\"moduleEntries\":{\"2024309704\":{\"paddingBottom\":\"20\",\"bgColor\":\"\",\"cardCount\":7,\"paddingTop\":\"20\",\"type\":\"Jigsaw\",\"title\":\"拼图模块\",\"items\":[{\"maskTransparency\":\"0\",\"maskColor\":\"#246FEC\",\"title\":\"员工成长\",\"bgUrl\":{\"width\":6000,\"url\":\"https://public-cdn.mokahr.com/yintong/57f9431a-8fe2-4b34-9374-3be6418b6e98.jpeg\",\"height\":3300},\"desc\":\"“连连说”是公司为员工专属打造的个人学习成长交流分享平台。通过分享交换知识，传递能量，激发创新\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#25B4D3\",\"title\":\"兴趣派\",\"bgUrl\":{\"width\":667,\"url\":\"https://public-cdn.mokahr.com/yintong/f8c7c59e-6e18-4ee9-8f3a-ea9d71132e33.jpeg\",\"height\":379},\"desc\":\"工作之余还可以放松身心，锻炼身体\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#FF9E3D\",\"title\":\"暖心福利\",\"bgUrl\":{\"width\":4000,\"url\":\"https://public-cdn.mokahr.com/yintong/403dfccd-6a94-46c5-bdd4-f1f6b1e80358.jpeg\",\"height\":3000},\"desc\":\"免费下午茶、免费夜宵，给工作补充能量，满足你的胃\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#8AD115\",\"title\":\"悠长假期\",\"bgUrl\":{\"width\":5760,\"url\":\"https://public-cdn.mokahr.com/yintong/8c2e9332-cd3c-4b24-a525-65f7aaf1c4af.jpeg\",\"height\":3840},\"desc\":\"夫妻育儿假、独生子女陪护父母假等给家人多一些陪伴。\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#A3A5A7\",\"title\":\"欢乐节日\",\"bgUrl\":{\"width\":565,\"url\":\"https://public-cdn.mokahr.com/yintong/98b9f39f-4877-4e31-b31f-50646ee741bf.jpeg\",\"height\":340},\"desc\":\"节日活动，应有尽有，仪式感满满~\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#968C83\",\"title\":\"健康保障\",\"bgUrl\":{\"width\":5574,\"url\":\"https://public-cdn.mokahr.com/yintong/4b5df52d-ce41-4d3d-8e54-5259f3e09b9b.jpeg\",\"height\":3716},\"desc\":\"商业保险、子女医疗险、年度体检、为你和家人的健康保驾护航。\"},{\"maskTransparency\":\"0\",\"maskColor\":\"#C345DC\",\"title\":\"社会责任\",\"bgUrl\":{\"width\":823,\"url\":\"https://public-cdn.mokahr.com/yintong/b503a671-cafb-427a-96d2-94800e8c21f4.jpeg\",\"height\":414},\"desc\":\"连连公益基金会是由连连数字发起设立的非公募基金会，2019年1月在浙江省民政厅注册成立。我们致力于践行服务国家、回馈社会的理念，定期开展帮助老人、残疾儿童及知识扶贫等公益慈善活动。连连数字系浙商总会公益慈善事业委员会发起成员单位。\"}]},\"2584606015\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"bold\",\"title\":\"关于我们\",\"mainTitleAlign\":\"center\",\"type\":\"Title\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":\"15\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"关于我们\",\"subtitleAlign\":\"center\",\"subtitle\":\"副标题\",\"titleGap\":24,\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"15\",\"id\":\"2584606015\"},\"2799734526\":{\"logoHeight\":40,\"mainTitleEnable\":false,\"boxShadow\":false,\"videoAdapt\":\"auto\",\"videos\":[],\"aspectRatio\":\"wide\",\"type\":\"PrimeBanner\",\"subtitleHidden\":true,\"paddingBottom\":\"0\",\"secondaryLogo\":{\"width\":98,\"url\":\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAYCAYAAAABHCipAAAABGdBTUEAALGPC/xhBQAABI5JREFUaAW9mkmIFkcUx/00opPgGpegEVfQgwHHJQrxoBcNqCDiiozbVQgYoqAeBHOIlyBCFHPNxZMQlcGLC3oQFUFccDkoOioojDruUWPM7+m0vHnd9bq//rp88J+qemu9qu5a+pvae6hbmHrXarXXYXFxCWH6oj0PzAbTwGDwNZD4D0E7OAdOglbiPqIsRcT6AsOZYD6YCgZ1YiBlDfwDJOYdcBG0gsPE9MYClTRVlheOPOqVDl0fB+d9wa/gsRfIyJ7R/h3IANZF2KwB7aBeuoDBrKLB0K02r5zeNjQR+J4AruXE8MRtCOXtySX0hoNWz1kB2Rt0VuUFQ6f6vHI6V3oiOjvbkeO/iPgVSt97g4O8H7hexFkBnbfoyHKWSchkEqrPK6djpSYCn31AI2+C7dZdGEOyRgZ+DRy0Bg22L4lfGw9etLy622AVtTfiZ7zj629kc4AM7jDwIzgEQjQcwdaAcD38BQGZsOWw8RuQjXscmA62gccgRBMRyKHCUry8cp6cut8I/Mkm5m3Mv9jskjZ2m5z+vESWeivgXXVsbiOblPjXJfyJ4EmG7VN4p0CL0Y+bV0ZHNKvMRCzXDkz9mE7O1tGVZUZOLyFaq21Q+iGk2MlfovVtHZ2fwD6wBSwAo0BqSRI7+HHzIoBHZSZir+OwyImkxbH/Sw8men84upeRZQ6q9lG0jq+oecXYI7wTztkCiV9zdJqNTNb8EB0vc0ELOYMfNS+5gVZNgx2H9xxZIrqdVDJKuYlrGqEbpi635i7EUz0BxuYuTKfBRK5W4qh5xZgIO1gql24vdSNQ9z5tWN/fBnwIuy1D9g283OVR2emJsLGVWuN5xVia/tU9NPUvTTur+VUWs5NnJ9LbA946fsqIouYVYyK85UfuDHnkPeUPjPFd09bNfrpRQT1qXp97IqYVGBC7IWuT+7pB3Rsc2Q+qJC9Ww3nFmIg2J/s1jiwRrUgqGaXdyK9n6CSsWUlFlfKZfYrBdiX3qnHzcs7hIipzj5CLkUc/h7LFaJ1niGyRtqU9M0d/htbPqmO/NuRD66MTNS+5yXo/huynM+90h0J1jnrLRIa7HhTy9Hj7wQHke8AFIPHl2846sBKE6CmCocSRH3U+ELFks74BRn/kpP7ehLMIG4mTIuzl947dYGlKCAO7T4eB2HnJwFVCOhEcbq/EaVcnMmApQmVDV7VU6zWcHUCe6DGgGSwDfwL5ASpINhiK0fLKeyNsX4Jt8/Q0oXgKZH5wCzoJC+SpbybGM6vC4HSHdwTMtrJG2zon8UWsaHlJEpUTCbzCqazn3qfmonHlM/aKrEkQB/D/o2gB7dKuiOTOsMv6ippX8L2sU2A7LW1cyDJwpU5XWv0GjclZvi0PvZHgNGiUTuDgO+tft5FXn1ejvU7sdUd1HXkT2AmeJ7oFSlm7ZQ3vr33l1dHvCWQdvw/qoXcoHwJz82IkcnQrzevTqSAJEKuk473xLYkuBGPBUDAECF8uanJhErSC/SwDLyhLEbHk5CZ7xmIgseQbk8QbAGSf6QDy7zTnwRlwlHi3KOumqvL6H3bxjk6OqZB+AAAAAElFTkSuQmCC\",\"height\":24},\"secondaryLogoHeight\":40,\"hasBg\":true,\"logo\":{\"width\":3053,\"url\":\"https://public-cdn.mokahr.com/yintong/a54bf5be-62c1-4688-a5c5-6f5d440dc0a8.jpg\",\"height\":825},\"textActiveColor\":\"#FFFFFF\",\"subtitleSize\":20,\"portalLabelTextColor\":\"#FFFFFF\",\"secondaryTextActiveColor\":\"#FFFFFF\",\"secondaryBgColor\":\"#ffffff\",\"images\":[{\"width\":2587,\"url\":\"https://public-cdn.mokahr.com/yintong/cb0f354d-af5c-4bb1-bfb8-de068ef9dd0c.jpeg\",\"height\":1517}],\"tabBgColor\":\"#FFFFFF\",\"bannerContentPosition\":\"center\",\"hasPortalLabel\":false,\"textColor\":\"#4d4d4d\",\"subtitleEnable\":false,\"displayType\":\"fullscreen\",\"subtitle\":\"副标题\",\"portalLabelBgColor\":\"#0068FF\",\"template\":\"fullscreen\",\"mainTitleColor\":\"#ffffff\",\"mainTitleWeight\":\"bold\",\"tabs\":[{\"path\":\"/home\",\"icon\":\"tab-icon-home\",\"title\":\"首页\",\"type\":\"path\",\"isBuiltin\":true},{\"path\":\"/jobs\",\"icon\":\"tab-icon-job\",\"title\":\"职位\",\"type\":\"path\",\"isBuiltin\":true}],\"title\":\"banner模块\",\"searchPresentType\":\"independent\",\"navPresentType\":\"bottom\",\"hasBanner\":true,\"tabTextActiveColor\":\"#292C32\",\"bgColor\":\"#ffffff\",\"showSearch\":false,\"mainTitleSize\":32,\"paddingTop\":\"0\",\"menus\":[{\"id\":\"Nav\",\"type\":\"module\",\"title\":\"首页\"},{\"id\":\"6019209579\",\"type\":\"module\",\"title\":\"招聘职位\"},{\"id\":\"2584606015\",\"type\":\"module\",\"title\":\"关于我们\"},{\"id\":\"7278153489\",\"type\":\"module\",\"title\":\"全球化布局\"},{\"id\":\"6247320673\",\"type\":\"module\",\"title\":\"连连生活\"},{\"id\":\"3727315073\",\"type\":\"module\",\"title\":\"办公环境\"}],\"bannerPresentType\":\"mini\",\"secondaryTextColor\":\"#FFFFFF\",\"autoplayInterval\":5,\"hasMenuIcon\":true,\"subtitleWeight\":\"normal\",\"bannerContentType\":\"image\",\"backgroundColor\":\"\",\"tabTextColor\":\"#292C32\",\"subtitleColor\":\"#FFFFFF\",\"mainTitleHidden\":true,\"mainTitle\":\"\"},\"3619746523\":{\"paddingBottom\":\"0\",\"bgColor\":\"\",\"imagePresentType\":\"fixed\",\"imageInfo\":{\"width\":1202,\"url\":\"https://public-cdn.mokahr.com/yintong/1f394591-e0c2-46b4-980e-0b950c67a9a0.png\",\"height\":475},\"paddingTop\":\"0\",\"id\":\"3619746523\",\"title\":\"单图模块\",\"type\":\"Image\"},\"3727315073\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"bold\",\"type\":\"Title\",\"title\":\"办公环境\",\"mainTitleAlign\":\"center\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":\"15\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"办公环境\",\"subtitleAlign\":\"center\",\"subtitle\":\"副标题\",\"titleGap\":24,\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"15\"},\"3915342366\":{\"type\":\"NearbyStoreBar\",\"title\":\"附近门店\"},\"4012934211\":{\"paddingBottom\":\"5\",\"paddingTop\":\"24\",\"id\":\"4012934211\",\"title\":\"文本模块\",\"type\":\"Textarea\",\"content\":\"<p><strong class=\\\"ql-size-12px\\\" style=\\\"color:rgb(41, 44, 50);\\\">全球办公地点：</strong><span class=\\\"ql-size-12px\\\" style=\\\"color:rgb(41, 44, 50);\\\">中国大陆 | 中国香港 | 新加坡 | 印度尼西亚 | 越南 | 泰国 | 美国 | 英国 | 卢森堡 | 巴西 | 迪拜</span></p>\"},\"7278153489\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"bold\",\"title\":\"全球化布局\",\"mainTitleAlign\":\"center\",\"type\":\"Title\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#4d4d4d\",\"paddingBottom\":\"15\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"全球化布局\",\"subtitleAlign\":\"center\",\"subtitle\":\"\",\"titleGap\":\"24\",\"mainTitleSize\":24,\"subtitleSize\":16,\"paddingTop\":\"15\",\"id\":\"7278153489\"},\"4617370494\":{\"paddingBottom\":\"0\",\"bgColor\":\"\",\"imagePresentType\":\"fullscreen\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/yintong/dc2990b6-a494-4dc2-be95-662b4bf818e5.png\",\"width\":750,\"height\":230},\"paddingTop\":\"0\",\"id\":\"4617370494\",\"title\":\"单图模块副本副本\",\"type\":\"Image\"},\"9450721478\":{\"boxShadow\":false,\"displayType\":\"fullscreen\",\"images\":[{\"width\":558,\"url\":\"https://public-cdn.mokahr.com/yintong/1c6d3784-370c-4498-bb70-07528ce8fe2f.jpeg\",\"height\":312},{\"width\":6000,\"url\":\"https://public-cdn.mokahr.com/yintong/8a67312f-0d68-4926-9b53-8223aeeb8593.jpeg\",\"height\":3360},{\"width\":671,\"url\":\"https://public-cdn.mokahr.com/yintong/54fb8ca5-a2c2-4f31-9f9d-ae6e3055a0cb.jpeg\",\"height\":375},{\"url\":\"https://public-cdn.mokahr.com/yintong/bab14fb7-b9ac-4482-96de-9eb2eadf6ce2.jpeg\",\"width\":4032,\"height\":3024},{\"url\":\"https://public-cdn.mokahr.com/yintong/eb4c66cc-43aa-4ecb-bbc5-7398489fdba0.jpeg\",\"width\":3783,\"height\":3024}],\"paddingBottom\":\"24\",\"bgColor\":\"\",\"aspectRatio\":\"wide\",\"paddingTop\":\"24\",\"id\":\"9450721478\",\"title\":\"轮播图模块\",\"type\":\"Banner\",\"autoplayInterval\":5},\"6245425591\":{\"paddingBottom\":\"20\",\"bgColor\":\"\",\"columnCount\":1,\"paddingTop\":\"0\",\"id\":\"6245425591\",\"title\":\"文本模块\",\"type\":\"Rich\",\"items\":[{\"content\":\"<p class=\\\"ql-align-center\\\"><strong class=\\\"ql-size-20px\\\">全球办公地点：</strong>中国大陆 | 中国香港 | 新加坡 | 印度尼西亚 | 越南<span class=\\\"ql-size-14px\\\"> | </span>泰国 | 美国 | 英国 | 爱尔兰 | 巴西</p><p class=\\\"ql-align-center\\\"><br /></p>\"}]},\"6247320673\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"bold\",\"title\":\"连连生活\",\"mainTitleAlign\":\"center\",\"type\":\"Title\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":\"10\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"连连生活\",\"subtitleAlign\":\"center\",\"subtitle\":\"副标题\",\"titleGap\":24,\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"15\",\"id\":\"6247320673\"},\"5158972692\":{\"paddingBottom\":\"10\",\"paddingTop\":\"0\",\"id\":\"5158972692\",\"title\":\"文本模块\",\"type\":\"Textarea\",\"content\":\"<p>连连数字科技股份有限公司（以下简称“连连数字”）成立于2009年，是国内领先、全球多地持牌的支付网络科技公司，凭借在支付及相关领域深耕多年的先进技术和丰富经验，以高水平的科技创新能力、合规稳健的风控理念和多元化的支付服务为核心，严格落实国家产业政策指引和各项监管要求，构建以全球支付网络为核心底座的数字科技服务能力，提供便捷、安全、稳定、高效的支付、清算及增值服务。</p>\"},\"8851080291\":{\"showShadow\":true,\"type\":\"JobList\",\"title\":\"职位列表\",\"textColor\":\"#000000\",\"moreTextColor\":\"#0068FF\",\"displayType\":\"zhineng\",\"paddingBottom\":\"10\",\"sortedJobs\":{},\"subTitle\":\"\",\"bgColor\":\"#FFFFFF\",\"hasBg\":false,\"cardBgColor\":\"#009ce0\",\"zhinengBgUrls\":{\"9627\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/d7b5d8f2-492b-44e5-87e7-2dc6fece1ce9.jpeg\",\"height\":499},\"9628\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/07003687-fe6c-4ba3-ac52-a17a4d0b76ce.jpeg\",\"height\":499},\"9629\":{\"width\":628,\"url\":\"https://public-cdn.mokahr.com/yintong/9d6cbe37-d620-4b04-8ff7-d2b10fffff78.png\",\"height\":136},\"9630\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/6d82b244-99f0-4353-bccb-a4ce6a38de6d.jpeg\",\"height\":499},\"9631\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/e1b82e18-12f0-410e-bfe8-544a3debc506.jpeg\",\"height\":499},\"9632\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/90357683-11ba-4d78-879a-959f953ae68b.jpeg\",\"height\":499},\"9633\":{\"width\":1583,\"url\":\"https://public-cdn.mokahr.com/yintong/20dca12b-a705-43ee-939b-fd94afab7662.jpeg\",\"height\":499},\"9634\":{\"width\":528,\"url\":\"https://public-cdn.mokahr.com/yintong/9ef6f6be-bbc1-4d48-ac68-20a48e4089e5.png\",\"height\":114},\"109372\":{\"width\":814,\"url\":\"https://public-cdn.mokahr.com/yintong/19916574-3b81-4f0b-9d09-c8493f1cb1b1.png\",\"height\":176}},\"paddingTop\":\"10\",\"row\":10,\"jobFilter\":{\"location\":\"杭州市\"},\"items\":[]},\"0485014341\":{\"boxShadow\":false,\"displayType\":\"fullscreen\",\"images\":[{\"width\":3125,\"url\":\"https://public-cdn.mokahr.com/yintong/8443e91c-aefc-4239-a3a3-bb81dc399b66.jpeg\",\"height\":1750},{\"width\":3125,\"url\":\"https://public-cdn.mokahr.com/yintong/fb69e943-2ed7-451b-8b24-d78becf55f0f.jpeg\",\"height\":1750},{\"url\":\"https://public-cdn.mokahr.com/yintong/facc5ffc-81f4-4418-b7c2-45dc32927a82.jpg\",\"width\":4096,\"height\":3072},{\"url\":\"https://public-cdn.mokahr.com/yintong/5fa88d3b-e036-4c42-9f58-55231cb9aac7.jpg\",\"width\":4096,\"height\":3072}],\"paddingBottom\":\"24\",\"bgColor\":\"\",\"aspectRatio\":\"wide\",\"paddingTop\":\"24\",\"id\":\"0485014341\",\"title\":\"轮播图模块\",\"type\":\"Banner\",\"autoplayInterval\":5},\"6019209579\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"bold\",\"type\":\"Title\",\"title\":\"招聘职位\",\"mainTitleAlign\":\"center\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":\"15\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"招聘职位\",\"subtitleAlign\":\"center\",\"subtitle\":\"副标题\",\"titleGap\":\"15\",\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"15\"}},\"nav\":{\"type\":\"Nav\",\"title\":\"导航栏模块\",\"hasBg\":true,\"navPresentType\":\"bottom\",\"searchPresentType\":\"independent\",\"textColor\":\"#4d4d4d\",\"bgColor\":\"#ffffff\",\"secondaryBgColor\":\"#ffffff\",\"tabBgColor\":\"#FFFFFF\",\"tabTextColor\":\"#292C32\",\"tabTextActiveColor\":\"#292C32\",\"menus\":[{\"id\":\"Nav\",\"type\":\"module\",\"title\":\"首页\"},{\"id\":\"6019209579\",\"type\":\"module\",\"title\":\"招聘职位\"},{\"id\":\"2584606015\",\"type\":\"module\",\"title\":\"关于我们\"},{\"id\":\"7278153489\",\"type\":\"module\",\"title\":\"全球化布局\"},{\"id\":\"6247320673\",\"type\":\"module\",\"title\":\"连连生活\"},{\"id\":\"3727315073\",\"type\":\"module\",\"title\":\"办公环境\"}],\"tabs\":[{\"path\":\"/home\",\"icon\":\"tab-icon-home\",\"title\":\"首页\",\"type\":\"path\",\"isBuiltin\":true},{\"path\":\"/jobs\",\"icon\":\"tab-icon-job\",\"title\":\"职位\",\"type\":\"path\",\"isBuiltin\":true}],\"secondaryTextColor\":\"#FFFFFF\",\"secondaryTextActiveColor\":\"#FFFFFF\",\"backgroundColor\":\"\",\"hasPortalLabel\":false,\"portalLabelBgColor\":\"#0068FF\",\"portalLabelTextColor\":\"#FFFFFF\",\"hasMenuIcon\":true,\"logoHeight\":40,\"secondaryLogoHeight\":40,\"logo\":{\"width\":3053,\"url\":\"https://public-cdn.mokahr.com/yintong/a54bf5be-62c1-4688-a5c5-6f5d440dc0a8.jpg\",\"height\":825},\"secondaryLogo\":{\"width\":98,\"url\":\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAYCAYAAAABHCipAAAABGdBTUEAALGPC/xhBQAABI5JREFUaAW9mkmIFkcUx/00opPgGpegEVfQgwHHJQrxoBcNqCDiiozbVQgYoqAeBHOIlyBCFHPNxZMQlcGLC3oQFUFccDkoOioojDruUWPM7+m0vHnd9bq//rp88J+qemu9qu5a+pvae6hbmHrXarXXYXFxCWH6oj0PzAbTwGDwNZD4D0E7OAdOglbiPqIsRcT6AsOZYD6YCgZ1YiBlDfwDJOYdcBG0gsPE9MYClTRVlheOPOqVDl0fB+d9wa/gsRfIyJ7R/h3IANZF2KwB7aBeuoDBrKLB0K02r5zeNjQR+J4AruXE8MRtCOXtySX0hoNWz1kB2Rt0VuUFQ6f6vHI6V3oiOjvbkeO/iPgVSt97g4O8H7hexFkBnbfoyHKWSchkEqrPK6djpSYCn31AI2+C7dZdGEOyRgZ+DRy0Bg22L4lfGw9etLy622AVtTfiZ7zj629kc4AM7jDwIzgEQjQcwdaAcD38BQGZsOWw8RuQjXscmA62gccgRBMRyKHCUry8cp6cut8I/Mkm5m3Mv9jskjZ2m5z+vESWeivgXXVsbiOblPjXJfyJ4EmG7VN4p0CL0Y+bV0ZHNKvMRCzXDkz9mE7O1tGVZUZOLyFaq21Q+iGk2MlfovVtHZ2fwD6wBSwAo0BqSRI7+HHzIoBHZSZir+OwyImkxbH/Sw8men84upeRZQ6q9lG0jq+oecXYI7wTztkCiV9zdJqNTNb8EB0vc0ELOYMfNS+5gVZNgx2H9xxZIrqdVDJKuYlrGqEbpi635i7EUz0BxuYuTKfBRK5W4qh5xZgIO1gql24vdSNQ9z5tWN/fBnwIuy1D9g283OVR2emJsLGVWuN5xVia/tU9NPUvTTur+VUWs5NnJ9LbA946fsqIouYVYyK85UfuDHnkPeUPjPFd09bNfrpRQT1qXp97IqYVGBC7IWuT+7pB3Rsc2Q+qJC9Ww3nFmIg2J/s1jiwRrUgqGaXdyK9n6CSsWUlFlfKZfYrBdiX3qnHzcs7hIipzj5CLkUc/h7LFaJ1niGyRtqU9M0d/htbPqmO/NuRD66MTNS+5yXo/huynM+90h0J1jnrLRIa7HhTy9Hj7wQHke8AFIPHl2846sBKE6CmCocSRH3U+ELFks74BRn/kpP7ehLMIG4mTIuzl947dYGlKCAO7T4eB2HnJwFVCOhEcbq/EaVcnMmApQmVDV7VU6zWcHUCe6DGgGSwDfwL5ASpINhiK0fLKeyNsX4Jt8/Q0oXgKZH5wCzoJC+SpbybGM6vC4HSHdwTMtrJG2zon8UWsaHlJEpUTCbzCqazn3qfmonHlM/aKrEkQB/D/o2gB7dKuiOTOsMv6ippX8L2sU2A7LW1cyDJwpU5XWv0GjclZvi0PvZHgNGiUTuDgO+tft5FXn1ejvU7sdUd1HXkT2AmeJ7oFSlm7ZQ3vr33l1dHvCWQdvw/qoXcoHwJz82IkcnQrzevTqSAJEKuk473xLYkuBGPBUDAECF8uanJhErSC/SwDLyhLEbHk5CZ7xmIgseQbk8QbAGSf6QDy7zTnwRlwlHi3KOumqvL6H3bxjk6OqZB+AAAAAElFTkSuQmCC\",\"height\":24},\"mainTitleEnable\":false,\"boxShadow\":false,\"videoAdapt\":\"auto\",\"videos\":[],\"aspectRatio\":\"wide\",\"subtitleHidden\":true,\"paddingBottom\":\"0\",\"textActiveColor\":\"#FFFFFF\",\"subtitleSize\":20,\"images\":[{\"width\":2587,\"url\":\"https://public-cdn.mokahr.com/yintong/cb0f354d-af5c-4bb1-bfb8-de068ef9dd0c.jpeg\",\"height\":1517}],\"bannerContentPosition\":\"center\",\"subtitleEnable\":false,\"displayType\":\"fullscreen\",\"subtitle\":\"副标题\",\"template\":\"fullscreen\",\"mainTitleColor\":\"#ffffff\",\"mainTitleWeight\":\"bold\",\"hasBanner\":true,\"mainTitleSize\":32,\"paddingTop\":\"0\",\"bannerPresentType\":\"mini\",\"autoplayInterval\":5,\"subtitleWeight\":\"normal\",\"bannerContentType\":\"image\",\"subtitleColor\":\"#FFFFFF\",\"mainTitleHidden\":true,\"mainTitle\":\"\"},\"filterPanel\":{\"filterPresentType\":\"droplist\",\"filterNames\":{\"zhineng\":\"职能类型\",\"isCampusJob\":\"招聘类型\",\"campusSite\":\"校招面试站点\",\"project\":\"项目类型\",\"commitment\":\"职位性质\",\"location\":\"工作地点\",\"department\":\"所属部门\"}},\"homePageId\":\"home\",\"homeTitle\":\"首页\",\"navType\":\"float\",\"bgColor\":\"#FFFFFF\",\"btnColor\":\"#F4F4F5\",\"btnBgColor\":\"#0C8CF6\",\"showFooter\":true,\"jobListTitle\":\"职位列表\",\"jobListBgColor\":\"#FFFFFF\",\"jobListBtnColor\":\"#F4F4F5\",\"jobListBtnBgColor\":\"#0C8CF6\",\"jobListCardRadius\":0,\"jobListButtonRadius\":8,\"eventListTitle\":\"活动列表\",\"eventListHideNav\":false,\"eventListBgColor\":16,\"eventListBtnColor\":\"#F4F4F5\",\"eventListBtnBgColor\":\"#0C8CF6\",\"eventListButtonRadius\":300}",
+  "introShow": 0,
+  "showNearbyStores": 0,
+  "storeFilters": "{\"location\":true,\"zhineng\":false}",
+  "customTitle": "连连招聘 - 社会招聘",
+  "customFavicon": null,
+  "availableLocales": "[\"zh-CN\"]",
+  "applyShowBonus": 0,
+  "siteStoreInterview": null,
+  "qaBotShow": 0,
+  "candidateBot": 0,
+  "jobIdTopList": [],
+  "commonSettings": "{\"loginMethod\":\"phone\"}",
+  "recruitmentSetting": {},
+  "websiteVersion": 2,
+  "templateId": "",
+  "recommendSiteId": null,
+  "locale": "zh-CN",
+  "jobsListSettings": {
+   "moduleIds": [
+    "6078840505"
+   ],
+   "moduleEntries": {
+    "6078840505": {
+     "jobEnableFields": [
+      "title"
+     ],
+     "enableBrandIcon": false,
+     "filterPresentType": "droplist",
+     "displayedFilters": [
+      {
+       "rename": "职能类型",
+       "key": "zhineng"
+      },
+      {
+       "rename": "工作地点",
+       "key": "location"
+      }
+     ],
+     "filterFields": [
+      "keyword",
+      "zhineng",
+      "location"
+     ],
+     "filterNames": "{\"zhineng\":\"职能类型\",\"isCampusJob\":\"招聘类型\",\"campusSite\":\"校招面试站点\",\"project\":\"项目类型\",\"commitment\":\"职位性质\",\"location\":\"工作地点\",\"department\":\"所属部门\"}",
+     "type": "JobsList",
+     "title": "职位列表",
+     "filterLinkage": false
+    }
+   }
+  },
+  "eventsListSettings": {
+   "moduleIds": [
+    "5990495589"
+   ],
+   "moduleEntries": {
+    "5990495589": {
+     "type": "EventsList",
+     "title": "活动列表",
+     "displayedFilters": [
+      {
+       "key": "location"
+      },
+      {
+       "key": "eventForm"
+      },
+      {
+       "key": "eventType"
+      },
+      {
+       "key": "status"
+      }
+     ],
+     "eventsEnableFields": [
+      "title",
+      "eventForm",
+      "eventType",
+      "location"
+     ],
+     "pageBgColor": "",
+     "notOpenBgColor": "#F08C00",
+     "notOpenTextColor": "#FFF",
+     "openTagBgColor": "#40C050",
+     "openTagTextColor": "#FFF",
+     "endTagBgColor": "#FA5252",
+     "endTagTextColor": "#FFF"
+    }
+   }
+  },
+  "jobDetailSettings": {
+   "moduleIds": [
+    "1140572163"
+   ],
+   "moduleEntries": {
+    "1140572163": {
+     "orgInfoTitle": "公司信息",
+     "enableDescription": true,
+     "btnBgColor": "#0066FF",
+     "enableInfo": true,
+     "infoTitle": "职位信息",
+     "enableVideoJD": false,
+     "btnTextColor": "#FFFFFF",
+     "descriptionTitle": "职位描述",
+     "headerPosition": "stable",
+     "enableOrgLogo": false,
+     "enableOrgInfo": false,
+     "pageBgColor": "#F4F6FB",
+     "type": "JobDetail",
+     "title": "职位详情",
+     "enableTitlePrefixIcon": false,
+     "headerEnableFields": [
+      "category2Id",
+      "experience",
+      "title"
+     ],
+     "buttonRadius": 300,
+     "enableRecentlyJob": false,
+     "cardRadius": 16,
+     "infoEnableFields": [
+      "category2Id",
+      "experience",
+      "title"
+     ]
+    }
+   }
+  },
+  "globalConfig": {},
+  "pages": [],
+  "recommendationRequiredFields": {
+   "phone": {
+    "require": false,
+    "notNull": false
+   },
+   "employeeId": {
+    "require": false,
+    "notNull": false
+   },
+   "recommendAuthBeforeWatch": {
+    "enable": false
+   }
+  },
+  "settings": {
+   "campusSite": {
+    "enabled": false
+   },
+   "recommendAuthBeforeWatch": {
+    "enabled": false
+   },
+   "campusFirstChoice": {
+    "enabled": false
+   },
+   "applyPrivacyStatement": {
+    "isPre": false,
+    "campus": false,
+    "social": false,
+    "recommendation": false,
+    "version": 0
+   },
+   "ambassadorCodeRequiredForApply": true,
+   "divideRecommendation": {
+    "enabled": false,
+    "mappingTo": 1
+   },
+   "allowModifySelfUserinfo": {
+    "name": true,
+    "email": true,
+    "phone": true
+   },
+   "wulaiBotSwitch": false,
+   "hiddenRecommendPosterFooter": false,
+   "enableMorePoster": true,
+   "enableJobCard": true,
+   "disabledUploadFileTypes": [],
+   "WLBOT_ATTR_KEY": {}
+  }
+ },
+ "websiteVersion": 2,
+ "jobs": [
+  {
+   "orgId": "yintong",
+   "id": "4dc2555f-ff89-411c-b0f9-76ef2bfae639",
+   "title": "KA 销售总监（AI产品）",
+   "status": "open",
+   "createdAt": "2026-08-18T01:54:21.000Z",
+   "updatedAt": "2026-09-28T10:47:38.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": 5,
+   "maxExperience": 10,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-08-17T16:00:00.000Z",
+   "category2Id": null,
+   "prior": 1,
+   "hireMode": 1,
+   "mjCode": "MJ002169",
+   "attributeId": 1050,
+   "deptId": 4086610,
+   "locations": [
+    {
+     "id": 40395,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 40395,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "b6dcfdd0-e400-4c66-a02a-243e641618e8",
+   "title": "法务",
+   "status": "open",
+   "createdAt": "2026-09-16T08:19:34.000Z",
+   "updatedAt": "2026-09-16T16:10:32.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-09-15T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002190",
+   "attributeId": null,
+   "deptId": 4082218,
+   "locations": [
+    {
+     "id": 59274,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+    }
+   ],
+   "location": {
+    "id": 59274,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9632,
+    "name": "职能类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "67270b68-dcca-40c0-ace5-f7720db6a7f3",
+   "title": "跨境支付客户经理",
+   "status": "open",
+   "createdAt": "2026-05-12T07:00:32.000Z",
+   "updatedAt": "2026-09-04T05:45:11.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-05-11T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002106",
+   "attributeId": null,
+   "deptId": 4084903,
+   "locations": [
+    {
+     "id": 15758,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 15758,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  },
+  {
+   "orgId": "yintong",
+   "id": "c5660ce8-5984-4330-85f6-2a3284cb2775",
+   "title": "资深风控策略分析师（B2B跨境支付）",
+   "status": "open",
+   "createdAt": "2026-09-03T01:10:29.000Z",
+   "updatedAt": "2026-09-03T16:10:33.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-09-02T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002182",
+   "attributeId": null,
+   "deptId": 4082218,
+   "locations": [
+    {
+     "id": 40395,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 40395,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9632,
+    "name": "职能类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "ed665adc-05ca-49d4-b001-6b9c52060590",
+   "title": "大客户成功经理-杭州",
+   "status": "open",
+   "createdAt": "2024-01-22T05:59:22.000Z",
+   "updatedAt": "2026-08-21T03:10:01.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": "2026-07-08T07:55:48.000Z",
+   "recommendationBonus": 0,
+   "openedAt": "2026-08-20T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ001580",
+   "attributeId": null,
+   "deptId": 4083916,
+   "locations": [
+    {
+     "id": 59274,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+    }
+   ],
+   "location": {
+    "id": 59274,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  },
+  {
+   "orgId": "yintong",
+   "id": "d84cd63d-e91a-492a-bbea-8a732c739dbf",
+   "title": "客户经理-B2C（外派东南亚）",
+   "status": "open",
+   "createdAt": "2026-08-20T09:20:26.000Z",
+   "updatedAt": "2026-08-20T16:10:36.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-08-19T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002173",
+   "attributeId": null,
+   "deptId": 4083916,
+   "locations": [
+    {
+     "id": 59274,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+    }
+   ],
+   "location": {
+    "id": 59274,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "99103ef6-372c-4b15-94ee-ecdf22ddfaa2",
+   "title": "外卡收单产品专家",
+   "status": "open",
+   "createdAt": "2026-08-17T02:58:22.000Z",
+   "updatedAt": "2026-09-14T02:54:17.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-08-16T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002168",
+   "attributeId": null,
+   "deptId": 4083921,
+   "locations": [
+    {
+     "id": 15758,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 15758,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9628,
+    "name": "产品类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "562e9c90-e529-4d9f-8a6a-2736861b6a76",
+   "title": "外汇产品经理",
+   "status": "open",
+   "createdAt": "2026-07-27T05:41:54.000Z",
+   "updatedAt": "2026-08-11T07:47:58.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-07-26T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002158",
+   "attributeId": null,
+   "deptId": 4083921,
+   "locations": [
+    {
+     "id": 59274,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+    }
+   ],
+   "location": {
+    "id": 59274,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9628,
+    "name": "产品类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "227df532-ae33-43cf-b1ba-ec5e6b92020e",
+   "title": "合规产品经理",
+   "status": "open",
+   "createdAt": "2026-01-23T01:33:30.000Z",
+   "updatedAt": "2026-08-05T03:17:43.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": "2026-03-11T03:11:19.000Z",
+   "recommendationBonus": 0,
+   "openedAt": "2026-06-24T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002029",
+   "attributeId": null,
+   "deptId": 4083921,
+   "locations": [
+    {
+     "id": 40395,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 40395,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9628,
+    "name": "产品类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "bc323ab2-0ddc-4a1c-943f-4e775eedf37b",
+   "title": "B2B客户经理（义乌）",
+   "status": "open",
+   "createdAt": "2026-07-12T13:16:55.000Z",
+   "updatedAt": "2026-07-21T02:09:10.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-07-11T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002148",
+   "attributeId": null,
+   "deptId": 782431,
+   "locations": [
+    {
+     "id": 747939,
+     "country": "中国",
+     "cityId": 330782,
+     "address": "浙江省义乌市福田街道商城大道298号浙丰大厦1307号"
+    }
+   ],
+   "location": {
+    "id": 747939,
+    "country": "中国",
+    "cityId": 330782,
+    "address": "浙江省义乌市福田街道商城大道298号浙丰大厦1307号"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  },
+  {
+   "orgId": "yintong",
+   "id": "7cd76de0-dfad-430e-bf7e-c028c9b4fb4b",
+   "title": "AI产品专家",
+   "status": "open",
+   "createdAt": "2026-07-12T11:12:45.000Z",
+   "updatedAt": "2026-08-13T06:40:28.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-07-11T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002146",
+   "attributeId": null,
+   "deptId": 4086610,
+   "locations": [
+    {
+     "id": 40395,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 40395,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9628,
+    "name": "产品类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "b4c20aff-8b01-4db3-8022-c004e63a5437",
+   "title": "跨境支付销售总监（B2B）",
+   "status": "open",
+   "createdAt": "2026-06-24T02:37:28.000Z",
+   "updatedAt": "2026-07-12T09:19:55.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-06-23T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002140",
+   "attributeId": null,
+   "deptId": 782431,
+   "locations": [
+    {
+     "id": 88357,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢6F（从大厅右侧2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 88357,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢6F（从大厅右侧2号电梯进）"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  },
+  {
+   "orgId": "yintong",
+   "id": "dd0ce496-cb35-4b9d-851f-bb89d746c113",
+   "title": "线上销售专员（AI产品）",
+   "status": "open",
+   "createdAt": "2026-06-17T06:40:32.000Z",
+   "updatedAt": "2026-09-21T06:49:41.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-06-09T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002134",
+   "attributeId": null,
+   "deptId": 4086610,
+   "locations": [
+    {
+     "id": 40395,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 40395,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢10楼（从大楼2号电梯进）"
+   },
+   "recommendRewardBaseRule": null,
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false
+  },
+  {
+   "orgId": "yintong",
+   "id": "b928d77d-4843-4b08-b74b-d8b55707efea",
+   "title": "风控反洗钱专家",
+   "status": "open",
+   "createdAt": "2026-05-22T01:48:06.000Z",
+   "updatedAt": "2026-09-30T03:24:23.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2026-05-21T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ002110",
+   "attributeId": null,
+   "deptId": 4082213,
+   "locations": [
+    {
+     "id": 15758,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+    }
+   ],
+   "location": {
+    "id": 15758,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A幢11F（从大厅左侧1号电梯进）"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9632,
+    "name": "职能类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  },
+  {
+   "orgId": "yintong",
+   "id": "356a7a70-17b3-40a3-87d0-626db02a424f",
+   "title": "KA大客户经理",
+   "status": "open",
+   "createdAt": "2025-09-25T04:48:46.000Z",
+   "updatedAt": "2026-09-30T03:24:23.000Z",
+   "pointTo": null,
+   "sourceId": null,
+   "minExperience": null,
+   "maxExperience": null,
+   "closedAt": null,
+   "recommendationBonus": 0,
+   "openedAt": "2025-09-24T16:00:00.000Z",
+   "category2Id": null,
+   "prior": null,
+   "hireMode": 1,
+   "mjCode": "MJ001949",
+   "attributeId": null,
+   "deptId": 4082213,
+   "locations": [
+    {
+     "id": 59274,
+     "country": "中国",
+     "cityId": 330108,
+     "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+    },
+    {
+     "id": 789901,
+     "country": "中国",
+     "cityId": 330782,
+     "address": "申通快递产业园"
+    },
+    {
+     "id": 235065,
+     "country": "中国",
+     "cityId": 440309,
+     "address": "长江中心18楼 (出电梯口后走左边的门进入)"
+    }
+   ],
+   "location": {
+    "id": 59274,
+    "country": "中国",
+    "cityId": 330108,
+    "address": "越达巷79号连连大厦A座9F（从大厅左侧1号电梯口进）"
+   },
+   "recommendRewardBaseRule": {
+    "id": 23285,
+    "type": 0,
+    "deactivated": 0,
+    "name": "基础规则",
+    "startDate": null,
+    "endDate": null,
+    "content": {
+     "rewardStageWay": {
+      "100": null,
+      "101": null,
+      "200": null,
+      "201": null,
+      "CORRECTED": null,
+      "HIRED": null,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null
+     },
+     "setting": {
+      "100": null,
+      "101": 100,
+      "200": null,
+      "201": 50,
+      "CORRECTED": null,
+      "HIRED": 200,
+      "INTERVIEW_SIGNIN": null,
+      "SEND_OFFER": null,
+      "SHIGONG": null,
+      "eachPeopleNumber": null,
+      "multiple": null,
+      "rewardCurrencyNumber": null,
+      "rewardCurrencyWay": null,
+      "rewardStageType": null
+     },
+     "way": 1
+    },
+    "description": "",
+    "hireMode": 1,
+    "createdAt": "2021-01-26T07:23:46.000Z",
+    "updatedAt": "2022-01-04T02:09:39.000Z",
+    "isOptimizedDeptIds": 0
+   },
+   "recommendRewardAttachRule": null,
+   "customFields": {},
+   "campusSites": [],
+   "zhineng": {
+    "id": 9633,
+    "name": "销售类"
+   },
+   "showIsCampus": false,
+   "showCampusSites": false,
+   "recommendJobRankRulesReward": null
+  }
+ ],
+ "jobStats": {
+  "orgId": "yintong",
+  "total": 46
+ },
+ "jobsGroupedByLocation": [],
+ "jobsGroupedByCampusSite": null,
+ "showCommitmentFilter": false,
+ "jobsGroupedByProject": null,
+ "campusSiteGroupByCity": [],
+ "departmentsStructure": [],
+ "apolloConfig": {
+  "disable_apply_micro": false
+ },
+ "backstageConfigVariables": {
+  "highestDegreeCheckout": false,
+  "filecenterUploadActive": false,
+  "enableAddNewSchoolName": true,
+  "enableGorgeousWebsite": false,
+  "filecenterUploadLimit": 50,
+  "enableEvent": false,
+  "enableWebsiteMultiLanguageSwitch": false,
+  "usePreVisionStandardResume": true,
+  "applyFormOmitHiddenMultiBlock": false,
+  "enableCandidateBot": true,
+  "enableCandidateAccountCancelAndUnbindWechat": false
+ },
+ "configVariables": {
+  "personalCenterShowPipeline": false,
+  "preferenceOrderModify": {
+   "enabled": true
+  },
+  "recommendDisplayFields": [
+   0
+  ],
+  "candidateNotSelfApplyConfirm": {
+   "isSyncOnlineResumeEnabled": true
+  },
+  "hideWebsiteOnlineResume": false,
+  "showRecruitmentPortalPrivacyPolicyMenu": true,
+  "candidateSecurityConfig": {
+   "maxLoginTimeLimit": 0
+  },
+  "hideWebsiteDeliveryDetails": false,
+  "hideWebsiteAttachmentResume": false,
+  "recommendAwardsDisplaySetting": [
+   0,
+   1
+  ],
+  "enableSocialPosterCustomText": false,
+  "enableCampusPosterCustomText": false,
+  "enableRecommendPosterCustomText": false
+ },
+ "socialConfigVariables": {
+  "personalCenterShowPipeline": false
+ },
+ "jobsGroupedByExperience": [
+  "不限",
+  "3-5年",
+  "5-10年"
+ ],
+ "jobsGroupedByJobRank": [],
+ "jobsGroupedByEducation": [
+  "大专及以上"
+ ],
+ "jobCustomFields": [],
+ "jobsGroupedByZhineng": [
+  {
+   "id": 9633,
+   "jobCount": 32,
+   "label": "销售类",
+   "parentId": 0
+  },
+  {
+   "id": 9628,
+   "jobCount": 6,
+   "label": "产品类",
+   "parentId": 0
+  },
+  {
+   "id": 9630,
+   "jobCount": 3,
+   "label": "运营类",
+   "parentId": 0
+  },
+  {
+   "id": 9632,
+   "jobCount": 3,
+   "label": "职能类",
+   "parentId": 0
+  },
+  {
+   "id": 9627,
+   "jobCount": 1,
+   "label": "技术类",
+   "parentId": 0
+  },
+  {
+   "id": 9631,
+   "jobCount": 1,
+   "label": "市场类",
+   "parentId": 0
+  }
+ ],
+ "aesIv": "de7c21ed8d6f50fe",
+ "pageTitle": "社会招聘",
+ "mode": "social",
+ "siteId": "45487",
+ "captchaId": "09c6c054f9fe48f4b3f78d989b0e4e36",
+ "isAdmin": false
+}

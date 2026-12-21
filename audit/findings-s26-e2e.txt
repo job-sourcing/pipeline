@@ -1,0 +1,154 @@
+
+========================================================================
+1. COVERAGE RECONCILIATION (watches → CSVs → bundle)
+========================================================================
+watch config: 284 watches (284 unique — dupe labels would be a P0)
+CSVs on org runtime:  178
+CSVs in archive:      174  (back-sync hole: 4 org-only)
+watch states on org:  301  (missing: none)
+watches WITHOUT CSV:  106 → ['affine_ra_us_fulltime', 'affine_us_fulltime', 'anycubic_ra_us_fulltime', 'anycubic_us_fulltime', 'aputure_ra_us_fulltime', 'aqara_ra_us_fulltime', 'aqara_us_fulltime', 'baseus_gj_us_fulltime', 'baseus_ra_us_fulltime', 'baseus_us_fulltime', 'bentoml_ra_us_fulltime', 'bentoml_us_fulltime', 'bluetti_ra_us_fulltime', 'bluetti_us_fulltime', 'bougerv_ra_us_fulltime', 'bougerv_us_fulltime', 'centurygames_ra_us_fulltime', 'centurygames_us_fulltime', 'creality_ra_us_fulltime', 'databend_ra_us_fulltime', 'databend_us_fulltime', 'dreo_ra_us_fulltime', 'dreo_us_fulltime', 'elegoo_ra_us_fulltime', 'elegoo_us_fulltime', 'eveenergy_ra_us_fulltime', 'eveenergy_us_fulltime', 'firework_ra_us_fulltime', 'fotor_ra_us_fulltime', 'fotor_us_fulltime', 'govee_gj_us_fulltime', 'govee_ra_us_fulltime', 'govee_us_fulltime', 'gptzero_ra_us_fulltime', 'grubmarket_ra_us_fulltime', 'heygen_ra_us_fulltime', 'heytea_ra_us_fulltime', 'hollyland_ra_us_fulltime', 'hollyland_us_fulltime', 'jackery_ra_us_fulltime', 'jinkosolar_ra_us_fulltime', 'jinkosolar_us_fulltime', 'laifen_us_fulltime', 'lianlian_ra_us_fulltime', 'lianlian_us_fulltime', 'llamaindex_ra_us_fulltime', 'merach_ra_us_fulltime', 'merach_us_fulltime', 'mixue_ra_us_fulltime', 'moondrop_ra_us_fulltime', 'moondrop_us_fulltime', 'notta_gj_us_fulltime', 'notta_ra_us_fulltime', 'notta_us_fulltime', 'olight_ra_us_fulltime', 'opusclip_ra_us_fulltime', 'otterai_ra_us_fulltime', 'petkit_us_fulltime', 'petlibro_ra_us_fulltime', 'petlibro_us_fulltime', 'pixverse_ra_us_fulltime', 'pixverse_us_fulltime', 'polloai_ra_us_fulltime', 'polloai_us_fulltime', 'renogy_ra_us_fulltime', 'renogy_us_fulltime', 'renpho_ra_us_fulltime', 'rokid_us_fulltime', 'sengled_ra_us_fulltime', 'sengled_us_fulltime', 'sharge_ra_us_fulltime', 'sharge_us_fulltime', 'shokz_ra_us_fulltime', 'skyworth_ra_us_fulltime', 'skyworth_us_fulltime', 'switchbot_ra_us_fulltime', 'switchbot_us_fulltime', 'tdengine_ra_us_fulltime', 'tdengine_us_fulltime', 'temu_ra_us_fulltime', 'tigergraph_ra_us_fulltime', 'timekettle_gj_us_fulltime', 'timekettle_ra_us_fulltime', 'timekettle_us_fulltime', 'torras_ra_us_fulltime', 'torras_us_fulltime', 'uniuni_ra_us_fulltime', 'vava_gj_us_fulltime', 'vava_ra_us_fulltime', 'vava_us_fulltime', 'vesync_ra_us_fulltime', 'vidnoz_ra_us_fulltime', 'vidnoz_us_fulltime', 'wyze_ra_us_fulltime', 'xgimi_gj_us_fulltime', 'xgimi_ra_us_fulltime', 'xgimi_us_fulltime', 'xreal_ra_us_fulltime', 'xreal_us_fulltime', 'xtransfer_ra_us_fulltime', 'xtransfer_us_fulltime', 'zendure_ra_us_fulltime', 'zendure_us_fulltime', 'zepp_ra_us_fulltime', 'zhiyun_ra_us_fulltime', 'zhiyun_us_fulltime']
+bundle companies:     178 rows=8088
+CSV companies missing from bundle: none
+P1 — 106 watches have state but NO CSV anywhere: their US rows live only in newposts.jsonl (user-invisible).
+P1 — 4 CSVs exist ONLY on the org repo (archive/source-of-truth incomplete; no GitLab//home/sync copy either).
+
+========================================================================
+2. CSV STALENESS (org repo, last commit that touched each CSV)
+========================================================================
+age buckets: {'0-1d': 168, '7d+': 8, '2-7d': 2}  (N=178 CSVs)
+P1 — 10 CSVs older than 24h (the daily watch does NOT rewrite CSVs — by design today, but that is the freshness gap):
+     12.4d  qcraft_us_fulltime
+     12.4d  lightelligence_us_fulltime
+     12.4d  dify_us_fulltime
+     12.0d  zoomlion_us_fulltime
+     12.0d  risingwave_us_fulltime
+     12.0d  funplus_us_fulltime
+     12.0d  autelrobotics_us_fulltime
+     11.0d  insilico_us_fulltime
+      2.4d  tigergraph_us_fulltime
+      2.4d  llamaindex_us_fulltime
+
+========================================================================
+3. WATCH-STATE FRESHNESS (per-board max last_seen — refresh evidence)
+========================================================================
+last_seen age buckets (days): {0: 164, 1: 2, 999: 118}
+P2 — 118 boards whose state last_seen > 1d (slow-drain feishu / backlog boards expected here; a healthy board refreshes its whole state daily):
+    999d  zoomlion_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  zhiyun_us_fulltime               rows=   0  max_last_seen=no-state
+    999d  zhiyun_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  zepp_ra_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  zendure_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  zendure_ra_us_fulltime           rows=   0  max_last_seen=no-state
+    999d  xtransfer_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  xtransfer_ra_us_fulltime         rows=   0  max_last_seen=no-state
+    999d  xreal_us_fulltime                rows=   0  max_last_seen=no-state
+    999d  xreal_ra_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  xgimi_us_fulltime                rows=   0  max_last_seen=no-state
+    999d  xgimi_ra_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  xgimi_gj_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  wyze_ra_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  vidnoz_us_fulltime               rows=   0  max_last_seen=no-state
+    999d  vidnoz_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  vesync_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  vava_us_fulltime                 rows=   0  max_last_seen=no-state
+    999d  vava_ra_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  vava_gj_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  uniuni_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  torras_us_fulltime               rows=   0  max_last_seen=no-state
+    999d  torras_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  timekettle_us_fulltime           rows=   0  max_last_seen=no-state
+    999d  timekettle_ra_us_fulltime        rows=   0  max_last_seen=no-state
+    999d  timekettle_gj_us_fulltime        rows=   0  max_last_seen=no-state
+    999d  tigergraph_us_fulltime           rows=   0  max_last_seen=no-state
+    999d  tigergraph_ra_us_fulltime        rows=   0  max_last_seen=no-state
+    999d  temu_ra_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  tdengine_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  tdengine_ra_us_fulltime          rows=   0  max_last_seen=no-state
+    999d  switchbot_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  switchbot_ra_us_fulltime         rows=   0  max_last_seen=no-state
+    999d  skyworth_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  skyworth_ra_us_fulltime          rows=   0  max_last_seen=no-state
+    999d  shokz_ra_us_fulltime             rows=   0  max_last_seen=no-state
+    999d  sharge_us_fulltime               rows=   0  max_last_seen=no-state
+    999d  sharge_ra_us_fulltime            rows=   0  max_last_seen=no-state
+    999d  sengled_us_fulltime              rows=   0  max_last_seen=no-state
+    999d  sengled_ra_us_fulltime           rows=   0  max_last_seen=no-state
+
+========================================================================
+4. GHOST ROWS · 5. DUPLICATE reqIds · 6. UNEXPORTED NEWPOSTS
+========================================================================
+ghost rows total:  0
+dupe reqId excess: 0
+UNEXPORTED US state rows (in state, not in CSV): 0
+
+========================================================================
+7. H-1B BANDING COVERAGE
+========================================================================
+LCA extract files on org: 130
+banding anomalies (pool-eligible basis): 54
+    accutar_us_fulltime: 3 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    aden_us_fulltime: 11 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    agora_us_fulltime: 3 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    alluxio_us_fulltime: 2 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    amersports_us_fulltime: 11 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    ankerus_us_fulltime: 56 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    antintl_us_fulltime: 35 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    ascentage_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    autel_us_fulltime: 7 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    baidu_us_fulltime: 2 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    bambulab_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    bitdeer_us_fulltime: 9 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    bosonai_us_fulltime: 9 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    cainiao_us_fulltime: 39 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    canadiansolar_us_fulltime: 10 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    chagee_us_fulltime: 6 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    cofco_us_fulltime: 3 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    dify_us_fulltime: 6 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    ecoflowus_us_fulltime: 2 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    ecovacsus_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    foxit_us_fulltime: 4 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    grubmarket_us_fulltime: 4 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    haidilao_us_fulltime: 6 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    hisense_us_fulltime: 22 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    horizon_us_fulltime: 3 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    hoyoverse_us_fulltime: 11 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    insilico_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    insta360_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    jd_us_fulltime: 3 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+    jereh_us_fulltime: 1 pool-eligible filings, 0 banded rows (title-hop class or <3 pool)
+
+========================================================================
+8. SANCTIONS COMPLIANCE (wired boards vs sanctioned brands)
+========================================================================
+sanctioned brands on file: 23; restricted_watch: 1
+wired companies matching sanctioned list: NONE — OK
+wired companies matching restricted list: none (DJI-class = watch-only by policy)
+fuzzy matches (review): none
+
+========================================================================
+9. REMOTE-OK POLICY (include_remote boards carry remote rows)
+========================================================================
+    ambergroup_us_fulltime: 0 CSV rows, 0 remote-flagged
+    binance_us_fulltime: 0 CSV rows, 0 remote-flagged
+    pingcap_us_fulltime: 0 CSV rows, 0 remote-flagged
+    streamnative_us_fulltime: 1 CSV rows, 1 remote-flagged
+
+========================================================================
+10. BUNDLE CONSISTENCY (live UI data vs CSV ground truth)
+========================================================================
+bundle jobs.json rows: 8088  (index.json totalRows=8088)
+CSV rows total (org, ground truth): 8088
+bundle − CSV delta: +0 (≠0 → bundle stale vs CSVs; expected ≠0 while CSVs keep moving)
+
+========================================================================
+11. CSV COLUMN CONTRACT (49 columns, exact order)
+========================================================================
+contract violations: 0 / 178
+
+========================================================================
+12. COLUMN QUALITY (null rates on key columns)
+========================================================================
+rows scanned: 8088
+    postedOn           empty:   1692 (20.92%)
+    primaryLocation    empty:      4 (0.05%)
+    startDate          empty:   3679 (45.49%)

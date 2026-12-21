@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="来画让每个人和企业都能轻松驾驭动画、3D与互动内容创作。可输入创意、文案或素材，AI自动生成高质量动画视频、3D资产与交互体验，一个平台跑通全流程，让创作回归想法本身。目前已覆盖个人创意表达、品牌宣传、产品展示、营销传播及企业规模化内容生产等多元场景，服务全球3000万+用户，覆盖180+国家和地区。"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.laihua.com/" />
+    <link rel="icon" type="image/png" href="/favicon.png?v=shared-brand-icon-2" />
+    <title>来画LAiPIC AI｜面向全球创作者与企业的AI动画与3D内容创作平台</title>
+    <script>
+      ;(function () {
+        var seoByPath = {
+          '/': {
+            title: '来画LAiPIC AI｜面向全球创作者与企业的AI动画与3D内容创作平台',
+            description:
+              '来画让每个人和企业都能轻松驾驭动画、3D与互动内容创作。可输入创意、文案或素材，AI自动生成高质量动画视频、3D资产与交互体验，一个平台跑通全流程，让创作回归想法本身。目前已覆盖个人创意表达、品牌宣传、产品展示、营销传播及企业规模化内容生产等多元场景，服务全球3000万+用户，覆盖180+国家和地区。',
+          },
+          '/home': {
+            title: '来画AI创作首页｜一站式AI动画、视频与3D内容创作',
+            description:
+              '进入来画AI创作首页，使用AI完成动画视频、创意内容与3D资产创作，在一个平台管理创作流程与项目。',
+          },
+          '/ip': {
+            title: '来画LAiPIC AI创作平台｜AI视频、广告、短剧、数字人与3D一站式生成',
+            description:
+              '来画LAiPIC AI以智能创作Agent串联灵感、脚本、分镜、视频与3D内容生产，覆盖广告营销、创意社媒、短剧漫剧、MG动画、数字人和3D创作，让个人创作者与企业在一个平台高效完成内容创作。',
+          },
+          '/creator-challenge': {
+            title: '来画创作者计划｜参与AI内容创作活动与挑战',
+            description:
+              '参与来画创作者计划与AI内容创作挑战，了解活动规则、创作方向与参与方式，使用来画完成作品创作。',
+          },
+        }
+        var path = window.location.pathname.replace(/\/+$/, '') || '/'
+        var seo = seoByPath[path]
+        var robots = document.querySelector('meta[name="robots"]')
+        var canonical = document.querySelector('link[rel="canonical"]')
+        if (!seo) {
+          robots.setAttribute('content', 'noindex, nofollow')
+          canonical.remove()
+          return
+        }
+
+        robots.setAttribute('content', 'index, follow')
+        document.title = seo.title
+        document.querySelector('meta[name="description"]').setAttribute('content', seo.description)
+        canonical.setAttribute('href', 'https://www.laihua.com' + (path === '/' ? '/' : path))
+      })()
+    </script>
+    <style>
+      html.vina-claw-boot,
+      html.vina-claw-boot body,
+      html.vina-claw-boot #app {
+        background: #fff;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-CYVm9Opo.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D2DJJEnM.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      ;(function () {
+        if (window.location.pathname.replace(/\/+$/, '') === '/claw') {
+          document.documentElement.className += ' vina-claw-boot'
+          document.body.className += ' vina-claw-page'
+        }
+      })()
+    </script>
+    <script>
+      // 在应用加载前处理来画国内站点的历史分享入口。
+      ;(function () {
+        var hostname = window.location.hostname
+
+        if (hostname !== 'beta.laihua.com' && hostname !== 'www.laihua.com') {
+          return
+        }
+
+        var origin = window.location.origin
+        var pathname = window.location.pathname
+        var search = window.location.search
+        var hash = window.location.hash
+
+        function replaceIfNeeded(targetPath) {
+          var targetUrl = origin + targetPath + search + hash
+          if (window.location.href === targetUrl) {
+            return
+          }
+
+          window.location.replace(targetUrl)
+        }
+
+        if (pathname === '/ishare') {
+          replaceIfNeeded('/mobile/ishare')
+          return
+        }
+
+        if (pathname.replace(/\/+$/, '') === '/mobile') {
+          replaceIfNeeded('/ip')
+          return
+        }
+
+        var legacyPathPrefixes = [
+          '/workplace',
+          '/tool',
+          '/newtool',
+          '/broadcasttool',
+          '/laipicai',
+          '/removebg',
+          '/mobile',
+          '/app',
+          '/draftpreview',
+          '/doratoon-preview',
+          '/chatsdk',
+          '/workspace',
+          '/vinaagent',
+          '/laihua',
+          '/ishare',
+          '/laiiva-share',
+          '/toolKit',
+          '/draftshare',
+          '/laiiva/designTool',
+          '/meta/laiiva',
+          '/meta/card',
+          '/unity-preview',
+          '/openapi',
+          '/hengqin',
+          '/hengqin/authLogin',
+          '/anime',
+          '/claw',
+          '/home',
+        ]
+        var isLegacyPath = legacyPathPrefixes.some(function (path) {
+          return pathname.indexOf(path) === 0
+        })
+
+        if (isLegacyPath) {
+          return
+        }
+      })()
+    </script>
+    <script>
+      ;(function (w, d, t, u, o) {
+        w[u] = w[u] || []
+        o.ts = new Date().getTime()
+        var n = d.createElement(t)
+        n.src = 'https://bat.bing.net/bat.js?ti=' + o.ti + ('uetq' !== u ? '&q=' + u : '')
+        n.async = 1
+        n.onload = n.onreadystatechange = function () {
+          var s = this.readyState
+          if (!s || s === 'loaded' || s === 'complete') {
+            o.q = w[u]
+            w[u] = new UET(o)
+            w[u].push('pageLoad')
+            n.onload = n.onreadystatechange = null
+          }
+        }
+        var i = d.getElementsByTagName(t)[0]
+        i.parentNode.insertBefore(n, i)
+      })(window, document, 'script', 'uetq', {
+        ti: '187232187',
+        enableAutoSpaTracking: true,
+      })
+    </script>
+    <!-- 网易易盾 SDK 必须先于应用初始化代码加载；部署时由静态资源发布该文件。 -->
+    <script src="/vendor/YiDunProtector-Web.js"></script>
+  </body>
+</html>

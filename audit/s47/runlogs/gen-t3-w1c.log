@@ -1,0 +1,53 @@
+[query-window 1/3] core[0:10] → 10 of 30 core queries
+[sweep:ziprecruiter        ]   96 rows | ok:firecrawl
+
+[Glassdoor via ZenRows] 'office manager' in 'United States'
+  HTTP 200, 1,039,210 bytes, 18.74s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'business office manager' in 'United States'
+  HTTP 200, 1,006,895 bytes, 21.04s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'office administrator' in 'United States'
+  HTTP 200, 1,040,957 bytes, 21.38s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'office coordinator' in 'United States'
+  HTTP 200, 979,124 bytes, 20.52s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'office assistant' in 'United States'
+  HTTP 200, 998,912 bytes, 21.66s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'administrative assistant' in 'United States'
+  HTTP 200, 977,469 bytes, 16.48s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'administrative coordinator' in 'United States'
+  HTTP 200, 945,495 bytes, 20.74s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'receptionist' in 'United States'
+  HTTP 200, 943,925 bytes, 13.51s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'executive assistant' in 'United States'
+  HTTP 200, 983,417 bytes, 11.18s
+  Extracted 30 jobs from JSON-LD
+
+[Glassdoor via ZenRows] 'front desk coordinator' in 'United States'
+  HTTP 200, 964,665 bytes, 9.31s
+  Extracted 30 jobs from JSON-LD
+Traceback (most recent call last):
+  File "/home/z/jsr/repo/scripts/role_sweep.py", line 3043, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/z/jsr/repo/scripts/role_sweep.py", line 2670, in main
+    return sweep(queries, skip=args.skip, family=args.family,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/z/jsr/repo/scripts/role_sweep.py", line 1870, in sweep
+    r.setdefault("company_key", _company_key(r["company"], {}))
+                                             ~^^^^^^^^^^^
+KeyError: 'company'

@@ -193,10 +193,3 @@ NEW Digital Marketing & Brand Content Intern | Polestar France | Paris, EMEA | 2
 board-watch polestar_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Polestar&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T06:09:15)
 
-board-watch polestar_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Polestar&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
-(2026-12-18T16:32:53)
-
-Polestar board-watch 2026-12-18: +1 new, -0 gone (16 active [polestar_us_fulltime])
-NEW Customer Service Specialist | Norway | Oslo, Nordics & UK | 2026-12-18 | https://polestar.teamtailor.com/jobs/8912667-customer-service-specialist-norway
-(2026-12-18T16:32:53)
-

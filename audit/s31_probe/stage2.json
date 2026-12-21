@@ -1,0 +1,1335 @@
+{
+ "ashby_aptura": {
+  "status": 200,
+  "n_jobs": 31,
+  "titles": [
+   "Doctors and Medical Experts required for AI research Projects (open/rolling applications)",
+   "Member of Technical Staff (Applied AI)",
+   "Member of Technical Staff (SWE/Product)",
+   "Clinical AI Lead ",
+   "Ex-IB MBA Intern",
+   "Registered Nurse - AI ChatBot Reviewer (US, Remote)",
+   "Doctors and Medical Experts required for AI research Projects (open/rolling applications) - US",
+   "Physician - Clinical AI Expert (Remote)",
+   "Physician - Clinical AI Expert (Remote)",
+   "Physician - Clinical AI Expert (Remote)",
+   "Investment Banking Intern (AI Evaluation)",
+   "Marketing AI Researcher (Product Marketing, GTM)"
+  ],
+  "sample": {
+   "title": "Doctors and Medical Experts required for AI research Projects (open/rolling applications)",
+   "location": "London",
+   "secondaryLocations": [
+    {
+     "location": "United Kingdom",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "United Kingdom",
+       "addressLocality": "United Kingdom"
+      }
+     }
+    }
+   ],
+   "descriptionHtml": "<p style=\"min-height:1.5em\">We are looking for doctors to join our growing community of experts who are available to be matched on an on-going basis to new innovative AI projects with the world's leading AI labs and companies that are bringing to life AI in healthcare. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Your medical expertise will shape the way AI understands and processes real-world clinical interactions, workflows, consultations including the delivery of care with software that directly impacts both healthcare professionals and patients. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">These projects are flexible, fully remote and ideal for clinicians who want to work on shaping the future of AI in healthcare alongside their existing professional or academic commitments.</p><p style=\"min-height:1.5em\"></p><h2><strong>About Mentis AI</strong></h2><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">At Mentis AI, we\u2019re building the next generation of AI systems grounded in real-world clinical expertise. As a clinical expert, you\u2019ll gain hands-on exposure to cutting-edge AI model development, working side-by-side with senior AI researchers and clinicians to translate your medical knowledge into industry-ready clinical solutions to advance healthcare.</p><p style=\"min-height:1.5em\"></p><h2><strong>How it works</strong></h2><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Once we have a new project, you will be automatically screened and matched to assess if you are a suitable fit. If shortlisted, we will then invite you to take a skills test (~10-30mins) and if required will also conduct an interview. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">We are looking to match you based on your skillset, expertise, grade and speciality to make sure it's the right fit for the project! </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">If successful, you will be onboarded onto the platform and can start getting involved in a diverse range of tasks that vary from labelling clinical notes, summarising medical records, annotating images to reviewing and evaluating the performance of AI Models/LLMs. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">The rapid rise of AI in healthcare means there are so many new and exciting ways to train, review and improve the deployment of AI in healthcare, which you will directly have an impact upon.</p><p style=\"min-height:1.5em\"></p><h2><strong>Key Responsibilities</strong></h2><p style=\"min-height:1.5em\"></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Data labeling and curation: Review clinical notes, audio, videos and other modalities, identifying relations and reasoning steps per guidelines.</p></li><li><p style=\"min-height:1.5em\">LLM and model evaluations: Run structured evals (human-in-the-loop) to assess accuracy, safety, clinical relevance and clinical reasoning of models.</p></li><li><p style=\"min-height:1.5em\">Prompting and prompt-engineering: Design, test, and iterate prompts to improve performance and reliability.</p></li><li><p style=\"min-height:1.5em\">Fine-tuning support: Create high-quality instructions/responses and explore edge-case datasets to enhance models.</p></li><li><p style=\"min-height:1.5em\">Feedback and error analysis: Identify critical/failure points, propose strategies to help mediate and document findings.</p></li><li><p style=\"min-height:1.5em\">Scoring/Rubrics frameworks: Develop and refine scoring rubrics for quality assurance (e.g., accuracy, clarity, safety, completeness, guideline adherence).</p></li><li><p style=\"min-height:1.5em\">Guideline refinement: Collaborate with researchers to improve annotation standards, acceptance criteria, and evaluation protocols.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Essential Requirements</strong></h2><p style=\"min-height:1.5em\"></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Doctor based in the UK with an active GMC license.</p></li><li><p style=\"min-height:1.5em\">Native or near-native fluency in English (spoken and written).</p></li><li><p style=\"min-height:1.5em\">Good understanding of clinical terminology, tools and workflows.</p></li><li><p style=\"min-height:1.5em\">Excellent summarisation and written communication skills.</p></li><li><p style=\"min-height:1.5em\">Strong attention to detail and commitment to clinical accuracy.</p></li><li><p style=\"min-height:1.5em\">Comfortable working independently in an asynchronous environment.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>What We Offer</strong></h2><p style=\"min-height:1.5em\"></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Remote work</p></li><li><p style=\"min-height:1.5em\">Asynchronous and flexible scheduling, allowing you to balance work with clinical practice or studies.</p></li><li><p style=\"min-height:1.5em\">Competitive compensation based on experience.</p></li><li><p style=\"min-height:1.5em\">The opportunity to influence and enhance AI tools that serve healthcare professionals.</p></li><li><p style=\"min-height:1.5em\">Experience working at the intersection of medicine and AI, helping shape the future of healthcare.</p></li><li><p style=\"min-height:1.5em\">Opportunity to collaborate with clinicians and AI researchers to deepen your own clinical acumen and professional expertise in AI within healthcare.</p></li></ul><p style=\"min-height:1.5em\"></p>",
+   "publishedAt": "2026-08-07T11:59:39.337+00:00",
+   "jobUrl": "https://jobs.ashbyhq.com/aptura/a91b678f-b51c-4a84-b31c-65dcf76df46f",
+   "id": "a91b678f-b51c-4a84-b31c-65dcf76df46f"
+  }
+ },
+ "ashby_finalroundai": {
+  "status": 404,
+  "body": "Not Found"
+ },
+ "wd_api7": {
+  "status": 200,
+  "total": 37,
+  "n_rows": 20,
+  "titles": [
+   "Lead Financial Analyst (Sales & Marketing)",
+   "Sales Manager, Canada",
+   "Technical Pre-Sales Specialist",
+   "Senior End User Services Specialist \u2014 Executive Support",
+   "Payroll Analyst",
+   "Senior Director, Sales Engineering (EMEA)",
+   "Legal Counsel",
+   "Senior Product Enablement Manager",
+   "HR & Benefits Administrator",
+   "Cybersecurity Advisor",
+   "Enterprise Account Executive",
+   "Senior Director, Customer Innovation"
+  ],
+  "locations": [
+   "US - MA - Boston",
+   "Canada - Ontario - Remote",
+   "US - FL - Tampa",
+   "US - MA - Boston",
+   "Czech Republic - Prague",
+   "UK - Remote",
+   "US - MA - Boston",
+   "US - MA - Boston",
+   "Northern Ireland - Belfast",
+   "US - VA - Arlington",
+   "UK - Reading",
+   "US - Remote"
+  ]
+ },
+ "wd_anycubic": {
+  "status": 200,
+  "total": 62,
+  "n_rows": 20,
+  "titles": [
+   "Lead QA Engineer",
+   "Team Lead, Customer Service",
+   "Field Systems Engineer",
+   "Field Systems Engineer",
+   "Security Manager / Deputy Programme Manager (Area Weapon Effects Simulation) (ILT-A)",
+   "Customer Service Representative",
+   "Principal Sales Engineer \u2013 Tactical Communications & Secured Networking",
+   "Assistant General Manager - NY/NJ",
+   "Quality Control Specialist",
+   "Engineering Technician 5",
+   "Quality engineer",
+   "Quality Control Inspector 3"
+  ],
+  "locations": [
+   "Ashburn, Virginia",
+   "Concord, New Hampshire",
+   "Ashburn, Virginia",
+   "Hawaii",
+   "Amesbury, Wiltshire",
+   "Burnaby, British Columbia",
+   "Tampa, Florida",
+   "3 Locations",
+   "Durham, North Carolina",
+   "San Diego, California",
+   "Tullahoma, Tennessee",
+   "Ashburn, Virginia"
+  ]
+ },
+ "sr_imab": {
+  "status": 200,
+  "total": 0,
+  "titles": []
+ },
+ "workable_viva": {
+  "status": 200,
+  "account_name": "Viva.com",
+  "n_jobs": 48,
+  "titles": [
+   "BI Engineer (Hybrid or Onsite)",
+   "Client Operations Representative",
+   "Client Operations Representative",
+   "Client Operations Team Manager",
+   "Client Relationship Representative",
+   "Client Relationship Representative (Field-Based)",
+   "Client Relationship Representative (Field-Based) (H/F)",
+   "Client Relationship Representative (Field-Based) - Aosta Valey",
+   "Client Relationship Representative (Field-Based) - Barcelona",
+   "Client Relationship Representative (Field-Based) - Milan",
+   "Client Relationship Representative (Field-Based) - Piemonte",
+   "Client Relationship Representative (Field-Based) - Sud Ouest (H/F)"
+  ],
+  "locations": [
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None",
+   "None"
+  ]
+ },
+ "moka_tigermed": {
+  "status": 200,
+  "org": {
+   "id": "tigermed",
+   "name": "Tigermed",
+   "logo": null,
+   "displayName": null,
+   "openWebsiteFooter": 1,
+   "openStoreInterview": null,
+   "authRecommenderByEmail": 1,
+   "authRecommenderByMobile": 0,
+   "recommenderInviteCode": null,
+   "dingdingCorpId": null,
+   "intro": null,
+   "siteId": 100004122,
+   "type": "social",
+   "siteName": "Tigermed",
+   "applyShareTitle": null,
+   "applyShareLogo": null,
+   "applyShareSubtitle": null,
+   "jobDepartmentShow": 0,
+   "jobFieldVisbility": "{\"\u53d1\u5e03\u65f6\u95f4\":true,\"\u6240\u5c5e\u90e8\u95e8\":true,\"\u804c\u4f4d\u7c7b\u522b\":true,\"\u5de5\u4f5c\u7ecf\u9a8c\":false,\"\u62db\u8058\u4eba\u6570\":false,\"\u804c\u4f4d\u6027\u8d28\":false,\"\u85aa\u8d44\u8303\u56f4\":false,\"__customs__\":[]}",
+   "webSettings": {
+    "nav": {
+     "type": "Nav",
+     "title": "Navigation bar module",
+     "hasBg": false,
+     "searchPresentType": "float",
+     "textColor": "#141933",
+     "textActiveColor": "#141933",
+     "bgColor": "#0C8CF6",
+     "secondaryTextColor": "#141933",
+     "secondaryTextActiveColor": "#141933",
+     "secondaryBgColor": "#FFFFFF",
+     "menus": [
+      {
+       "type": "module",
+       "id": "Nav",
+       "title": "Home"
+      },
+      {
+       "type": "module",
+       "id": "4061543175",
+       "pageUnionId": "home",
+       "title": "Our Company"
+      },
+      {
+       "id": "3005349073",
+       "type": "module",
+       "title": "Hot job"
+      }
+     ],
+     "navTabPosition": "row",
+     "hasPortalLabel": false,
+     "navTabFontSize": 16,
+     "backgroundColor": "",
+     "portalLabelBgColor": "#FFFFFF",
+     "portalLabelTextColor": "#000",
+     "hasSecondaryPortalLabel": false,
+     "secondaryPortalLabelBgColor": "#FFFFFF",
+     "secondaryPortalLabelTextColor": "#000",
+     "space": null,
+     "logoHeight": 48,
+     "secondaryLogoHeight": 48,
+     "mainTitle": "Enter the main title here",
+     "logo": {
+      "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/b1536ba0-eec6-4cfa-9d21-8a39026702db.png",
+      "width": 204,
+      "height": 55
+     },
+     "secondaryLogo": {
+      "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/ce4a78c2-c4cc-4c6e-9be7-fdb3fa42fe09.png",
+      "width": 204,
+      "height": 55
+     }
+    },
+    "footer": {
+     "type": "Footer",
+     "title": "Page End",
+     "layout": "vertical",
+     "paddingTop": "40",
+     "basicInfoPosition": "center",
+     "companyName": "Copyright \u00a9 2004- 2025 Tigermed All Rights Reserved. \u6d59 ICP \u5907 11043991 \u53f7 - 7",
+     "companyLink": "",
+     "psbFiling": "\u4eac\u516c\u7f51\u5b89\u5907 11010802024479\u53f7",
+     "icpLicense": "\u4eacICP\u590715060035\u53f7-3",
+     "textColor": "#FFFFFF",
+     "bgColor": "#141933",
+     "showLogo": true,
+     "logo": {
+      "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/95f2a6b6-ddbf-4534-94d0-3d8890e97f54.png",
+      "width": 1556,
+      "height": 421
+     },
+     "logoHeight": "36",
+     "enableLink": false,
+     "linkTitleColor": "#FFFFFF",
+     "linkTextColor": "#89909E",
+     "linkModules": [
+      {
+       "title": "Module header",
+       "links": [
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        },
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        },
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        }
+       ]
+      },
+      {
+       "title": "Module header",
+       "links": [
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        },
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        },
+        {
+         "linkTitle": "Link Title",
+         "url": ""
+        }
+       ]
+      }
+     ],
+     "enableQrcode": true,
+     "qrcodeTitle": "",
+     "qrcodeTextColor": "#FFFFFF",
+     "qrcodeDescColor": "#89909E",
+     "qrcodes": []
+    },
+    "moduleEntries": {
+     "1915872388": {
+      "title": "\u56fe\u6587\u6a21\u5757",
+      "imageTextStyle": "topTile",
+      "ratio": "horizontalRect",
+      "columnCount": 4,
+      "paddingTop": "20",
+      "paddingBottom": "20",
+      "bgColor": "",
+      "type": "ImageText",
+      "id": "1915872388",
+      "items": [
+       {
+        "imageInfo": {
+         "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/3ab19a13-d1eb-4e21-9528-d8bd72f3d53a.png",
+         "width": 500,
+         "height": 333
+        },
+        "content": "<p class=\"ql-align-center\"><strong style=\"color:rgb(0, 138, 0);\" class=\"ql-size-20px\">Our Mission</strong></p><p class=\"ql-align-center\">Advance human health through delivery excellence</p>"
+       },
+       {
+        "imageInfo": {
+         "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/75cb5f4d-9243-496c-8994-fd9cb534b439.png",
+         "width": 1000,
+         "height": 667
+        },
+        "content": "<p class=\"ql-align-center\"><strong class=\"ql-size-20px\" style=\"color:rgb(0, 138, 0);\">Our Vision</strong></p><p class=\"ql-align-center\">To be recognized as the leading global CRO</p>"
+       },
+       {
+        "imageInfo": {
+         "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/f80256d1-dad4-4871-abf4-9964f291d4d5.png",
+         "width": 500,
+         "height": 333
+        },
+        "content": "<p class=\"ql-align-center\"><strong class=\"ql-size-20px\" style=\"color:rgb(0, 138, 0);\">Our Values</strong></p><p class=\"ql-align-center\">Integrity &amp; Honesty</p><p class=\"ql-align-center\">Open &amp; Inclusive</p><p class=\"ql-align-center\">Collaborative &amp; Accountable</p><p class=\"ql-align-center\">Professional &amp; Innovative</p>"
+       },
+       {
+        "imageInfo": {
+         "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/43db8b04-6e96-4749-ace5-92346659187e.png",
+         "width": 1500,
+         "height": 1124
+        },
+        "content": "<p class=\"ql-align-center\"><strong class=\"ql-size-20px\" style=\"color:rgb(0, 138, 0);\">Brand Identity</strong></p><p class=\"ql-align-center\">Tigermed \u2013 Passion for Innovation</p><p class=\"ql-align-center\">Global Excellence, China Expertise</p>"
+       }
+      ]
+     },
+     "3005349073": {
+      "type": "Title",
+      "title": "Hot job",
+      "mainTitle": "Welcome to Join Tigermed",
+      "mainTitleColor": "#292C32",
+      "mainTitleWeight": "normal",
+      "mainTitleSize": 40,
+      "mainTitleAlign": "center",
+      "mainTitleEnable": true,
+      "mainTitleWordSpacing": "0",
+      "mainTitleLetterSpacing": "0",
+      "subtitle": "Subtitle",
+      "subtitleColor": "#89909E",
+      "subtitleWeight": "normal",
+      "subtitleSize": 20,
+      "subtitleAlign": "center",
+      "subtitleEnable": false,
+      "subtitleWordSpacing": "0",
+      "subtitleLetterSpacing": "0",
+      "paddingTop": "40",
+      "paddingBottom": "40",
+      "bgColor": "",
+      "titleGap": 24,
+      "contentHasPadding": false
+     },
+     "4061543175": {
+      "type": "Title",
+      "title": "Our Company",
+      "mainTitle": "About Tigermed",
+      "mainTitleColor": "#292C32",
+      "mainTitleWeight": "normal",
+      "mainTitleSize": 40,
+      "mainTitleAlign": "center",
+      "mainTitleEnable": true,
+      "mainTitleWordSpacing": "0",
+      "mainTitleLetterSpacing": "0",
+      "subtitle": "Subtitle",
+      "subtitleColor": "#89909E",
+      "subtitleWeight": "normal",
+      "subtitleSize": 20,
+      "subtitleAlign": "center",
+      "subtitleEnable": false,
+      "subtitleWordSpacing": "0",
+      "subtitleLetterSpacing": "0",
+      "paddingTop": "40",
+      "paddingBottom": "40",
+      "bgColor": "",
+      "titleGap": 24,
+      "contentHasPadding": false
+     },
+     "7737749527": {
+      "type": "PrimeBanner",
+      "title": "Banner",
+      "mainTitle": "Grow Your Career with Tigermed",
+      "mainTitleColor": "#FFFFFF",
+      "mainTitleWeight": "normal",
+      "mainTitleEnable": true,
+      "subtitle": "Subtitle",
+      "subtitleColor": "#FFFFFF",
+      "subtitleWeight": "normal",
+      "subtitleEnable": false,
+      "template": "fullscreen",
+      "paddingTop": "0",
+      "paddingBottom": "0",
+      "bgColor": "",
+      "images": [
+       {
+        "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/e4ec1943-79dc-4967-a6dd-62bf301272fd.jpeg",
+        "width": 3637,
+        "height": 2474
+       }
+      ],
+      "videos": [
+       {
+        "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/0579e4efe5174f3eb7bc22107a27f133.mp4"
+       }
+      ],
+      "videoAdapt": "fullscreen",
+      "bannerContentPosition": "center",
+      "autoplayInterval": 5,
+      "hasHoverScale": false,
+      "bannerContentType": "image",
+      "bannerPresentType": "fullscreen",
+      "showSearch": false,
+      "relatedJobPageId": "jobsList",
+      "mainTitleSize": 60
+     },
+     "9787604943": {
+      "type": "NearbyStoreBar",
+      "title": "Nearby stores"
+     },
+     "0691865612": {
+      "type": "JobList",
+      "title": "Job Module",
+      "subTitle": "",
+      "showShading": false,
+      "hasBg": false,
+      "bgColor": "#FFFFFF",
+      "displayType": "city",
+      "jobFilter": {},
+      "paddingBottom": "20",
+      "paddingTop": "20",
+      "items": [],
+      "column": 3,
+      "row": 5,
+      "moreTextColor": "#0068FF",
+      "radiusType": "UNION",
+      "radius": 8,
+      "jobEnableFields": [
+       "location"
+      ],
+      "enableBrandIcon": false,
+      "relatedJobPageId": "jobsList",
+      "jobBgUrls": {
+       "b8638615-af1b-43ac-9179-f5799a6d9047": {
+        "maskTransparency": [
+         "100%",
+         "0%"
+        ],
+        "textColor": "#009143",
+        "bgType": "color",
+        "showShading": false,
+        "enableTransparency": true
+       },
+       "bd9547ad-ca31-46d7-9677-2823ce84202a": {
+        "maskTransparency": [
+         "100%",
+         "0%"
+        ],
+        "bgType": "color",
+        "showShading": false,
+        "enableTransparency": false
+       }
+      }
+     },
+     "5949195194": {
+      "title": "\u81ea\u5b9a\u4e49\u6a21\u5757",
+      "presentType": "fullscreen",
+      "paddingTop": "40",
+      "paddingBottom": "40",
+      "bgColor": "",
+      "cols": 24,
+      "margin": 10,
+      "type": "GridContainer",
+      "id": "5949195194",
+      "items": [
+       {
+        "title": "\u5355\u56fe\u6a21\u5757",
+        "z": 1,
+        "x": 10,
+        "y": 0,
+        "i": "6466203902",
+        "w": 14,
+        "h": 6,
+        "type": "Image",
+        "imagePresentType": "fullscreen",
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "bgColor": "",
+        "withinGrid": true,
+        "needScrollAnimation": false,
+        "imageInfo": {
+         "url": "https://moka-public.s3.ap-southeast-1.amazonaws.com/tigermed/0d670b66-9e09-403e-b199-86ff8a3dfb33.png",
+         "width": 1920,
+         "height": 1081
+        }
+       },
+       {
+        "title": "\u6587\u672c\u6a21\u5757",
+        "z": 1,
+        "x": 1,
+        "y": 0,
+        "i": "1412704615",
+        "w": 11,
+        "h": 6,
+        "type": "GridTextarea",
+        "content": "<p><br /></p><p><br /></p><p><br /></p><p><span class=\"ql-size-18px\">Since its inception in 2004, Tigermed (300347.SZ/3347.HK) has been a trusted clinical research organization that provides full-service for the global biopharmaceutical and medical device industries. We are devoted to serving our customers in their clinical development journey efficiently and cost-effectively. For twenty years, we have been accelerating the launch of innovative healthcare products with our quality, solutions, teams, experience, and expertise, to advance human health.</span></p>",
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "withinGrid": true,
+        "needScrollAnimation": false,
+        "textAutoSize": true
+       }
+      ]
+     }
+    },
+    "moduleIds": [
+     "7737749527",
+     "9787604943",
+     "4061543175",
+     "5949195194",
+     "1915872388",
+     "3005349073",
+     "0691865612"
+    ],
+    "homeTitle": "Home",
+    "hideNav": false,
+    "navType": "float",
+    "bgColor": "#FFFFFF",
+    "btnColor": "#F4F4F5",
+    "btnBgColor": "#0C8CF6",
+    "jobListTitle": "Job list",
+    "jobListHideNav": false,
+    "jobListNavType": "independent",
+    "jobListBgColor": "#F4F6FB",
+    "jobListBtnColor": "#F4F4F5",
+    "jobListBtnBgColor": "#009143",
+    "jobListCardRadius": 16,
+    "jobListButtonRadius": 300,
+    "jobListBgType": "color",
+    "eventListTitle": "Event list",
+    "eventListHideNav": false,
+    "eventListNavType": "independent",
+    "eventListBgColor": "#F4F6FB",
+    "eventListBtnColor": "#F4F4F5",
+    "eventListBtnBgColor": "#0C8CF6",
+    "eventListButtonRadius": 300
+   },
+   "mobileSettings": null,
+   "introShow": 0,
+   "showNearbyStores": 0,
+   "storeFilters": "{\"location\":true,\"zhineng\":false}",
+   "customTitle": "Tigermed Consulting Ltd",
+   "customFavicon": null,
+   "availableLocales": "[\"en-US\"]",
+   "applyShowBonus": 0,
+   "siteStoreInterview": null,
+   "qaBotShow": 0,
+   "candidateBot": 0,
+   "jobIdTopList": [],
+   "commonSettings": "{\"loginMethod\":\"email\"}",
+   "recruitmentSetting": {},
+   "websiteVersion": 2,
+   "templateId": "",
+   "recommendSiteId": null,
+   "locale": "en-US",
+   "jobsListSettings": {
+    "moduleIds": [
+     "8156746092"
+    ],
+    "moduleEntries": {
+     "8156746092": {
+      "type": "JobsList",
+      "title": "Job list",
+      "filterPresentType": "leftward",
+      "listPresentType": "card",
+      "displayedFilters": [
+       {
+        "key": "location"
+       },
+       {
+        "key": "commitment"
+       },
+       {
+        "key": "department"
+       },
+       {
+        "key": "zhineng"
+       }
+      ],
+      "jobEnableFields": [
+       "title",
+       "commitment",
+       "zhineng",
+       "location",
+       "publishedAt"
+      ],
+      "enableBrandIcon": false,
+      "enableApplyButton": true,
+      "enableFullDescription": true,
+      "enableTitlePrefixIcon": false,
+      "salaryTextColor": "#009143",
+      "bgColor": "#F3F7FA",
+      "enableRecentlyJob": false,
+      "enableCustomField": false,
+      "customFieldColor": "#FF922B",
+      "primaryFilter": "",
+      "urgentTagBgColor": "#FFE3E3",
+      "urgentTagTextColor": "#FB6464",
+      "urgentTagText": "Hot",
+      "socialTagBgColor": "#E2ECFF",
+      "socialTagTextColor": "#0068FF",
+      "campusTagBgColor": "#F3F0FE",
+      "campusTagTextColor": "#845EF7",
+      "showIsCampus": false,
+      "descriptionTextAlign": "left",
+      "filterLinkage": false
+     }
+    }
+   },
+   "eventsListSettings": {
+    "moduleIds": [
+     "1339343652"
+    ],
+    "moduleEntries": {
+     "1339343652": {
+      "type": "EventsList",
+      "title": "Event list",
+      "displayedFilters": [
+       {
+        "key": "location"
+       },
+       {
+        "key": "eventForm"
+       },
+       {
+        "key": "eventType"
+       },
+       {
+        "key": "status"
+       }
+      ],
+      "eventsEnableFields": [
+       "title",
+       "eventForm",
+       "eventType",
+       "location"
+      ],
+      "pageBgColor": "",
+      "notOpenBgColor": "#F08C00",
+      "notOpenTextColor": "#FFF",
+      "openTagBgColor": "#40C050",
+      "openTagTextColor": "#FFF",
+      "endTagBgColor": "#FA5252",
+      "endTagTextColor": "#FFF"
+     }
+    }
+   },
+   "jobDetailSettings": {
+    "moduleIds": [
+     "2073359226"
+    ],
+    "moduleEntries": {
+     "2073359226": {
+      "type": "JobDetail",
+      "title": "Job details",
+      "headerPosition": "affix",
+      "headerEnableFields": [
+       "title",
+       "salary",
+       "commitment",
+       "zhineng",
+       "department",
+       "location",
+       "publishedAt"
+      ],
+      "salaryTextColor": "#009143",
+      "applyToDeliveryPage": false,
+      "enableDescription": true,
+      "descriptionTitle": "Job description",
+      "enableInfo": true,
+      "infoTitle": "Job info",
+      "infoEnableFields": [
+       "title",
+       "salary",
+       "commitment",
+       "zhineng",
+       "department",
+       "location",
+       "publishedAt"
+      ],
+      "enableVideoJD": true,
+      "videoJDTitle": "More Introduction",
+      "enableOrgInfo": true,
+      "orgInfoTitle": "Company info",
+      "enableOrgLogo": true,
+      "enableRecentlyJob": false,
+      "recentlyJobTitle": "Latest",
+      "space": null,
+      "moreIntroduceTagBgColor": "#fff",
+      "moreIntroduceTagTextColor": "#141933",
+      "enableBrandInfo": false,
+      "brandBgImg": {
+       "url": "https://public-cdn.mokahr.com/default_brand_bg_for_pc.png",
+       "width": 1834,
+       "height": 1140
+      },
+      "pageBgType": "color",
+      "pageBgColor": "#F4F6FB",
+      "btnTextColor": "#FFFFFF",
+      "btnBgColor": "#009143",
+      "cardRadius": 16,
+      "buttonRadius": 300,
+      "enableTitlePrefixIcon": true,
+      "prefixIconColor": "#009143",
+      "descriptionTextAlign": "left"
+     }
+    }
+   },
+   "globalConfig": {},
+   "pages": [],
+   "settings": {
+    "campusSite": {
+     "enabled": false
+    },
+    "recommendAuthBeforeWatch": {
+     "enabled": false
+    },
+    "campusFirstChoice": {
+     "enabled": false
+    },
+    "applyPrivacyStatement": {
+     "isPre": false,
+     "campus": false,
+     "social": false,
+     "recommendation": false,
+     "version": 0
+    },
+    "ambassadorCodeRequiredForApply": 0,
+    "divideRecommendation": {
+     "enabled": false,
+     "mappingTo": 1
+    },
+    "allowModifySelfUserinfo": {
+     "name": true,
+     "email": true,
+     "phone": true
+    },
+    "wulaiBotSwitch": false,
+    "hiddenRecommendPosterFooter": false,
+    "enableMorePoster": 0,
+    "enableJobCard": true,
+    "disabledUploadFileTypes": [],
+    "WLBOT_ATTR_KEY": {}
+   }
+  },
+  "mode": "social",
+  "n_jobs": 3,
+  "jobStats": {
+   "orgId": "tigermed",
+   "total": 3
+  },
+  "titles": [
+   "Project Manager-Bilingual CN&EN",
+   "Senior Clinical Research Associate",
+   "Clinical Research Associate"
+  ],
+  "sample_keys": [
+   "attributeId",
+   "campusSites",
+   "category2Id",
+   "closedAt",
+   "createdAt",
+   "customFields",
+   "department",
+   "deptId",
+   "hireMode",
+   "id",
+   "location",
+   "locations",
+   "mjCode",
+   "openedAt",
+   "orgId",
+   "pointTo",
+   "prior",
+   "publishedAt",
+   "recommendRewardAttachRule",
+   "recommendRewardBaseRule",
+   "recommendationBonus",
+   "showCampusSites",
+   "showIsCampus",
+   "sourceId",
+   "status",
+   "title",
+   "updatedAt",
+   "zhineng"
+  ]
+ },
+ "moka_genetron": {
+  "status": 200,
+  "org": {
+   "id": "genetronhealth",
+   "name": "\u5317\u4eac\u6cdb\u751f\u5b50\u57fa\u56e0\u79d1\u6280\u6709\u9650\u516c\u53f8",
+   "logo": "https://public-cdn.mokahr.com/genetronhealth/4c6398b6-c52b-4da8-8db1-3b0f59884e73.jpeg",
+   "displayName": "\u6cdb\u751f\u5b50",
+   "openWebsiteFooter": 1,
+   "openStoreInterview": null,
+   "authRecommenderByEmail": 1,
+   "authRecommenderByMobile": 0,
+   "recommenderInviteCode": null,
+   "dingdingCorpId": null,
+   "intro": "\u6cdb\u751f\u5b50\uff08\u7eb3\u65af\u8fbe\u514b\u4ee3\u7801\uff1aGTH\uff09\u662f\u5168\u7403\u524d\u6cbf\u7684\u764c\u75c7\u7cbe\u51c6\u533b\u7597\u516c\u53f8\uff0c\u4e13\u6ce8\u764c\u75c7\u57fa\u56e0\u7ec4\u5b66\u7684\u7814\u7a76\u548c\u5e94\u7528\uff0c\u63d0\u4f9b\u764c\u75c7\u65e9\u671f\u7b5b\u67e5\u3001\u7528\u836f\u6307\u5bfc\u3001\u9884\u540e\u53ca\u76d1\u6d4b\u3001\u836f\u7269\u7814\u53d1\u670d\u52a1\u7b49\u8986\u76d6\u764c\u75c7\u5168\u5468\u671f\u7684\u4ea7\u54c1\u4e0e\u670d\u52a1\uff0c\u81f4\u529b\u4e8e\u5c06\u521b\u65b0\u57fa\u56e0\u7ec4\u5b66\u6280\u672f\uff0c\u5e94\u7528\u4e8e\u4e0e\u764c\u75c7\u76f8\u5173\u7684\u8bca\u65ad\u3001\u6cbb\u7597\uff0c\u6700\u7ec8\u6218\u80dc\u764c\u75c7\u3002",
+   "siteId": 47202,
+   "type": "social",
+   "siteName": "\u6cdb\u751f\u5b50\u793e\u4f1a\u62db\u8058\u95e8\u6237",
+   "applyShareTitle": "\u6b22\u8fce\u52a0\u5165\u6cdb\u751f\u5b50\uff01",
+   "applyShareLogo": null,
+   "applyShareSubtitle": "\u6cdb\u751f\u5b50\u793e\u4f1a\u62db\u8058",
+   "jobDepartmentShow": 1,
+   "jobFieldVisbility": "{\"\u53d1\u5e03\u65f6\u95f4\":true,\"\u6240\u5c5e\u90e8\u95e8\":true,\"\u804c\u4f4d\u7c7b\u522b\":false,\"\u5de5\u4f5c\u7ecf\u9a8c\":true,\"\u62db\u8058\u4eba\u6570\":false,\"\u804c\u4f4d\u6027\u8d28\":true,\"\u85aa\u8d44\u8303\u56f4\":false,\"__customs__\":[],\"\u5b66\u5386\u8981\u6c42\":true}",
+   "webSettings": {
+    "moduleIds": [
+     "4012726851",
+     "6210073791",
+     "1163924399"
+    ],
+    "jobListBgColor": "#F2F2F4",
+    "jobListBtnBgColor": "#353b60",
+    "btnBgColor": "#353b60",
+    "nav": {
+     "template": "fullscreen",
+     "mainTitleEnable": false,
+     "mainTitleColor": "#353b60",
+     "mainTitleWeight": "normal",
+     "videos": [
+      {
+       "enablePoster": true,
+       "url": "https://public-cdn.mokahr.com/genetronhealth/30afeb5d235348f382dc2c624cb647ab.mp4?Expires=3796094838&OSSAccessKeyId=LTAIoEXIQWCGUAZO&Signature=7qKFGZzgFoq5JTTDqbarOappc44%3D&timestamp=1648611191708"
+      }
+     ],
+     "type": "Nav",
+     "title": "\u5bfc\u822a\u680f\u6a21\u5757",
+     "searchPresentType": "independent",
+     "subtitleHidden": true,
+     "paddingBottom": "0",
+     "bgColor": "#ffffff",
+     "secondaryLogo": {
+      "width": 300,
+      "url": "https://public-cdn.mokahr.com/genetronhealth/0e565146-009b-4c86-b87b-d062aa4dce0d.png",
+      "height": 25
+     },
+     "hasBg": true,
+     "textActiveColor": "#353b60",
+     "logo": {
+      "width": 300,
+      "link": {
+       "link": "https://www.genetronhealth.com/contact.html",
+       "type": "link",
+       "title": "https://www.genetronhealth.com/contact.html",
+       "openInNewTab": true
+      },
+      "url": "https://public-cdn.mokahr.com/genetronhealth/78c52d26-fb45-4a30-8323-cbde8a2c5a41.png",
+      "height": 25
+     },
+     "paddingTop": "0",
+     "menus": [
+      {
+       "id": "6210073791",
+       "type": "module",
+       "title": "\u793e\u4f1a\u62db\u8058"
+      }
+     ],
+     "bannerPresentType": "auto",
+     "secondaryTextActiveColor": "#353b60",
+     "secondaryTextColor": "#353b60",
+     "secondaryBgColor": "#ffffff",
+     "subtitleWeight": "normal",
+     "images": [],
+     "bannerContentType": "video",
+     "textColor": "#353b60",
+     "subtitleEnable": false,
+     "subtitleColor": "#FFFFFF",
+     "mainTitleHidden": true,
+     "mainTitle": "",
+     "subtitle": "\u526f\u6807\u9898"
+    },
+    "moduleEntries": {
+     "1163924399": {
+      "paddingBottom": "20",
+      "bgColor": "",
+      "imagePresentType": "fixed",
+      "imageInfo": {
+       "width": 1280,
+       "url": "https://public-cdn.mokahr.com/genetronhealth/31f96ac8-4350-436f-981b-108cacd2ae56.jpeg",
+       "height": 720
+      },
+      "paddingTop": "30",
+      "id": "1163924399",
+      "title": "\u5355\u56fe\u6a21\u5757",
+      "type": "Image"
+     },
+     "4012726851": {
+      "template": "fullscreen",
+      "mainTitleEnable": false,
+      "mainTitleColor": "#353b60",
+      "mainTitleWeight": "normal",
+      "videos": [
+       {
+        "enablePoster": true,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/30afeb5d235348f382dc2c624cb647ab.mp4?Expires=3796094838&OSSAccessKeyId=LTAIoEXIQWCGUAZO&Signature=7qKFGZzgFoq5JTTDqbarOappc44%3D&timestamp=1648611191708"
+       }
+      ],
+      "type": "PrimeBanner",
+      "title": "banner\u6a21\u5757",
+      "searchPresentType": "independent",
+      "subtitleHidden": true,
+      "paddingBottom": "0",
+      "bgColor": "#ffffff",
+      "secondaryLogo": {
+       "width": 300,
+       "url": "https://public-cdn.mokahr.com/genetronhealth/0e565146-009b-4c86-b87b-d062aa4dce0d.png",
+       "height": 25
+      },
+      "showSearch": false,
+      "hasBg": true,
+      "textActiveColor": "#353b60",
+      "logo": {
+       "width": 300,
+       "link": {
+        "link": "https://www.genetronhealth.com/contact.html",
+        "type": "link",
+        "title": "https://www.genetronhealth.com/contact.html",
+        "openInNewTab": true
+       },
+       "url": "https://public-cdn.mokahr.com/genetronhealth/78c52d26-fb45-4a30-8323-cbde8a2c5a41.png",
+       "height": 25
+      },
+      "paddingTop": "0",
+      "menus": [
+       {
+        "id": "6210073791",
+        "type": "module",
+        "title": "\u793e\u4f1a\u62db\u8058"
+       }
+      ],
+      "bannerPresentType": "auto",
+      "secondaryTextActiveColor": "#353b60",
+      "secondaryTextColor": "#353b60",
+      "secondaryBgColor": "#ffffff",
+      "subtitleWeight": "normal",
+      "images": [],
+      "bannerContentType": "video",
+      "textColor": "#353b60",
+      "subtitleEnable": false,
+      "subtitleColor": "#FFFFFF",
+      "mainTitleHidden": true,
+      "mainTitle": "",
+      "subtitle": "\u526f\u6807\u9898"
+     },
+     "6210073791": {
+      "showShadow": true,
+      "title": "\u793e\u4f1a\u62db\u8058",
+      "type": "JobList",
+      "textColor": "#353b60",
+      "displayType": "zhineng",
+      "paddingBottom": "20",
+      "sortedJobs": {
+       "zhinengs": [
+        {
+         "count": 1,
+         "label": "\u4ea7\u54c1",
+         "value": "84296",
+         "isShow": true
+        },
+        {
+         "count": 1,
+         "label": "\u5e02\u573a&\u9500\u552e",
+         "value": "84300",
+         "isShow": true
+        },
+        {
+         "count": 1,
+         "label": "\u7814\u53d1&\u6280\u672f",
+         "value": "84295",
+         "isShow": true
+        },
+        {
+         "count": 1,
+         "label": "\u751f\u4fe1",
+         "value": "84298",
+         "isShow": true
+        },
+        {
+         "count": 1,
+         "label": "\u8fd0\u8425",
+         "value": "84299",
+         "isShow": true
+        },
+        {
+         "count": 2,
+         "label": "\u533b\u5b66",
+         "value": "84297",
+         "isShow": true
+        },
+        {
+         "count": 1,
+         "label": "\u8d28\u91cf",
+         "value": "84302",
+         "isShow": true
+        },
+        {
+         "count": 2,
+         "label": "\u804c\u80fd",
+         "value": "84301",
+         "isShow": true
+        }
+       ]
+      },
+      "bgColor": "#FFFFFF",
+      "cardBgColor": "#FFFFFF",
+      "zhinengBgUrls": {
+       "0": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/6119077f-97ac-4430-9545-d04e89c40f57.jpeg",
+        "height": 404
+       },
+       "82381": {
+        "width": 852,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/8b314c3d-5349-40c8-89a3-32c1c5581373.png",
+        "height": 269
+       },
+       "84295": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/7d260d30-ad60-4e4f-807e-c75136ec8ccc.jpeg",
+        "height": 404
+       },
+       "84296": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/9810e24e-f48e-46a3-a1d4-3790647f3d20.jpeg",
+        "height": 404
+       },
+       "84297": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/d492dda1-05f8-4d33-b5b7-a9925ade12e1.jpeg",
+        "height": 404
+       },
+       "84298": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/47c12081-c55a-4d6b-bfb2-a03c360b699b.jpeg",
+        "height": 404
+       },
+       "84299": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/52ae49f3-fcbf-4746-a2fd-855866cb3228.jpeg",
+        "height": 404
+       },
+       "84300": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/b692c95d-3ee9-4416-9309-3c631d4a8188.jpeg",
+        "height": 404
+       },
+       "84301": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/90f6fefe-74b9-466e-804c-2aa663ec4e97.jpeg",
+        "height": 404
+       },
+       "84302": {
+        "width": 1280,
+        "url": "https://public-cdn.mokahr.com/genetronhealth/61d317a9-db39-45a3-a7d5-62ddb363103a.jpeg",
+        "height": 404
+       }
+      },
+      "paddingTop": "40",
+      "id": "6210073791",
+      "jobFilter": {}
+     }
+    },
+    "jobListBtnColor": "#ffffff",
+    "filterPanel": {
+     "filterPresentType": "droplist",
+     "filterNames": {
+      "zhineng": "\u804c\u80fd\u7c7b\u578b",
+      "isCampusJob": "\u62db\u8058\u7c7b\u578b",
+      "campusSite": "\u6821\u62db\u9762\u8bd5\u7ad9\u70b9",
+      "project": "\u9879\u76ee\u7c7b\u578b",
+      "commitment": "\u804c\u4f4d\u6027\u8d28",
+      "location": "\u5de5\u4f5c\u5730\u70b9",
+      "department": "\u6240\u5c5e\u90e8\u95e8"
+     }
+    },
+    "bgColor": "#FFFFFF",
+    "btnColor": "#ffffff"
+   },
+   "mobileSettings": "{\"moduleIds\":[\"5173061061\",\"1552585357\",\"6210073791\",\"3035605747\",\"1868195012\"],\"jobListBgColor\":\"#FFFFFF\",\"jobListBtnBgColor\":\"#353b60\",\"btnBgColor\":\"#353b60\",\"nav\":{\"template\":\"fullscreen\",\"boxShadow\":false,\"mainTitleEnable\":false,\"mainTitleColor\":\"#353b60\",\"mainTitleWeight\":\"normal\",\"tabs\":[{\"path\":\"/home\",\"icon\":\"tab-icon-home\",\"title\":\"\u9996\u9875\",\"type\":\"path\",\"isBuiltin\":true},{\"path\":\"/jobs\",\"icon\":\"tab-icon-job\",\"title\":\"\u804c\u4f4d\",\"type\":\"path\",\"isBuiltin\":true}],\"videos\":[],\"aspectRatio\":\"wide\",\"type\":\"Nav\",\"title\":\"\u5bfc\u822a\u680f\u6a21\u5757\",\"searchPresentType\":\"hidden\",\"subtitleHidden\":true,\"navPresentType\":\"bottom\",\"tabTextActiveColor\":\"#353b60\",\"paddingBottom\":\"0\",\"bgColor\":\"#0C8CF6\",\"secondaryLogo\":{\"width\":300,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/0e565146-009b-4c86-b87b-d062aa4dce0d.png\",\"height\":25},\"hasBg\":false,\"logo\":{\"width\":300,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/78c52d26-fb45-4a30-8323-cbde8a2c5a41.png\",\"height\":25},\"textActiveColor\":\"#353b60\",\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"0\",\"menus\":[{\"id\":\"6210073791\",\"type\":\"module\",\"title\":\"\u793e\u4f1a\u62db\u8058\"}],\"bannerPresentType\":\"mini\",\"secondaryTextActiveColor\":\"#353b60\",\"secondaryTextColor\":\"#353b60\",\"secondaryBgColor\":\"#ffffff\",\"subtitleWeight\":\"normal\",\"images\":[{\"width\":4000,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/41399ba1-ab90-476d-8138-899e99580fb0.jpeg\",\"height\":2346}],\"tabBgColor\":\"#FFFFFF\",\"bannerContentType\":\"image\",\"textColor\":\"#353b60\",\"subtitleEnable\":false,\"tabTextColor\":\"#353b60\",\"displayType\":\"fullscreen\",\"subtitleColor\":\"#FFFFFF\",\"mainTitleHidden\":true,\"mainTitle\":\"\u793e\u4f1a\u62db\u8058\",\"subtitle\":\"\u5f00\u653e\u5c97\u4f4d\"},\"moduleEntries\":{\"1868195012\":{\"paddingBottom\":\"24\",\"imagePresentType\":\"fixed\",\"imageInfo\":{\"width\":880,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/2a4b4c0b-9301-46e4-8727-128e58359cce.jpeg\",\"height\":376},\"paddingTop\":\"24\",\"id\":\"1868195012\",\"title\":\"\u5355\u56fe\u6a21\u5757\",\"type\":\"Image\"},\"3035605747\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#000060\",\"mainTitleWeight\":\"bold\",\"title\":\"\u6807\u9898\u6a21\u5757\",\"mainTitleAlign\":\"center\",\"type\":\"Title\",\"subtitleHidden\":true,\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":\"20\",\"bgColor\":\"\",\"mainTitleHidden\":false,\"mainTitle\":\"\u516c\u53f8\u798f\u5229\",\"subtitleAlign\":\"center\",\"subtitle\":\"\u526f\u6807\u9898\",\"titleGap\":\"16\",\"mainTitleSize\":20,\"subtitleSize\":20,\"paddingTop\":\"20\",\"id\":\"3035605747\"},\"6210073791\":{\"showShadow\":true,\"title\":\"\u793e\u4f1a\u62db\u8058\",\"type\":\"JobList\",\"textColor\":\"#353b60\",\"displayType\":\"zhineng\",\"paddingBottom\":\"20\",\"sortedJobs\":{\"zhinengs\":[{\"label\":\"\u4ea7\u54c1\",\"jobCount\":1,\"value\":\"84296\",\"isShow\":true},{\"label\":\"\u533b\u5b66\",\"jobCount\":2,\"value\":\"84297\",\"isShow\":true},{\"label\":\"\u751f\u4fe1\",\"jobCount\":1,\"value\":\"84298\",\"isShow\":true},{\"label\":\"\u8fd0\u8425\",\"jobCount\":1,\"value\":\"84299\",\"isShow\":true},{\"label\":\"\u5e02\u573a&\u9500\u552e\",\"jobCount\":1,\"value\":\"84300\",\"isShow\":true},{\"label\":\"\u8d28\u91cf\",\"jobCount\":1,\"value\":\"84302\",\"isShow\":true},{\"label\":\"\u7814\u53d1&\u6280\u672f\",\"jobCount\":1,\"value\":\"84295\",\"isShow\":true},{\"label\":\"\u804c\u80fd\",\"jobCount\":2,\"value\":\"84301\",\"isShow\":true}]},\"bgColor\":\"#FFFFFF\",\"cardBgColor\":\"#FFFFFF\",\"zhinengBgUrls\":{\"0\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/4ad91fdf-fc75-478e-a86d-a55c15aa2d03.jpeg\",\"height\":277},\"84302\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/86b0000a-39f6-4d9f-b999-0df1f92cf4b1.jpeg\",\"height\":277},\"84301\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/d2c64e04-ceaa-4c03-bad9-a20379a6a18f.jpeg\",\"height\":277},\"84298\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/c6db6f82-16ea-4f29-9239-467a96675795.jpeg\",\"height\":277},\"84297\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/72c6ae38-2b6c-4e44-b795-dc75d57ec0a2.jpeg\",\"height\":277},\"84300\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/3bd7fc1f-9e27-4a3a-ae9e-352062dd780f.jpeg\",\"height\":277},\"84299\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/cdfcc478-1b5c-47b9-b826-6a0aa0cba60e.jpeg\",\"height\":277},\"82381\":{\"width\":863,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/1886c838-7f3e-4537-b447-b403f0645926.png\",\"height\":187},\"84296\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/12ba28cc-f351-46c9-abbb-5ed3f3c7dd2b.jpeg\",\"height\":277},\"84295\":{\"width\":1280,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/f7a049ca-3d90-426f-ab73-28e3f1258828.jpeg\",\"height\":277}},\"paddingTop\":\"20\",\"id\":\"6210073791\",\"jobFilter\":{}},\"1552585357\":{\"type\":\"NearbyStoreBar\",\"title\":\"\u9644\u8fd1\u95e8\u5e97\"},\"5173061061\":{\"template\":\"fullscreen\",\"boxShadow\":false,\"mainTitleEnable\":false,\"mainTitleColor\":\"#353b60\",\"mainTitleWeight\":\"normal\",\"tabs\":[{\"path\":\"/home\",\"icon\":\"tab-icon-home\",\"title\":\"\u9996\u9875\",\"type\":\"path\",\"isBuiltin\":true},{\"path\":\"/jobs\",\"icon\":\"tab-icon-job\",\"title\":\"\u804c\u4f4d\",\"type\":\"path\",\"isBuiltin\":true}],\"videos\":[],\"aspectRatio\":\"wide\",\"type\":\"PrimeBanner\",\"title\":\"banner\u6a21\u5757\",\"searchPresentType\":\"float\",\"subtitleHidden\":true,\"navPresentType\":\"bottom\",\"tabTextActiveColor\":\"#353b60\",\"paddingBottom\":\"0\",\"bgColor\":\"#0C8CF6\",\"secondaryLogo\":{\"width\":300,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/0e565146-009b-4c86-b87b-d062aa4dce0d.png\",\"height\":25},\"showSearch\":true,\"hasBg\":false,\"logo\":{\"width\":300,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/78c52d26-fb45-4a30-8323-cbde8a2c5a41.png\",\"height\":25},\"textActiveColor\":\"#353b60\",\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":\"0\",\"menus\":[{\"id\":\"6210073791\",\"type\":\"module\",\"title\":\"\u793e\u4f1a\u62db\u8058\"}],\"bannerPresentType\":\"mini\",\"secondaryTextActiveColor\":\"#353b60\",\"secondaryTextColor\":\"#353b60\",\"secondaryBgColor\":\"#ffffff\",\"subtitleWeight\":\"normal\",\"images\":[{\"width\":4000,\"url\":\"https://public-cdn.mokahr.com/genetronhealth/41399ba1-ab90-476d-8138-899e99580fb0.jpeg\",\"height\":2346}],\"tabBgColor\":\"#FFFFFF\",\"bannerContentType\":\"image\",\"textColor\":\"#353b60\",\"subtitleEnable\":false,\"tabTextColor\":\"#353b60\",\"displayType\":\"fullscreen\",\"subtitleColor\":\"#FFFFFF\",\"mainTitleHidden\":true,\"mainTitle\":\"\u793e\u4f1a\u62db\u8058\",\"subtitle\":\"\u5f00\u653e\u5c97\u4f4d\"}},\"jobListBtnColor\":\"#ffffff\",\"filterPanel\":{\"filterPresentType\":\"droplist\",\"filterNames\":{\"zhineng\":\"\u804c\u80fd\u7c7b\u578b\",\"isCampusJob\":\"\u62db\u8058\u7c7b\u578b\",\"campusSite\":\"\u6821\u62db\u9762\u8bd5\u7ad9\u70b9\",\"project\":\"\u9879\u76ee\u7c7b\u578b\",\"commitment\":\"\u804c\u4f4d\u6027\u8d28\",\"location\":\"\u5de5\u4f5c\u5730\u70b9\",\"department\":\"\u6240\u5c5e\u90e8\u95e8\"}},\"bgColor\":\"#FFFFFF\",\"btnColor\":\"#ffffff\",\"showFooter\":true}",
+   "introShow": 1,
+   "showNearbyStores": 0,
+   "storeFilters": "{\"location\":true,\"zhineng\":false}",
+   "customTitle": null,
+   "customFavicon": "https://moka-public.oss-cn-beijing.aliyuncs.com/genetronhealth/b4f5cf345d23476c8d3457ca0646a23f.jpg",
+   "availableLocales": "[\"zh-CN\"]",
+   "applyShowBonus": 0,
+   "siteStoreInterview": null,
+   "qaBotShow": 0,
+   "candidateBot": 0,
+   "jobIdTopList": [],
+   "commonSettings": "{\"loginMethod\":\"phone\"}",
+   "recruitmentSetting": {},
+   "websiteVersion": 2,
+   "templateId": "",
+   "recommendSiteId": null,
+   "locale": "zh-CN",
+   "jobDetailSettings": {
+    "moduleIds": [
+     "2178762331"
+    ],
+    "moduleEntries": {
+     "2178762331": {
+      "orgInfoTitle": "\u516c\u53f8\u4fe1\u606f",
+      "enableDescription": true,
+      "btnBgColor": "#0066FF",
+      "enableInfo": true,
+      "infoTitle": "\u804c\u4f4d\u4fe1\u606f",
+      "enableVideoJD": false,
+      "btnTextColor": "#FFFFFF",
+      "descriptionTitle": "\u804c\u4f4d\u63cf\u8ff0",
+      "headerPosition": "stable",
+      "enableOrgLogo": true,
+      "enableOrgInfo": true,
+      "pageBgColor": "#F4F6FB",
+      "type": "JobDetail",
+      "title": "\u804c\u4f4d\u8be6\u60c5",
+      "enableTitlePrefixIcon": false,
+      "headerEnableFields": [
+       "education",
+       "publishedAt",
+       "commitment",
+       "department",
+       "experience",
+       "title"
+      ],
+      "buttonRadius": 300,
+      "enableRecentlyJob": false,
+      "cardRadius": 16,
+      "infoEnableFields": [
+       "education",
+       "publishedAt",
+       "commitment",
+       "department",
+       "experience",
+       "title"
+      ]
+     }
+    }
+   },
+   "jobsListSettings": {
+    "moduleIds": [
+     "1181926244"
+    ],
+    "moduleEntries": {
+     "1181926244": {
+      "jobEnableFields": [
+       "publishedAt",
+       "commitment",
+       "department",
+       "title"
+      ],
+      "enableBrandIcon": true,
+      "filterPresentType": "droplist",
+      "displayedFilters": [
+       {
+        "rename": "\u804c\u80fd\u7c7b\u578b",
+        "key": "zhineng"
+       },
+       {
+        "rename": "\u804c\u4f4d\u6027\u8d28",
+        "key": "commitment"
+       },
+       {
+        "rename": "\u5de5\u4f5c\u5730\u70b9",
+        "key": "location"
+       },
+       {
+        "rename": "\u6240\u5c5e\u90e8\u95e8",
+        "key": "department"
+       }
+      ],
+      "filterFields": [
+       "keyword",
+       "zhineng",
+       "commitment",
+       "location",
+       "department"
+      ],
+      "filterNames": "{\"zhineng\":\"\u804c\u80fd\u7c7b\u578b\",\"isCampusJob\":\"\u62db\u8058\u7c7b\u578b\",\"campusSite\":\"\u6821\u62db\u9762\u8bd5\u7ad9\u70b9\",\"project\":\"\u9879\u76ee\u7c7b\u578b\",\"commitment\":\"\u804c\u4f4d\u6027\u8d28\",\"location\":\"\u5de5\u4f5c\u5730\u70b9\",\"department\":\"\u6240\u5c5e\u90e8\u95e8\"}",
+      "type": "JobsList",
+      "title": "\u804c\u4f4d\u5217\u8868"
+     }
+    }
+   },
+   "globalConfig": {},
+   "pages": [],
+   "recommendationRequiredFields": {
+    "phone": {
+     "require": false,
+     "notNull": false
+    },
+    "employeeId": {
+     "require": false,
+     "notNull": false
+    },
+    "departmentId": {
+     "require": false,
+     "notNull": false
+    }
+   },
+   "settings": {
+    "campusSite": {
+     "enabled": true
+    },
+    "recommendAuthBeforeWatch": {
+     "enabled": false
+    },
+    "campusFirstChoice": {
+     "enabled": true
+    },
+    "applyPrivacyStatement": {
+     "isPre": false,
+     "campus": true,
+     "social": true,
+     "recommendation": true,
+     "version": 6
+    },
+    "ambassadorCodeRequiredForApply": 0,
+    "divideRecommendation": {
+     "enabled": false,
+     "mappingTo": 1
+    },
+    "allowModifySelfUserinfo": {
+     "name": true,
+     "email": true,
+     "phone": true
+    },
+    "wulaiBotSwitch": false,
+    "hiddenRecommendPosterFooter": false,
+    "enableMorePoster": true,
+    "enableJobCard": false,
+    "disabledUploadFileTypes": [],
+    "WLBOT_ATTR_KEY": {}
+   }
+  },
+  "mode": "social",
+  "n_jobs": 2,
+  "jobStats": {
+   "orgId": "genetronhealth",
+   "total": 2
+  },
+  "titles": [
+   "\u533b\u5b66\u7ecf\u7406\uff08\u5317\u4eac\uff09",
+   "\u56fd\u9645\u4e1a\u52a1\u7ba1\u57f9\u751f\uff08\u6d77\u5916BD-\u5317\u4eac\uff09"
+  ],
+  "sample_keys": [
+   "attributeId",
+   "brandIcon",
+   "campusSites",
+   "closedAt",
+   "commitment",
+   "createdAt",
+   "customFields",
+   "department",
+   "deptId",
+   "education",
+   "hireMode",
+   "id",
+   "location",
+   "locations",
+   "maxExperience",
+   "minExperience",
+   "mjCode",
+   "openedAt",
+   "orgId",
+   "pointTo",
+   "prior",
+   "publishedAt",
+   "recommendRewardAttachRule",
+   "recommendRewardBaseRule",
+   "recommendationBonus",
+   "showCampusSites",
+   "showIsCampus",
+   "sourceId",
+   "status",
+   "title",
+   "updatedAt",
+   "zhineng"
+  ]
+ },
+ "tri_adagene": {
+  "status": 200,
+  "n_links": 0,
+  "rows": [],
+  "has_state_json": false
+ },
+ "tri_tineco": {
+  "status": 200,
+  "n_links": 0,
+  "rows": [],
+  "has_state_json": false
+ },
+ "tls_hutchmed": {
+  "status": 200,
+  "size": 61634,
+  "job_links": []
+ },
+ "tls_asymchem": {
+  "status": 200,
+  "size": 99669,
+  "job_links": []
+ },
+ "tls_regor": {
+  "error": "DNSError('Failed to perform, curl: (6) Could not resolve host: www.regortx.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more detai"
+ },
+ "tls_torras": {
+  "error": "DNSError('Failed to perform, curl: (6) Could not resolve host: www.itorras.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more detai"
+ },
+ "tls_aqara": {
+  "error": "Timeout('Failed to perform, curl: (28) Connection timed out after 25002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more"
+ },
+ "cscec": {
+  "status": 0,
+  "size": 0,
+  "job_links": [],
+  "title": ""
+ }
+}

@@ -1,0 +1,615 @@
+========================================================================
+S34 BANDING FACT BASE (title-hop decomposition)
+========================================================================
+CSVs: 174; LCA extracts: 130; companies with both: 117
+0-banded companies w/ US rows + LCA: 53
+partially banded: 35
+fully banded: 0
+
+========================================================================
+PER-ROW CAUSAL DECOMPOSITION (anomaly companies)
+========================================================================
+per-row classes across 53 anomaly companies:
+  A_no_candidates          826
+  B_below_gate              24
+  D_posting_generic         42
+
+========================================================================
+CLASS A DETAIL — the true title-hop surface (top examples)
+========================================================================
+
+  agora_us_fulltime — pools=3 (sizes [1, 1, 1]), A-rows=1
+    P: 'Account Executive'  tokens=['account', 'executive']
+
+  alluxio_us_fulltime — pools=2 (sizes [1, 1]), A-rows=1
+    P: 'Engineering Manager'  tokens=['engineering', 'manager']
+      pool 'manager support technical' (1 filings, raw='Manager of Technical Support') shared=1 extra=2
+
+  amersports_us_fulltime — pools=11 (sizes [1, 1, 1, 1, 1, 1, 1, 1]), A-rows=12
+    P: 'IT Field Services & Support Technician'  tokens=['field', 'it', 'service', 'support', 'technician']
+    P: 'Senior Analyst, SAP FI/CO'  tokens=['analyst', 'co', 'fi', 'sap', 'senior']
+      pool 'analyst fico sap' (1 filings, raw='Senior SAP FICO Analyst') shared=2 extra=1
+      pool 'manager sap sd' (1 filings, raw='SAP SD Manager') shared=1 extra=2
+      pool 'data engineer sap' (1 filings, raw='SAP Data Engineer') shared=1 extra=2
+    P: 'Manager, OneStream Administrator'  tokens=['administrator', 'manager', 'onestream']
+      pool 'manager sap sd' (1 filings, raw='SAP SD Manager') shared=1 extra=2
+      pool 'advanced innovation manager' (1 filings, raw='Manager, Advanced Innovation') shared=1 extra=2
+      pool 'general manager president softgood' (1 filings, raw='General Manager and President, Softgoods') shared=1 extra=3
+    P: 'Manager, OneStream Administrator'  tokens=['administrator', 'manager', 'onestream']
+      pool 'manager sap sd' (1 filings, raw='SAP SD Manager') shared=1 extra=2
+      pool 'advanced innovation manager' (1 filings, raw='Manager, Advanced Innovation') shared=1 extra=2
+      pool 'general manager president softgood' (1 filings, raw='General Manager and President, Softgoods') shared=1 extra=3
+    P: 'Manager, Financial Controller (Inventory) '  tokens=['controller', 'financial', 'inventory', 'manager']
+      pool 'manager sap sd' (1 filings, raw='SAP SD Manager') shared=1 extra=2
+      pool 'advanced innovation manager' (1 filings, raw='Manager, Advanced Innovation') shared=1 extra=2
+      pool 'general manager president softgood' (1 filings, raw='General Manager and President, Softgoods') shared=1 extra=3
+    P: 'Director, Financial Controller (Corporate)'  tokens=['controller', 'corporate', 'director', 'financial']
+      pool 'development director research' (1 filings, raw='Director, Research & Development') shared=1 extra=2
+      pool 'corporate erp president system vice' (1 filings, raw='Vice President, ERP and Corporate System ') shared=1 extra=4
+
+  ankerus_us_fulltime — pools=25 (sizes [20, 6, 5, 2, 2, 2, 1, 1]), A-rows=23
+    P: 'Business Developemet & Account Manager - Portable Power Station'  tokens=['account', 'business', 'developemet', 'manager', 'portable', 'power', 'station']
+      pool 'business development vp' (1 filings, raw='VP, Business Development') shared=1 extra=2
+      pool 'analyst business system' (1 filings, raw='Senior Business Systems Analyst') shared=1 extra=2
+      pool 'analyst business intelligence' (1 filings, raw='Business Intelligence Analyst') shared=1 extra=2
+    P: 'MKT Specialist'  tokens=['mkt', 'specialist']
+    P: 'Offline Sales Specialist'  tokens=['offline', 'sale', 'specialist']
+      pool 'client director management post pre sale' (1 filings, raw='Client Management Pre and Post Sales Director') shared=1 extra=5
+    P: 'Head of Regional Sales_Zhixin'  tokens=['head', 'regional', 'sale', 'zhixin']
+      pool 'client director management post pre sale' (1 filings, raw='Client Management Pre and Post Sales Director') shared=1 extra=5
+    P: 'Human Resources Specialist'  tokens=['human', 'resource', 'specialist']
+    P: 'Regional Sales_Zhixin'  tokens=['regional', 'sale', 'zhixin']
+      pool 'client director management post pre sale' (1 filings, raw='Client Management Pre and Post Sales Director') shared=1 extra=5
+
+  antintl_us_fulltime — pools=23 (sizes [5, 3, 2, 2, 2, 2, 2, 2]), A-rows=6
+    P: 'Ant International-SRE Engineer (US)-Americas & EMEA Tech'  tokens=['america', 'ant', 'emea', 'engineer', 'international', 'sre', 'tech', 'us']
+      pool 'engineer mechanical' (5 filings, raw='Mechanical Engineer') shared=1 extra=1
+      pool 'design engineer' (1 filings, raw='Design Engineer') shared=1 extra=1
+      pool 'development engineer product' (1 filings, raw='Product Development Engineer II') shared=1 extra=2
+    P: 'Ant International-Antom US Senior Business Development Lead-General Industry'  tokens=['ant', 'antom', 'business', 'development', 'general', 'industry', 'international', 'lead', 'senior', 'us']
+      pool 'analyst business management' (2 filings, raw='MANAGEMENT BUSINESS ANALYST') shared=1 extra=2
+      pool 'development engineer product' (1 filings, raw='Product Development Engineer II') shared=1 extra=2
+      pool 'analyst business data' (1 filings, raw='BUSINESS DATA ANALYST') shared=1 extra=2
+    P: 'Ant International-U.S. Software Engineer-Antom'  tokens=['ant', 'antom', 'engineer', 'international', 's', 'software', 'u']
+      pool 'engineer mechanical' (5 filings, raw='Mechanical Engineer') shared=1 extra=1
+      pool 'design engineer' (1 filings, raw='Design Engineer') shared=1 extra=1
+      pool 'development engineer product' (1 filings, raw='Product Development Engineer II') shared=1 extra=2
+    P: 'Ant International-Business Development Manage-U.S. Offline Payments'  tokens=['ant', 'business', 'development', 'international', 'manage', 'offline', 'payment', 's', 'u']
+      pool 'analyst business management' (2 filings, raw='MANAGEMENT BUSINESS ANALYST') shared=1 extra=2
+      pool 'development engineer product' (1 filings, raw='Product Development Engineer II') shared=1 extra=2
+      pool 'analyst business data' (1 filings, raw='BUSINESS DATA ANALYST') shared=1 extra=2
+    P: 'Ant International-Site Reliability Engineer (SRE)-Americas & EMEA Tech'  tokens=['america', 'ant', 'emea', 'engineer', 'international', 'reliability', 'site', 'sre', 'tech']
+      pool 'engineer mechanical' (5 filings, raw='Mechanical Engineer') shared=1 extra=1
+      pool 'design engineer' (1 filings, raw='Design Engineer') shared=1 extra=1
+      pool 'development engineer product' (1 filings, raw='Product Development Engineer II') shared=1 extra=2
+    P: 'Ant International-US Marketing Manager-Antom'  tokens=['ant', 'antom', 'international', 'manager', 'marketing', 'us']
+      pool 'kitchen manager' (2 filings, raw='KITCHEN MANAGER') shared=1 extra=1
+      pool 'marketing specialist' (1 filings, raw='Marketing Specialist') shared=1 extra=1
+      pool 'manager risk' (1 filings, raw='Risk Manager') shared=1 extra=1
+
+  ascentage_us_fulltime — pools=1 (sizes [1]), A-rows=4
+    P: 'Senior Instructional Designer'  tokens=['designer', 'instructional', 'senior']
+    P: 'Associate Director/Director, Quality Assurance'  tokens=['associate', 'assurance', 'director', 'quality']
+    P: 'Regulatory CMC Lead'  tokens=['cmc', 'lead', 'regulatory']
+      pool 'manager operation regulatory' (1 filings, raw='Senior Manager of Regulatory Operations') shared=1 extra=2
+    P: 'Project Lead, Regulatory Affairs'  tokens=['affair', 'lead', 'project', 'regulatory']
+      pool 'manager operation regulatory' (1 filings, raw='Senior Manager of Regulatory Operations') shared=1 extra=2
+
+  baidu_us_fulltime — pools=2 (sizes [1, 1]), A-rows=23
+    P: 'Account Executive (New Business)'  tokens=['account', 'business', 'executive', 'new']
+      pool 'account manager' (1 filings, raw='Junior Account Manager') shared=1 extra=1
+    P: 'Advertising Sales Associate (Contractor)'  tokens=['advertising', 'associate', 'contractor', 'sale']
+    P: 'Advertising Sales Manager'  tokens=['advertising', 'manager', 'sale']
+      pool 'communication manager' (1 filings, raw='Communications Manager') shared=1 extra=1
+      pool 'account manager' (1 filings, raw='Junior Account Manager') shared=1 extra=1
+    P: 'Business Development Manager - App Advertisers'  tokens=['advertiser', 'app', 'business', 'development', 'manager']
+      pool 'communication manager' (1 filings, raw='Communications Manager') shared=1 extra=1
+      pool 'account manager' (1 filings, raw='Junior Account Manager') shared=1 extra=1
+    P: 'Business Development & Partnerships Specialist'  tokens=['business', 'development', 'partnership', 'specialist']
+    P: 'Client Manager'  tokens=['client', 'manager']
+      pool 'communication manager' (1 filings, raw='Communications Manager') shared=1 extra=1
+      pool 'account manager' (1 filings, raw='Junior Account Manager') shared=1 extra=1
+
+  bambulab_us_fulltime — pools=1 (sizes [1]), A-rows=7
+    P: ' Technical Writer for 3D Printing Content'  tokens=['3d', 'content', 'printing', 'technical', 'writer']
+    P: 'Global Customer Experience Specialist'  tokens=['customer', 'experience', 'global', 'specialist']
+    P: 'Technical Writer (German) – 3D Printing'  tokens=['3d', 'german', 'printing', 'technical', 'writer']
+    P: 'Data Engineer - US'  tokens=['data', 'engineer', 'us']
+    P: ' Database Administrator (DBA / DBRE) - Cloud Database Operations & Reliability Engineering'  tokens=['administrator', 'cloud', 'database', 'dba', 'dbre', 'engineering', 'operation', 'reliability']
+    P: 'SRE Engineer - Cloud Environment'  tokens=['cloud', 'engineer', 'environment', 'sre']
+
+  bitdeer_us_fulltime — pools=7 (sizes [3, 1, 1, 1, 1, 1, 1]), A-rows=42
+    P: 'AI & Cloud Infra Software Engineer (Fresh Grad)'  tokens=['ai', 'cloud', 'engineer', 'fresh', 'grad', 'infra', 'software']
+      pool 'engineer learning machine' (1 filings, raw='Senior Machine Learning Engineer') shared=1 extra=2
+    P: 'AI Cloud Senior DevOps Engineer'  tokens=['ai', 'cloud', 'devop', 'engineer', 'senior']
+      pool 'engineer learning machine' (1 filings, raw='Senior Machine Learning Engineer') shared=1 extra=2
+    P: 'Account Manager - Mining Datacenter / Seal Miner'  tokens=['account', 'datacenter', 'manager', 'miner', 'mining', 'seal']
+      pool 'business development manager' (1 filings, raw='Business Development Manager') shared=1 extra=2
+    P: 'Applied Scientist, Agent Evaluation & Adaptive Model Routing'  tokens=['adaptive', 'agent', 'applied', 'evaluation', 'model', 'routing', 'scientist']
+    P: 'Cloud Network / SDN Engineer'  tokens=['cloud', 'engineer', 'network', 'sdn']
+      pool 'engineer learning machine' (1 filings, raw='Senior Machine Learning Engineer') shared=1 extra=2
+    P: 'Cloud Storage Integration Engineer (Storage / Image / Registry)'  tokens=['cloud', 'engineer', 'image', 'integration', 'registry', 'storage']
+      pool 'engineer learning machine' (1 filings, raw='Senior Machine Learning Engineer') shared=1 extra=2
+
+  bosonai_us_fulltime — pools=5 (sizes [5, 1, 1, 1, 1]), A-rows=5
+    P: 'Frontend Engineer'  tokens=['engineer', 'frontend']
+      pool 'engineer learning machine' (5 filings, raw='Machine Learning Engineer') shared=1 extra=2
+      pool 'autonomou engineer validation vehicle' (1 filings, raw='AUTONOMOUS VEHICLE VALIDATION ENGINEER') shared=1 extra=3
+    P: 'Member of Technical Staff - Agent Platform (Agent OS)'  tokens=['agent', 'member', 'os', 'platform', 'staff', 'technical']
+    P: 'Senior Software Engineer - Systems'  tokens=['engineer', 'senior', 'software', 'system']
+      pool 'engineer learning machine' (5 filings, raw='Machine Learning Engineer') shared=1 extra=2
+      pool 'autonomou engineer validation vehicle' (1 filings, raw='AUTONOMOUS VEHICLE VALIDATION ENGINEER') shared=1 extra=3
+    P: 'Software Engineer - Platform & Application'  tokens=['application', 'engineer', 'platform', 'software']
+      pool 'engineer learning machine' (5 filings, raw='Machine Learning Engineer') shared=1 extra=2
+      pool 'autonomou engineer validation vehicle' (1 filings, raw='AUTONOMOUS VEHICLE VALIDATION ENGINEER') shared=1 extra=3
+    P: 'Developer Relations Manager'  tokens=['developer', 'manager', 'relation']
+
+  cainiao_us_fulltime — pools=30 (sizes [5, 2, 2, 2, 2, 2, 1, 1]), A-rows=4
+    P: 'Administrative Operations Specialist—GA'  tokens=['administrative', 'ga', 'operation', 'specialist']
+      pool 'department hr operation specialist' (1 filings, raw='Operation Specialist (HR Department)') shared=2 extra=2
+      pool 'hr specialist' (2 filings, raw='HR Specialist') shared=1 extra=1
+      pool 'hr operation' (2 filings, raw='HR Operation') shared=1 extra=1
+    P: 'Administrative Support Specialist'  tokens=['administrative', 'specialist', 'support']
+      pool 'hr specialist' (2 filings, raw='HR Specialist') shared=1 extra=1
+      pool 'financial risk specialist' (1 filings, raw='Financial Risk Specialist') shared=1 extra=2
+      pool 'environment health safety specialist' (1 filings, raw='Environment & Health & Safety Specialist') shared=1 extra=3
+    P: 'warehouse team leader'  tokens=['leader', 'team', 'warehouse']
+      pool 'hr warehouse' (1 filings, raw='Warehouse HR') shared=1 extra=1
+      pool 'managemen operation warehouse' (1 filings, raw='Warehouse Operations Managemen') shared=1 extra=2
+      pool 'commissioner supervisor warehouse' (1 filings, raw='Warehouse Supervisor / Junior Commissioner') shared=1 extra=2
+    P: 'warehouse team leader'  tokens=['leader', 'team', 'warehouse']
+      pool 'hr warehouse' (1 filings, raw='Warehouse HR') shared=1 extra=1
+      pool 'managemen operation warehouse' (1 filings, raw='Warehouse Operations Managemen') shared=1 extra=2
+      pool 'commissioner supervisor warehouse' (1 filings, raw='Warehouse Supervisor / Junior Commissioner') shared=1 extra=2
+
+  canadiansolar_us_fulltime — pools=10 (sizes [1, 1, 1, 1, 1, 1, 1, 1]), A-rows=101
+    P: 'IE Engineer'  tokens=['engineer', 'ie']
+    P: 'Operator I, Material Center'  tokens=['center', 'i', 'material', 'operator']
+      pool 'i process supervisor' (1 filings, raw='Supervisor I, Process') shared=1 extra=2
+      pool 'equipment i shift supervisor' (1 filings, raw='Equipment Shift Supervisor I') shared=1 extra=3
+      pool 'buyer i purchasing specialist' (1 filings, raw='Specialist I, Purchasing Buyer') shared=1 extra=3
+    P: 'Equipment Technician'  tokens=['equipment', 'technician']
+      pool 'equipment i shift supervisor' (1 filings, raw='Equipment Shift Supervisor I') shared=1 extra=3
+    P: 'Indirect Sourcing Supervisor'  tokens=['indirect', 'sourcing', 'supervisor']
+      pool 'i process supervisor' (1 filings, raw='Supervisor I, Process') shared=1 extra=2
+      pool '1 sourcing specialist' (1 filings, raw='Specialist 1, Sourcing') shared=1 extra=2
+      pool 'equipment i shift supervisor' (1 filings, raw='Equipment Shift Supervisor I') shared=1 extra=3
+    P: 'Quality System Supervisor'  tokens=['quality', 'supervisor', 'system']
+      pool 'control i quality shift supervisor' (1 filings, raw='Quality Control Shift Supervisor I') shared=2 extra=3
+      pool 'i process supervisor' (1 filings, raw='Supervisor I, Process') shared=1 extra=2
+      pool 'equipment i shift supervisor' (1 filings, raw='Equipment Shift Supervisor I') shared=1 extra=3
+    P: 'Supplier Quality Supervisor'  tokens=['quality', 'supervisor', 'supplier']
+      pool 'control i quality shift supervisor' (1 filings, raw='Quality Control Shift Supervisor I') shared=2 extra=3
+      pool 'i process supervisor' (1 filings, raw='Supervisor I, Process') shared=1 extra=2
+      pool 'equipment i shift supervisor' (1 filings, raw='Equipment Shift Supervisor I') shared=1 extra=3
+
+  chagee_us_fulltime — pools=4 (sizes [3, 1, 1, 1]), A-rows=5
+    P: 'Manager, Social & Creator Marketing'  tokens=['creator', 'manager', 'marketing', 'social']
+      pool 'culture engagement manager' (1 filings, raw='Culture & Engagement Manager') shared=1 extra=2
+      pool 'hri manager people technology' (3 filings, raw='HRIS and People Technology Manager') shared=1 extra=3
+      pool 'it manager product retail system' (1 filings, raw='Product Manager “ IT & Retail Systems') shared=1 extra=4
+    P: 'Sr. Facilities & Equipment Specialist (Contract)'  tokens=['contract', 'equipment', 'facilitie', 'specialist', 'sr']
+    P: 'Manager, Operations Integration & Training'  tokens=['integration', 'manager', 'operation', 'training']
+      pool 'culture engagement manager' (1 filings, raw='Culture & Engagement Manager') shared=1 extra=2
+      pool 'hri manager people technology' (3 filings, raw='HRIS and People Technology Manager') shared=1 extra=3
+      pool 'it manager product retail system' (1 filings, raw='Product Manager “ IT & Retail Systems') shared=1 extra=4
+    P: 'Director, Supply Chain'  tokens=['chain', 'director', 'supply']
+    P: 'Network & Store Technology Engineer'  tokens=['engineer', 'network', 'store', 'technology']
+      pool 'hri manager people technology' (3 filings, raw='HRIS and People Technology Manager') shared=1 extra=3
+
+  cofco_us_fulltime — pools=3 (sizes [1, 1, 1]), A-rows=2
+    P: 'Business Analyst'  tokens=['analyst', 'business']
+      pool 'analyst research' (1 filings, raw='Research Analyst') shared=1 extra=1
+      pool 'a analyst fp' (1 filings, raw='Senior FP&A Analyst') shared=1 extra=2
+    P: 'Head of Compliance for North America and Derivatives'  tokens=['america', 'compliance', 'derivative', 'head', 'north']
+
+  ecoflowus_us_fulltime — pools=1 (sizes [2]), A-rows=6
+    P: 'Key Account BD Manager-New Home Division'  tokens=['account', 'bd', 'division', 'home', 'key', 'manager', 'new']
+    P: 'Regional Product Manager - North America'  tokens=['america', 'manager', 'north', 'product', 'regional']
+    P: 'Distribution Channel Manager'  tokens=['channel', 'distribution', 'manager']
+    P: 'Technical Service Engineer'  tokens=['engineer', 'service', 'technical']
+    P: 'Technical Support Engineer - T3'  tokens=['engineer', 'support', 't3', 'technical']
+    P: 'Field Sales'  tokens=['field', 'sale']
+
+  faradayfuture_us_fulltime — pools=0 (sizes []), A-rows=77
+    P: 'Accounting Intern'  tokens=['accounting', 'intern']
+    P: 'AI Corporate Strategy Director'  tokens=['ai', 'corporate', 'director', 'strategy']
+    P: 'AI IT Infrastructure Director '  tokens=['ai', 'director', 'infrastructure', 'it']
+    P: 'AI Operations Specialist / AI Native Operator'  tokens=['ai', 'native', 'operation', 'operator', 'specialist']
+    P: 'Assistant Corporate Controller '  tokens=['assistant', 'controller', 'corporate']
+    P: 'Community Operations Intern '  tokens=['community', 'intern', 'operation']
+
+  foxit_us_fulltime — pools=4 (sizes [1, 1, 1, 1]), A-rows=3
+    P: 'Data Engineer-Marketing Technology'  tokens=['data', 'engineer', 'marketing', 'technology']
+      pool 'cloud data management manager product' (1 filings, raw='Product Manager – Cloud Data Management') shared=1 extra=4
+    P: 'FP&A Manager'  tokens=['a', 'fp', 'manager']
+      pool 'cloud data management manager product' (1 filings, raw='Product Manager – Cloud Data Management') shared=1 extra=4
+    P: 'Marketing Manager, AI Growth'  tokens=['ai', 'growth', 'manager', 'marketing']
+      pool 'cloud data management manager product' (1 filings, raw='Product Manager – Cloud Data Management') shared=1 extra=4
+
+  gea_us_fulltime — pools=0 (sizes []), A-rows=165
+    P: 'Manufacturing Assembly Operator-Lafayette, GA'  tokens=['assembly', 'ga', 'lafayette', 'manufacturing', 'operator']
+    P: 'General Manager, Residential Products Business'  tokens=['business', 'general', 'manager', 'product', 'residential']
+    P: 'Senior Advanced Manufacturing Engineer – Plastics'  tokens=['advanced', 'engineer', 'manufacturing', 'plastic', 'senior']
+    P: 'Advanced Manufacturing Engineer – Finishes COE'  tokens=['advanced', 'coe', 'engineer', 'finishe', 'manufacturing']
+    P: "Process Tech's"  tokens=['process', 's', 'tech']
+    P: 'Control Technician II - Support Operations'  tokens=['control', 'ii', 'operation', 'support', 'technician']
+
+  gptzero_us_fulltime — pools=0 (sizes []), A-rows=1
+    P: 'Investigations Engineer - NYC'  tokens=['engineer', 'investigation', 'nyc']
+
+  hesai_us_fulltime — pools=0 (sizes []), A-rows=8
+    P: 'Administrator (Office Manager)'  tokens=['administrator', 'manager', 'office']
+    P: 'Key Account Manager Automotive '  tokens=['account', 'automotive', 'key', 'manager']
+    P: 'Application Engineer'  tokens=['application', 'engineer']
+    P: 'Technical Program Manager – Automotive'  tokens=['automotive', 'manager', 'program', 'technical']
+    P: 'Sales Operation Administrator'  tokens=['administrator', 'operation', 'sale']
+    P: 'Business Development Manager'  tokens=['business', 'development', 'manager']
+
+  hisense_us_fulltime — pools=20 (sizes [2, 2, 1, 1, 1, 1, 1, 1]), A-rows=2
+    P: 'Commercial Cooling Business Development Manager'  tokens=['business', 'commercial', 'cooling', 'development', 'manager']
+      pool 'analyst asko business plannning' (1 filings, raw='ASKO Business Plannning Analyst') shared=1 extra=3
+    P: 'Field Service Technician - Home Appliance & TV'  tokens=['appliance', 'field', 'home', 'service', 'technician', 'tv']
+
+  horizon_us_fulltime — pools=3 (sizes [1, 1, 1]), A-rows=1
+    P: 'Research Scientist'  tokens=['research', 'scientist']
+      pool 'applied engineer research' (1 filings, raw='Applied Research Engineer') shared=1 extra=2
+
+  hoyoverse_us_fulltime — pools=8 (sizes [2, 2, 2, 1, 1, 1, 1, 1]), A-rows=5
+    P: 'Global BD - Social Platform Partnerships'  tokens=['bd', 'global', 'partnership', 'platform', 'social']
+    P: 'Public Relations Manager '  tokens=['manager', 'public', 'relation']
+    P: 'Senior Engine Programmer, Generalist'  tokens=['engine', 'generalist', 'programmer', 'senior']
+      pool 'developer engine' (2 filings, raw='SENIOR ENGINE DEVELOPER') shared=1 extra=1
+    P: 'Senior Audio Designer - Narrative Focus'  tokens=['audio', 'designer', 'focu', 'narrative', 'senior']
+    P: 'RL Infra Engineer - Varsapura'  tokens=['engineer', 'infra', 'rl', 'varsapura']
+
+  insta360_us_fulltime — pools=1 (sizes [1]), A-rows=1
+    P: 'Store Manager'  tokens=['manager', 'store']
+
+  jd_us_fulltime — pools=3 (sizes [1, 1, 1]), A-rows=57
+    P: 'Customer Experience Improvement Specialist'  tokens=['customer', 'experience', 'improvement', 'specialist']
+    P: 'Warehouse Associate'  tokens=['associate', 'warehouse']
+    P: 'Warehouse Supervisor'  tokens=['supervisor', 'warehouse']
+    P: 'JD Young Logistics Operations Internship'  tokens=['internship', 'jd', 'logistic', 'operation', 'young']
+    P: 'Outbound Team Leader'  tokens=['leader', 'outbound', 'team']
+    P: 'Senior Fleet Manager'  tokens=['fleet', 'manager', 'senior']
+      pool 'chain manager supply' (1 filings, raw='Supply Chain Manager') shared=1 extra=2
+      pool 'digital finance manager product' (1 filings, raw='PRODUCT MANAGER, DIGITAL FINANCE') shared=1 extra=3
+
+  joyson_us_fulltime — pools=7 (sizes [3, 2, 1, 1, 1, 1, 1]), A-rows=7
+    P: 'Program Manager Electronics / STW'  tokens=['electronic', 'manager', 'program', 'stw']
+      pool 'ab engineering line manager product program' (1 filings, raw='Program Engineering Manager, Product Line AB') shared=2 extra=4
+      pool 'engineering manager project' (1 filings, raw='Senior Manager Project Engineering') shared=1 extra=2
+    P: 'Program Manager SW'  tokens=['manager', 'program', 'sw']
+      pool 'ab engineering line manager product program' (1 filings, raw='Program Engineering Manager, Product Line AB') shared=2 extra=4
+      pool 'engineering manager project' (1 filings, raw='Senior Manager Project Engineering') shared=1 extra=2
+    P: 'Sr. Account Manager'  tokens=['account', 'manager', 'sr']
+      pool 'engineering manager project' (1 filings, raw='Senior Manager Project Engineering') shared=1 extra=2
+      pool 'ab engineering line manager product program' (1 filings, raw='Program Engineering Manager, Product Line AB') shared=1 extra=5
+    P: 'Manager, Compensation &amp; Benefits'  tokens=['amp', 'benefit', 'compensation', 'manager']
+      pool 'engineering manager project' (1 filings, raw='Senior Manager Project Engineering') shared=1 extra=2
+      pool 'ab engineering line manager product program' (1 filings, raw='Program Engineering Manager, Product Line AB') shared=1 extra=5
+    P: 'Co-op, Student Engineer'  tokens=['co', 'engineer', 'op', 'student']
+      pool 'application engineer' (2 filings, raw='Application Engineer') shared=1 extra=1
+      pool 'engineer software' (1 filings, raw='Sr. Software Engineer') shared=1 extra=1
+      pool 'engineer performance system' (3 filings, raw='Senior Systems Performance Engineer') shared=1 extra=2
+    P: 'Sr. Manager, Sales'  tokens=['manager', 'sale', 'sr']
+      pool 'engineering manager project' (1 filings, raw='Senior Manager Project Engineering') shared=1 extra=2
+      pool 'ab engineering line manager product program' (1 filings, raw='Program Engineering Manager, Product Line AB') shared=1 extra=5
+
+  liauto_us_fulltime — pools=0 (sizes []), A-rows=7
+    P: '人事行政岗 （HR& Admin Operations）'  tokens=['admin', 'hr', 'operation']
+    P: '人事行政岗 （HR& Admin Operations）'  tokens=['admin', 'hr', 'operation']
+    P: 'Senior CMF Designer'  tokens=['cmf', 'designer', 'senior']
+    P: 'Senior Interior Designer'  tokens=['designer', 'interior', 'senior']
+    P: 'Senior Exterior Designer'  tokens=['designer', 'exterior', 'senior']
+    P: 'AI Technology and Strategic Planning Researcher'  tokens=['ai', 'planning', 'researcher', 'strategic', 'technology']
+
+  makeblockus_us_fulltime — pools=0 (sizes []), A-rows=2
+    P: 'Field Service Engineer（US）'  tokens=['engineer', 'field', 'service', 'us']
+    P: 'Event Marketing Manager'  tokens=['event', 'manager', 'marketing']
+
+  mammotion_us_fulltime — pools=0 (sizes []), A-rows=6
+    P: 'Logistics Specialist'  tokens=['logistic', 'specialist']
+    P: 'Key Account Manager'  tokens=['account', 'key', 'manager']
+    P: 'field test engineer'  tokens=['engineer', 'field', 'test']
+    P: 'Regional Sales Manager'  tokens=['manager', 'regional', 'sale']
+    P: 'Key Account Support Specialist'  tokens=['account', 'key', 'specialist', 'support']
+    P: 'Process Quality Engineer'  tokens=['engineer', 'process', 'quality']
+
+  mandarinoriental_us_fulltime — pools=1 (sizes [1]), A-rows=3
+    P: 'Housekeeping Manager'  tokens=['housekeeping', 'manager']
+    P: 'Manager, Global Entertainment, Media & Sports'  tokens=['entertainment', 'global', 'manager', 'media', 'sport']
+    P: 'Assistant Director of Food & Beverage'  tokens=['assistant', 'beverage', 'director', 'food']
+      pool 'director revenue strategy' (1 filings, raw='Director of Revenue Strategy') shared=1 extra=2
+
+  meitu_us_fulltime — pools=0 (sizes []), A-rows=1
+    P: 'Applied Researcher'  tokens=['applied', 'researcher']
+
+  meyer_us_fulltime — pools=0 (sizes []), A-rows=8
+    P: 'Regional Sales Manager Residential (Florida Homebase)-HCC'  tokens=['florida', 'hcc', 'homebase', 'manager', 'regional', 'residential', 'sale']
+    P: 'Content Creator'  tokens=['content', 'creator']
+    P: 'Import Compliance Manager'  tokens=['compliance', 'import', 'manager']
+    P: 'Hospitality Account Manager'  tokens=['account', 'hospitality', 'manager']
+    P: 'Sales Operations Coordinator'  tokens=['coordinator', 'operation', 'sale']
+    P: 'Automated Systems & Facilities Manager'  tokens=['automated', 'facilitie', 'manager', 'system']
+
+  mindrayus_us_fulltime — pools=2 (sizes [1, 1]), A-rows=11
+    P: 'Field Service Rep I or II'  tokens=['field', 'i', 'ii', 'or', 'rep', 'service']
+    P: 'Install Project Manager I'  tokens=['i', 'install', 'manager', 'project']
+    P: 'Critical Care Sales Specialist - Oregon'  tokens=['care', 'critical', 'oregon', 'sale', 'specialist']
+    P: 'Field Service Rep I or II'  tokens=['field', 'i', 'ii', 'or', 'rep', 'service']
+    P: 'Perioperative Sales Specialist - San Fran/Sacramento'  tokens=['fran', 'perioperative', 'sacramento', 'sale', 'san', 'specialist']
+    P: 'Clinical Technology Spec - Ultrasound Imaging'  tokens=['clinical', 'imaging', 'spec', 'technology', 'ultrasound']
+
+  minimax_us_fulltime — pools=0 (sizes []), A-rows=8
+    P: 'Research Lead, Large Language Models'  tokens=['language', 'large', 'lead', 'model', 'research']
+    P: 'AI Talent Acquisition Lead / Partner'  tokens=['acquisition', 'ai', 'lead', 'partner', 'talent']
+    P: '10x Team 研究员'  tokens=['10x', 'team']
+    P: 'Forward Deployed Engineer（前沿部署工程师）'  tokens=['deployed', 'engineer', 'forward']
+    P: 'Global Marketing Manager'  tokens=['global', 'manager', 'marketing']
+    P: 'Regional General Manager'  tokens=['general', 'manager', 'regional']
+
+  moonshot_us_fulltime — pools=0 (sizes []), A-rows=4
+    P: 'Staff Backend & Platform Engineer – FinOps, IAM & Blockchain'  tokens=['backend', 'blockchain', 'engineer', 'finop', 'iam', 'platform', 'staff']
+    P: 'Senior Backend & Platform Engineer – FinOps, IAM & Blockchain'  tokens=['backend', 'blockchain', 'engineer', 'finop', 'iam', 'platform', 'senior']
+    P: 'Staff Mobile Engineer (Consumer App)'  tokens=['app', 'consumer', 'engineer', 'mobile', 'staff']
+    P: 'Senior Mobile Engineer (Consumer App)'  tokens=['app', 'consumer', 'engineer', 'mobile', 'senior']
+
+  neteasegames_us_fulltime — pools=6 (sizes [1, 1, 1, 1, 1, 1]), A-rows=3
+    P: 'Character Performance Animator'  tokens=['animator', 'character', 'performance']
+    P: 'FPS 1P View Gameplay Animator'  tokens=['1p', 'animator', 'fps', 'gameplay', 'view']
+    P: 'Senior/Lead Gameplay Animator - 3C & FPS'  tokens=['3c', 'animator', 'fps', 'gameplay', 'lead', 'senior']
+
+  niu_us_fulltime — pools=1 (sizes [1]), A-rows=7
+    P: 'SALES DIRECTOR DEALERSHIPS (M/F/D) '  tokens=['d', 'dealership', 'director', 'f', 'm', 'sale']
+      pool 'engineer sale' (1 filings, raw='Sales Engineer') shared=1 extra=1
+    P: 'KEY ACCOUNT MANAGER (M/F/D) '  tokens=['account', 'd', 'f', 'key', 'm', 'manager']
+    P: 'KEY ACCOUNT MANAGER (M/F/D) '  tokens=['account', 'd', 'f', 'key', 'm', 'manager']
+    P: 'KEY ACCOUNT MANAGER (M/F/D) '  tokens=['account', 'd', 'f', 'key', 'm', 'manager']
+    P: 'KEY ACCOUNT MANAGER (M/F/D) '  tokens=['account', 'd', 'f', 'key', 'm', 'manager']
+    P: 'MARKETING DIRECTOR (M/F/D)'  tokens=['d', 'director', 'f', 'm', 'marketing']
+
+  okx_us_fulltime — pools=4 (sizes [1, 1, 1, 1]), A-rows=26
+    P: 'Accounting Manager '  tokens=['accounting', 'manager']
+      pool 'bd manager' (1 filings, raw='Senior BD Manager') shared=1 extra=1
+      pool 'i manager product' (1 filings, raw='Senior Product Manager I') shared=1 extra=2
+      pool 'bd engineer manager' (1 filings, raw='Sr. BD Engineer Manager') shared=1 extra=2
+    P: 'Compliance Analyst, Financial Crime Compliance QA'  tokens=['analyst', 'compliance', 'crime', 'financial', 'qa']
+    P: 'Deputy General Counsel, Head of Americas Legal'  tokens=['america', 'counsel', 'deputy', 'general', 'head', 'legal']
+    P: 'Deputy General Counsel, Strategic Partnerships & Institutions'  tokens=['counsel', 'deputy', 'general', 'institution', 'partnership', 'strategic']
+    P: 'Director, Lifecycle Marketing'  tokens=['director', 'lifecycle', 'marketing']
+      pool 'bd director' (1 filings, raw='BD Director') shared=1 extra=1
+    P: 'Head of Finance Operations'  tokens=['finance', 'head', 'operation']
+
+  opusclip_us_fulltime — pools=5 (sizes [3, 2, 2, 1, 1]), A-rows=4
+    P: 'Senior Product Designer'  tokens=['designer', 'product', 'senior']
+    P: 'Creative Technologist'  tokens=['creative', 'technologist']
+    P: 'Senior Visual Designer'  tokens=['designer', 'senior', 'visual']
+    P: 'Data Science Lead'  tokens=['data', 'lead', 'science']
+
+  poizon_us_fulltime — pools=2 (sizes [1, 1]), A-rows=1
+    P: 'Business Development-US'  tokens=['business', 'development', 'us']
+
+  popmart_us_fulltime — pools=6 (sizes [2, 2, 1, 1, 1, 1]), A-rows=70
+    P: 'Construction Project Manager'  tokens=['construction', 'manager', 'project']
+      pool 'coordinator project' (2 filings, raw='Project Coordinator') shared=1 extra=1
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=1 extra=2
+    P: 'Senior Real Estate Manager'  tokens=['estate', 'manager', 'real', 'senior']
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=1 extra=2
+    P: 'Real Estate Manager'  tokens=['estate', 'manager', 'real']
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=1 extra=2
+    P: 'Retail Assistant Manager- Mall of America'  tokens=['america', 'assistant', 'mall', 'manager', 'retail']
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=2 extra=1
+    P: 'Retail Store Manager- Walt Whitman'  tokens=['manager', 'retail', 'store', 'walt', 'whitman']
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=2 extra=1
+    P: 'Retail Assistant Store Manager - Desert Hills Premium'  tokens=['assistant', 'desert', 'hill', 'manager', 'premium', 'retail', 'store']
+      pool 'design manager retail' (1 filings, raw='Retail Design Manager') shared=2 extra=1
+
+  tcl_us_fulltime — pools=2 (sizes [1, 1]), A-rows=3
+    P: '[MARKETING] Digital Marketing Manager, Brand Experience and Demand Generation'  tokens=['brand', 'demand', 'digital', 'experience', 'generation', 'manager', 'marketing']
+      pool 'commercial manager' (1 filings, raw='Senior Manager: Commercial') shared=1 extra=1
+    P: '[ACCOUNTING & FINANCE] Senior Channel Finance Analyst'  tokens=['accounting', 'analyst', 'channel', 'finance', 'senior']
+    P: '[ACCOUNTING & FINANCE] Senior Financial Analyst'  tokens=['accounting', 'analyst', 'finance', 'financial', 'senior']
+
+  tripcom_us_fulltime — pools=1 (sizes [1]), A-rows=8
+    P: 'Business Development Manager - Car Rental'  tokens=['business', 'car', 'development', 'manager', 'rental']
+    P: 'Associate Marketing Campaign Manager, US & Canada'  tokens=['associate', 'campaign', 'canada', 'manager', 'marketing', 'us']
+    P: 'Destination Marketing Sales Manager'  tokens=['destination', 'manager', 'marketing', 'sale']
+    P: 'Growth Product Manager, US & Canada'  tokens=['canada', 'growth', 'manager', 'product', 'us']
+      pool 'director product qa' (1 filings, raw='Senior Product QA Director') shared=1 extra=2
+    P: 'Key Account Manager, Americas'  tokens=['account', 'america', 'key', 'manager']
+    P: 'Account Executive'  tokens=['account', 'executive']
+
+  uniuni_us_fulltime — pools=27 (sizes [7, 6, 6, 4, 4, 4, 4, 3]), A-rows=8
+    P: 'Delivery Service Partner - Pittsburgh, PA'  tokens=['delivery', 'pa', 'partner', 'pittsburgh', 'service']
+      pool 'business human partner resource' (2 filings, raw='HUMAN RESOURCE BUSINESS PARTNER') shared=1 extra=3
+    P: 'Delivery Service Partner - Dallas–Fort Worth, TX'  tokens=['dalla', 'delivery', 'fort', 'partner', 'service', 'tx', 'worth']
+      pool 'business human partner resource' (2 filings, raw='HUMAN RESOURCE BUSINESS PARTNER') shared=1 extra=3
+    P: 'Delivery Service Partner - Hartford, CT'  tokens=['ct', 'delivery', 'hartford', 'partner', 'service']
+      pool 'business human partner resource' (2 filings, raw='HUMAN RESOURCE BUSINESS PARTNER') shared=1 extra=3
+    P: 'Delivery Service Partner - Atlanta, GA'  tokens=['atlanta', 'delivery', 'ga', 'partner', 'service']
+      pool 'business human partner resource' (2 filings, raw='HUMAN RESOURCE BUSINESS PARTNER') shared=1 extra=3
+    P: 'Operations Assistant-Mandarin Preferred'  tokens=['assistant', 'mandarin', 'operation', 'preferred']
+      pool 'analyst logistic operation' (7 filings, raw='LOGISTICS AND OPERATIONS ANALYST') shared=1 extra=2
+      pool 'analyst marketing operation' (6 filings, raw='MARKETING & OPERATIONS ANALYST') shared=1 extra=2
+      pool 'analyst business operation' (4 filings, raw='BUSINESS OPERATIONS ANALYST') shared=1 extra=2
+    P: 'Warehouse EHS Specialist-Mandarin Required'  tokens=['ehs', 'mandarin', 'required', 'specialist', 'warehouse']
+      pool 'automation operation pm specialist warehouse' (1 filings, raw='PM SPECIALIST, WAREHOUSE AUTOMATION AND OPERATIONS') shared=2 extra=3
+      pool 'marketing specialist' (1 filings, raw='SR. MARKETING SPECIALIST') shared=1 extra=1
+      pool 'communication corporate specialist' (1 filings, raw='CORPORATE COMMUNICATIONS SPECIALIST') shared=1 extra=2
+
+  virtuos_us_fulltime — pools=2 (sizes [1, 1]), A-rows=6
+    P: 'Management Trainee'  tokens=['management', 'trainee']
+    P: 'Management Trainee'  tokens=['management', 'trainee']
+    P: 'Key Account Manager'  tokens=['account', 'key', 'manager']
+    P: 'Sales Development Representative (SDR)'  tokens=['development', 'representative', 'sale', 'sdr']
+      pool 'director operation sale' (1 filings, raw='Sales Operations Director') shared=1 extra=2
+    P: 'Business Development Manager (Westcoast)'  tokens=['business', 'development', 'manager', 'westcoast']
+    P: 'Key Account Manager'  tokens=['account', 'key', 'manager']
+
+  webull_us_fulltime — pools=18 (sizes [3, 3, 2, 2, 2, 2, 1, 1]), A-rows=17
+    P: 'Senior Associate Director, Compliance'  tokens=['associate', 'compliance', 'director', 'senior']
+      pool 'associate data director marketing' (1 filings, raw='Associate Director of Marketing Data') shared=2 extra=2
+      pool 'accounting associate' (2 filings, raw='Accounting Associate') shared=1 extra=1
+      pool 'associate operation' (1 filings, raw='Operations Associate') shared=1 extra=1
+    P: 'Senior Associate Director, Compliance '  tokens=['associate', 'compliance', 'director', 'senior']
+      pool 'associate data director marketing' (1 filings, raw='Associate Director of Marketing Data') shared=2 extra=2
+      pool 'accounting associate' (2 filings, raw='Accounting Associate') shared=1 extra=1
+      pool 'associate operation' (1 filings, raw='Operations Associate') shared=1 extra=1
+    P: 'Asset Servicing, Senior Associate '  tokens=['asset', 'associate', 'senior', 'servicing']
+      pool 'accounting associate' (2 filings, raw='Accounting Associate') shared=1 extra=1
+      pool 'associate operation' (1 filings, raw='Operations Associate') shared=1 extra=1
+      pool 'associate data director marketing' (1 filings, raw='Associate Director of Marketing Data') shared=1 extra=3
+    P: 'Customer Experience Representative'  tokens=['customer', 'experience', 'representative']
+    P: 'Associate Director, Treasury & Cash Management'  tokens=['associate', 'cash', 'director', 'management', 'treasury']
+      pool 'associate data director marketing' (1 filings, raw='Associate Director of Marketing Data') shared=2 extra=2
+      pool 'accounting associate' (2 filings, raw='Accounting Associate') shared=1 extra=1
+      pool 'specialist treasury' (1 filings, raw='Senior Treasury Specialist') shared=1 extra=1
+    P: 'Associate Director, Treasury & Cash Management'  tokens=['associate', 'cash', 'director', 'management', 'treasury']
+      pool 'associate data director marketing' (1 filings, raw='Associate Director of Marketing Data') shared=2 extra=2
+      pool 'accounting associate' (2 filings, raw='Accounting Associate') shared=1 extra=1
+      pool 'specialist treasury' (1 filings, raw='Senior Treasury Specialist') shared=1 extra=1
+
+  weee_us_fulltime — pools=20 (sizes [2, 2, 2, 1, 1, 1, 1, 1]), A-rows=10
+    P: 'Facility Manager'  tokens=['facility', 'manager']
+      pool 'manager marketing' (1 filings, raw='Marketing Manager') shared=1 extra=1
+      pool 'manager market mexican' (1 filings, raw='Mexican Market Manager') shared=1 extra=2
+      pool 'colombian manager market' (1 filings, raw='Colombian Market Manager') shared=1 extra=2
+    P: 'IT Specialist'  tokens=['it', 'specialist']
+      pool 'marketing specialist' (2 filings, raw='Marketing Specialist') shared=1 extra=1
+    P: 'Logistics Coordinator'  tokens=['coordinator', 'logistic']
+    P: 'Refrigeration Operator '  tokens=['operator', 'refrigeration']
+    P: 'Safety Supervisor'  tokens=['safety', 'supervisor']
+    P: 'Senior IT Specialist'  tokens=['it', 'senior', 'specialist']
+      pool 'marketing specialist' (2 filings, raw='Marketing Specialist') shared=1 extra=1
+
+  wyze_us_fulltime — pools=13 (sizes [4, 2, 1, 1, 1, 1, 1, 1]), A-rows=3
+    P: 'Technical Project Manager - Camera Products'  tokens=['camera', 'manager', 'product', 'project', 'technical']
+      pool 'manager product software' (2 filings, raw='Software Product Manager') shared=2 extra=1
+      pool 'manager project software' (1 filings, raw='Software Project Manager') shared=2 extra=1
+      pool 'developer manager software' (1 filings, raw='Software Developer Manager') shared=1 extra=2
+    P: 'Product Manager lll - Never Wonder'  tokens=['lll', 'manager', 'never', 'product', 'wonder']
+      pool 'manager product software' (2 filings, raw='Software Product Manager') shared=2 extra=1
+      pool 'manager project software' (1 filings, raw='Software Project Manager') shared=1 extra=2
+      pool 'developer manager software' (1 filings, raw='Software Developer Manager') shared=1 extra=2
+    P: 'Business Operations Manager - DTC'  tokens=['business', 'dtc', 'manager', 'operation']
+      pool 'manager product software' (2 filings, raw='Software Product Manager') shared=1 extra=2
+      pool 'manager project software' (1 filings, raw='Software Project Manager') shared=1 extra=2
+      pool 'developer manager software' (1 filings, raw='Software Developer Manager') shared=1 extra=2
+
+  xiaohongshu_us_fulltime — pools=0 (sizes []), A-rows=10
+    P: '海外TnS政策专家 / Trust & Safety Policy Specialist'  tokens=['policy', 'safety', 'specialist', 'tns', 'trust']
+    P: 'iOS Software Engineer - rednote'  tokens=['engineer', 'ios', 'rednote', 'software']
+    P: 'IT Business Partner'  tokens=['business', 'it', 'partner']
+    P: '用户信任与透明度产品经理/Product Manager, User Trust & Transparency'  tokens=['manager', 'product', 'transparency', 'trust', 'user']
+    P: 'Trust & Safety平台产品经理/ Product Manager, Trust & Safety Platform'  tokens=['manager', 'platform', 'product', 'safety', 'trust']
+    P: '海外安全策略运营专家（Trust & Safety）/  Safety Strategy Operations Specialist (Trust & Safety)'  tokens=['operation', 'safety', 'specialist', 'strategy', 'trust']
+
+  xpeng_us_fulltime — pools=0 (sizes []), A-rows=21
+    P: '2027 Campus Recruiting General Intelligence Center Full-Time Position'  tokens=['2027', 'campu', 'center', 'full', 'general', 'intelligence', 'position', 'recruiting', 'time']
+    P: '2027 Campus Recruiting General Intelligence Center Internship Position'  tokens=['2027', 'campu', 'center', 'general', 'intelligence', 'internship', 'position', 'recruiting']
+    P: '2027 Campus Recruiting Robotics Center Full-Time Position'  tokens=['2027', 'campu', 'center', 'full', 'position', 'recruiting', 'robotic', 'time']
+    P: '2027 Campus Recruiting Robotics Center Internship Position'  tokens=['2027', 'campu', 'center', 'internship', 'position', 'recruiting', 'robotic']
+    P: 'AI Infra Onboard Performance Intern'  tokens=['ai', 'infra', 'intern', 'onboard', 'performance']
+    P: 'AI Research Intern – Predictive World Model'  tokens=['ai', 'intern', 'model', 'predictive', 'research', 'world']
+
+  zilliz_us_fulltime — pools=2 (sizes [1, 1]), A-rows=10
+    P: 'Enterprise Account Executive - New York'  tokens=['account', 'enterprise', 'executive', 'new', 'york']
+    P: 'Enterprise Account Executive - Seattle'  tokens=['account', 'enterprise', 'executive', 'seattle']
+    P: 'Enterprise Account Executive - SF Bay Area'  tokens=['account', 'area', 'bay', 'enterprise', 'executive', 'sf']
+    P: 'Enterprise Account Executive - Texas'  tokens=['account', 'enterprise', 'executive', 'texa']
+    P: 'Lead Recruiter, US & Europe'  tokens=['europe', 'lead', 'recruiter', 'us']
+    P: 'Senior HR Manager, North America & Europe'  tokens=['america', 'europe', 'hr', 'manager', 'north', 'senior']
+
+========================================================================
+RELAXATION MEASUREMENTS (what each rule change would band)
+========================================================================
+R1 subset-swap: pools S ⊇ P (|P|>=2):
+  rows banded by R1: 0
+R2 one-token pools with strong domain word (|S|==1, S ⊆ P):
+  rows banded by R2: 0
+R3 role-family join preview (keyword families, both sides):
+  rows banded by R3: 64 (companies: 10)
+    amersports_us_fulltime: 'Senior Analyst, SAP FI/CO' fam=['data'] ok={'data': 3}
+    amersports_us_fulltime: 'HR Business Partner ' fam=['data', 'sales'] ok={'data': 3}
+    ankerus_us_fulltime: 'Business Developemet & Account Manager - Portable Power Station' fam=['data', 'sales'] ok={'sales': 4, 'data': 20}
+    ankerus_us_fulltime: 'Head of Regional Sales_Zhixin' fam=['sales'] ok={'sales': 4}
+    ankerus_us_fulltime: 'Regional Sales_Zhixin' fam=['sales'] ok={'sales': 4}
+    ankerus_us_fulltime: 'Key Account Manager - Projector Experience' fam=['sales'] ok={'sales': 4}
+    ankerus_us_fulltime: 'Business Development Specialist_Soundcore' fam=['data', 'sales', 'swe'] ok={'swe': 30, 'data': 20, 'sales': 4}
+    ankerus_us_fulltime: 'Business Development Specialist - Vancouver/Toronto Area' fam=['data', 'sales', 'swe'] ok={'swe': 30, 'data': 20, 'sales': 4}
+    ankerus_us_fulltime: 'Channel Development Manager - Security Solutions' fam=['sales', 'swe'] ok={'swe': 30, 'sales': 4}
+    ankerus_us_fulltime: 'Key Account Manager' fam=['sales'] ok={'sales': 4}
+    ankerus_us_fulltime: 'Key Account Manager (Telecom) - Charging' fam=['sales'] ok={'sales': 4}
+    ankerus_us_fulltime: 'Senior Failure Analysis Engineer - Electronics' fam=['swe'] ok={'swe': 30}
+    ankerus_us_fulltime: 'Senior Failure Analysis Engineer – Mechanical' fam=['hw', 'swe'] ok={'swe': 30}
+    ankerus_us_fulltime: 'Sr. System Engineer - eufy B2B Security Solutions' fam=['swe'] ok={'swe': 30}
+    ankerus_us_fulltime: 'Product Security Test Engineer — Connected Devices' fam=['hw', 'swe'] ok={'swe': 30}
+R4 near-subset (pool has <=1 token not in posting):
+  rows banded by R4: 9
+    ankerus_us_fulltime: 'Senior Failure Analysis Engineer - Electronics' → ["engineer software +['software']"]
+    ankerus_us_fulltime: 'Senior Failure Analysis Engineer – Mechanical' → ["engineer software +['software']"]
+    ankerus_us_fulltime: 'Sr. System Engineer - eufy B2B Security Solutions' → ["engineer software +['software']"]
+    ankerus_us_fulltime: 'Product Security Test Engineer — Connected Devices' → ["engineer software +['software']"]
+    ankerus_us_fulltime: 'Product Security Engineer — Connected Devices' → ["engineer software +['software']"]
+    antintl_us_fulltime: 'Ant International-SRE Engineer (US)-Americas & EMEA Tech' → ["engineer mechanical +['mechanical']"]
+    antintl_us_fulltime: 'Ant International-U.S. Software Engineer-Antom' → ["engineer mechanical +['mechanical']"]
+    antintl_us_fulltime: 'Ant International-Site Reliability Engineer (SRE)-Americas & EMEA Tech' → ["engineer mechanical +['mechanical']"]
+    webull_us_fulltime: 'Product Manager, Market Data ' → ["analyst data +['analyst']"]
+R5 posting-title scrub (strip company/geo junk, matcher UNCHANGED):
+  rows banded by R5: 21 (companies: {'bytedance_us_fulltime': 20, 'netflix_us_fulltime': 1})
+    bytedance_us_fulltime: 'Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist compute ai infra global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - ByteBrain - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist bytebrain global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist ai agent memory infrastructure global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - Technologies of Data Management, LLM and AI Agents - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist technologies of data management llm and ai agents global frontier recruitment program 2027 start phd' basis=subset pool='Data Scientist'
+    bytedance_us_fulltime: 'Tech Lead, Research Scientist - DPU & AI Infra'
+        → 'lead research scientist dpu ai infra' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - Quantum Chemistry - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist quantum chemistry global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist model capability boundary exploration and ai data flywheel system development global frontier recruitment program 2027 start phd' basis=subset pool='Data Scientist'
+    bytedance_us_fulltime: 'Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start (PhD) '
+        → 'research scientist model capability boundary exploration and ai data flywheel system development global frontier recruitment program 2027 start phd' basis=subset pool='Data Scientist'
+    bytedance_us_fulltime: 'Research Scientist - LLM Training System as a Service - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist llm training system as a service global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research Scientist - Driven Agent Self-Evolution - Global Frontier Tech Recruitment Program - 2027 Start (PhD) '
+        → 'research scientist driven agent self evolution global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Research scientist - AI Infra - Global Frontier Tech Recruitment Program - 2027 Start (PhD)'
+        → 'research scientist ai infra global frontier recruitment program 2027 start phd' basis=subset pool='Research Scientist'
+    bytedance_us_fulltime: 'Tech Lead, Research Scientist - DPU & AI Infra'
+        → 'lead research scientist dpu ai infra' basis=subset pool='Research Scientist'
+
+========================================================================
+PARTIAL-BAND RESIDUAL (companies with some but not all banded)
+========================================================================
+companies: 35; unbanded residual rows: 4207
+  airwallex_us_fulltime: 1/119 banded
+  alibaba_us_fulltime: 5/50 banded
+  anthropic_us_fulltime: 57/473 banded
+  beone_us_fulltime: 1/146 banded
+  byd_us_fulltime: 3/20 banded
+  bytedance_us_fulltime: 176/447 banded
+  celerdata_us_fulltime: 2/13 banded
+  deeproute_us_fulltime: 1/4 banded
+  didi_us_fulltime: 5/9 banded
+  foxconnfii_us_fulltime: 6/172 banded
+  fuyao_us_fulltime: 61/176 banded
+  genscript_us_fulltime: 5/31 banded
+  gotion_us_fulltime: 13/145 banded
+  heygen_us_fulltime: 1/9 banded
+  legendbiotech_us_fulltime: 1/65 banded
+  lenovo_us_fulltime: 4/253 banded
+  mattson_us_fulltime: 3/24 banded
+  netflix_us_fulltime: 147/350 banded
+  nio_us_fulltime: 1/9 banded
+  nvidia_us_fulltime: 694/1433 banded
+  omnivision_us_fulltime: 31/61 banded
+  openai_us_fulltime: 189/637 banded
+  otterai_us_fulltime: 13/26 banded
+  pony_us_fulltime: 7/8 banded
+  riotgames_us_fulltime: 29/80 banded

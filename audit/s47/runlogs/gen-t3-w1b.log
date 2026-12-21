@@ -1,0 +1,8 @@
+[query-window 1/3] core[0:10] → 10 of 30 core queries
+[sweep:careerjet           ] 4629 rows | ok
+[sweep:jooble              ] 1500 rows | ok
+[sweep:indeed              ] 1000 rows | ok
+[sweep:seed_envelope] 5508 rows (staleness-bounded)
+[sweep] kept 9880 (dropped 450, merges 1566, family_other 717, non_us 24)
+[sweep] families {'gen': 9880} | seniority {'mid': 9156, 'senior': 442, 'junior': 235, 'director+': 47}
+[sweep] verdict complete; dead: none

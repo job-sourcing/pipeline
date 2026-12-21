@@ -1,0 +1,349 @@
+[
+ {
+  "key": "affine",
+  "company": "AFFiNE",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "anycubic",
+  "company": "Anycubic",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "aqara",
+  "company": "Aqara",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "baseus",
+  "company": "Baseus",
+  "verdict": "NOISE-WALL",
+  "n_cards": 2,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "bentoml",
+  "company": "BentoML",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "bluetti",
+  "company": "Bluetti",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "bougerv",
+  "company": "BougeRV",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "centurygames",
+  "company": "Century Games",
+  "verdict": "REAL",
+  "n_cards": 6,
+  "matched": [
+   {
+    "title": "Bilingual Game Operations Support",
+    "company": "Century Games",
+    "loc": "Anywhere",
+    "via": "Trabajo.org"
+   },
+   {
+    "title": "Bilingual Game Operations Support",
+    "company": "Century Games",
+    "loc": "Remote, OR",
+    "via": "Trabajo.org"
+   }
+  ],
+  "near": [
+   {
+    "title": "Systems Inventory Control",
+    "company": "Century Gaming",
+    "loc": "Bismarck, ND",
+    "via": "BeBee"
+   },
+   {
+    "title": "Systems Inventory Control Specialist - iRewards",
+    "company": "Century Gaming, Inc.",
+    "loc": "Billings, MT",
+    "via": "BeBee"
+   },
+   {
+    "title": "Inventory Control and Production Assistant",
+    "company": "Century Gaming, Inc.",
+    "loc": "Billings, MT",
+    "via": "BeBee"
+   },
+   {
+    "title": "Systems Inventory Control",
+    "company": "CENTURY GAMING INC",
+    "loc": "North Dakota",
+    "via": "JobLeads"
+   }
+  ]
+ },
+ {
+  "key": "databend",
+  "company": "Databend",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "dreo",
+  "company": "Dreo",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "elegoo",
+  "company": "Elegoo",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "fotor",
+  "company": "Fotor",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "hollyland",
+  "company": "Hollyland",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "lianlian",
+  "company": "LianLian Global",
+  "verdict": "NOISE-WALL",
+  "n_cards": 1,
+  "matched": [],
+  "near": [
+   {
+    "title": "Growth & Partnerships Lead, FinTech SMBs & Marketplaces",
+    "company": "LianLian",
+    "loc": "New York, NY",
+    "via": "Learn4Good"
+   }
+  ]
+ },
+ {
+  "key": "merach",
+  "company": "Merach",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "moondrop",
+  "company": "Moondrop",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "notta",
+  "company": "Notta",
+  "verdict": "NOISE-WALL",
+  "n_cards": 1,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "petlibro",
+  "company": "Petlibro",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "pixverse",
+  "company": "PixVerse",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "polloai",
+  "company": "Pollo AI",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "sengled",
+  "company": "Sengled",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "sharge",
+  "company": "Sharge",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "skyworth",
+  "company": "Skyworth",
+  "verdict": "REAL",
+  "n_cards": 5,
+  "matched": [
+   {
+    "title": "North America Product Manager: Localization & GTM Strategy",
+    "company": "Skyworth USA",
+    "loc": "Cypress, CA",
+    "via": "Talents By Vaia"
+   },
+   {
+    "title": "Director of Ecommerce",
+    "company": "Skyworth",
+    "loc": "Cypress, CA",
+    "via": "BeBee"
+   },
+   {
+    "title": "Eastern U.S. Regional AV & CEDIA Channel Manager",
+    "company": "Skyworth",
+    "loc": "Florida, NY",
+    "via": "BeBee"
+   },
+   {
+    "title": "Head of U.S. E\u2011commerce & Amazon Growth",
+    "company": "SKYWORTH",
+    "loc": "Cypress, CA",
+    "via": "BeBee"
+   },
+   {
+    "title": "Systems Administrator",
+    "company": "Skyworth USA Corporation",
+    "loc": "Cypress, CA",
+    "via": "BeBee"
+   }
+  ],
+  "near": []
+ },
+ {
+  "key": "switchbot",
+  "company": "SwitchBot",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "tdengine",
+  "company": "TDengine",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "timekettle",
+  "company": "Timekettle",
+  "verdict": "NOISE-WALL",
+  "n_cards": 1,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "torras",
+  "company": "Torras",
+  "verdict": "REAL",
+  "n_cards": 1,
+  "matched": [
+   {
+    "title": "Purchasisng Assistant",
+    "company": "Oliva Torras USA",
+    "loc": "Fort Worth, TX",
+    "via": "Talents By Vaia"
+   }
+  ],
+  "near": []
+ },
+ {
+  "key": "vidnoz",
+  "company": "Vidnoz",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "xgimi",
+  "company": "XGIMI",
+  "verdict": "NOISE-WALL",
+  "n_cards": 1,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "xreal",
+  "company": "XREAL",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "xtransfer",
+  "company": "XTransfer",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "zendure",
+  "company": "Zendure",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ },
+ {
+  "key": "zhiyun",
+  "company": "Zhiyun",
+  "verdict": "EMPTY",
+  "n_cards": 0,
+  "matched": [],
+  "near": []
+ }
+]

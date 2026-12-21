@@ -1,0 +1,391 @@
+{
+  "unpinned": [
+    {
+      "call": 1,
+      "status": 200,
+      "duration_s": 0.54,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "13.124.94.125",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 2,
+      "status": 200,
+      "duration_s": 0.53,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "3.39.222.92",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 3,
+      "status": 200,
+      "duration_s": 0.63,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "52.79.211.247",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 4,
+      "status": 200,
+      "duration_s": 0.53,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "3.34.198.11",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 5,
+      "status": 200,
+      "duration_s": 0.51,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "3.36.97.71",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 6,
+      "status": 200,
+      "duration_s": 0.45,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "43.200.8.203",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 7,
+      "status": 200,
+      "duration_s": 3.15,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "3.38.107.136",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 8,
+      "status": 200,
+      "duration_s": 0.52,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "43.202.54.98",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 9,
+      "status": 200,
+      "duration_s": 0.54,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "54.180.117.140",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    },
+    {
+      "call": 10,
+      "status": 200,
+      "duration_s": 0.51,
+      "x_sb_edge_region": "ap-northeast-2",
+      "ip": "43.200.173.202",
+      "city": "Incheon",
+      "country": "KR",
+      "org": "AS16509 Amazon.com, Inc."
+    }
+  ],
+  "pinned": {
+    "us-east-1": [
+      {
+        "region": "us-east-1",
+        "call": 1,
+        "status": 200,
+        "duration_s": 0.48,
+        "x_sb_edge_region": "us-east-1",
+        "ip": "44.192.58.179",
+        "city": "Ashburn",
+        "country": "US",
+        "org": "AS14618 Amazon.com, Inc."
+      },
+      {
+        "region": "us-east-1",
+        "call": 2,
+        "status": 200,
+        "duration_s": 0.6,
+        "x_sb_edge_region": "us-east-1",
+        "ip": "54.221.103.90",
+        "city": "Ashburn",
+        "country": "US",
+        "org": "AS14618 Amazon.com, Inc."
+      },
+      {
+        "region": "us-east-1",
+        "call": 3,
+        "status": 200,
+        "duration_s": 1.11,
+        "x_sb_edge_region": "us-east-1",
+        "ip": "54.236.224.175",
+        "city": "Ashburn",
+        "country": "US",
+        "org": "AS14618 Amazon.com, Inc."
+      },
+      {
+        "region": "us-east-1",
+        "call": 4,
+        "status": 200,
+        "duration_s": 0.9,
+        "x_sb_edge_region": "us-east-1",
+        "ip": "100.48.92.15",
+        "city": "Ashburn",
+        "country": "US",
+        "org": "AS14618 Amazon.com, Inc."
+      },
+      {
+        "region": "us-east-1",
+        "call": 5,
+        "status": 200,
+        "duration_s": 0.56,
+        "x_sb_edge_region": "us-east-1",
+        "ip": "3.237.84.113",
+        "city": "Ashburn",
+        "country": "US",
+        "org": "AS14618 Amazon.com, Inc."
+      }
+    ],
+    "eu-west-1": [
+      {
+        "region": "eu-west-1",
+        "call": 1,
+        "status": 200,
+        "duration_s": 1.05,
+        "x_sb_edge_region": "eu-west-1",
+        "ip": "34.241.35.164",
+        "city": "Dublin",
+        "country": "IE",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "eu-west-1",
+        "call": 2,
+        "status": 200,
+        "duration_s": 1.21,
+        "x_sb_edge_region": "eu-west-1",
+        "ip": "3.255.210.170",
+        "city": "Dublin",
+        "country": "IE",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "eu-west-1",
+        "call": 3,
+        "status": 200,
+        "duration_s": 1.15,
+        "x_sb_edge_region": "eu-west-1",
+        "ip": "34.245.179.148",
+        "city": "Dublin",
+        "country": "IE",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "eu-west-1",
+        "call": 4,
+        "status": 200,
+        "duration_s": 1.2,
+        "x_sb_edge_region": "eu-west-1",
+        "ip": "3.254.86.174",
+        "city": "Dublin",
+        "country": "IE",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "eu-west-1",
+        "call": 5,
+        "status": 200,
+        "duration_s": 0.77,
+        "x_sb_edge_region": "eu-west-1",
+        "ip": "108.131.206.130",
+        "city": "Dublin",
+        "country": "IE",
+        "org": "AS16509 Amazon.com, Inc."
+      }
+    ],
+    "ap-southeast-1": [
+      {
+        "region": "ap-southeast-1",
+        "call": 1,
+        "status": 200,
+        "duration_s": 0.63,
+        "x_sb_edge_region": "ap-southeast-1",
+        "ip": "54.179.43.240",
+        "city": "Singapore",
+        "country": "SG",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-southeast-1",
+        "call": 2,
+        "status": 200,
+        "duration_s": 0.83,
+        "x_sb_edge_region": "ap-southeast-1",
+        "ip": "47.129.138.245",
+        "city": "Singapore",
+        "country": "SG",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-southeast-1",
+        "call": 3,
+        "status": 200,
+        "duration_s": 0.66,
+        "x_sb_edge_region": "ap-southeast-1",
+        "ip": "54.151.214.108",
+        "city": "Singapore",
+        "country": "SG",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-southeast-1",
+        "call": 4,
+        "status": 200,
+        "duration_s": 0.77,
+        "x_sb_edge_region": "ap-southeast-1",
+        "ip": "18.141.195.158",
+        "city": "Singapore",
+        "country": "SG",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-southeast-1",
+        "call": 5,
+        "status": 200,
+        "duration_s": 0.6,
+        "x_sb_edge_region": "ap-southeast-1",
+        "ip": "47.128.150.163",
+        "city": "Singapore",
+        "country": "SG",
+        "org": "AS16509 Amazon.com, Inc."
+      }
+    ],
+    "ap-northeast-1": [
+      {
+        "region": "ap-northeast-1",
+        "call": 1,
+        "status": 200,
+        "duration_s": 0.58,
+        "x_sb_edge_region": "ap-northeast-1",
+        "ip": "13.192.163.254",
+        "city": "Tokyo",
+        "country": "JP",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-northeast-1",
+        "call": 2,
+        "status": 200,
+        "duration_s": 0.51,
+        "x_sb_edge_region": "ap-northeast-1",
+        "ip": "52.194.186.250",
+        "city": "Tokyo",
+        "country": "JP",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-northeast-1",
+        "call": 3,
+        "status": 200,
+        "duration_s": 0.5,
+        "x_sb_edge_region": "ap-northeast-1",
+        "ip": "13.114.142.12",
+        "city": "Tokyo",
+        "country": "JP",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-northeast-1",
+        "call": 4,
+        "status": 200,
+        "duration_s": 0.5,
+        "x_sb_edge_region": "ap-northeast-1",
+        "ip": "13.230.197.118",
+        "city": "Tokyo",
+        "country": "JP",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "ap-northeast-1",
+        "call": 5,
+        "status": 200,
+        "duration_s": 0.66,
+        "x_sb_edge_region": "ap-northeast-1",
+        "ip": "43.207.40.253",
+        "city": "Tokyo",
+        "country": "JP",
+        "org": "AS16509 Amazon.com, Inc."
+      }
+    ],
+    "sa-east-1": [
+      {
+        "region": "sa-east-1",
+        "call": 1,
+        "status": 200,
+        "duration_s": 1.8,
+        "x_sb_edge_region": "sa-east-1",
+        "ip": "15.229.4.145",
+        "city": "S\u00e3o Paulo",
+        "country": "BR",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "sa-east-1",
+        "call": 2,
+        "status": 200,
+        "duration_s": 1.6,
+        "x_sb_edge_region": "sa-east-1",
+        "ip": "54.233.221.219",
+        "city": "S\u00e3o Paulo",
+        "country": "BR",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "sa-east-1",
+        "call": 3,
+        "status": 200,
+        "duration_s": 1.49,
+        "x_sb_edge_region": "sa-east-1",
+        "ip": "18.230.24.49",
+        "city": "S\u00e3o Paulo",
+        "country": "BR",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "sa-east-1",
+        "call": 4,
+        "status": 200,
+        "duration_s": 1.43,
+        "x_sb_edge_region": "sa-east-1",
+        "ip": "54.232.22.30",
+        "city": "S\u00e3o Paulo",
+        "country": "BR",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      {
+        "region": "sa-east-1",
+        "call": 5,
+        "status": 200,
+        "duration_s": 1.55,
+        "x_sb_edge_region": "sa-east-1",
+        "ip": "54.207.127.135",
+        "city": "S\u00e3o Paulo",
+        "country": "BR",
+        "org": "AS16509 Amazon.com, Inc."
+      }
+    ]
+  }
+}

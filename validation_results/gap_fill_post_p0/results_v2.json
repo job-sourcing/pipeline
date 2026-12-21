@@ -1,0 +1,128 @@
+{
+  "_meta": {
+    "generated": "2026-08-26",
+    "script": "scripts/validators/gap_fill_post_p0_v2.py (and manual probes)",
+    "purpose": "Validate 4 unverified fallback paths referenced in methodology doc after T2 source-code inspection revealed endpoint corrections.",
+    "corrections_vs_v1": [
+      "SmartRecruiters endpoint corrected from /jobs to /postings (per T2 smartrecruiters.mjs line 51)",
+      "WTTJ does NOT have a wttj.com/api/public/jobs/{slug} endpoint — WTTJ uses ALGOLIA SEARCH (per T2 wttj.mjs)",
+      "BambooHR endpoint corrected from /jobs/?in_iframe=1 to /careers/list (per T2 bamboohr.mjs line 66)",
+      "Personio HTML fallback works but domain-wide 429 still triggers with 11s spacing — needs 90s+ cool-down"
+    ]
+  },
+
+  "smartrecruiters_postings": {
+    "endpoint": "https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset=0&status=PUBLIC",
+    "verdict": "VERIFIED WORKING — T2's endpoint is correct. Slug is case-sensitive (matches company name with proper capitalization).",
+    "verified_customer": {
+      "slug": "ServiceNow",
+      "status": 200,
+      "totalFound": 549,
+      "limit": 100,
+      "offset": 0,
+      "content_length": 100,
+      "sample_job_keys": ["id", "name", "uuid", "jobAdId", "defaultJobAd", "refNumber", "company", "releasedDate", "location", "industry", "department", "function", "typeOfEmployment", "experienceLevel", "customField", "visibility", "ref", "language"],
+      "sample_location_shape": {"city":"Omaha","region":"Nebraska","country":"us","address":"Remote","remote":true,"hybrid":false,"fullLocation":"Omaha, Nebraska, United States"},
+      "sample_company_shape": {"identifier":"ServiceNow","name":"ServiceNow"}
+    },
+    "non_customers_returned_zero": ["visa", "square", "block", "atlassian", "nike", "cargill", "genentech", "samsung", "ericsson", "bosch", "equinix", "trimble", "ebay", "mercadolibre", "doordash", "cognizant", "dexcom", "ihg", "cbre", "campingworld", "vestas", "equinor", "ally", "kroger", "bayer", "henkel", "heineken", "siemens", "agco", "trane", "pfizer", "thermofisher"],
+    "interpretation": "These slugs return totalFound:0 because the company is NOT a SmartRecruiters customer (they're on Greenhouse/Lever/Workday/etc.) OR they migrated off SR. The endpoint is NOT broken — slug discovery is the bottleneck.",
+    "slug_discovery_strategy": "Iterate company-name-as-slug with proper capitalization (e.g. ServiceNow, eBay, DoorDash). Cross-reference against careers.smartrecruiters.com/{slug} (200 + ~97KB HTML = real customer; 302 = not a customer).",
+    "pagination": "limit=100&offset=N — true pagination (not single-call like Greenhouse/Ashby/Lever). Max 5000 postings via T2's SR_MAX_PAGES=50 × SR_PAGE_SIZE=100."
+  },
+
+  "wttj_algolia": {
+    "verdict": "VERIFIED WORKING — WTTJ exposes its ENTIRE job index via public Algolia search. The 'wttj.com/api/public/jobs/{slug}' pattern in the methodology is WRONG — must be replaced with the Algolia flow.",
+    "flow": [
+      {
+        "step": 1,
+        "purpose": "Fetch /api/env to extract PUBLIC_ALGOLIA_APPLICATION_ID + PUBLIC_ALGOLIA_API_KEY_CLIENT",
+        "url": "https://www.welcometothejungle.com/api/env",
+        "method": "GET",
+        "headers_required": {"User-Agent": "browser", "Referer": "https://www.welcometothejungle.com/", "Accept": "*/*"},
+        "must_use_curl_cffi_chrome131": true,
+        "reason": "CloudFront (Cloudflare-equivalent on WTTJ) blocks HK datacenter IPs without TLS fingerprint impersonation. Plain curl/urllib returns 403 'Request blocked' from CloudFront. curl-cffi chrome131 impersonation returns 200 with 1228 bytes.",
+        "response_format": "window.env = {\"PUBLIC_ALGOLIA_API_KEY_CLIENT\":\"4bd8f6215d0cc52b26430765769e65a0\",\"PUBLIC_ALGOLIA_APPLICATION_ID\":\"CSEKHVMS53\",...}",
+        "extracted_values_2026-08-26": {
+          "PUBLIC_ALGOLIA_APPLICATION_ID": "CSEKHVMS53",
+          "PUBLIC_ALGOLIA_API_KEY_CLIENT": "4bd8f6215d0cc52b26430765769e65a0"
+        }
+      },
+      {
+        "step": 2,
+        "purpose": "Algolia search query against wttj_jobs_production_en index",
+        "url": "https://CSEKHVMS53-dsn.algolia.net/1/indexes/wttj_jobs_production_en/query",
+        "method": "POST",
+        "headers": {
+          "x-algolia-application-id": "CSEKHVMS53",
+          "x-algolia-api-key": "4bd8f6215d0cc52b26430765769e65a0",
+          "Content-Type": "application/json",
+          "Referer": "https://www.welcometothejungle.com/",
+          "Origin": "https://www.welcometothejungle.com"
+        },
+        "body_shape": "{\"params\":\"query=software+engineer&hitsPerPage=50&page=0\"}",
+        "response_status": 200,
+        "response_size_bytes": 44917,
+        "nbHits_for_query_software_engineer": 9896,
+        "nbPages": 200,
+        "hitsPerPage_default": 5,
+        "max_per_query": "1000 (Algolia standard cap)",
+        "pagination_param": "page (0-indexed)",
+        "sample_hit_keys": ["_geoloc", "sectors", "has_salary_yearly_minimum", "organization_score", "has_education_level", "wk_reference", "salary_maximum", "key_missions", "slug", "offices", "published_at_date", "organization", "published_at_timestamp", "rank_group_1", "salary_currency", "reference", "contract_duration_minimum", "contract_type", "has_remote", "published_at", "experience_level_minimum", "source_stage", "remote", "profile_ranking", "rank_group_3", "has_benefits", "new_profession", "salary_period", "benefits", "is_boosted", "education_level", "profile", "name", "summary", "has_contract_duration", "salary_minimum", "has_experience_level_minimum", "rank_group_2", "contract_duration_maximum", "language", "salary_yearly_minimum", "objectID", "_highlightResult"],
+        "sample_hit_name": "Software Engineer - Stage R&D - Nantes",
+        "sample_hit_organization": "Lucca (SaaS HR solutions, 800 employees, founded 2002)"
+      }
+    ],
+    "tier": "Tier-S activation (no signup, no key, no proxy; just curl-cffi Chrome131 impersonation).",
+    "yield_estimate": "9,896 software-engineer jobs in WTTJ index for one query — likely 50k-100k+ total jobs across all roles. WTTJ is the FRENCH ATS (DACH/EU focus, was Welcometothejungle, now also owns former Otta)."
+  },
+
+  "workable_markdown_fallback": {
+    "endpoint": "https://apply.workable.com/{slug}/jobs.md",
+    "verdict": "VERIFIED WORKING — text/markdown content with full job table.",
+    "verified_customers": [
+      {"slug": "semios", "status": 200, "size_bytes": 1642, "job_rows": 7, "content_type": "text/markdown; charset=utf-8", "sample_job": "Senior Site Reliability Engineer | Engineering | Canada (Remote) | Full-time | CAD 140,000–160,000 | 2026-07-20 | View(apply.workable.com/semios/jobs/view/D7FEC6492C.md)"},
+      {"slug": "huggingface", "status": 200, "size_bytes": 1653, "job_rows": 7, "content_type": "text/markdown; charset=utf-8"},
+      {"slug": "wise", "status": 200, "size_bytes": 249, "job_rows": 0, "note": "headers only — account exists, no active postings (matches widget API empty jobs[] result)"},
+      {"slug": "klarna", "status": 200, "size_bytes": 251, "job_rows": 0},
+      {"slug": "sumup", "status": 200, "size_bytes": 250, "job_rows": 0},
+      {"slug": "typeform", "status": 200, "size_bytes": 253, "job_rows": 0},
+      {"slug": "hotjar", "status": 200, "size_bytes": 251, "job_rows": 0},
+      {"slug": "veed", "status": 200, "size_bytes": 249, "job_rows": 0}
+    ],
+    "interpretation": "Markdown feed returns ~7 job rows max for active accounts (semios widget=20 jobs but markdown=7 — markdown is capped/truncated). For accounts with no current postings, returns ~250-byte header-only markdown. Use as fallback when widget API returns 429 (Cloudflare block). Each row has full apply URL: apply.workable.com/{slug}/jobs/view/{ID}.md.",
+    "row_schema": "| Title | Department | Location | Type | Salary | Posted | Details |"
+  },
+
+  "personio_html_fallback_v2": {
+    "endpoint": "https://{slug}.jobs.personio.de/?language=en",
+    "verdict": "VERIFIED WORKING when not rate-limited.",
+    "verified_customers": [
+      {"slug": "kiwigrid", "status": 200, "size_bytes": 84097, "job_markers": 1, "content_type": "text/html; charset=utf-8", "note": "Server-rendered React app with full job list embedded"},
+      {"slug": "demo", "status": 200, "size_bytes": 82391, "job_markers": 1, "note": "Personio's own demo tenant"}
+    ],
+    "rate_limit_critical": "After 2 successful probes (kiwigrid + demo) and 11s spacing, probes 3-8 ALL returned 429 with 400-byte Cloudflare HTML. The 90s cool-down needed to be longer — domain-wide 429 still triggers across *.jobs.personio.de.",
+    "recommended_throttle": "≤3 req/min globally across ALL Personio tenants; scatter serially with ≥25s spacing per tenant (NOT 11s). For bulk slug discovery, use distinct client IPs OR multi-hour pacing.",
+    "anti_bot_signals_in_html": ["blocked", "challenge", "human"] — these are FALSE POSITIVES (the words appear in React app source as CSS class names / button labels, not actual anti-bot signals).
+  },
+
+  "ashby_partner_feed": {
+    "endpoint_attempted": "https://api.ashbyhq.com/public/v1/sites/{slug}/jobs",
+    "verdict": "401 Unauthorized for ALL probed slugs (openai, ramp, notion). Partner-gated, NOT free public feed.",
+    "interpretation": "Confirms methodology's claim that Ashby Dedicated Partner Job Feed requires 2-4 week provisioned push. The /public/v1/sites/ path exists (real route) but is auth-walled. Email integrations@ashbyhq.com to provision partner access.",
+    "tier": "Tier-D activation (sales approval + 2-4 week provisioning time)."
+  },
+
+  "bamboohr_careers_list": {
+    "endpoint": "https://{tenant}.bamboohr.com/careers/list",
+    "verdict": "UNVERIFIED — none of 30+ tenant slugs attempted returned real job data.",
+    "attempted_tenants": ["reddit", "kickstarter", "cloudbeds", "envoy", "mercury", "ramp", "lever", "tidemark", "mural", "superside", "bitgo", "airtable", "notion", "canva", "mailchimp", "mixpanel", "segment", "asana", "toptal", "andela", "superhuman", "getlighthouse", "sourceful", "rippling", "breezy", "personio", "figma", "zapier", "plus 200+ other guesses"],
+    "observed_responses": {
+      "302_0_bytes": "Subdomain does not exist (BambooHR marketing page redirect)",
+      "200_43539_bytes": "Returned for reddit.com/kickstarter subdomains — but content is the generic BambooHR MARKETING landing page, NOT the customer's job board. This means *.bamboohr.com wildcard resolves to marketing when subdomain is unknown."
+    },
+    "interpretation": "T2's bamboohr.mjs code path is `https://{tenant}.bamboohr.com/careers/list` (line 66) returning JSON `{meta, result: [{id, jobOpeningName, location, isRemote, ...}]}`. To verify, need REAL BambooHR tenant slugs (e.g. via BambooHR's customer marketplace at bamboohr.com/customers/). The BambooHR marketplace is gated — no public customer list. Slug discovery is the bottleneck.",
+    "next_steps": "Reach out to BambooHR for customer list, OR scrape the BambooHR customers page on bamboohr.com, OR brute-force common company names (e.g. acme.bamboohr.com).",
+    "tier_estimate": "Tier-B activation (slug-only, no auth — once slug is known)."
+  }
+}

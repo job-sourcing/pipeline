@@ -1,0 +1,2008 @@
+{
+ "Govee": {
+  "entities": [
+   [
+    "82532514",
+    "Govee",
+    0
+   ],
+   [
+    "110895359",
+    "GoveeLife",
+    0
+   ],
+   [
+    "105156099",
+    "Govee.pk",
+    0
+   ],
+   [
+    "116028943",
+    "Goveels",
+    0
+   ],
+   [
+    "88898531",
+    "Distribuidor Oficial Govee M\u00e9xico",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "VeSync": {
+  "entities": [
+   [
+    "3374179",
+    "VeSync",
+    28
+   ],
+   [
+    "101874400",
+    "veSync (EU)",
+    0
+   ],
+   [
+    "77696806",
+    "VeSync (CN)",
+    0
+   ],
+   [
+    "127274214",
+    "VESYNC.VET",
+    0
+   ]
+  ],
+  "us_rows": 28,
+  "sample": [
+   {
+    "id": "4444737286",
+    "company": "VeSync",
+    "title": "Information Security Analyst",
+    "loc": "Tustin, CA",
+    "date": "2026-09-25",
+    "entity": "VeSync"
+   },
+   {
+    "id": "4471833806",
+    "company": "VeSync",
+    "title": "Director, Growth Marketing",
+    "loc": "Tustin, CA",
+    "date": "2026-09-25",
+    "entity": "VeSync"
+   },
+   {
+    "id": "4446171038",
+    "company": "VeSync",
+    "title": "Manager of Marketing Analytics",
+    "loc": "Tustin, CA",
+    "date": "2026-09-30",
+    "entity": "VeSync"
+   }
+  ]
+ },
+ "VAVA": {
+  "entities": [
+   [
+    "35588699",
+    "VavaCars",
+    0
+   ],
+   [
+    "89680414",
+    "VAVA",
+    0
+   ],
+   [
+    "4844911",
+    "VaVa Virtual Assistants",
+    0
+   ],
+   [
+    "5183590",
+    "VAVA  EYEWEAR",
+    0
+   ],
+   [
+    "83531089",
+    "VAVA Furniture",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "EVE Energy": {
+  "entities": [
+   [
+    "3994381",
+    "EVE Energy Co.,Ltd.",
+    0
+   ],
+   [
+    "143028150",
+    "EVE Energy Malaysia Sdn. Bhd.",
+    0
+   ],
+   [
+    "11123495",
+    "EVE energy",
+    0
+   ],
+   [
+    "9849378",
+    "EVE Energy North America",
+    0
+   ],
+   [
+    "79941492",
+    "Eve-Energy",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "JinkoSolar": {
+  "entities": [
+   [
+    "107384249",
+    "JinkoSolar Europe",
+    0
+   ],
+   [
+    "81503115",
+    "JinkoSolar Co.",
+    0
+   ],
+   [
+    "112728469",
+    "JinkoSolar Indo-Pacific",
+    0
+   ],
+   [
+    "81504019",
+    "JinkoSolar Technology Co.",
+    0
+   ],
+   [
+    "76533254",
+    "Jinkosolar-Japan",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Renogy": {
+  "entities": [
+   [
+    "2039334",
+    "RENOGY",
+    0
+   ],
+   [
+    "90477606",
+    "Renogy X",
+    0
+   ],
+   [
+    "106331628",
+    "Renogy SA Official",
+    0
+   ],
+   [
+    "100356735",
+    "Renogy Europe",
+    0
+   ],
+   [
+    "108415306",
+    "Renogy Germany",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Jackery": {
+  "entities": [
+   [
+    "3586843",
+    "Jackery",
+    0
+   ],
+   [
+    "110246055",
+    "Jackery Europe",
+    0
+   ],
+   [
+    "74953596",
+    "Jackery NZ",
+    0
+   ],
+   [
+    "111233462",
+    "Jackery Philippines",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "HeyTea": {
+  "entities": [
+   [
+    "29502606",
+    "heytea",
+    9
+   ],
+   [
+    "100901792",
+    "Heytea LA",
+    0
+   ],
+   [
+    "18093755",
+    "HeyTeam - Employee experience",
+    0
+   ],
+   [
+    "110146362",
+    "HeyTeam Ai",
+    0
+   ],
+   [
+    "76529283",
+    "HeyTeacher!",
+    0
+   ]
+  ],
+  "us_rows": 9,
+  "sample": [
+   {
+    "id": "4459166470",
+    "company": "heytea",
+    "title": "\u6d77\u5916\u57f9\u8bad\u603b\u76d1",
+    "loc": "Los Angeles County, CA",
+    "date": "2026-09-20",
+    "entity": "heytea"
+   },
+   {
+    "id": "4467440944",
+    "company": "heytea",
+    "title": "Regional Store Operations Supervisor",
+    "loc": "Philadelphia, PA",
+    "date": "2026-09-15",
+    "entity": "heytea"
+   },
+   {
+    "id": "4471430195",
+    "company": "heytea",
+    "title": "Senior Visual Designer",
+    "loc": "New York, United States",
+    "date": "2026-09-24",
+    "entity": "heytea"
+   }
+  ]
+ },
+ "HeyGen": {
+  "entities": [
+   [
+    "82350899",
+    "HeyGen",
+    9
+   ],
+   [
+    "144859931",
+    "HeyGen Community Pune",
+    0
+   ],
+   [
+    "113341042",
+    "Heygentic",
+    0
+   ],
+   [
+    "108795073",
+    "Heygencyqa",
+    0
+   ],
+   [
+    "108612266",
+    "HeyGenAlly",
+    0
+   ]
+  ],
+  "us_rows": 9,
+  "sample": [
+   {
+    "id": "4473070378",
+    "company": "HeyGen",
+    "title": "Software Engineer, GPU Performance",
+    "loc": "Palo Alto, CA",
+    "date": "2026-09-29",
+    "entity": "HeyGen"
+   },
+   {
+    "id": "4470663935",
+    "company": "HeyGen",
+    "title": "IT Engineer",
+    "loc": "San Francisco, CA",
+    "date": "2026-09-23",
+    "entity": "HeyGen"
+   },
+   {
+    "id": "4471115567",
+    "company": "HeyGen",
+    "title": "Product Designer - Web",
+    "loc": "San Francisco, CA",
+    "date": "2026-09-23",
+    "entity": "HeyGen"
+   }
+  ]
+ },
+ "TigerGraph": {
+  "entities": [
+   [
+    "3693966",
+    "TigerGraph",
+    0
+   ],
+   [
+    "90394443",
+    "Tigergraphics",
+    0
+   ],
+   [
+    "6122380",
+    "TigerGraphics Inc.",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "TDengine": {
+  "entities": [
+   [
+    "74276373",
+    "TDengine",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Temu": {
+  "entities": [
+   [
+    "90534028",
+    "Temu",
+    28
+   ],
+   [
+    "74075664",
+    "Temus",
+    0
+   ],
+   [
+    "104099751",
+    "TEMU",
+    0
+   ],
+   [
+    "13664146",
+    "Lingkar Temu Kabupaten Lestari | Secretariat",
+    0
+   ],
+   [
+    "104802334",
+    ".TEMU Indonesia",
+    0
+   ]
+  ],
+  "us_rows": 28,
+  "sample": [
+   {
+    "id": "4468447390",
+    "company": "Temu",
+    "title": "Software Engineer (Data Privacy)",
+    "loc": "United States",
+    "date": "2026-09-20",
+    "entity": "Temu"
+   },
+   {
+    "id": "4468463031",
+    "company": "Temu",
+    "title": "Mobile Engineer",
+    "loc": "United States",
+    "date": "2026-09-20",
+    "entity": "Temu"
+   },
+   {
+    "id": "4475917400",
+    "company": "Temu",
+    "title": "Software Engineer",
+    "loc": "United States",
+    "date": "2026-10-08",
+    "entity": "Temu"
+   }
+  ]
+ },
+ "UniUni": {
+  "entities": [
+   [
+    "19172866",
+    "UniUni",
+    8
+   ],
+   [
+    "98978046",
+    "Uniuni Corp.",
+    0
+   ],
+   [
+    "110001740",
+    "UniUni Tracking",
+    0
+   ],
+   [
+    "106842948",
+    "UniUnite",
+    0
+   ],
+   [
+    "109915922",
+    "UniUni Korea",
+    0
+   ]
+  ],
+  "us_rows": 8,
+  "sample": [
+   {
+    "id": "4470698371",
+    "company": "UniUni",
+    "title": "Operations Assistant-Mandarin Preferred",
+    "loc": "Irving, TX",
+    "date": "2026-09-23",
+    "entity": "UniUni"
+   },
+   {
+    "id": "4471857889",
+    "company": "UniUni",
+    "title": "OA-SEA-GEG",
+    "loc": "Spokane, WA",
+    "date": "2026-09-25",
+    "entity": "UniUni"
+   },
+   {
+    "id": "4471858892",
+    "company": "UniUni",
+    "title": "Operations Assistant - Medford, Oregon",
+    "loc": "Troutdale, OR",
+    "date": "2026-09-25",
+    "entity": "UniUni"
+   }
+  ]
+ },
+ "Century Games": {
+  "entities": [
+   [
+    "14523383",
+    "Century Games",
+    0
+   ],
+   [
+    "22344115",
+    "25th Century Games",
+    0
+   ],
+   [
+    "8161333",
+    "31st Century Games & Hobbies",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "GrubMarket": {
+  "entities": [
+   [
+    "4824711",
+    "GrubMarket Inc.",
+    1
+   ],
+   [
+    "82276069",
+    "GrubMarket AI - The Only Enterprise AI Solution Provider for the Food Supply Chain Industry",
+    0
+   ],
+   [
+    "2892050",
+    "FARMIGO (acquired by GrubMarket)",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4471388904",
+    "company": "GrubMarket Inc.",
+    "title": "Senior Director, SEC Financial Reporting",
+    "loc": "San Francisco Bay Area",
+    "date": "2026-09-28",
+    "entity": "GrubMarket Inc."
+   }
+  ]
+ },
+ "Shokz": {
+  "entities": [
+   [
+    "3038016",
+    "Shokz",
+    2
+   ],
+   [
+    "108380335",
+    "ShokzHear",
+    0
+   ],
+   [
+    "14451211",
+    "Shokz Apm",
+    0
+   ],
+   [
+    "78410882",
+    "APM Shokz",
+    0
+   ]
+  ],
+  "us_rows": 2,
+  "sample": [
+   {
+    "id": "4475741413",
+    "company": "Shokz",
+    "title": "Marketing Specialist (User Research /Influencer &amp; Community Marketing / Sports Event Marketing)",
+    "loc": "Bellevue, WA",
+    "date": "2026-10-08",
+    "entity": "Shokz"
+   },
+   {
+    "id": "4475748078",
+    "company": "Shokz",
+    "title": "Hearing Aids Sales Rep",
+    "loc": "United States",
+    "date": "2026-10-08",
+    "entity": "Shokz"
+   }
+  ]
+ },
+ "Renpho": {
+  "entities": [
+   [
+    "19105082",
+    "RENPHO",
+    3
+   ],
+   [
+    "88020128",
+    "Renpho Middle East",
+    0
+   ],
+   [
+    "65558296",
+    "Renphotos",
+    0
+   ]
+  ],
+  "us_rows": 3,
+  "sample": [
+   {
+    "id": "4476216380",
+    "company": "RENPHO",
+    "title": "Lifecycle Marketing Manager",
+    "loc": "Irvine, CA",
+    "date": "2026-10-08",
+    "entity": "RENPHO"
+   },
+   {
+    "id": "4474661418",
+    "company": "RENPHO",
+    "title": "App Community Growth Specialist",
+    "loc": "Irvine, CA",
+    "date": "2026-10-06",
+    "entity": "RENPHO"
+   },
+   {
+    "id": "4468772418",
+    "company": "RENPHO",
+    "title": "Go-to-Market Specialist \u2013 Product &amp; Market Insights",
+    "loc": "Irvine, CA",
+    "date": "2026-09-21",
+    "entity": "RENPHO"
+   }
+  ]
+ },
+ "Dreo": {
+  "entities": [
+   [
+    "96943605",
+    "DREO",
+    0
+   ],
+   [
+    "108328545",
+    "DREO Digital",
+    0
+   ],
+   [
+    "110735120",
+    "DREO Solutions",
+    0
+   ],
+   [
+    "76035395",
+    "Loja Dreo",
+    0
+   ],
+   [
+    "26691985",
+    "DREOSTO",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Bluetti": {
+  "entities": [
+   [
+    "74359099",
+    "BLUETTI",
+    0
+   ],
+   [
+    "90580052",
+    "Bluetti Energy France",
+    0
+   ],
+   [
+    "89549815",
+    "BLUETTI Energy Netherlands",
+    0
+   ],
+   [
+    "104154408",
+    "BLUETTI AUSTRALIA",
+    0
+   ],
+   [
+    "90618117",
+    "BLUETTI Deutschland (DACH)",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Zendure": {
+  "entities": [
+   [
+    "3280993",
+    "Zendure",
+    0
+   ],
+   [
+    "10877090",
+    "Zendure Maroc",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Olight": {
+  "entities": [
+   [
+    "89798652",
+    "Olight World",
+    1
+   ],
+   [
+    "18382949",
+    "Olight GmbH",
+    0
+   ],
+   [
+    "18561317",
+    "Olight US",
+    0
+   ],
+   [
+    "93752214",
+    "OLIGHTSTORE USA INC",
+    0
+   ],
+   [
+    "18698397",
+    "Olight Australia",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4467040591",
+    "company": "Olight World",
+    "title": "Senior Channel Marketing Manager",
+    "loc": "United States",
+    "date": "2026-09-14",
+    "entity": "Olight World"
+   }
+  ]
+ },
+ "Hollyland": {
+  "entities": [
+   [
+    "3652142",
+    "Hollyland Technology",
+    0
+   ],
+   [
+    "20624957",
+    "HOLLYLAND LIMITED",
+    0
+   ],
+   [
+    "108160690",
+    "Hollyland/Hollyfuse",
+    0
+   ],
+   [
+    "8647176",
+    "Hollyland Dental",
+    0
+   ],
+   [
+    "6624976",
+    "Hebei Hollyland Co., Ltd",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Aputure": {
+  "entities": [
+   [
+    "1215351",
+    "Aputure",
+    1
+   ],
+   [
+    "28149658",
+    "Aputure Europe",
+    0
+   ],
+   [
+    "90402993",
+    "Aputure India",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4466593547",
+    "company": "Aputure",
+    "title": "Digital Marketing Specialist (Contractor)",
+    "loc": "Los Angeles, CA",
+    "date": "2026-09-21",
+    "entity": "Aputure"
+   }
+  ]
+ },
+ "Zepp Health": {
+  "entities": [
+   [
+    "71672713",
+    "Zepp Health",
+    2
+   ],
+   [
+    "11114024",
+    "Wild.AI (acquired by Zepp Health (NYSE:ZEPP))",
+    0
+   ]
+  ],
+  "us_rows": 2,
+  "sample": [
+   {
+    "id": "4466143297",
+    "company": "Zepp Health",
+    "title": "Growth Marketing Manager Americas",
+    "loc": "United States",
+    "date": "2026-09-14",
+    "entity": "Zepp Health"
+   },
+   {
+    "id": "4471580107",
+    "company": "Zepp Health",
+    "title": "Industrial Designer",
+    "loc": "San Francisco Bay Area",
+    "date": "2026-09-28",
+    "entity": "Zepp Health"
+   }
+  ]
+ },
+ "XREAL": {
+  "entities": [
+   [
+    "13368668",
+    "XREAL",
+    0
+   ],
+   [
+    "18220503",
+    "XREAL Games",
+    0
+   ],
+   [
+    "2770450",
+    "xReality Group",
+    0
+   ],
+   [
+    "49128593",
+    "xREALM",
+    0
+   ],
+   [
+    "79101465",
+    "xreal",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Anycubic": {
+  "entities": [
+   [
+    "73793049",
+    "ANYCUBIC",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Elegoo": {
+  "entities": [
+   [
+    "13756996",
+    "ELEGOO",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Creality": {
+  "entities": [
+   [
+    "13719766",
+    "Creality",
+    1
+   ],
+   [
+    "104693476",
+    "Creality 3D Scanner",
+    0
+   ],
+   [
+    "336167",
+    "Creality Brand Solutions",
+    0
+   ],
+   [
+    "105531032",
+    "Creality Studio",
+    0
+   ],
+   [
+    "69380648",
+    "Shenzhen Creality 3D Technology Co., Ltd",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4463184740",
+    "company": "Creality",
+    "title": "Sales Manager(USA)",
+    "loc": "United States",
+    "date": "2026-10-01",
+    "entity": "Creality"
+   }
+  ]
+ },
+ "Baseus": {
+  "entities": [
+   [
+    "7796164",
+    "Baseus",
+    0
+   ],
+   [
+    "93817299",
+    "Baseus MEA",
+    0
+   ],
+   [
+    "77196751",
+    "Baseus USA",
+    0
+   ],
+   [
+    "103922835",
+    "Baseus Iberia",
+    0
+   ],
+   [
+    "105014176",
+    "Baseus Vietnam",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "MINISO": {
+  "entities": [
+   [
+    "106580257",
+    "Miniso Argentina",
+    0
+   ],
+   [
+    "18786788",
+    "Miniso Colombia",
+    0
+   ],
+   [
+    "28119611",
+    "Miniso Mexico",
+    0
+   ],
+   [
+    "10572592",
+    "MINISO Global",
+    0
+   ],
+   [
+    "18191303",
+    "MINISO Indonesia",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Tims China": {
+  "entities": [],
+  "us_rows": 0,
+  "sample": []
+ },
+ "XTransfer": {
+  "entities": [
+   [
+    "18215108",
+    "XTransfer",
+    0
+   ],
+   [
+    "92089517",
+    "Xtransfer NCC",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "LianLian": {
+  "entities": [
+   [
+    "8448273",
+    "LianLian",
+    0
+   ],
+   [
+    "11327937",
+    "LianLian Pay Brasil",
+    0
+   ],
+   [
+    "14387472",
+    "lianlian trading",
+    0
+   ],
+   [
+    "97757638",
+    "Lianlian Pay Electronic Payment",
+    0
+   ],
+   [
+    "18525472",
+    "JIANGSU LIANLIAN CHEMICAL CO.,LTD",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Skyworth": {
+  "entities": [
+   [
+    "14573471",
+    "SKYWORTH",
+    0
+   ],
+   [
+    "101675661",
+    "SKYWORTH Solar",
+    0
+   ],
+   [
+    "90585325",
+    "Skyworth USA",
+    0
+   ],
+   [
+    "8975743",
+    "Skyworth Digital",
+    0
+   ],
+   [
+    "20539647",
+    "Skyworth Africa",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Otter.ai": {
+  "entities": [
+   [
+    "35593855",
+    "Otter.ai",
+    26
+   ]
+  ],
+  "us_rows": 26,
+  "sample": [
+   {
+    "id": "4434755081",
+    "company": "Otter.ai",
+    "title": "Sales Development Representative",
+    "loc": "Phoenix, AZ",
+    "date": "2026-09-23",
+    "entity": "Otter.ai"
+   },
+   {
+    "id": "4368865910",
+    "company": "Otter.ai",
+    "title": "Production Engineer",
+    "loc": "Mountain View, CA",
+    "date": "2026-09-27",
+    "entity": "Otter.ai"
+   },
+   {
+    "id": "4444245364",
+    "company": "Otter.ai",
+    "title": "Software Engineer, AI Agent &amp; LLM",
+    "loc": "Mountain View, CA",
+    "date": "2026-09-25",
+    "entity": "Otter.ai"
+   }
+  ]
+ },
+ "BentoML": {
+  "entities": [
+   [
+    "18263037",
+    "BentoML (Acquired by Modular)",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "AFFiNE": {
+  "entities": [
+   [
+    "1827639",
+    "Affine",
+    0
+   ],
+   [
+    "72012929",
+    "AFFiNE",
+    0
+   ],
+   [
+    "122783955",
+    "AFFINE",
+    0
+   ],
+   [
+    "2337377",
+    "AFFINE DESIGN",
+    0
+   ],
+   [
+    "79654750",
+    "Affine by NeuralShift",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "OpusClip": {
+  "entities": [
+   [
+    "80267401",
+    "OpusClip",
+    5
+   ],
+   [
+    "103453095",
+    "OpusClipWei",
+    0
+   ]
+  ],
+  "us_rows": 5,
+  "sample": [
+   {
+    "id": "4467422263",
+    "company": "OpusClip",
+    "title": "Creative Technologist",
+    "loc": "Mountain View, CA",
+    "date": "2026-10-06",
+    "entity": "OpusClip"
+   },
+   {
+    "id": "4440868992",
+    "company": "OpusClip",
+    "title": "Senior Product Designer",
+    "loc": "Mountain View, CA",
+    "date": "2026-09-22",
+    "entity": "OpusClip"
+   },
+   {
+    "id": "4467420881",
+    "company": "OpusClip",
+    "title": "Member of Technical Staff, AI Engineer",
+    "loc": "Mountain View, CA",
+    "date": "2026-09-15",
+    "entity": "OpusClip"
+   }
+  ]
+ },
+ "Retell AI": {
+  "entities": [],
+  "us_rows": 0,
+  "sample": []
+ },
+ "LlamaIndex": {
+  "entities": [
+   [
+    "1500334",
+    "LlamaIndex",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Onyx": {
+  "entities": [
+   [
+    "11120",
+    "Onyx",
+    0
+   ],
+   [
+    "49343",
+    "Onyx RIP",
+    1
+   ],
+   [
+    "42198",
+    "Onyx CRM",
+    0
+   ],
+   [
+    "112235410",
+    "Onyx Security",
+    0
+   ],
+   [
+    "95685863",
+    "Onyx AI",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4476813394",
+    "company": "LeSportsac",
+    "title": "Designer - Bags",
+    "loc": "New York, NY",
+    "date": "2026-10-09",
+    "entity": "Onyx RIP"
+   }
+  ]
+ },
+ "GPTZero": {
+  "entities": [
+   [
+    "92972565",
+    "GPTZero",
+    1
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4450389693",
+    "company": "GPTZero",
+    "title": "Investigations Engineer - NYC",
+    "loc": "New York, NY",
+    "date": "2026-09-20",
+    "entity": "GPTZero"
+   }
+  ]
+ },
+ "PixVerse": {
+  "entities": [
+   [
+    "99075429",
+    "PixVerse",
+    0
+   ],
+   [
+    "35879120",
+    "Pixverse Media Pvt. Ltd.",
+    0
+   ],
+   [
+    "106298673",
+    "Pixverse Design Hub",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "FinalRound AI": {
+  "entities": [],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Databend": {
+  "entities": [
+   [
+    "79502817",
+    "Databend",
+    0
+   ],
+   [
+    "79405685",
+    "Databender",
+    0
+   ],
+   [
+    "102456293",
+    "Databenders",
+    0
+   ],
+   [
+    "108498362",
+    "DataBending",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "StarRocks": {
+  "entities": [
+   [
+    "96654400",
+    "StarRocks",
+    0
+   ],
+   [
+    "72025664",
+    "PhoenixAI (the original creator of StarRocks)",
+    7
+   ],
+   [
+    "64125202",
+    "STARROCKS LTD",
+    0
+   ],
+   [
+    "108320675",
+    "MirrorShip\uff08Powered by StarRocks\uff09",
+    0
+   ]
+  ],
+  "us_rows": 7,
+  "sample": [
+   {
+    "id": "4473967252",
+    "company": "PhoenixAI (the original creator of StarRocks)",
+    "title": "Sales Development Representative",
+    "loc": "San Francisco Bay Area",
+    "date": "2026-09-30",
+    "entity": "PhoenixAI (the original creator of StarRocks)"
+   },
+   {
+    "id": "4473972091",
+    "company": "PhoenixAI (the original creator of StarRocks)",
+    "title": "GTM Recruiter",
+    "loc": "Menlo Park, CA",
+    "date": "2026-09-30",
+    "entity": "PhoenixAI (the original creator of StarRocks)"
+   },
+   {
+    "id": "4473959664",
+    "company": "PhoenixAI (the original creator of StarRocks)",
+    "title": "Field Marketing Manager",
+    "loc": "Menlo Park, CA",
+    "date": "2026-09-30",
+    "entity": "PhoenixAI (the original creator of StarRocks)"
+   }
+  ]
+ },
+ "Firework": {
+  "entities": [
+   [
+    "3183",
+    "Adobe Fireworks",
+    0
+   ],
+   [
+    "91174981",
+    "Fireworks AI",
+    50
+   ],
+   [
+    "18700473",
+    "Firework",
+    2
+   ],
+   [
+    "495521",
+    "EPR FireWorks",
+    0
+   ],
+   [
+    "12960470",
+    "Fireworks Trade Media Group",
+    0
+   ]
+  ],
+  "us_rows": 52,
+  "sample": [
+   {
+    "id": "4456412166",
+    "company": "Fireworks AI",
+    "title": "Associate Product Manager",
+    "loc": "San Mateo, CA",
+    "date": "2026-10-01",
+    "entity": "Fireworks AI"
+   },
+   {
+    "id": "4456389605",
+    "company": "Fireworks AI",
+    "title": "Business Development Representative (BDR)",
+    "loc": "San Francisco, CA",
+    "date": "2026-10-02",
+    "entity": "Fireworks AI"
+   },
+   {
+    "id": "4468289894",
+    "company": "Fireworks AI",
+    "title": "Business Development Representative (BDR)",
+    "loc": "New York, United States",
+    "date": "2026-10-08",
+    "entity": "Fireworks AI"
+   }
+  ]
+ },
+ "Notta": {
+  "entities": [
+   [
+    "96075985",
+    "Notta",
+    0
+   ],
+   [
+    "99927331",
+    "Notta Sin Foods",
+    0
+   ],
+   [
+    "96079897",
+    "Notta \u682a\u5f0f\u4f1a\u793e",
+    0
+   ],
+   [
+    "101886860",
+    "Notta Taj Law",
+    0
+   ],
+   [
+    "24767614",
+    "Nottas Oy",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Sider": {
+  "entities": [
+   [
+    "11045109",
+    "SIDER",
+    0
+   ],
+   [
+    "310806",
+    "CSN - Companhia Sider\u00fargica Nacional",
+    0
+   ],
+   [
+    "27149416",
+    "SIDERPERU",
+    0
+   ],
+   [
+    "1261286",
+    "Sideral Linhas A\u00e9reas Ltda.",
+    0
+   ],
+   [
+    "15576530",
+    "Sidero",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Pollo AI": {
+  "entities": [
+   [
+    "109632440",
+    "Pollo AI",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Vidnoz": {
+  "entities": [
+   [
+    "91115441",
+    "Vidnoz",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Fotor": {
+  "entities": [
+   [
+    "18128937",
+    "Fotor",
+    0
+   ],
+   [
+    "97313660",
+    "Fotorun",
+    0
+   ],
+   [
+    "10840025",
+    "Fotorama Games & Toys",
+    0
+   ],
+   [
+    "3277993",
+    "Fotorecord Print Center",
+    0
+   ],
+   [
+    "27173330",
+    "Fotorama MX",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "BougeRV": {
+  "entities": [
+   [
+    "143534950",
+    "BougeRV",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Ecoflow": {
+  "entities": [
+   [
+    "18365626",
+    "EcoFlow",
+    3
+   ],
+   [
+    "76668031",
+    "Ecoflow",
+    0
+   ],
+   [
+    "143530927",
+    "EcoFlow Enterprise Energy",
+    0
+   ],
+   [
+    "110555208",
+    "EcoFlow UK & Ireland",
+    0
+   ],
+   [
+    "146642942",
+    "EcoFlow Iberia",
+    0
+   ]
+  ],
+  "us_rows": 3,
+  "sample": [
+   {
+    "id": "4471971177",
+    "company": "EcoFlow",
+    "title": "Product Manager - Residential Home Energy Storage",
+    "loc": "California, United States",
+    "date": "2026-09-29",
+    "entity": "EcoFlow"
+   },
+   {
+    "id": "4472389398",
+    "company": "EcoFlow",
+    "title": "Field Service Technician - Residential Home Energy Storage",
+    "loc": "Dallas-Fort Worth Metroplex",
+    "date": "2026-10-01",
+    "entity": "EcoFlow"
+   },
+   {
+    "id": "4472862750",
+    "company": "EcoFlow",
+    "title": "Technical Support Engineer III - Residential Home Energy Storage",
+    "loc": "Texas, United States",
+    "date": "2026-10-02",
+    "entity": "EcoFlow"
+   }
+  ]
+ },
+ "Sengled": {
+  "entities": [
+   [
+    "2682145",
+    "Sengled",
+    0
+   ],
+   [
+    "60617133",
+    "SENGLED USA INC",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Moondrop": {
+  "entities": [
+   [
+    "105178785",
+    "MOONDROP",
+    0
+   ],
+   [
+    "108436864",
+    "Moondrop",
+    0
+   ],
+   [
+    "3492842",
+    "Moondrop Entertainment",
+    0
+   ],
+   [
+    "74362519",
+    "MoonDrop Events",
+    0
+   ],
+   [
+    "93782742",
+    "MoonDrop Podcast",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Sharge": {
+  "entities": [
+   [
+    "99197421",
+    "SHARGE Technology",
+    0
+   ],
+   [
+    "10949919",
+    "Sharge",
+    0
+   ],
+   [
+    "82590293",
+    "SHARGE Management",
+    0
+   ],
+   [
+    "76994081",
+    "Sharge Me",
+    0
+   ],
+   [
+    "110734107",
+    "Sharged",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "XGIMI": {
+  "entities": [
+   [
+    "31955044",
+    "XGIMI Technology",
+    0
+   ],
+   [
+    "117164568",
+    "XGIMI Professional",
+    0
+   ],
+   [
+    "31482418",
+    "XGIMI India",
+    0
+   ],
+   [
+    "95693761",
+    "XGIMI Technology Australia and New Zealand",
+    0
+   ],
+   [
+    "14398154",
+    "XGIMI NEPAL",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Torras": {
+  "entities": [
+   [
+    "43183657",
+    "TORRAS",
+    0
+   ],
+   [
+    "130004246",
+    "Torraspapel",
+    0
+   ],
+   [
+    "2480970",
+    "Torras",
+    0
+   ],
+   [
+    "111267986",
+    "TORRAS Vietnam",
+    0
+   ],
+   [
+    "5695426",
+    "Torras Properties",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Timekettle": {
+  "entities": [
+   [
+    "13345480",
+    "Timekettle",
+    0
+   ],
+   [
+    "101167895",
+    "Timekettle Indonesia",
+    0
+   ],
+   [
+    "103536079",
+    "Timekettle T\u00fcrkiye",
+    0
+   ],
+   [
+    "106597115",
+    "TimekettlePL",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Zhiyun": {
+  "entities": [
+   [
+    "10369569",
+    "Zhiyun-Tech",
+    0
+   ],
+   [
+    "110177268",
+    "Zhiyun Trading Limited",
+    0
+   ],
+   [
+    "18881111",
+    "Zhiyun Education Technology (Geziwen Daily)",
+    0
+   ],
+   [
+    "3996950",
+    "Dalian Zhiyun Automation Co., Ltd",
+    0
+   ],
+   [
+    "41530707",
+    "Hefei ZHIYUN Information Technology co., ltd.",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Wyze": {
+  "entities": [
+   [
+    "11286858",
+    "Wyze",
+    3
+   ],
+   [
+    "11456075",
+    "WYZE",
+    0
+   ],
+   [
+    "105059867",
+    "Wyze Tech Ltd (USA-UAE-BD)",
+    0
+   ],
+   [
+    "74296141",
+    "Wyzer",
+    6
+   ],
+   [
+    "2477847",
+    "Wyzetalk",
+    0
+   ]
+  ],
+  "us_rows": 9,
+  "sample": [
+   {
+    "id": "4471260706",
+    "company": "Wyze",
+    "title": "Product Manager lll - Never Wonder",
+    "loc": "Kirkland, WA",
+    "date": "2026-09-28",
+    "entity": "Wyze"
+   },
+   {
+    "id": "4469115353",
+    "company": "Wyze",
+    "title": "Technical Project Manager - Camera Products",
+    "loc": "Kirkland, WA",
+    "date": "2026-09-18",
+    "entity": "Wyze"
+   },
+   {
+    "id": "4477100834",
+    "company": "Wyze",
+    "title": "Business Operations Manager - DTC",
+    "loc": "Kirkland, WA",
+    "date": "2026-10-07",
+    "entity": "Wyze"
+   }
+  ]
+ },
+ "Aqara": {
+  "entities": [
+   [
+    "13635222",
+    "Aqara",
+    0
+   ],
+   [
+    "93595068",
+    "Aqarat Real Estate Development Company | \u0634\u0631\u0643\u0629 \u0639\u0642\u0627\u0631\u0627\u062a \u0644\u0644\u062a\u0637\u0648\u064a\u0631 \u0648\u0627\u0644\u062a\u0646\u0645\u064a\u0629",
+    0
+   ],
+   [
+    "119134061",
+    "AQARA INVESTMENT LTD",
+    0
+   ],
+   [
+    "105470663",
+    "AQARAT MARKETING",
+    0
+   ],
+   [
+    "104954504",
+    "Real Estate Regulatory Authority - Aqarat | \u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u062a\u0646\u0638\u064a\u0645 \u0627\u0644\u0642\u0637\u0627\u0639 \u0627\u0644\u0639\u0642\u0627\u0631\u064a - \u0639\u0642\u0627\u0631\u0627\u062a",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "SwitchBot": {
+  "entities": [
+   [
+    "53500716",
+    "SwitchBot",
+    0
+   ],
+   [
+    "100923201",
+    "SWITCHBOT\u682a\u5f0f\u4f1a\u793e",
+    0
+   ],
+   [
+    "11318454",
+    "SwitchBottle",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Petlibro": {
+  "entities": [
+   [
+    "54363614",
+    "Petlibro",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ },
+ "MINISO Group": {
+  "entities": [],
+  "us_rows": 0,
+  "sample": []
+ },
+ "Mixue": {
+  "entities": [
+   [
+    "71363620",
+    "MIXUE Group",
+    1
+   ],
+   [
+    "95028682",
+    "MIXUE Malaysia",
+    0
+   ],
+   [
+    "90498523",
+    "Mixue Indonesia",
+    0
+   ],
+   [
+    "109375225",
+    "MIXUE GROUP BRASIL",
+    0
+   ],
+   [
+    "108139590",
+    "Mixue Philippines",
+    0
+   ]
+  ],
+  "us_rows": 1,
+  "sample": [
+   {
+    "id": "4470496922",
+    "company": "MIXUE Group",
+    "title": "Legal Business Partner",
+    "loc": "Los Angeles County, CA",
+    "date": "2026-09-22",
+    "entity": "MIXUE Group"
+   }
+  ]
+ },
+ "Merach": {
+  "entities": [
+   [
+    "35947146",
+    "Merach",
+    0
+   ],
+   [
+    "91370764",
+    "Merach B2B",
+    0
+   ],
+   [
+    "88985546",
+    "Merachel",
+    0
+   ],
+   [
+    "18253841",
+    "MeraChemist",
+    0
+   ],
+   [
+    "111496141",
+    "MeraChat AI",
+    0
+   ]
+  ],
+  "us_rows": 0,
+  "sample": []
+ }
+}

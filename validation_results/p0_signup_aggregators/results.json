@@ -1,0 +1,969 @@
+{
+  "workable": [
+    {
+      "slug": "acme-widgets",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/acme-widgets?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.26,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "exampleco",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/exampleco?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.27,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "semios",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/semios?details=true",
+      "status": 200,
+      "size": 176844,
+      "job_count": 20,
+      "duration_s": 0.44,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "huggingface",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/huggingface?details=true",
+      "status": 200,
+      "size": 40992,
+      "job_count": 7,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "wise",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/wise?details=true",
+      "status": 200,
+      "size": 44,
+      "job_count": 0,
+      "duration_s": 0.3,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "wise-payments",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/wise-payments?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.26,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "wise-transfer",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/wise-transfer?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.24,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "klarna",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/klarna?details=true",
+      "status": 200,
+      "size": 46,
+      "job_count": 0,
+      "duration_s": 0.27,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "sumup",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/sumup?details=true",
+      "status": 200,
+      "size": 935,
+      "job_count": 0,
+      "duration_s": 0.26,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "typeform",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/typeform?details=true",
+      "status": 200,
+      "size": 1219,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "hotjar",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/hotjar?details=true",
+      "status": 200,
+      "size": 46,
+      "job_count": 0,
+      "duration_s": 0.27,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "wrike",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/wrike?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.25,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "veed",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/veed?details=true",
+      "status": 200,
+      "size": 44,
+      "job_count": 0,
+      "duration_s": 0.28,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "deepgram",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/deepgram?details=true",
+      "status": 200,
+      "size": 48,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "n26",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/n26?details=true",
+      "status": 200,
+      "size": 43,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "revolut",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/revolut?details=true",
+      "status": 200,
+      "size": 2538,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "monzo",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/monzo?details=true",
+      "status": 200,
+      "size": 45,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "klaviyo",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/klaviyo?details=true",
+      "status": 200,
+      "size": 746,
+      "job_count": 0,
+      "duration_s": 0.26,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "laterpay",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/laterpay?details=true",
+      "status": 200,
+      "size": 48,
+      "job_count": 0,
+      "duration_s": 0.26,
+      "preview": "(200, payload parse attempted)"
+    },
+    {
+      "slug": "neuralink",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/neuralink?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.26,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "form3",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/form3?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.25,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "pleo",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/pleo?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.25,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "lilium",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/lilium?details=true",
+      "status": 404,
+      "size": 9,
+      "job_count": null,
+      "duration_s": 0.25,
+      "preview": "Not Found"
+    },
+    {
+      "slug": "jobandtalent",
+      "url": "https://apply.workable.com/api/v1/widget/accounts/jobandtalent?details=true",
+      "status": 200,
+      "size": 50,
+      "job_count": 0,
+      "duration_s": 0.25,
+      "preview": "(200, payload parse attempted)"
+    }
+  ],
+  "personio": [
+    {
+      "slug": "personio",
+      "url": "https://personio.jobs.personio.de/xml",
+      "status": 200,
+      "size": 815,
+      "position_count": 1,
+      "duration_s": 0.96,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>  <workzag-jobs>  <position>     <id>1834171</id>     <subcompany>Personio SE &amp; Co. KG</subcompany>     <office>Munich</office>     <additionalOffices>       "
+    },
+    {
+      "slug": "sennder",
+      "url": "https://sennder.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33837,
+      "position_count": 0,
+      "duration_s": 0.84,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "lilium",
+      "url": "https://lilium.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33821,
+      "position_count": 0,
+      "duration_s": 1.35,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "carmiq",
+      "url": "https://carmiq.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33823,
+      "position_count": 0,
+      "duration_s": 1.41,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "tamos",
+      "url": "https://tamos.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 1.1,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "cumminz",
+      "url": "https://cumminz.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 0.84,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "kiwigrid",
+      "url": "https://kiwigrid.jobs.personio.de/xml",
+      "status": 200,
+      "size": 21268,
+      "position_count": 4,
+      "duration_s": 1.25,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>  <workzag-jobs>  <position>     <id>36748</id>     <office>Dresden</office>     <department>Engineering</department>     <recruitingCategory>Full Time Position</"
+    },
+    {
+      "slug": "h2",
+      "url": "https://h2.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 1.18,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "wefox",
+      "url": "https://wefox.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33823,
+      "position_count": 0,
+      "duration_s": 0.86,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "tier",
+      "url": "https://tier.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 1.04,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "stylight",
+      "url": "https://stylight.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 0.9,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "lemonbird",
+      "url": "https://lemonbird.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33825,
+      "position_count": 0,
+      "duration_s": 1.14,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "sumup",
+      "url": "https://sumup.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33825,
+      "position_count": 0,
+      "duration_s": 1.02,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "personio-dachser",
+      "url": "https://personio-dachser.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 1.16,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "fundingcircle",
+      "url": "https://fundingcircle.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33837,
+      "position_count": 0,
+      "duration_s": 1.15,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "checkmobile",
+      "url": "https://checkmobile.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33823,
+      "position_count": 0,
+      "duration_s": 1.1,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "autopay",
+      "url": "https://autopay.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33827,
+      "position_count": 0,
+      "duration_s": 1.33,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "instaflie",
+      "url": "https://instaflie.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33821,
+      "position_count": 0,
+      "duration_s": 1.15,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "apple-carplay",
+      "url": "https://apple-carplay.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33836,
+      "position_count": 0,
+      "duration_s": 0.86,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "fleethub",
+      "url": "https://fleethub.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33827,
+      "position_count": 0,
+      "duration_s": 0.86,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "klarna",
+      "url": "https://klarna.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33827,
+      "position_count": 0,
+      "duration_s": 0.85,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "neuralink-de",
+      "url": "https://neuralink-de.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33827,
+      "position_count": 0,
+      "duration_s": 0.85,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "jokr",
+      "url": "https://jokr.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33832,
+      "position_count": 0,
+      "duration_s": 1.16,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "data-artisans",
+      "url": "https://data-artisans.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33837,
+      "position_count": 0,
+      "duration_s": 1.15,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "kustomer",
+      "url": "https://kustomer.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33837,
+      "position_count": 0,
+      "duration_s": 1.21,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "aleph",
+      "url": "https://aleph.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33837,
+      "position_count": 0,
+      "duration_s": 0.85,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "sennder-de",
+      "url": "https://sennder-de.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33831,
+      "position_count": 0,
+      "duration_s": 1.14,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "jobs",
+      "url": "https://jobs.jobs.personio.de/xml",
+      "status": 429,
+      "size": 33836,
+      "position_count": 0,
+      "duration_s": 1.15,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "slug": "demo",
+      "url": "https://demo.jobs.personio.de/xml",
+      "status": 200,
+      "size": 11484,
+      "position_count": 4,
+      "duration_s": 1.28,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>  <workzag-jobs>  <position>     <id>1822268</id>     <office>M\u00fcnchen</office>     <recruitingCategory>Talentpool</recruitingCategory>     <name>Bewerberpool</nam"
+    }
+  ],
+  "wellfound": [
+    {
+      "label": "wellfound_jobs_search_remote_engineer",
+      "url": "https://wellfound.com/jobs?q=software+engineer&remote=true",
+      "status": 200,
+      "size": 246456,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wellfound.com/jobs?q=software+engineer&remote=true",
+      "job_markers": 50,
+      "anti_bot_signals": [
+        "cloudflare"
+      ],
+      "duration_s": 1.55,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><script>           turnstileLoad = function () {             // Save a reference to the original fetch function             const originalFetch = window.fetch;              // A simple modal to contain Cloudflare Turnstile             const"
+    },
+    {
+      "label": "wellfound_jobs_root",
+      "url": "https://wellfound.com/jobs",
+      "status": 200,
+      "size": 246456,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wellfound.com/jobs",
+      "job_markers": 50,
+      "anti_bot_signals": [
+        "cloudflare"
+      ],
+      "duration_s": 0.09,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><script>           turnstileLoad = function () {             // Save a reference to the original fetch function             const originalFetch = window.fetch;              // A simple modal to contain Cloudflare Turnstile             const"
+    },
+    {
+      "label": "wellfound_role_search_engineer",
+      "url": "https://wellfound.com/role/r/software-engineer",
+      "status": 200,
+      "size": 608131,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wellfound.com/role/r/software-engineer",
+      "job_markers": 40,
+      "anti_bot_signals": [
+        "cloudflare",
+        "blocked"
+      ],
+      "duration_s": 0.08,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><script>           turnstileLoad = function () {             // Save a reference to the original fetch function             const originalFetch = window.fetch;              // A simple modal to contain Cloudflare Turnstile             const"
+    },
+    {
+      "label": "wellfound_api_v1_jobs_legacy",
+      "url": "https://angel.co/api/v1/jobs",
+      "status": 404,
+      "size": 108223,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wellfound.com/api/v1/jobs",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "cloudflare",
+        "blocked"
+      ],
+      "duration_s": 1.2,
+      "preview": "<!DOCTYPE html> <html class=\"notranslate no-js scheme-lighter_gray_backdrop ml no-ms no-mm size-standard responsive\" xmlns:fb=\"http://ogp.me/ns/fb#\"> <head> <script> //<![CDATA[ window._stripeKey = \"pk_live_LVuuoof98c4wqw91j9BWsrOs\"  //]]> </script><script>  \"use strict\";  (function() {   const rudd"
+    },
+    {
+      "label": "wellfound_jobs_api_search_legacy",
+      "url": "https://angel.co/api/v1/jobs/search",
+      "status": 404,
+      "size": 108223,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wellfound.com/api/v1/jobs/search",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "cloudflare",
+        "blocked"
+      ],
+      "duration_s": 1.23,
+      "preview": "<!DOCTYPE html> <html class=\"notranslate no-js scheme-lighter_gray_backdrop ml no-ms no-mm size-standard responsive\" xmlns:fb=\"http://ogp.me/ns/fb#\"> <head> <script> //<![CDATA[ window._stripeKey = \"pk_live_LVuuoof98c4wqw91j9BWsrOs\"  //]]> </script><script>  \"use strict\";  (function() {   const rudd"
+    }
+  ],
+  "otta": [
+    {
+      "label": "otta_root",
+      "url": "https://otta.com/",
+      "status": 200,
+      "size": 155775,
+      "final_url": "https://uk.welcometothejungle.com/",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "captcha"
+      ],
+      "duration_s": 1.01,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&amp;display=swap\" as=\"font\" crossorigin=\"\"/><link rel=\"preload\" href=\"https://st"
+    },
+    {
+      "label": "otta_jobs_search",
+      "url": "https://otta.com/jobs?engineer",
+      "status": 404,
+      "size": 91016,
+      "final_url": "https://uk.welcometothejungle.com/jobs?engineer",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "captcha"
+      ],
+      "duration_s": 0.94,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&amp;display=swap\" as=\"font\" crossorigin=\"\"/><link rel=\"preload\" href=\"https://st"
+    },
+    {
+      "label": "otta_search_remote_engineer",
+      "url": "https://otta.com/search?keywords=software+engineer&remote=remote",
+      "status": 404,
+      "size": 91099,
+      "final_url": "https://uk.welcometothejungle.com/search?keywords=software+engineer&remote=remote",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "captcha"
+      ],
+      "duration_s": 0.79,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&amp;display=swap\" as=\"font\" crossorigin=\"\"/><link rel=\"preload\" href=\"https://st"
+    },
+    {
+      "label": "otta_api_jobs_legacy",
+      "url": "https://otta.com/api/jobs",
+      "status": 404,
+      "size": 90987,
+      "final_url": "https://uk.welcometothejungle.com/api/jobs",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "captcha"
+      ],
+      "duration_s": 0.7,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&amp;display=swap\" as=\"font\" crossorigin=\"\"/><link rel=\"preload\" href=\"https://st"
+    },
+    {
+      "label": "otta_api_v2_jobs_legacy",
+      "url": "https://api.otta.com/v2/jobs",
+      "status": 404,
+      "size": 9,
+      "final_url": "https://api.otta.com/v2/jobs",
+      "job_markers": 0,
+      "anti_bot_signals": [],
+      "duration_s": 0.33,
+      "preview": "Not Found"
+    },
+    {
+      "label": "otta_jobs_role_engineer",
+      "url": "https://otta.com/jobs/role/engineer",
+      "status": 404,
+      "size": 91001,
+      "final_url": "https://uk.welcometothejungle.com/jobs/role/engineer",
+      "job_markers": 0,
+      "anti_bot_signals": [
+        "captcha"
+      ],
+      "duration_s": 0.86,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&amp;display=swap\" as=\"font\" crossorigin=\"\"/><link rel=\"preload\" href=\"https://st"
+    }
+  ],
+  "signup_aggregators": {
+    "adzuna": [
+      {
+        "label": "adzuna_spec_doc",
+        "url": "https://api.adzuna.com/v1/doc",
+        "status": 200,
+        "size": 2884,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://api.adzuna.com/v1/doc",
+        "preview": "<!DOCTYPE html> <html> <head> \t<title>The Adzuna API</title> \t<meta charset=\"utf-8\"/> \t<link rel=\"stylesheet\" href=\"/static/css/normalize.css\"/> \t<link rel=\"stylesheet\" href=\"/static/css/api.css\"/> \t\t",
+        "duration_s": 0.6
+      },
+      {
+        "label": "adzuna_countries",
+        "url": "https://api.adzuna.com/v1/api/countries?app_id=test&app_key=test",
+        "status": 404,
+        "size": 473,
+        "content_type": "text/html; charset=utf8",
+        "final_url": "https://api.adzuna.com/v1/api/countries?app_id=test&app_key=test",
+        "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <title>Adzuna API</title> <link href=\"/static/bootstrap/css/bootstrap.css\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/static/doc.css\" rel=\"stylesheet\" typ",
+        "duration_s": 0.67
+      },
+      {
+        "label": "adzuna_jobs_us_test",
+        "url": "https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=test&app_key=test&what=software+engineer&results_per_page=5",
+        "status": 401,
+        "size": 447,
+        "content_type": "text/html; charset=utf8",
+        "final_url": "https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=test&app_key=test&what=software+engineer&results_per_page=5",
+        "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <title>Adzuna API</title> <link href=\"/static/bootstrap/css/bootstrap.css\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/static/doc.css\" rel=\"stylesheet\" typ",
+        "duration_s": 0.63
+      },
+      {
+        "label": "adzuna_jobs_gb_test",
+        "url": "https://api.adzuna.com/v1/api/jobs/gb/search/1?app_id=test&app_key=test&results_per_page=5",
+        "status": 401,
+        "size": 447,
+        "content_type": "text/html; charset=utf8",
+        "final_url": "https://api.adzuna.com/v1/api/jobs/gb/search/1?app_id=test&app_key=test&results_per_page=5",
+        "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <title>Adzuna API</title> <link href=\"/static/bootstrap/css/bootstrap.css\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/static/doc.css\" rel=\"stylesheet\" typ",
+        "duration_s": 0.7
+      },
+      {
+        "label": "adzuna_root",
+        "url": "https://api.adzuna.com/",
+        "status": 200,
+        "size": 3892,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://developer.adzuna.com/",
+        "preview": "\r <!DOCTYPE html>\r <html lang=\"en\">\r   <head>\r     <meta charset=\"utf-8\" />\r     <title>Adzuna API</title>\r     <link rel=\"stylesheet\" href=\"/stylesheets/screen.css\" />\r     <link rel=\"stylesheet\" hre",
+        "duration_s": 1.41
+      }
+    ],
+    "jsearch": [
+      {
+        "label": "jsearch_root",
+        "url": "https://jsearch.p.rapidapi.com/",
+        "status": 429,
+        "size": 31,
+        "content_type": "application/json",
+        "preview": "{\"message\":\"Too many requests\"}",
+        "duration_s": 0.19
+      },
+      {
+        "label": "jsearch_search",
+        "url": "https://jsearch.p.rapidapi.com/search?query=software+engineer&page=1&num_pages=1",
+        "status": 429,
+        "size": 31,
+        "content_type": "application/json",
+        "preview": "{\"message\":\"Too many requests\"}",
+        "duration_s": 0.14
+      },
+      {
+        "label": "jsearch_search_no_key",
+        "url": "https://jsearch.p.rapidapi.com/search?query=software+engineer",
+        "status": 401,
+        "size": 91,
+        "content_type": "application/json",
+        "preview": "{\"message\":\"Invalid API key. Go to https:\\/\\/docs.rapidapi.com\\/docs\\/keys for more info.\"}",
+        "duration_s": 0.61
+      }
+    ],
+    "usajobs": [
+      {
+        "label": "usajobs_search_no_auth",
+        "url": "https://data.usajobs.gov/api/search?Keyword=engineer&ResultsPerPage=5",
+        "status": 403,
+        "size": 418,
+        "content_type": "text/html",
+        "final_url": "https://data.usajobs.gov/api/search?Keyword=engineer&ResultsPerPage=5",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;a",
+        "duration_s": 0.25
+      },
+      {
+        "label": "usajobs_search_with_dummy_email",
+        "url": "https://data.usajobs.gov/api/search?Keyword=engineer&ResultsPerPage=5",
+        "status": 403,
+        "size": 418,
+        "content_type": "text/html",
+        "final_url": "https://data.usajobs.gov/api/search?Keyword=engineer&ResultsPerPage=5",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;a",
+        "duration_s": 0.06
+      },
+      {
+        "label": "usajobs_search_hiring_path",
+        "url": "https://data.usajobs.gov/api/hiringpath",
+        "status": 403,
+        "size": 422,
+        "content_type": "text/html",
+        "final_url": "https://data.usajobs.gov/api/hiringpath",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;a",
+        "duration_s": 0.05
+      },
+      {
+        "label": "usajobs_search_series",
+        "url": "https://data.usajobs.gov/api/series",
+        "status": 403,
+        "size": 418,
+        "content_type": "text/html",
+        "final_url": "https://data.usajobs.gov/api/series",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;a",
+        "duration_s": 0.06
+      },
+      {
+        "label": "usajobs_root",
+        "url": "https://data.usajobs.gov/",
+        "status": 403,
+        "size": 404,
+        "content_type": "text/html",
+        "final_url": "https://data.usajobs.gov/",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;&",
+        "duration_s": 0.05
+      },
+      {
+        "label": "usajobs_root_search_page",
+        "url": "https://www.usajobs.gov/Search/Results?a=DE&k=software",
+        "status": 403,
+        "size": 421,
+        "content_type": "text/html",
+        "final_url": "https://www.usajobs.gov/Search/Results?a=DE&k=software",
+        "job_markers": 0,
+        "preview": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"http&#58;&#47;&#47;www&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;Se",
+        "duration_s": 0.07
+      }
+    ],
+    "findwork": [
+      {
+        "label": "findwork_jobs_no_auth",
+        "url": "https://findwork.dev/api/jobs/?search=software",
+        "status": 401,
+        "size": 58,
+        "content_type": "application/json",
+        "preview": "{\"detail\":\"Authentication credentials were not provided.\"}",
+        "duration_s": 0.42
+      },
+      {
+        "label": "findwork_root",
+        "url": "https://findwork.dev/",
+        "status": 200,
+        "size": 23445,
+        "content_type": "text/html; charset=utf-8",
+        "preview": "       <!DOCTYPE html> <html lang=\"en\">      <head  prefix=\"og: http://ogp.me/ns#\">                  <meta charset=\"utf-8\">         <meta name=\"viewport\"               content=\"width=device-width, ini",
+        "duration_s": 1.67
+      },
+      {
+        "label": "findwork_api_root",
+        "url": "https://findwork.dev/api/",
+        "status": 200,
+        "size": 41,
+        "content_type": "application/json",
+        "preview": "{\"jobs\":\"https://findwork.dev/api/jobs/\"}",
+        "duration_s": 1.14
+      },
+      {
+        "label": "findwork_jobs_with_dummy_token",
+        "url": "https://findwork.dev/api/jobs/?search=software",
+        "status": 401,
+        "size": 27,
+        "content_type": "application/json",
+        "preview": "{\"detail\":\"Invalid token.\"}",
+        "duration_s": 0.42
+      }
+    ],
+    "jooble": [
+      {
+        "label": "jooble_about_page",
+        "url": "https://jooble.org/api/about",
+        "status": 403,
+        "size": 5482,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://jooble.org/api/about",
+        "job_markers": 0,
+        "anti_bot_signals": [
+          "captcha",
+          "cloudflare",
+          "blocked",
+          "Ray ID"
+        ],
+        "preview": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-",
+        "duration_s": 0.03
+      },
+      {
+        "label": "jooble_root",
+        "url": "https://jooble.org/",
+        "status": 403,
+        "size": 5483,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://jooble.org/",
+        "job_markers": 0,
+        "anti_bot_signals": [
+          "captcha",
+          "cloudflare",
+          "blocked",
+          "Ray ID"
+        ],
+        "preview": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-",
+        "duration_s": 0.07
+      },
+      {
+        "label": "jooble_search_engineer_us",
+        "url": "https://us.jooble.org/SearchResult?p=1&rgn=ac&q=software+engineer&urg=us",
+        "status": 403,
+        "size": 5483,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://us.jooble.org/SearchResult?p=1&rgn=ac&q=software+engineer&urg=us",
+        "job_markers": 0,
+        "anti_bot_signals": [
+          "captcha",
+          "cloudflare",
+          "blocked",
+          "Ray ID"
+        ],
+        "preview": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-",
+        "duration_s": 0.09
+      },
+      {
+        "label": "jooble_search_engineer_us_html",
+        "url": "https://us.jooble.org/SearchResult?p=1&q=software+engineer",
+        "status": 403,
+        "size": 5482,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://us.jooble.org/SearchResult?p=1&q=software+engineer",
+        "job_markers": 0,
+        "anti_bot_signals": [
+          "captcha",
+          "cloudflare",
+          "blocked",
+          "Ray ID"
+        ],
+        "preview": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-",
+        "duration_s": 0.04
+      }
+    ],
+    "careerjet": [
+      {
+        "label": "careerjet_partners",
+        "url": "https://www.careerjet.com/partners/",
+        "status": 200,
+        "size": 36937,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/partners/",
+        "html_job_markers": 0,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head>   <meta charset=\"utf-8\">   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">   <meta name=\"format-detection\" content=\"telephone=no\">              ",
+        "duration_s": 0.88
+      },
+      {
+        "label": "careerjet_search_results",
+        "url": "https://www.careerjet.com/search/results.html?sort=relevance&s=software+engineer&l=us",
+        "status": 404,
+        "size": 40032,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/search/results.html?sort=relevance&s=software+engineer&l=us",
+        "html_job_markers": 5,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head>   <meta charset=\"utf-8\">   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">   <meta name=\"format-detection\" content=\"telephone=no\">              ",
+        "duration_s": 0.85
+      },
+      {
+        "label": "careerjet_root",
+        "url": "https://www.careerjet.com/",
+        "status": 200,
+        "size": 10937,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/",
+        "html_job_markers": 0,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"utf-8\"> <title>Careerjet</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, ",
+        "duration_s": 0.67
+      },
+      {
+        "label": "careerjet_search_us",
+        "url": "https://www.careerjet.com/search/jobs?s=software+engineer&l=United+States",
+        "status": 200,
+        "size": 10938,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/search/jobs?s=software+engineer&l=United+States",
+        "html_job_markers": 0,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"utf-8\"> <title>Careerjet</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, ",
+        "duration_s": 0.66
+      },
+      {
+        "label": "careerjet_api_v2_jobs",
+        "url": "https://www.careerjet.com/partners/api/v2/search",
+        "status": 404,
+        "size": 39792,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/partners/api/v2/search",
+        "html_job_markers": 5,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head>   <meta charset=\"utf-8\">   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">   <meta name=\"format-detection\" content=\"telephone=no\">              ",
+        "duration_s": 0.82
+      },
+      {
+        "label": "careerjet_xml_feed",
+        "url": "https://www.careerjet.com/rss/rss.html?s=software+engineer&l=United+States",
+        "status": 404,
+        "size": 39992,
+        "content_type": "text/html;charset=UTF-8",
+        "final_url": "https://www.careerjet.com/rss/rss.html?s=software+engineer&l=United+States",
+        "html_job_markers": 5,
+        "rss_markers": 1,
+        "preview": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head>   <meta charset=\"utf-8\">   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">   <meta name=\"format-detection\" content=\"telephone=no\">              ",
+        "duration_s": 0.82
+      }
+    ]
+  }
+}

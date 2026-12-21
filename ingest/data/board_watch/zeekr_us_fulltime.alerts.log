@@ -250,15 +250,3 @@ board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration inde
 board-watch zeekr_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Zeekr&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-16T17:40:51)
 
-Zeekr board-watch 2026-12-18: +1 new, -0 gone (38 active [zeekr_us_fulltime])
-NEW Fleet Operations Specialist | Frankfurt, Germany | 2026-12-18 | https://careers.zeekr.eu/jobs/8912519-fleet-operations-specialist
-(2026-12-18T13:30:47)
-
-Zeekr board-watch 2026-12-18: +1 new, -0 gone (39 active [zeekr_us_fulltime])
-NEW Finance Internship | Amsterdam, Netherlands | 2026-12-18 | https://careers.zeekr.eu/jobs/8912491-finance-internship
-(2026-12-18T16:32:34)
-
-Zeekr board-watch 2026-12-21: +0 new, -1 gone (38 active [zeekr_us_fulltime])
-GONE Talent Development Internship (first seen 2026-11-20)
-(2026-12-21T00:43:57)
-

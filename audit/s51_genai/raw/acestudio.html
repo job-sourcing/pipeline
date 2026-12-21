@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <link rel="icon" href="/favicon.ico"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="dns-prefetch" href="https://as-api-ws-cdn-1.tdacestudio.com">
+  <!-- blog 正文来自 CMS，接口要等主 JS 与路由分片加载完才发出（实测约 3.7s），
+       届时才现场做 DNS 查询 + TCP + TLS 握手。这里提前把连接建好，
+       请求发出时可直接复用，4G 下约省 200-400ms。crossorigin 必须带：
+       接口是 CORS 请求，不带会另起一条连接，预连接失效。 -->
+  <link rel="preconnect" href="https://studio-cms.acestudio.cn" crossorigin>
+  <link rel="preload" href="https://as-api-ws-cdn-1.tdacestudio.com/resource/official/ttf/SpaceGrotesk-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // 定义首页需要预加载的资源列表
+    // 只预加载首屏 poster 图（5.8KB）。首屏视频不再 preload：
+    // 它体积远大于 poster，用 as:'fetch' 预取会与 CSS / 主 JS 抢带宽，把 LCP 推迟数秒；
+    // 改由 <video preload="metadata"> + poster 承接——用户先看到 poster，视频就绪后自动播放，
+    // autoplay 行为不受影响。
+    const homePagePreloads = [
+      { href: 'https://as-api-ws-cdn-1.tdacestudio.com/resource/official/img/home-turbo/demo/demo-tab1-video.webp', as: 'image', type: 'image/webp' }
+    ];
+    // 判断当前路径是否为首页
+    if (window.location.pathname === '/') {
+      // 封装创建预加载标签的函数
+      function createPreloadLink(resource) {
+        // debugger;
+        const link = document.createElement('link');
+        link.rel = 'preload';
+        link.href = resource.href;
+        link.as = resource.as;
+        if (resource.type) link.type = resource.type;
+        if (resource.crossOrigin) link.crossOrigin = resource.crossOrigin;
+        return link;
+      }
+      // 批量添加预加载资源
+      homePagePreloads.forEach(resource => {
+        document.head.appendChild(createPreloadLink(resource));
+      });
+    }
+  </script>
+
+  <!--acestudio.ai专用，CN域名自动移除--开始-->
+  <script>
+    // rewardful 的存根函数必须先就绪（后续 rewardful('ready', ...) 依赖它），体积极小、无网络请求
+    (function(w,r){w._rwq=r;w[r]=w[r]||function(){(w[r].q=w[r].q||[]).push(arguments)}})(window,'rewardful');
+
+    // 第三方脚本（GTM 容器 + rewardful）加载时机：
+    // blog 是内容型页面，首屏靠 JS 请求 CMS 后渲染，第三方脚本会抢占浏览器并发连接
+    // 与主线程，明显推迟正文可见时间。故 blog 路径下延迟到 load 之后再注入，
+    // 其他页面保持原有的立即 async 加载行为不变。
+    // 延迟只是推迟上报时刻，GA/Pixel/rewardful 的数据仍会正常上报，不改统计口径。
+    (function () {
+      // 匹配 /blog、/blog/xxx 及多语言前缀 /zh /jp /es 下的 blog 路径（含无尾斜杠形式）
+      var isBlog = /^(?:\/(?:zh|jp|es))?\/blog(?:\/|$)/.test(window.location.pathname);
+
+      function injectScript(src, attrs) {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = src;
+        if (attrs) {
+          for (var k in attrs) { s.setAttribute(k, attrs[k]); }
+        }
+        document.head.appendChild(s);
+      }
+
+      function injectThirdParty() {
+        injectScript('/googleGALib.js?t=123');
+        injectScript('https://r.wdfl.co/rw.js', { 'data-rewardful': '3cfe59' });
+      }
+
+      if (isBlog) {
+        // 等首屏内容渲染完再注入，避免与 CMS 接口抢连接
+        window.addEventListener('load', function () {
+          setTimeout(injectThirdParty, 1500);
+        });
+      } else {
+        injectThirdParty();
+      }
+    })();
+
+    rewardful('ready', function() {
+      if(Rewardful.referral) {
+        console.log('Current referral ID: ', Rewardful.referral);
+      } else {
+        console.log('No referral present.');
+      }
+    });
+</script>
+  <style>
+    /* 隐藏 Cookiebot左下角圆形ICON */
+    #CookiebotWidget {
+        display: none !important;
+    }
+    /* 基础样式：确保弹窗在底部显示 */
+  #CybotCookiebotDialog {
+      position: fixed !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      top: auto !important; /* 取消顶部定位 */
+      transform: none !important; /* 取消居中的transform */
+      margin: 0 !important; /* 取消可能的外边距 */
+      width: 100% !important; /* 确保宽度100% */
+      max-width: 100% !important;
+  }
+  @media (max-width: 768px) {
+    #CybotCookiebotDialog {
+        position: fixed !important;
+        bottom: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        top: auto !important;
+        transform: none !important;
+        /* 可以根据需要调整移动端的高度和内边距 */
+        max-height: 80vh !important; /* 最大高度为视口的80% */
+        /* 底部留出 iPhone 底部横条的安全区 */
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+    
+    /* 如果有遮罩层，也确保覆盖全屏 */
+    #CybotCookiebotDialogBodyUnderlay {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+    }
+    /*
+      移动端压缩弹窗高度（需求：[Web] 优化移动端弹窗）。
+      只调留白、字号、行距，不删减任何文案、不隐藏任何按钮/入口，授权逻辑不受影响。
+      实测 390x844：弹窗高 383px → 236px（占屏 45% → 28%）。
+      选择器统一加 #CybotCookiebotDialog 前缀，提高优先级以稳定覆盖 Cookiebot 自带样式。
+      注：studio-web 的 index.html 有一份相同样式，两边需同步修改。
+    */
+    /* 顶部 Logo 区 */
+    #CybotCookiebotDialog #CybotCookiebotDialogHeader{
+      padding: 6px 4px 8px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogHeaderLogosWrapper{
+      height: 22px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogPoweredbyImage{
+      max-height: 20px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogPoweredbyCybot svg{
+      height: 20px !important;
+    }
+    /* 标签导航（Consent / Details / About） */
+    #CybotCookiebotDialog #CybotCookiebotDialogNav .CybotCookiebotDialogNavItemLink{
+      padding: 10px 8px !important;
+    }
+    /* 正文区 */
+    #CybotCookiebotDialog .CybotCookiebotScrollContainer{
+      padding: 0 !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyContent{
+      padding: 8px 4px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyContentTitle{
+      font-size: 14px !important;
+      line-height: 20px !important;
+      margin-bottom: 4px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyContentText,
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyContentText p{
+      font-size: 13px !important;
+      line-height: 19px !important;
+      letter-spacing: 0.2px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyEdgeMoreDetails{
+      margin: 4px 0 !important;
+      font-size: 13px !important;
+    }
+    /* 按钮区 */
+    #CybotCookiebotDialog #CybotCookiebotDialogFooter .CybotCookiebotScrollArea{
+      padding: 8px 4px 4px !important;
+    }
+    .CybotCookiebotDialogBodyButton:not(:first-of-type){
+      margin-top:0px !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogFooter .CybotCookiebotDialogBodyButton{
+      padding: 8px 4px !important;
+      font-size: 14px !important;
+      line-height: 20px !important;
+      min-height: 40px !important;
+    }
+    #CybotCookiebotDialogFooter #CybotCookiebotDialogBodyButtonsWrapper{
+      flex-direction:row !important;
+      gap:8px !important;
+    }
+    /* Customize 的箭头是按钮内的独立 div，按钮窄时会被挤到第二行；改为同行排列 */
+    #CybotCookiebotDialog #CybotCookiebotDialogFooter #CybotCookiebotDialogBodyLevelButtonCustomize{
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 4px !important;
+      white-space: nowrap !important;
+    }
+    #CybotCookiebotDialog #CybotCookiebotDialogBodyLevelButtonCustomize .CybotCookiebotDialogArrow{
+      margin: 0 !important;
+      flex-shrink: 0 !important;
+    }
+  }
+  </style>
+  <!--
+    全站通用结构化数据（需求：[web] About Us页面+Organization Schema §四）。
+    用 @graph 把三个实体拆开并通过 @id 互相引用：Organization 是公司主体（TimeDomain），
+    Brand 与 SoftwareApplication 是产品侧（ACE Studio），这样搜索引擎能正确区分
+    「谁开发的」和「产品是什么」，而不是把社媒、功能都挂在公司实体上。
+    注意：文章页等需要 Article schema 的页面由各自的 SEO 逻辑单独注入，与此处不冲突。
+  -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://timedomain.ai/#organization",
+          "name": "TimeDomain",
+          "legalName": "TIMEDOMAIN, INC.",
+          "url": "https://timedomain.ai/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cdn.prod.website-files.com/6889b02baf5b3ac9f482b2a6/68c37f95e23bed31fe0e1abc_LOGO256.png"
+          },
+          "description": "Timedomain is an AI company founded by Jing (Joe) Guo, Wenxiao (Sean) Zhao, and Conger Sheng, building the next-generation music workstation. Backed by leading investors, the team develops ACE Studio, an AI-powered platform for vocal synthesis, smart instruments, and generative music production tools.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1207 Delaware Ave Ste 990",
+            "addressLocality": "Wilmington",
+            "addressRegion": "DE",
+            "postalCode": "19806",
+            "addressCountry": "US"
+          },
+          "knowsAbout": [
+            "AI voice software",
+            "AI technologies",
+            "vocal synthesis",
+            "singing voice synthesis",
+            "AI music production",
+            "music production",
+            "digital audio workstations",
+            "music notation software",
+            "VST plugins",
+            "AI instruments"
+          ]
+        },
+        {
+          "@type": "Brand",
+          "@id": "https://acestudio.ai/#brand",
+          "name": "ACE Studio",
+          "url": "https://acestudio.ai/",
+          "sameAs": [
+            "https://www.youtube.com/@ACE-Studio",
+            "https://www.instagram.com/acestudio.ai/",
+            "https://www.facebook.com/acestudioai/",
+            "https://x.com/ACEStudio_en"
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://acestudio.ai/#software",
+          "name": "ACE Studio",
+          "url": "https://acestudio.ai/",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": ["Windows", "macOS"],
+          "description": "ACE Studio is an AI music production platform for creating and editing vocals, instruments, music, and sound.",
+          "downloadUrl": "https://acestudio.ai/pricing/",
+          "featureList": [
+            "https://acestudio.ai/ai-singing-voice-generator/",
+            "https://acestudio.ai/ai-instruments/",
+            "https://acestudio.ai/video-composer/",
+            "https://acestudio.ai/ai-music-video-generator/",
+            "https://acestudio.ai/custom-voice/",
+            "https://acestudio.ai/stem-splitter/",
+            "https://acestudio.ai/vocal-remover/"
+          ],
+          "brand": { "@id": "https://acestudio.ai/#brand" },
+          "creator": { "@id": "https://timedomain.ai/#organization" },
+          "publisher": { "@id": "https://timedomain.ai/#organization" }
+        }
+      ]
+    }
+  </script>
+  <!--acestudio.ai专用，CN域名自动移除--结束-->
+  <script type="module" crossorigin src="/static/js/index.2ecd607e-1793360384322.js"></script>
+  <link rel="stylesheet" href="/static/css/index.9394d2fb-1793360384322.css">
+
+<script>
+(function () {
+  var chunks = {"ja-JP":"static/js/ja-JP.82baf6aa-1793360384322.js","es-ES":"static/js/es-ES.507b0c41-1793360384322.js","zh-CN":"static/js/zh-CN.9be70c58-1793360384322.js","en-US":"static/js/en-US.9c062ed7-1793360384322.js"};
+  var seg = location.pathname.split("/")[1];
+  var map = { zh: "zh-CN", jp: "ja-JP", es: "es-ES" };
+  var locale = map[seg] || (/\.cn$/.test(location.hostname) ? "zh-CN" : "en-US");
+  var file = chunks[locale];
+  if (!file) return;
+  var l = document.createElement("link");
+  l.rel = "modulepreload";
+  l.href = "/" + file;
+  document.head.appendChild(l);
+})();
+</script>
+
+<script>
+(function () {
+  if (!/^\/(?:(?:zh|en|jp|es)\/?)?$/.test(location.pathname)) return;
+  var js = ["static/js/index.e8f69c73-1793360384322.js","static/js/ScrollingFeatures.a9e82e75-1793360384322.js","static/js/_plugin-vue_export-helper.1b428a4d-1793360384322.js","static/js/index.d8aa9760-1793360384322.js","static/js/gotoUtils.3d8d5fcb-1793360384322.js","static/js/platform.f3f8cab6-1793360384322.js","static/js/sensorsProxyPlugin.61cce7df-1793360384322.js","static/js/index.2b40d82a-1793360384322.js","static/js/index.6f05658f-1793360384322.js","static/js/AIStringSections.69606ee7-1793360384322.js","static/js/animationPlayer.067e4880-1793360384322.js","static/js/fotter_studio_logo.1865b9bf-1793360384322.js","static/js/ArtistRightsSection.6e314ef6-1793360384322.js","static/js/seoUtils.ea7087a5-1793360384322.js","static/js/domainUtils.be4af26e-1793360384322.js","static/js/commonLayout.58dde426-1793360384322.js","static/js/cookiebotPlugin.4173e31f-1793360384322.js","static/js/el-dropdown-item.ba723bf1-1793360384322.js","static/js/index.1e031c1c-1793360384322.js","static/js/use-form-item.b26743c1-1793360384322.js","static/js/use-form-common-props.f4b268c0-1793360384322.js","static/js/el-popper.ec91d007-1793360384322.js","static/js/el-scrollbar.420233b9-1793360384322.js","static/js/dropdown.c6ecaedc-1793360384322.js","static/js/useArticleLocales.9287a357-1793360384322.js","static/js/el-popover.dfd349bd-1793360384322.js","static/js/studio_logo.ec1a7b5b-1793360384322.js","static/js/index.b5a99f61-1793360384322.js"];
+  var css = ["static/css/index.8884ac7c-1793360384322.css","static/css/ScrollingFeatures.e046e46b-1793360384322.css","static/css/index.986ae1b9-1793360384322.css","static/css/index.0e899fcc-1793360384322.css","static/css/AIStringSections.74756376-1793360384322.css","static/css/animationPlayer.574671af-1793360384322.css","static/css/ArtistRightsSection.2337995a-1793360384322.css","static/css/commonLayout.57fe4d81-1793360384322.css","static/css/cookiebotPlugin.10899842-1793360384322.css","static/css/el-dropdown-item.06cc9c10-1793360384322.css","static/css/el-popper.0763e0cf-1793360384322.css","static/css/el-scrollbar.633caf6b-1793360384322.css","static/css/el-popover.11b2087f-1793360384322.css"];
+  function add(rel, href, as) {
+    var l = document.createElement("link");
+    l.rel = rel;
+    l.href = "/" + href;
+    if (as) l.as = as;
+    document.head.appendChild(l);
+  }
+  css.forEach(function (f) { add("preload", f, "style"); });
+  js.forEach(function (f) { add("modulepreload", f); });
+})();
+</script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://metric.acestudio.ai/ns.html?id=GTM-NGCK8FZP"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+<div id="app"></div>
+
+</body>
+</html>

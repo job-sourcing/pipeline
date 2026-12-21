@@ -1,0 +1,664 @@
+companyKey,company,rows,sources
+nvidia,NVIDIA,57,"board,li"
+netflix,Netflix,30,board
+anthropic,anthropic,22,board
+airwallex,airwallex,21,board
+openai,openai,16,board
+lenovo,Lenovo,14,board
+coinbase,Coinbase,11,"adzuna,gj,jooble"
+kforce-technology-staffing,Kforce Technology Staffing,10,adzuna
+bny,BNY,8,adzuna
+amazon-web-services-aws,Amazon Web Services (AWS),7,li
+talently,Talently,7,"adzuna,jooble"
+okx,okx,6,board
+trinet,Trinet,6,adzuna
+oracle,Oracle,6,"adzuna,gj"
+eliassen-group,Eliassen Group,6,adzuna
+brooksource,Brooksource,6,"adzuna,jooble"
+bytedance,bytedance,5,board
+google,Google,5,"adzuna,gj,li"
+motion-recruitment,Motion Recruitment,5,adzuna
+athenahealth,Athenahealth,5,adzuna
+vanguard,Vanguard,5,adzuna
+confidential,Confidential,4,"adzuna,jooble"
+tp-link-usa-corp,tp-link-usa-corp,4,board
+trans-union-llc,Trans Union LLC,4,adzuna
+harnham,Harnham,4,"adzuna,jooble"
+webull,Webull,4,board
+software-guidance-assistance,Software Guidance & Assistance,4,adzuna
+rachio,Rachio,3,"adzuna,jooble"
+motion-recruitment-partners-llc,"Motion Recruitment Partners, LLC",3,adzuna
+flywire,Flywire,3,adzuna
+transunion,TransUnion,3,adzuna
+lexisnexis,LexisNexis,3,adzuna
+microsoft-corporation,Microsoft Corporation,3,adzuna
+ispace-inc,"iSpace, Inc",3,adzuna
+microsoft,Microsoft,3,"adzuna,li"
+randstad-digital,Randstad Digital,3,adzuna
+databricks,Databricks,3,li
+mmd-services,MMD Services,3,adzuna
+agile-resources-inc,"Agile Resources, Inc.",3,"adzuna,jooble"
+riotgames,riotgames,3,board
+theboss-us,TheBoss.us,3,"adzuna,jooble"
+flyra,Flyra,3,"adzuna,jooble"
+healerz,healerz,3,"adzuna,jooble"
+success-matcher-recruitment,Success Matcher Recruitment,3,adzuna
+hca-healthcare,HCA Healthcare,3,"adzuna,indeed"
+genscript,genscript,3,board
+optomi,Optomi,3,adzuna
+established-search,Established Search,2,"adzuna,jooble"
+curana-health,Curana Health,2,"adzuna,jooble"
+paxos,Paxos,2,"gj,jooble"
+cypress-hcm,Cypress HCM,2,"adzuna,jooble"
+simplify-alpha,Simplify Alpha™,2,"adzuna,jooble"
+comcate,Comcate,2,"adzuna,jooble"
+pulselight,Pulselight,2,"adzuna,jooble"
+beacon-biosignals,Beacon Biosignals,2,"indeed,jooble"
+juno-search-partners,Juno Search Partners,2,"adzuna,jooble"
+1password,1Password,2,jooble
+constructor-labs,Constructor Labs,2,arbeitnow
+workiva,Workiva,2,"gj,indeed"
+addepar,Addepar,2,"gj,indeed"
+amazon,Amazon,2,"adzuna,gj"
+midea,midea,2,board
+haier,Haier,2,board
+techtronic-industries,Techtronic Industries,2,board
+judge-group-inc,"Judge Group, Inc.",2,adzuna
+supplyhouse,SupplyHouse,2,adzuna
+govcio,GovCIO,2,adzuna
+amazon-web-services-inc,"Amazon Web Services, Inc.",2,adzuna
+barclays,Barclays,2,adzuna
+mitchell-martin-inc,"Mitchell Martin, Inc.",2,adzuna
+michael-page,Michael Page,2,"adzuna,indeed"
+fanatics,Fanatics,2,indeed
+bold,Bold,2,indeed
+fuze-health,Fuze Health,2,"adzuna,indeed"
+sage,Sage,2,"adzuna,li"
+adp,ADP,2,adzuna
+unitedhealth-group,UnitedHealth Group,2,adzuna
+ibm,IBM,2,li
+procter-gamble,PROCTER & GAMBLE,2,adzuna
+alined-consulting-group,Alined Consulting Group,2,adzuna
+intellian-technologies,Intellian Technologies,2,adzuna
+quest-diagnostics,Quest Diagnostics,2,adzuna
+delta-electronics-americas,Delta Electronics Americas,2,adzuna
+salesforce,Salesforce,2,li
+aptara-inc,"Aptara, Inc.",2,adzuna
+affirm,Affirm,2,"gj,li"
+fct,FCT,2,indeed
+cisco,Cisco,2,li
+celerdata,CelerData,2,board
+interra-health,Interra Health,2,jooble
+recidiviz,Recidiviz,2,"indeed,jooble"
+outscout,OutScout,2,"adzuna,jooble"
+finite-state,Finite State,2,"adzuna,jooble"
+martyn-bassett-associates,Martyn Bassett Associates,2,"adzuna,jooble"
+stealth-startup,Stealth Startup,2,adzuna
+housecall-pro,Housecall Pro,2,adzuna
+penn-interactive-ventures,Penn Interactive Ventures,2,indeed
+obin-ai,Obin AI,2,adzuna
+verisk,Verisk,2,adzuna
+caselle,Caselle,2,"adzuna,indeed"
+finario,Finario,2,"adzuna,indeed"
+blackrock,BlackRock,2,adzuna
+pi-ata-rent,Piñata Rent,2,adzuna
+mattermore,MatterMore,2,adzuna
+ac-lion-digital-executive-search,AC Lion Digital Executive Search,2,adzuna
+digital-harbor-inc,"DIGITAL HARBOR, Inc.",2,adzuna
+a-vinyl-bar-in-shibuya,a vinyl bar in shibuya,2,adzuna
+servicenow,ServiceNow,2,indeed
+xenon-arc,Xenon arc,2,"adzuna,jooble"
+the-sage-group,The Sage Group,2,"adzuna,jooble"
+talent-software-services,TALENT Software Services,2,"adzuna,jooble"
+w-talent,W Talent,2,"adzuna,jooble"
+outdoor-holding-company,Outdoor Holding Company,2,"adzuna,jooble"
+jsr-tech-consulting,JSR Tech Consulting,2,"adzuna,jooble"
+epson-america-inc,"Epson America, Inc.",2,gj
+early-warning-services-llc,"Early Warning Services, LLC",2,adzuna
+global-partners,Global Partners,2,adzuna
+techno-comp-inc,"Techno-Comp, Inc.",2,adzuna
+caci-international-inc,CACI International Inc,2,"adzuna,li"
+a-o-smith,A.O. Smith,2,adzuna
+apex-systems,Apex Systems,2,adzuna
+photon,Photon,2,adzuna
+infor,Infor,2,adzuna
+j-p-morgan,J.P. Morgan,2,adzuna
+avis-budget-group,Avis Budget Group,2,indeed
+iris-software-inc,"IRIS Software, Inc.",2,adzuna
+yibi-group-global-manufacturing-partner-for-luxury-jewelry-leather-goods-hardware,Yibi Group | Global Manufacturing Partner for Luxury Jewelry & Leather Goods Hardware,2,adzuna
+epic-placements,Epic Placements,2,adzuna
+new-york-technology-partners,New York Technology Partners,2,adzuna
+insight-global,Insight Global,2,adzuna
+kanini,KANINI,2,adzuna
+xiaohongshu,Xiaohongshu,2,board
+robots-and-pencils,Robots and Pencils,1,jooble
+lastpass,LastPass,1,jooble
+dataworks,Dataworks,1,jooble
+boulevard,Boulevard,1,jooble
+pantheon-united-states-of-america-remote,Pantheon - United States of America Remote,1,jooble
+pplsi,PPLSI,1,jooble
+vanta,Vanta,1,jooble
+prizepicks,PrizePicks,1,jooble
+spectro-cloud,Spectro Cloud,1,jooble
+rocket-companies,Rocket Companies,1,jooble
+smile-digital-health,Smile Digital Health,1,jooble
+samsara,Samsara,1,jooble
+sun-king,Sun King,1,jooble
+aidoos,Aidoos,1,jooble
+recruiting-from-scratch,Recruiting from Scratch,1,jooble
+fluxon,Fluxon,1,jooble
+blue-rose-research,Blue Rose Research,1,jooble
+qase,Qase,1,jooble
+the-art-of-education,The Art of Education,1,jooble
+bnberry,Bnberry,1,jooble
+baylor-genetics,Baylor Genetics,1,jooble
+autonation-mobile-service,AutoNation Mobile Service,1,jooble
+openlane,Openlane,1,jooble
+teachable,Teachable,1,jooble
+digible-inc,Digible Inc,1,jooble
+warner-music,Warner Music,1,jooble
+virtual-vocations-inc,Virtual Vocations Inc,1,jooble
+rainfocus,Rainfocus,1,jooble
+starrez,Starrez,1,jooble
+zip-co-limited,Zip Co Limited,1,jooble
+veriff,Veriff,1,jobicy
+senior-software-engineer-typescript-backend-ai-ml,Senior Software Engineer (Typescript / Backend) - AI/ML,1,arbeitnow
+ss-c,SS&C,1,gj
+minerva-project-inc,"Minerva Project, Inc.",1,gj
+veeam-software,Veeam Software,1,gj
+humana,Humana,1,gj
+cimpress,Cimpress,1,gj
+massmutual-ventures,MassMutual Ventures,1,gj
+cvs-health,CVS Health,1,gj
+committee-for-children,Committee for Children,1,gj
+snapsheet,Snapsheet,1,gj
+litify,Litify,1,gj
+gitlab,GitLab,1,gj
+strategic-education-inc,"Strategic Education, Inc.",1,gj
+coats,Coats,1,gj
+redwood-logistics,Redwood Logistics,1,gj
+jobicy,Jobicy,1,gj
+ascertain,Ascertain,1,gj
+virtuozzo,Virtuozzo,1,gj
+fluence,Fluence,1,gj
+euronet-worldwide-inc,"Euronet Worldwide, Inc.",1,gj
+rentvine,Rentvine,1,gj
+slate-auto,Slate Auto,1,gj
+lively-inc,"Lively, Inc.",1,gj
+spotme,SpotMe,1,gj
+veeva-systems-inc,"Veeva Systems, Inc.",1,gj
+steadily-insurance-company,Steadily Insurance Company,1,gj
+af-group,AF - Group,1,gj
+akamai-career-site,Akamai Career Site,1,gj
+infuse,INFUSE,1,gj
+collectors,Collectors,1,gj
+dandy,Dandy,1,gj
+akamai,Akamai,1,gj
+umr,UMR,1,gj
+vida-health,Vida Health,1,gj
+euronet,Euronet,1,gj
+modivcare,ModivCare,1,gj
+upwork,Upwork,1,gj
+te-connectivity-ltd,TE Connectivity Ltd.,1,gj
+finboa-inc,FINBOA Inc,1,gj
+medela,Medela,1,gj
+watchmaker-genomics,Watchmaker Genomics,1,gj
+first-american-financial-corporation,First American Financial Corporation,1,gj
+ziprecruiter,ZipRecruiter,1,gj
+the-realreal,The RealReal,1,gj
+pinterest,Pinterest,1,gj
+circle,Circle,1,gj
+tp-link,TP-Link,1,board
+par-technology,PAR Technology,1,adzuna
+logicmonitor,LogicMonitor,1,adzuna
+lyft,Lyft,1,adzuna
+vits-consulting-corp,VITS Consulting Corp,1,adzuna
+micron-technology-inc,"Micron Technology, Inc.",1,adzuna
+waters-corporation,Waters Corporation,1,adzuna
+grubhub,Grubhub,1,adzuna
+amazon-development-center-u-s-inc,"Amazon Development Center U.S., Inc.",1,adzuna
+amazon-data-services-inc,"Amazon Data Services, Inc.",1,adzuna
+beazley-security,Beazley Security,1,indeed
+crypto-com,CRYPTO.com,1,indeed
+skillable,Skillable,1,indeed
+domaintools,DomainTools,1,remoteok
+lumen-solutions-group-inc,Lumen Solutions Group Inc.,1,adzuna
+sapience-ai-corporation,Sapience AI Corporation,1,indeed
+zeitview,Zeitview,1,indeed
+xometry,Xometry,1,indeed
+autonation,AutoNation,1,li
+intermountain-health,Intermountain Health,1,adzuna
+pitney-bowes,Pitney Bowes,1,indeed
+nutanix,Nutanix,1,li
+fetch-package,Fetch Package,1,indeed
+cancer-iq,Cancer IQ,1,indeed
+mclane-company,McLane Company,1,indeed
+hopper,Hopper,1,li
+g3-business-services-llc,G3 Business Services LLC,1,adzuna
+lpl-financial,LPL Financial,1,li
+celigo,Celigo,1,indeed
+mercer-advisors,Mercer Advisors,1,indeed
+critical-river-inc,"Critical River, Inc.",1,adzuna
+icube-solutions,iCUBE Solutions,1,adzuna
+doordash,DoorDash,1,indeed
+arctic-wolf-networks,Arctic Wolf Networks,1,indeed
+northwestern-memorial-hospital,Northwestern Memorial Hospital,1,li
+kualico,KualiCo,1,indeed
+torq,Torq,1,indeed
+steps-talent-llc,"STEPS TALENT, LLC",1,adzuna
+general-motors,General Motors,1,li
+clickhouse,ClickHouse,1,li
+stream,Stream,1,indeed
+prime-video-amp-amazon-mgm-studios,Prime Video &amp; Amazon MGM Studios,1,li
+clean-harbors,Clean Harbors,1,li
+6sense,6sense,1,wwr
+smartsheet,Smartsheet,1,wwr
+align-executive-search,ALIGN Executive Search,1,adzuna
+frank-darling,Frank Darling,1,indeed
+forerunner,FORERUNNER,1,indeed
+bosch,Bosch,1,indeed
+amazon-kuiper-commercial-services-llc,Amazon Kuiper Commercial Services LLC,1,adzuna
+steps-talent,STEPS Talent,1,adzuna
+aalberts-integrated-piping-systems,Aalberts integrated piping systems,1,adzuna
+kpg99-inc,KPG99 INC,1,adzuna
+korn-ferry,Korn Ferry,1,adzuna
+zaddy-solutions,Zaddy Solutions,1,adzuna
+atrium,Atrium,1,adzuna
+specialty-capital,Specialty Capital,1,adzuna
+group-1001,Group 1001,1,adzuna
+coforge,Coforge,1,adzuna
+the-caler-group,The Caler Group,1,adzuna
+epm-scientific,EPM Scientific,1,adzuna
+modesens,ModeSens,1,adzuna
+pts-advance,PTS Advance,1,adzuna
+seaglass-it,SeaGlass IT,1,adzuna
+stealth-ai-startup,Stealth AI Startup,1,adzuna
+media-recruiting-group,Media Recruiting Group,1,adzuna
+reprotech,REPROTECH®,1,adzuna
+incedo-inc,Incedo Inc.,1,adzuna
+wrike,Wrike,1,wwr
+semify,Semify,1,adzuna
+skylight,Skylight,1,adzuna
+foodsmart,Foodsmart,1,indeed
+give-interactive,Give Interactive,1,indeed
+smartly,Smartly,1,adzuna
+ramp-talent,Ramp Talent,1,adzuna
+snapcode-inc,SnapCode Inc,1,adzuna
+hexacorp,Hexacorp,1,adzuna
+agility-partners,Agility Partners,1,adzuna
+imedview-inc,"Imedview, Inc",1,indeed
+google-deepmind,Google DeepMind,1,li
+uber,Uber,1,li
+luxer-one,Luxer One®,1,adzuna
+deloitte,Deloitte,1,indeed
+kong,KONG,1,indeed
+dealeron-inc,"DealerOn, Inc.",1,indeed
+northwestern-medicine,Northwestern Medicine,1,li
+smb-recruiting,SMB Recruiting,1,adzuna
+oura,oura,1,indeed
+venture-up,Venture Up,1,adzuna
+taxo,TAXO,1,indeed
+amazon-com-services-llc,Amazon.com Services LLC,1,adzuna
+hudson-talent-solutions,Hudson Talent Solutions,1,adzuna
+penn-medicine,Penn Medicine,1,indeed
+rocketrez-inc,RocketRez Inc,1,indeed
+integrichain,IntegriChain,1,indeed
+accelerate-learning-inc,Accelerate Learning Inc.,1,indeed
+alianza-inc,"Alianza, Inc.",1,indeed
+act,ACT,1,indeed
+built-technologies,Built Technologies,1,indeed
+oportun,Oportun,1,wwr
+thyme-care,Thyme Care,1,remoteok
+genesis10,Genesis10,1,adzuna
+cyberobotix,Cyberobotix,1,adzuna
+everpure-inc,"Everpure, Inc.",1,adzuna
+petadata,PETADATA,1,adzuna
+mroads,MRoads,1,adzuna
+ad-hoc,Ad Hoc,1,indeed
+wood-mackenzie,Wood Mackenzie,1,indeed
+seven-starling,Seven Starling,1,indeed
+cobalt,Cobalt,1,indeed
+nextpower,Nextpower,1,li
+lattice,Lattice,1,wwr
+faradayfuture,faradayfuture,1,board
+vesync,VeSync,1,board
+it-supply-corp-erp,IT Supply Corp & ERP,1,board
+joyson-safety-systems,Joyson Safety Systems,1,board
+cogitativo,Cogitativo,1,jooble
+capital-one,Capital One,1,jooble
+crisis-prevention-institute,Crisis Prevention Institute,1,jooble
+abacus-insights,Abacus Insights,1,jooble
+salv,Salv,1,jooble
+cme-corp,CME Corp.,1,jooble
+wheelhouse,Wheelhouse,1,jooble
+prefect,Prefect,1,jooble
+structured,Structured,1,jooble
+may-mobility,May Mobility,1,jooble
+tucuvi,Tucuvi,1,jooble
+redfish-recruiting,Redfish Recruiting,1,jooble
+hour-consulting,Hour Consulting,1,jooble
+spellbook,Spellbook,1,jooble
+kimaru,Kimaru,1,jooble
+kimaru-talent,KIMARU Talent,1,jooble
+creative-people-inc,Creative People Inc,1,jooble
+rockstar,Rockstar,1,jooble
+chalice,Chalice,1,jooble
+weaviate,Weaviate,1,jooble
+cohere-health,Cohere Health,1,jooble
+seen,Seen.,1,jooble
+oxenham-group,Oxenham Group,1,jooble
+fintech-executive-search-consultants,Fintech Executive Search Consultants,1,jooble
+driftrock,Driftrock,1,jooble
+brighthire,BrightHire,1,jooble
+1872-consulting,1872 Consulting,1,jooble
+archive-resale,Archive Resale,1,jooble
+ruby-labs,Ruby Labs,1,jooble
+higher-people,Higher People,1,jooble
+fabulous-inc,Fabulous Inc,1,jooble
+eli-inc,ELI Inc,1,jooble
+localstack-inc,LocalStack Inc,1,jooble
+snoutplans,Snoutplans,1,jooble
+viseven,Viseven,1,jooble
+hansell-tierney,Hansell Tierney,1,jooble
+hire-level-consulting-inc,Hire Level Consulting Inc,1,jooble
+seattle-corporate-search,Seattle Corporate Search,1,jooble
+wand-corporation,WAND Corporation,1,jooble
+1001-amgen-inc,1001 Amgen Inc.,1,gj
+axon-networks,AXON Networks,1,gj
+genentech,Genentech,1,adzuna
+alternative-payments,Alternative Payments,1,adzuna
+clinically-ai,Clinically AI,1,adzuna
+archive-home,Archive Home,1,adzuna
+brigit,Brigit,1,adzuna
+the-people-brand,The People Brand,1,adzuna
+waystation-ai,Waystation AI,1,adzuna
+epsilon-strategy-insights,Epsilon Strategy & Insights,1,adzuna
+uare-ai,Uare.ai,1,adzuna
+impact-scale,Impact Scale,1,adzuna
+range,Range,1,adzuna
+ditto,Ditto,1,adzuna
+bazaarvoice,Bazaarvoice,1,adzuna
+goanimate,GoAnimate,1,adzuna
+mural-group,Mural Group,1,adzuna
+aaa,AAA,1,adzuna
+fingerpaint,Fingerpaint,1,adzuna
+imply,Imply,1,adzuna
+qualio,Qualio,1,adzuna
+canary-technologies,Canary Technologies,1,indeed
+payoneer,Payoneer,1,indeed
+snout,Snout,1,adzuna
+vorys-sater-seymour-and-pease-llp,"Vorys, Sater, Seymour and Pease LLP",1,indeed
+osteocentric-technologies,OsteoCentric Technologies,1,indeed
+harrison-clarke,Harrison Clarke,1,li
+supplyhouse-com,SupplyHouse.com,1,indeed
+bobtail,Bobtail,1,indeed
+tempo-communications,Tempo Communications,1,indeed
+siemens,Siemens,1,adzuna
+eagleview,EagleView,1,indeed
+datacore-france,DataCore France,1,li
+squarespace,Squarespace,1,wwr
+smithrx,SmithRx,1,indeed
+purple-squirrel-enterprises,Purple Squirrel Enterprises,1,li
+advancedmd,AdvancedMD,1,adzuna
+akamai-technologies,Akamai Technologies,1,li
+tenna,Tenna,1,indeed
+vehicle-service-group,Vehicle Service Group,1,indeed
+transgrid-energy,TransGrid Energy,1,li
+speridian-technologies,Speridian Technologies,1,li
+autodesk,Autodesk,1,li
+kelly-services,Kelly Services,1,adzuna
+code-and-theory,Code and Theory,1,indeed
+motional,Motional,1,indeed
+atlassian,Atlassian,1,li
+perry-weather,Perry Weather,1,li
+tko,TKO,1,adzuna
+ensemble-health-partners,Ensemble Health Partners,1,adzuna
+innovid,Innovid,1,indeed
+ambyint,Ambyint,1,indeed
+jpmorganchase,JPMorganChase,1,li
+powerschool,PowerSchool,1,li
+kds-strategic-search-group,KDS Strategic Search Group,1,adzuna
+jcw-group,JCW Group,1,adzuna
+biotalent,BioTalent,1,adzuna
+ibs-software,IBS Software,1,adzuna
+sterling-capital-management-llc,Sterling Capital Management LLC,1,adzuna
+jobot,Jobot,1,adzuna
+irys,Irys,1,adzuna
+oakridge-staffing,Oakridge Staffing,1,adzuna
+fild-search-llc,"FILD Search, LLC",1,adzuna
+producto,Producto,1,adzuna
+triple-whale,Triple Whale,1,li
+aiaec,Aiaec,1,adzuna
+teladoc-health,Teladoc Health,1,indeed
+deepgram,Deepgram,1,indeed
+shutterstock,Shutterstock,1,li
+paessler-gmbh,Paessler GmbH,1,li
+office-of-technology-and-innovation,Office of Technology and Innovation,1,adzuna
+order-co,Order.co,1,indeed
+grainger,Grainger,1,indeed
+applied-systems,Applied Systems,1,li
+sharp-performance,Sharp Performance,1,adzuna
+indeed,Indeed,1,indeed
+courier-health,Courier Health,1,indeed
+acumatica,Acumatica,1,li
+achieve,Achieve,1,indeed
+pwc,PwC,1,li
+marketsphere-unclaimed-property-specialists,MarketSphere Unclaimed Property Specialists,1,li
+rapid7,Rapid7,1,li
+techbootcamp-com,TechBootcamp.com,1,adzuna
+zeta-global,Zeta Global,1,indeed
+todaytix-group,TodayTix Group,1,indeed
+yext,Yext,1,indeed
+splitero,Splitero,1,indeed
+mattson-technology,Mattson Technology,1,board
+bitdeer-technologies-group,Bitdeer Technologies Group,1,board
+hisense-usa,Hisense USA,1,board
+omnivision,OmniVision,1,board
+skyworth,Skyworth,1,board
+carina,Carina,1,jooble
+ad-hoc-llc,Ad Hoc LLC,1,jooble
+outside,Outside,1,jooble
+hug,HUG,1,jooble
+wellinks-inc,"Wellinks, Inc.",1,jooble
+eleks,Eleks,1,jooble
+united-software-group,United Software Group,1,jooble
+empower-annuity-insurance-company-of-america,Empower Annuity Insurance Company of America,1,jooble
+bask-health,Bask Health,1,jooble
+inficare,Inficare,1,jooble
+echo-it-solutions,Echo IT Solutions,1,jooble
+procyon-ts,Procyon TS,1,jooble
+lineten,Lineten,1,jooble
+nash,Nash,1,jobicy
+wpp,Wpp,1,arbeitnow
+jd-com,JD.com,1,board
+united-imaging,United Imaging,1,board
+vsolvit,VSolvit,1,adzuna
+stord,Stord,1,adzuna
+edify-technologies-inc,"Edify Technologies, Inc.",1,adzuna
+horizontal-talent,Horizontal Talent,1,adzuna
+m9-solutions,M9 Solutions,1,adzuna
+viasat,viasat,1,adzuna
+viasat-inc,"Viasat, Inc.",1,adzuna
+london-stock-exchange-group,London Stock Exchange Group,1,adzuna
+starbucks,Starbucks,1,adzuna
+cargill,Cargill,1,adzuna
+enfec-llc,ENFEC LLC,1,adzuna
+hire-it-people,Hire IT People,1,adzuna
+splash-financial,Splash Financial,1,indeed
+voyager-technologies-inc,"Voyager Technologies, Inc.",1,indeed
+obie,OBIE,1,indeed
+wva,WVA,1,indeed
+hexaware-technologies-inc,"Hexaware Technologies, Inc",1,adzuna
+innova-solutions-inc,"Innova Solutions, Inc",1,adzuna
+typeform,Typeform,1,wwr
+the-ceres-group,The Ceres Group,1,adzuna
+caraway-home,Caraway Home,1,indeed
+security-benefit,Security Benefit,1,indeed
+acunor-infotech,Acunor Infotech,1,adzuna
+infovision-inc,"InfoVision, Inc.",1,adzuna
+apn-consulting-inc,APN Consulting Inc,1,adzuna
+seek-thermal-inc,"Seek Thermal, Inc",1,indeed
+hard-rock-international,Hard Rock International,1,indeed
+verifone,VeriFone,1,indeed
+hmg-america,HMG America,1,adzuna
+wellthy,Wellthy,1,indeed
+peterson-technology-partners,Peterson Technology Partners,1,adzuna
+tech-tammina,TECH Tammina,1,adzuna
+fanduel,FanDuel,1,indeed
+naviam,Naviam,1,indeed
+merican-inc,Merican Inc,1,adzuna
+zanda-health,Zanda Health,1,wwr
+toshiba-global-commerce-solutions,Toshiba Global Commerce Solutions,1,indeed
+portside-inc,"Portside, Inc.",1,indeed
+levi-strauss,Levi Strauss,1,indeed
+continental-finance-company-llc,"Continental Finance Company, LLC",1,indeed
+echostar-corporation,EchoStar Corporation,1,li
+global-finishing-solutions-llc,"Global Finishing Solutions, LLC.",1,adzuna
+vercel,Vercel,1,wwr
+calm-com,Calm.com,1,wwr
+softratech-llc,Softratech LLC,1,adzuna
+newsbreak,Newsbreak,1,indeed
+servit-consulting-llc,ServIT Consulting LLC,1,adzuna
+pro-integrate,Pro Integrate,1,adzuna
+hirekeyz,Hirekeyz,1,adzuna
+acadia-technologies-inc,"Acadia Technologies, Inc.",1,adzuna
+3e,3E,1,indeed
+westinghouse-electric-usa,Westinghouse Electric - USA,1,indeed
+gc-america,GC America,1,adzuna
+immersivetouch,ImmersiveTouch,1,adzuna
+robert-half,Robert Half,1,adzuna
+atlantic-partners-corporation,Atlantic Partners Corporation,1,adzuna
+groupa,GroupA,1,adzuna
+champ,CHAMP,1,adzuna
+delta-light-group-north-america,Delta Light Group North America,1,adzuna
+pave-finance,Pave Finance,1,adzuna
+protrustee-inc,"ProTrustee, Inc.",1,adzuna
+oldcastle-apg,Oldcastle APG,1,adzuna
+headfarmer,Headfarmer,1,adzuna
+wild-marketing-group,Wild Marketing Group,1,adzuna
+associate-staffing,Associate Staffing,1,adzuna
+gator-co-gator-cases-cableworks-frameworks-rackworks-levy-s-music-accessories,"Gator Co. - Gator Cases, Cableworks, Frameworks, Rackworks, Levy's Music Accessories",1,adzuna
+evona,EVONA,1,adzuna
+angove-partners,Angove Partners,1,adzuna
+titl,Titl,1,adzuna
+software-guidance-assistance-inc,"Software Guidance & Assistance, Inc. ",1,adzuna
+calnetix-technologies,Calnetix Technologies,1,adzuna
+pella-corporation,Pella Corporation,1,adzuna
+lhh,LHH,1,adzuna
+madison-davis-llc,"Madison-Davis, LLC",1,adzuna
+sage-dining-services,SAGE Dining Services,1,adzuna
+interstate-batteries-all-battery-center,Interstate Batteries - All Battery Center,1,adzuna
+wss-associates,WSS Associates,1,adzuna
+radians,Radians,1,adzuna
+abacus-business-computer,Abacus Business Computer,1,adzuna
+capgemini,Capgemini,1,adzuna
+tdk-aisight,TDK AIsight,1,adzuna
+summit-group-solutions-llc,"Summit Group Solutions, LLC",1,adzuna
+ptr-global,PTR Global,1,adzuna
+the-carrera-agency,The Carrera Agency,1,adzuna
+gravity-it-resources,Gravity IT Resources,1,adzuna
+access-data-consulting-corporation,Access Data Consulting Corporation,1,adzuna
+nsabp-foundation-inc,NSABP Foundation Inc.,1,adzuna
+calculated-hire,Calculated Hire,1,adzuna
+compri-consulting,Compri Consulting,1,adzuna
+innovative-systems-group,Innovative Systems Group,1,adzuna
+the-judge-group,The Judge Group,1,adzuna
+mastech,Mastech,1,adzuna
+moodys-northwest-consulting,Moodys Northwest Consulting,1,adzuna
+stellent-it-llc,Stellent IT LLC,1,adzuna
+synechron,Synechron,1,adzuna
+xaxis-solutions,Xaxis Solutions,1,adzuna
+tech-observer,Tech Observer,1,adzuna
+bradesco-bank,Bradesco Bank,1,adzuna
+best-version-media,Best Version Media,1,adzuna
+imagine-learning,Imagine Learning,1,indeed
+stripe,Stripe,1,li
+regal-rexnord,Regal Rexnord,1,adzuna
+hirewell,Hirewell,1,adzuna
+michigan-farm-bureau,Michigan Farm Bureau,1,adzuna
+infodyne-solutions,Infodyne Solutions,1,adzuna
+brandrank-ai,BrandRank.ai,1,indeed
+shutterfly,Shutterfly,1,indeed
+bloomberg,Bloomberg,1,li
+expel,Expel,1,wwr
+logicplanet-inc,"Logicplanet, Inc.",1,adzuna
+actalent,Actalent,1,adzuna
+sharpatoms,SharpAtoms,1,adzuna
+acunor,Acunor,1,adzuna
+hub-group,Hub Group,1,adzuna
+akkodis,Akkodis,1,adzuna
+pyramid-consulting-inc,"Pyramid Consulting, Inc",1,adzuna
+dolphin-solutions-inc,Dolphin Solutions Inc,1,adzuna
+braun-corporation,Braun Corporation,1,indeed
+abc-fitness,ABC Fitness,1,indeed
+mantech,MANTECH,1,adzuna
+mastech-digital,Mastech Digital,1,adzuna
+sts-technical-services,STS Technical Services,1,adzuna
+swoon,Swoon,1,adzuna
+certitude-business-solutions-llc,Certitude Business solutions llc,1,adzuna
+mindlance,Mindlance,1,adzuna
+newt-global,Newt Global,1,adzuna
+rivi-consulting-group,Rivi Consulting Group,1,adzuna
+v-soft-consulting-group-inc,"V-Soft Consulting Group, Inc.",1,adzuna
+optimum,Optimum,1,indeed
+prc-saltillo,PRC-SALTILLO,1,indeed
+book-of-the-month,Book of the Month,1,indeed
+redzone,REDZONE,1,indeed
+booz-allen-hamilton,Booz Allen Hamilton,1,li
+simply-business,Simply Business,1,adzuna
+ox-group-global,OX Group Global,1,adzuna
+simpro-software,Simpro Software,1,adzuna
+buckhorn-inc,Buckhorn Inc,1,adzuna
+raft,Raft,1,adzuna
+prokatchers-llc,ProKatchers LLC,1,adzuna
+t-mobile,T-Mobile,1,indeed
+thermon,Thermon,1,adzuna
+lem-products,LEM Products,1,adzuna
+accion-labs,Accion Labs,1,adzuna
+rivi-consulting-group-l-l-c,RiVi Consulting Group L.L.C,1,adzuna
+addison-group,Addison Group,1,adzuna
+hiretalent,HireTalent,1,adzuna
+dsm-h-consulting,DSM-H Consulting,1,adzuna
+vdart-inc,"VDart, Inc.",1,adzuna
+elend,eLend,1,indeed
+ollie-s-bargain-outlet,Ollie's Bargain Outlet,1,indeed
+travel-leisure-co,Travel + Leisure Co.,1,indeed
+berkeley-research-group-llc,"Berkeley Research Group, LLC",1,indeed
+covera-health,Covera Health,1,indeed
+hubbell,Hubbell,1,indeed
+cabi-llc,"CAbi, LLC",1,indeed
+omron-automation,Omron Automation,1,li
+kgs-llc,KGS LLC,1,adzuna
+ledgent-technology,Ledgent Technology,1,adzuna
+nisum,Nisum,1,adzuna
+widescope-consulting-and-contracting-services,Widescope Consulting and Contracting Services,1,adzuna
+peoplentech,PeopleNTech,1,adzuna
+strategic-resources-international,Strategic Resources International,1,adzuna
+saicon-consultants-inc,Saicon Consultants Inc.,1,adzuna
+methodhub,MethodHub,1,adzuna
+bill,BILL,1,indeed
+general-motors-gm,General Motors (GM),1,indeed
+spark,Spark,1,indeed
+productwind,ProductWind,1,indeed
+pella,Pella,1,indeed
+burtch-works,Burtch Works,1,li
+penn-plax,Penn-Plax,1,adzuna
+biwin-technology,BIWIN TECHNOLOGY,1,adzuna
+the-brixton-group,The Brixton Group,1,adzuna
+stellus-rx-llc,Stellus Rx LLC,1,adzuna
+hillsdale-college,Hillsdale College,1,adzuna
+cox-little-company,Cox-Little & Company,1,adzuna
+lorven-technologies-inc,"Lorven Technologies, Inc.",1,adzuna
+thomson-reuters,Thomson Reuters,1,indeed
+bitsight,Bitsight,1,indeed
+doss,DOSS,1,indeed
+united-imaging-north-america,United Imaging North America,1,board
+tripcom,tripcom,1,board
+ecoflow,EcoFlow (US),1,board
+weichai-america,Weichai America,1,board
+gotion,gotion,1,board
+cresta,Cresta,1,jobicy
+best-friend-finance,Best Friend Finance,1,indeed
+american-red-cross,American Red Cross,1,indeed
+populus-health-technologies,Populus Health Technologies,1,adzuna
+tencent,Tencent,1,board

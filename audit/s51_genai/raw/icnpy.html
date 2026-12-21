@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>刺鸟配音官网-免费专业配音网站-千万大咖都在用的AI配音平台</title>
+    <meta name="keywords" content="刺鸟免费配音，在线文字转语音，AI智能配音神器，短视频配音，配音软件，有声小说，语音合成媲美真人发音，刺鸟查词，刺鸟配音官网，刺鸟配音APP永久免费版"/>
+    <meta name="description" content="刺鸟配音是一款AI智能合成的免费配音软件，拥有200多种声音可以选择，其中有魔云熙、魔西毒等热门声音免费使用，支持短视频配音、影视解说、课文朗读、有声小说等多种配音场景。刺鸟配音，一家专注做免费的配音软件！">
+    <meta http-equiv="mobile-agent" content="format=html5; url=https://www.icnpy.com/"/>
+    <link rel="shortcut icon" href="https://www.icnpy.com/favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" href="https://cdn2.icnpy.com/webroot/js/layui/css/layui.css">
+    <script src="https://cdn2.icnpy.com/webroot/js/jquery.min.js"></script>
+    <script src="https://cdn2.icnpy.com/webroot/js/layui/layui.all.js"></script>
+    <link rel="stylesheet" href="https://cdn2.icnpy.com/webroot/css/web/style2.css?v=1.3.81">
+    <link rel="stylesheet" href="https://cdn2.icnpy.com/webroot/css/com.css?v=1.3.81">
+    <script src="https://cdn2.icnpy.com/webroot/js/jquery.lazyload.min.js"></script>
+    <script src="https://cdn2.icnpy.com/webroot/js/crypto-js.js"></script>
+    <script src="https://cdn2.icnpy.com/webroot/js/ciniao.js?v=1.3.831"></script>
+    <script src="https://cdn2.icnpy.com/webroot/js/com.js?v=1.3.831"></script>
+    <script src="https://cdn2.icnpy.com/webroot/js/web//com.js?v=1.3.831"></script>
+    <script>
+        var clientWidth = 0;
+        !(function (doc, win) {
+            var docEl = doc.documentElement,
+                // 手机旋转事件,大部分手机浏览器都支持 onorientationchange 如果不支持，可以使用原始的 resize
+                resizeEvt = 'orientationchange' in window ? 'orientationchange' : 'resize',
+                recalc = function () {
+                    //clientWidth: 获取对象可见内容的宽度，不包括滚动条，不包括边框
+                    clientWidth = docEl.clientWidth;
+                    if (window.frames.length != parent.frames.length) {
+                        docEl.style.fontSize = ((parent.clientWidth * 100) / 1920) + 'px';
+                    }else{
+                        let clientWidth1 = clientWidth;
+                        if (!clientWidth1) return;
+                        docEl.style.fontSize = ((clientWidth1 * 100) / 1920) + 'px';
+                    }
+                };
+            recalc();
+            //判断是否支持监听事件 ，不支持则停止
+            if (!doc.addEventListener) return;
+            //注册翻转事件
+            win.addEventListener(resizeEvt, recalc, false);
+        })(document, window);
+        var baseUrl = "https://www.icnpy.com/";
+        var AUCHORID_COOKIE = 'AUCHORID_COOKIE';
+        var MOODID_COOKIE = 'MOODID_COOKIE';
+        var imgUrl = 'https://cdn2.icnpy.com/webroot/img/';
+        var USERTOKEN = "";
+        var USER_ID = "0";
+        // var adsPopState = false;
+        // if(!adsPopState){
+        // adsOpenPop();
+        // }
+        var loginWebOutState = false;
+        if(USERTOKEN.length>0){
+            var loginCheckOutTimer = setInterval(function () {
+                if (loginWebOutState) {
+                    clearInterval(loginCheckOutTimer)
+                } else {
+                    checkWebLogin()
+                }
+            }, 3000);
+        }
+
+        function checkWebLogin() {
+            ajaxPost({
+                url: baseUrl + 'login/checkWebLoginIndex',
+                callback: function (ret) {
+                    if (ret.code != 200) {
+                        layer.msg('账号在其他设备登录！');
+                        loginWebOutState = true;
+                        setTimeout(function () {
+                            outLogin()
+                        }, 1000)
+                    }
+                }
+            })
+        }
+
+        function outLogin() {
+            ajaxPost({
+                url: baseUrl + 'login/loginOut', callback: function (ret) {
+                    if (ret.code == 200) {
+                        window.location.reload();
+                    }
+                }
+            })
+        }
+    </script>
+
+<script type="text/javascript" src="https://cdn2.icnpy.com/webroot/js/swiper.min.js"></script>
+<link rel="stylesheet" charset="UTF-8" href="https://cdn2.icnpy.com/webroot/css/swiper.min.css"/>
+</head>
+<body class="homePage">
+<div class="site_header">
+    <div class="site_nav centerContent flex-ac" style="padding: 0 10%;width: auto">
+        <a href="https://www.icnpy.com/" class="logo">
+            <img src="https://cdn2.icnpy.com/webroot/img/logo.webp" title="刺鸟配音网"
+                 width="auto"/>
+        </a>
+        <div class="site_list flex-ac">
+            <a class="site_list_li flex-ac-juc active"
+               href="https://www.icnpy.com/">首页</a>
+            <a class="site_list_li flex-ac-juc "
+               href="https://www.icnpy.com/voice/single.html">在线配音</a>
+            <a class="site_list_li flex-ac-juc "
+               href="https://www.icnpy.com/user/vip.html">会员中心</a>
+            <a class="site_list_li flex-ac-juc "
+               href="https://www.icnpy.com/py/sounds.html">声音商店</a>
+            <a class="site_list_li flex-ac-juc "
+               href="https://www.icnpy.com/information.html">资讯</a>
+            <a class="site_list_li flex-ac-juc "
+               href="https://www.icnpy.com/h5/downApp.html">下载APP</a>
+        </div>
+        <div class="site_login">
+                            <div class="site_login_text cursor-p" id="loginBtn">登录注册</div>
+                    </div>
+    </div>
+</div>
+<div class="homePage_swiperContent swiper" id="swiperContent">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img class="fillContainer" src="https://cdn2.icnpy.com/webroot/img/web/index/swip.webp"/>
+            <div class="btnList centerContent flex">
+                <a class="btnList_item" href="https://www.icnpy.com/py/make.html">在线配音</a>
+                <a class="btnList_item" href="https://www.icnpy.com/h5/downApp.html">免费下载</a>
+            </div>
+        </div>
+        <div class="swiper-slide">
+            <a href="https://www.ciniaoai.com/article.html" target="_blank">
+                <img class="fillContainer" src="https://cdn2.icnpy.com/webroot/img/web/index/maker.jpg?v=0.0.1"/>
+            </a>
+        </div>
+        <div class="swiper-slide">
+            <a href="https://ppt.ciniaotool.com/" target="_blank">
+                <img class="fillContainer" src="https://cdn2.icnpy.com/webroot/img/web/index/ppt.jpg?v=0.0.1"/>
+            </a>
+        </div>
+        <div class="swiper-slide">
+            <a href="https://www.ciniaoimg.com/work" target="_blank">
+                <img class="fillContainer" src="https://cdn2.icnpy.com/webroot/img/web/index/ciniaoimg.jpg?v=0.0.1"/>
+            </a>
+        </div>
+    </div>
+    <!-- 如果需要分页器 -->
+    <div class="swiper-pagination"></div>
+</div>
+<div class="homePage_wrap box centerContent">
+    <div class="homePage_wrap_title flex-ac">
+        <div class="title">配音工具</div>
+        <div class="text">更多实用音视频工具，助力打造爆款视频</div>
+        <div class="changeBtn toolsChange">
+            <div class="changeBtn_btn cursor-p flex-ac prev" data-btn="0">
+                <div class="img prevImg prevImg_not"></div>
+            </div>
+            <div class="changeBtn_btn cursor-p flex-ac next" data-btn="1">
+                <div class="img nextImg"></div>
+            </div>
+        </div>
+    </div>
+    <div class="homePage_wrap_tools scrollXBars" id="dragableTools">
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/upload/tools/local/20230508/d93883c69d0b06b1b6514cd11d3e9c3f.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">智能写作</div>
+                        <div class="is-over-2 content_about">优质原创文案</div>
+                        <a class="content_btn" href="https://www.ciniaoai.com/">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/zngx.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">智能改写</div>
+                        <div class="is-over-2 content_about">智能创作神器</div>
+                        <a class="content_btn" href="/tools/aiRewriting.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/qcsy.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">去除水印</div>
+                        <div class="is-over-2 content_about">支持多平台</div>
+                        <a class="content_btn" href="/tools/removeWatermark.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/watq.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">文案提取</div>
+                        <div class="is-over-2 content_about">提取视频文案</div>
+                        <a class="content_btn" href="/tools/copyExtraction.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/md5.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">MD5修改</div>
+                        <div class="is-over-2 content_about">上热门好工具</div>
+                        <a class="content_btn" href="/tools/md5Modify.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/cncc.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">敏感词查询</div>
+                        <div class="is-over-2 content_about">敏感词扫描</div>
+                        <a class="content_btn" href="/wordSearch.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/cncj.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">据意查句</div>
+                        <div class="is-over-2 content_about">文案好帮手</div>
+                        <a class="content_btn" href="/sentenceSearch.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/ypjj.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">音频剪辑</div>
+                        <div class="is-over-2 content_about">音频分割剪切</div>
+                        <a class="content_btn" href="https://www.icnpy.com/h5/downApp.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/ylfd.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">音量放大</div>
+                        <div class="is-over-2 content_about">二次音量放大</div>
+                        <a class="content_btn" href="https://www.icnpy.com/h5/downApp.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+                    <div class="homePage_wrap_tools_item scrollXBarItem">
+                <div class="items cursor-p userNoDrag">
+                    <img class="icon userNoDrag" src="https://cdn2.icnpy.com/webroot/img/wapp/tools/gszh.png" draggable="false"/>
+                    <div class="content userNoDrag box">
+                        <div class="is-over content_title">格式转换</div>
+                        <div class="is-over-2 content_about">音视频文件互转</div>
+                        <a class="content_btn" href="https://www.icnpy.com/h5/downApp.html">点击查看</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+</div>
+    <div class="homePage_wrap box centerContent swiperContentJiaoCheng">
+        <div class="homePage_wrap_title flex-ac">
+            <div class="title">精选教程</div>
+            <div class="text">免费实用教程，让你从小白快速进阶到高手</div>
+                    </div>
+        <div class="homePage_wrap_jiaocheng swiper" id="swiperContentJiaoCheng">
+            <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/21O8M4i4lpBLgXeyotEpoQ"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/e690f634d8a5b353473cfbe931eb4ef1.jpg"
+                                         title="刺鸟课堂 | 教你一键生成爆火小说推文配音"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课堂 | 教你一键生成爆火小说推文配音</div>
+                            </div>
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/_kNGlRbOFyQF9kgVnia4Qw"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/e690f634d8a5b353473cfbe931eb4ef1.jpg"
+                                         title="刺鸟课堂｜爆款文案改写技巧"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课堂｜爆款文案改写技巧</div>
+                            </div>
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/vvOpvMZVaxnyBLMMn92M5A"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/e690f634d8a5b353473cfbe931eb4ef1.jpg"
+                                         title="刺鸟课堂｜刺鸟配音小程序怎么添加到手机桌面"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课堂｜刺鸟配音小程序怎么添加到手机桌面</div>
+                            </div>
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/3VnrvippniEvgiW9_5BiZQ"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/e690f634d8a5b353473cfbe931eb4ef1.jpg"
+                                         title="刺鸟课程 | 新功能「MD5」使用教程"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课程 | 新功能「MD5」使用教程</div>
+                            </div>
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/FNlAhPDkE_byD6tdXZ_m-g"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/e690f634d8a5b353473cfbe931eb4ef1.jpg"
+                                         title="刺鸟课堂 | 一分钟学会「手机端一键去水印」"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课堂 | 一分钟学会「手机端一键去水印」</div>
+                            </div>
+                                                    <div class="homePage_wrap_jiaocheng_item cursor-p linkLocation" url="https://mp.weixin.qq.com/s/G2arCs4Kmj-6JKcnnMfCdg"
+                                 target="_blank">
+                                <div class="img">
+                                    <img class="imgHoverScale" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/295eeb40a3d7c4886f1ab84f17a950e3.jpg"
+                                         title="刺鸟课堂 | 一分钟学会「手机端一键文案提取」"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">刺鸟课堂 | 一分钟学会「手机端一键文案提取」</div>
+                            </div>
+                                            </div>
+                            </div>
+        </div>
+    </div>
+    <div class="homePage_wrap box centerContent swiperContentVedio">
+        <div class="homePage_wrap_title flex-ac">
+            <div class="title">热门用户爆款视频</div>
+            <div class="text">近期万赞爆品视频，携手刺鸟获取无限收益</div>
+        </div>
+        <div class="homePage_wrap_vedio">
+            <img class="phoneImg" src="https://cdn2.icnpy.com/webroot/img/web/index/phone.webp"/>
+            <div class="swiper" id="swiperContentVedio">
+                <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                            <div class="homePage_wrap_vedio_item fillContainer cursor-p linkLocation"
+                                 url="https://v.douyin.com/UWeSv25/"
+                                 target="_blank">
+                                <img class="cover userNoDrag userNoSel" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/ea90e8805752c518d3e2d113e561293e.jpg"
+                                     title="高段位的猎人，往往以猎物的方式出现 #最后的女孩 #悬疑 #电影 "/>
+                            </div>
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="homePage_wrap_vedio_item fillContainer cursor-p linkLocation"
+                                 url="https://v.douyin.com/UWeFwP3/"
+                                 target="_blank">
+                                <img class="cover userNoDrag userNoSel" src="https://cdn2.icnpy.com/webroot/upload/post/thumb/20230612/c503631106f01bab5a587954b5f9314f.jpg"
+                                     title="水逆必看的搞笑电影，越看越好运 #我的观影报告"/>
+                            </div>
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="homePage_wrap_vedio_item fillContainer cursor-p linkLocation"
+                                 url="https://www.douyin.com/video/7069385565224897799"
+                                 target="_blank">
+                                <img class="cover userNoDrag userNoSel" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/196537357aff196a4f54e3c595685f24.jpg"
+                                     title="大兵在战场捡到美女照片，希望这个世界没有战争！ "/>
+                            </div>
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="homePage_wrap_vedio_item fillContainer cursor-p linkLocation"
+                                 url="https://www.douyin.com/video/7089245908356975904"
+                                 target="_blank">
+                                <img class="cover userNoDrag userNoSel" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/245650b362deb510229009bfef2b65ec.jpg"
+                                     title="排骨怎么样做才好吃呢？今天跟大家分享一道红典的红烧排骨，软烂入味，孩子们抢着吃#红烧排骨#家常菜#跟着抖音学做菜"/>
+                            </div>
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="homePage_wrap_vedio_item fillContainer cursor-p linkLocation"
+                                 url="https://www.douyin.com/video/7033435623620873503"
+                                 target="_blank">
+                                <img class="cover userNoDrag userNoSel" src="https://cdn2.icnpy.com/webroot/upload/post/local/20230612/51fb4618a51d72cd91a4943bdd16009b.jpg"
+                                     title="梅赛德斯奔驰   阿凡达，这样的车你喜欢吗#概念车 #未来科技 "/>
+                            </div>
+                        </div>
+                                    </div>
+                <div class="swiper-button-prev swiper-button-vedio-prev">
+                    <div class="swiper-button-vedio-prev_btn flex-ac-juc"><img class="img"
+                                                                               src="https://cdn2.icnpy.com/webroot/img/web/index/prev_black.webp"/>
+                    </div>
+                </div>
+                <div class="swiper-button-next swiper-button-vedio-next">
+                    <div class="swiper-button-vedio-next_btn flex-ac-juc"><img class="img"
+                                                                               src="https://cdn2.icnpy.com/webroot/img/web/index/next_black.webp"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="homePage_wrap box centerContent">
+        <div class="homePage_wrap_title flex-ac">
+            <div class="title">热门配音作品</div>
+            <div class="text">近期万赞爆品视频，携手刺鸟获取无限收益</div>
+        </div>
+        <div class="homePage_wrap_works box">
+                            <div class="homePage_wrap_works_item">
+                    <div class="homePage_wrap_works_item_title">动漫作品</div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7074191499310779662"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/0632e816893da7ec95aa8a4fe70eb275.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">红豆生南国  此物寄相思 #动漫 #中国唱诗班  #相思  #相思红豆 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">269.8w</div>
+                                <div class="more_author is-over">觉罗</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7054511669640301839"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/66719e2edc87ed8ac9b8364f18b93399.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">#西游记金钱豹意外走红《西游记》金钱豹因为谐音梗意外走红，网友纷纷换起头像！#娱乐评论大赏</div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">188.8w</div>
+                                <div class="more_author is-over">电影头条</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7086297352968981791"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/3b46b314cb8dd9d99e23fbf23381f64a.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">猛男车车遇到塞车会咋个办？ #萌 #可爱 #天竺鼠车车 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">164.4w</div>
+                                <div class="more_author is-over">小流宇航员</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7123194555096141093"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/ad026f6226f16c5b637ecc2689f5b31f.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">真正的青梅竹马,也许是从幼儿园开始的 #玉子爱情故事  #玉子市场  #一镜到底  #动漫推荐 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">80.5w</div>
+                                <div class="more_author is-over">小图图说电视剧</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7086451131546733854"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/44459cef70697bc8dd79f1f8449c98b5.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">留下来陪你  是我最认真的决定</div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">38.1w</div>
+                                <div class="more_author is-over">觉罗</div>
+                            </div>
+                        </div>
+                                    </div>
+                            <div class="homePage_wrap_works_item">
+                    <div class="homePage_wrap_works_item_title">影视作品</div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7056251322487672068"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/b6b6a1a79dafb3d1ee8b5040709f8f4c.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover"> #灵蛇爱， #泰国科幻，惊悚剧 #影视解说  #宅家DOU剧场 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">192.3w</div>
+                                <div class="more_author is-over">西瓜讲电影</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7067487969451511076"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/a7c4c82e8031b70b6d82d52c661a138d.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">你相信一见钟情吗#五月的青春 #韩剧推荐 #爱情 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">188.3w</div>
+                                <div class="more_author is-over">高胖胖影视</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7041886852634135838"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/bb345867e25d6287162ee4f68edb3d3f.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">#dou是好剧安利官  #韩国小姐 韩国女生泳衣里竟然藏着大秘密？</div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">177.3w</div>
+                                <div class="more_author is-over">乐宅追剧</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/6926873810352213262"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/2727cf8a00e0fc521d12e47036ed0a97.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">纯真少年的逆袭人生 #奇幻电影  #查理和巧克力工厂  #弗莱迪海默  #约翰尼德普  #宅家dou剧场</div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">111.8w</div>
+                                <div class="more_author is-over">新海电影</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7045873200990784806"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/fc7d70c176244f469618f6332b29b381.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">怪力少女奇迹拉停公交车  #dou是好剧安利官  #韩剧  #韩剧推荐  #大力女子都奉顺 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">106.6w</div>
+                                <div class="more_author is-over">米达追剧</div>
+                            </div>
+                        </div>
+                                    </div>
+                            <div class="homePage_wrap_works_item">
+                    <div class="homePage_wrap_works_item_title">萌宠作品</div>
+                                            <div class="item cursor-p linkLocation" url="https://v.douyin.com/UWJRu9n/"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/7732769614ab5af88e547b2f38ffa37e.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">谁能想到被狗子带大的小猫咪是这样的呢？！#萌宠 #金毛 #猫狗双全 #萌猫萌狗狂欢季</div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">270w</div>
+                                <div class="more_author is-over">金不拉毛抱抱</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7055617044917603621"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/a8d77ca39f8291d77960763d36608bec.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">一只从小胖到大的#阿拉斯加 ，你想养吗？#萌宠 #可爱狗狗#萌宠出到计划 #科普 @抖音小助手 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">218w</div>
+                                <div class="more_author is-over">美放</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7055241569481313543"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/2c537441081a447f3707adefad56fa72.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">赤狐笑起来你难以想象，满满的诱惑！#动物世界 #神奇动物在抖音 #动物成精 #狐狸 #萌宠  #保护动物 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">155.8w</div>
+                                <div class="more_author is-over">美放</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7012550489749343500?modeFrom=userPost&secUid=MS4wLjABAAAA070DKeVK0qyzY856AyOHVmOcmB_WPTRyflgvpIhe_pE"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/738baff5a48cc24af3f6d694923f66b1.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">流浪猫被和尚救助之后，一心修佛，每天最爱吃的居然是外面的野草。#流浪猫救助 #关爱流浪猫 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">153.2w</div>
+                                <div class="more_author is-over">动物情报????大彪哥</div>
+                            </div>
+                        </div>
+                                            <div class="item cursor-p linkLocation" url="https://www.douyin.com/video/7073047677042167071"
+                             target="_blank">
+                            <div class="info flex">
+                                <div class="img">
+                                    <img class="imgHoverScale lazy" data-original="https://cdn2.icnpy.com/webroot/upload/post/local/0/fea343d245c8631a7a4d5f102d1c062f.jpeg"/>
+                                </div>
+                                <div class="title is-over-2 titleHover">鸟中二哈鲸头鹳，又是一只靠实力濒危的笨可爱！#奇妙的动物 #动物世界 #万物皆有灵性 @抖音小助手 </div>
+                            </div>
+                            <div class="more flex">
+                                <div class="more_hot">92.5w</div>
+                                <div class="more_author is-over">美放</div>
+                            </div>
+                        </div>
+                                    </div>
+                    </div>
+    </div>
+<script src="https://cdn2.icnpy.com/webroot/js/web/index.js?v=1.3.831"></script>
+<div class="footer" id="siteFooter">
+    <div class="footer_cont  flex centerContent">
+        <img class="footer_cont_logo" src="https://cdn2.icnpy.com/webroot/img/logo.webp"
+             title="刺鸟配音网"/>
+        <div class="footer_cont_codes flex">
+            <div class="footer_cont_codes_item">
+                <div class="codes"><img src="https://cdn2.icnpy.com/webroot/upload/head/local/20261030/864a2d6956e7271eeea46e9224f07306.png"/></div>
+                <div class="title">客服微信</div>
+                <div class="text">添加客服，解决您的疑问</div>
+            </div>
+            <div class="footer_cont_codes_item">
+                <div class="codes"><img src="https://cdn2.icnpy.com/webroot/img/applet.jpg"/></div>
+                <div class="title">微信小程序</div>
+                <div class="text">扫码快捷体验在线配音</div>
+            </div>
+            <div class="footer_cont_codes_item">
+                <div class="codes"><img src="https://cdn2.icnpy.com/webroot/img/downAppCode.png"/></div>
+                <div class="title">APP下载</div>
+                <div class="text">下载App，体验更优</div>
+            </div>
+        </div>
+        <div class="footer_cont_list">
+            <div class="footer_cont_list_item header">刺鸟产品</div>
+            <a class="footer_cont_list_item" href="https://www.icnpy.com/">刺鸟配音</a>
+            <a class="footer_cont_list_item" target="_blank" href="https://www.ciniaoai.com">刺鸟创客</a>
+            <a class="footer_cont_list_item">AI图文助手</a>
+            <a class="footer_cont_list_item" target="_blank" href="https://www.ciniaotool.com/tools/wordSearch.html">刺鸟查词</a>
+            <a class="footer_cont_list_item">去水印</a>
+        </div>
+        <div class="footer_cont_list">
+            <div class="footer_cont_list_item header">联系我们</div>
+            <a class="footer_cont_list_item">商务电话<br/>180 2543 8697(张女士)</a>
+            <a class="footer_cont_list_item">电子邮箱<br/>894458452@qq.com</a>
+            <a class="footer_cont_list_item">公司地址<br/>湖南省长沙市岳麓区文轩路24号<br/>麓谷企业广场F1栋807室</a>
+        </div>
+    </div>
+    <p class="footer_copyRight"><span>© 2006-2026 长沙后浪网络科技有限公司 All Right Reserved.</span><a
+            href="https://beian.miit.gov.cn/">湘ICP备20015057号</a>
+    </p>
+</div>
+<div class="site_fixed_btnList">
+    <div class="site_fixed_btnList_top cursor-p" id="backTop">
+        <img class="top" src="https://cdn2.icnpy.com/webroot/img/web/fixedTab/backTop.webp"/>
+    </div>
+    <div class="site_fixed_btnList_list">
+        <div class="site_fixed_btnList_list_item cursor-p flex-ac-juc flex-col">
+            <div class="codeWrap">
+                <div class="flex-ac fillContainer flex-col">
+                    <img class="codeWrap_img" src="https://cdn2.icnpy.com/webroot/upload/head/local/20261030/864a2d6956e7271eeea46e9224f07306.png"/>
+                    <div class="codeWrap_text">添加客服，解决您的疑问</div>
+                </div>
+            </div>
+            <img class="img" src="https://cdn2.icnpy.com/webroot/img/web/fixedTab/wechat.webp"/>
+            <div class="title">客服</div>
+        </div>
+        <div class="site_fixed_btnList_list_item cursor-p flex-ac-juc flex-col">
+            <div class="codeWrap">
+                <div class="flex-ac fillContainer flex-col">
+                    <img class="codeWrap_img" src="https://cdn2.icnpy.com/webroot/img/applet.jpg"/>
+                    <div class="codeWrap_text">扫码快捷体验在线配音</div>
+                </div>
+            </div>
+            <img class="img" src="https://cdn2.icnpy.com/webroot/img/web/fixedTab/applet.webp"/>
+            <div class="title">小程序</div>
+        </div>
+        <div class="site_fixed_btnList_list_item cursor-p flex-ac-juc flex-col">
+            <div class="codeWrap">
+                <div class="flex-ac fillContainer flex-col">
+                    <img class="codeWrap_img" src="https://cdn2.icnpy.com/webroot/img/downAppCode.png"/>
+                    <div class="codeWrap_text">下载App，体验更优</div>
+                </div>
+            </div>
+            <img class="img" src="https://cdn2.icnpy.com/webroot/img/web/fixedTab/app.webp"/>
+            <div class="title">APP下载</div>
+        </div>
+    </div>
+</div><script type="text/javascript" src="http://tool.ijurdol.com/webroot/js/stat.js?54&v=1.2"></script><script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?71000f1cdc66f739051b615c96c08867";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script></body>
+</html>

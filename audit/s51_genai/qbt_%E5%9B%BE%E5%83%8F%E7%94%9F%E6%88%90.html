@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="shortcut icon" href="/wp-content/themes/liangziwei/imgnew/favicon.ico">
+        <script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<title>图像生成 &#8211; 量子位</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="alternate" type="application/rss+xml" title="量子位 &raquo; Feed" href="https://www.qbitai.com/feed" />
+<link rel="alternate" type="application/rss+xml" title="量子位 &raquo; 评论 Feed" href="https://www.qbitai.com/comments/feed" />
+<link rel="alternate" type="application/rss+xml" title="量子位 &raquo; 图像生成 标签 Feed" href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90/feed" />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id='wp-block-library-inline-css' type='text/css'>
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style><style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='liangziwei-style-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/style.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style1-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/bootstrap.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style2-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/swiper.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style3-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/font-awesome.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style4-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/base.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style5-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/style.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style6-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/wbshare.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style7-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/zk_style.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='liangziwei-style8-css' href='https://www.qbitai.com/wp-content/themes/liangziwei/css/ai_style.css?ver=6.9' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/jquery.min.js?ver=6.9" id="liangziwei-min-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/popper.min.js?ver=6.9" id="liangziwei-popper-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/bootstrap.min.js?ver=6.9" id="liangziwei-bootstrap-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/bootstrap.offcanvas.js?ver=6.9" id="liangziwei-offcanvas-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/flexible_css.debug.js?ver=6.9" id="liangziwei-css-debug-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/flexible.debug.js?ver=6.9" id="liangziwei-debug-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/swiper.min.js?ver=6.9" id="liangziwei-swiper-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/qrcode.js?ver=6.9" id="liangziwei-qrcode-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/yao.js?ver=6.9" id="liangziwei-yao-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/ScrollPic.js?ver=6.9" id="liangziwei-ScrollPic-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/zktag.js?ver=6.9" id="liangziwei-zktag-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/jquery-1.7.1.min.js?ver=6.9" id="liangziwei-zkai2-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/ai_playBox.js?ver=6.9" id="liangziwei-zkai1-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://www.qbitai.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.qbitai.com/wp-json/wp/v2/tags/659" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.qbitai.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9" />
+<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>    <!--[if IE 8]>
+        <link id="liangziwei-ie7-css" rel="stylesheet" type="text/css" href="https://www.qbitai.com/wp-content/themes/liangziwei/css/ie8_style.css?ver=5.0.13"  media="all"/>
+    <![endif]-->
+    <!--[if IE 9]>
+            <link id="liangziwei-ie8-css" rel="stylesheet" type="text/css" href="https://www.qbitai.com/wp-content/themes/liangziwei/css/ie9_style.css?ver=5.0.13"  media="all"/>
+    <![endif]-->
+    <script type="text/javascript">
+        $("#top_search").click(function(){
+            $("#search").toggle()
+        });
+        $(document).click(function(){
+            $(".weixin_pop").hide();
+        });
+    </script>
+    <style type="text/css">
+        blockquote {
+            margin: 1.4em 0;
+            padding-left: 1em;
+            color: #646464;
+            border-left: 3px solid #D3D3D3;
+            display: block;
+            margin-block-start: 1em;
+            margin-block-end: 1em;
+            margin-inline-start: 40px;
+            margin-inline-end: 40px;
+        }
+    </style>
+
+
+
+    
+</head>
+<body class="body-offcanvas">
+<header class="top">
+    <div class="top_logo">
+        <div class="nav_box">
+                        <button type="button" class="navbar-toggle offcanvas-toggle" data-toggle="offcanvas" data-target="#js-bootstrap-offcanvas" style="float:left;"></button>
+            <nav class="navbar navbar-default navbar-offcanvas navbar-offcanvas-touch navbar-offcanvas-fade" role="navigation" id="js-bootstrap-offcanvas">
+                                    <div class="container-fluid"><ul id="menu-%e9%a1%b6%e9%83%a8%e8%8f%9c%e5%8d%95" class="nav navbar-nav"><li id="menu-item-110" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-110"><a href="http://www.qbitai.com/">首页</a></li>
+<li id="menu-item-107" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-107"><a href="https://www.qbitai.com/category/%e8%b5%84%e8%ae%af">资讯</a></li>
+<li id="menu-item-26804" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26804"><a href="https://www.qbitai.com/category/auto">智能车</a></li>
+<li id="menu-item-110561" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-110561"><a href="https://www.qbitai.com/category/zhiku">智库</a></li>
+<li id="menu-item-17709" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-17709"><a href="https://www.qbitai.com/category/huodong">活动</a></li>
+<li id="menu-item-10902" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10902"><a href="https://www.qbitai.com/meet/meet2026/">MEET大会</a></li>
+<li id="menu-item-53733" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-53733"><a href="https://www.qbitai.com/meet/aigc2026/">AIGC</a></li>
+</ul></div>                            </nav>
+                    </div>
+        <div class="logo"><a href="https://www.qbitai.com/"></a></div>
+        <div class="top_r_icons">
+                        <div class="top_weixin"><a href="javascript:void(0)"class="biaojiwei"><i class="fa fa-weixin"></i></a>
+                                <div class="weixin_pop"style="display:none"id="pophead">
+               <p>扫码关注量子位</p>
+               <img src="/wp-content/uploads/2019/01/qrcode_QbitAI_1.jpg">
+        </div>
+         </div>
+            <div class="top_weibo"><a href="https://weibo.com/qbitai?is_all=1" target="_blank"><i></i></a></div>
+            
+<!--             <div class="top_search">
+                <form role="search" method="get" class="search-form" action="https://www.qbitai.com/" id="search">
+                <label>
+                    <input type="search" class="search-field" placeholder="搜索…" value="" name="s">
+                </label>
+                <button type="submit" class="search-submit"></button>
+                </form>
+            </div> -->
+        </div>
+        <script type="text/javascript">
+        // $('.biaojiwei').click(function(){
+            $('.biaojiwei').click(function(event){
+                event.stopPropagation();
+                $('#pophead').show();
+            })
+            $('.weixin_pop').click(function(){
+                $('.weixin_pop').hide();
+            })
+        // })
+        </script>
+        <div class="share_box">
+        </div>
+    </div>
+    <div class="line"></div>
+</header>
+  <div class="main">
+
+    <div class="content">
+
+                        <h2>图像生成</h2>   
+                <!--列表 start-->
+        <div class="article_list">
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/12/361139.html" target="_blank"><img width="1" height="1" src="https://i.qbitai.com/wp-content/uploads/replace/388d7b3fd6ed1dec74ac50e6f8dc4dac.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/12/361139.html" target="_blank">推特吵架吵出篇论文！谢赛宁团队新作iREPA只要3行代码</a></h4>
+                    <p><p>空间结构驱动表征生成性能</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47850">henry</a></span>
+                                                <span class="time">2025-12-16</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/08/317571.html" target="_blank"><img width="1" height="1" src="https://i.qbitai.com/wp-content/uploads/replace/b4d15c1824422fdd6a2f1bc9fd30fba6.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/08/317571.html" target="_blank">训练时间减半，性能不降反升！腾讯混元开源图像生成高效强化方案MixGRPO</a></h4>
+                    <p><p>一种结合了SDE和ODE采样的新型训练框架</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47847">不圆</a></span>
+                                                <span class="time">2025-08-02</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e5%bc%80%e6%ba%90" rel="tag">开源</a> <a href="https://www.qbitai.com/tag/%e8%85%be%e8%ae%af%e6%b7%b7%e5%85%83" rel="tag">腾讯混元</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/07/308611.html" target="_blank"><img width="424" height="136" src="https://i.qbitai.com/wp-content/uploads/replace/589734c06bec7f1404c5022e21a03774.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://i.qbitai.com/wp-content/uploads/replace/589734c06bec7f1404c5022e21a03774.png 1004w, https://i.qbitai.com/wp-content/uploads/replace/589734c06bec7f1404c5022e21a03774-300x96.png 300w, https://i.qbitai.com/wp-content/uploads/replace/589734c06bec7f1404c5022e21a03774-768x246.png 768w" sizes="(max-width: 424px) 85vw, 424px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/07/308611.html" target="_blank">好玩！AI“穿越”新玩法火了：根据12岁照片生成23岁的你</a></h4>
+                    <p><p>准确不足但实在有趣</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47846">闻乐</a></span>
+                                                <span class="time">2025-07-13</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/chatgpt" rel="tag">ChatGPT</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/07/303458.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/replace/47e83c6cd4af51090040cb76106f6f74-e1751336764843.jpeg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/replace/47e83c6cd4af51090040cb76106f6f74-e1751336764843.jpeg 609w, https://i.qbitai.com/wp-content/uploads/replace/47e83c6cd4af51090040cb76106f6f74-e1751336764843-300x175.jpeg 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/07/303458.html" target="_blank">图像界的DeepSeek！12B参数对标GPT-4o，消费级硬件玩转编辑生成</a></h4>
+                    <p><p>更少的参数，更快的推理</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47845">鹭羽</a></span>
+                                                <span class="time">2025-07-01</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/flux" rel="tag">Flux</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/05/281799.html" target="_blank"><img width="234" height="136" src="https://i.qbitai.com/wp-content/uploads/replace/9f646444056befab1855c5529b84a537-e1747036352684.jpeg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/replace/9f646444056befab1855c5529b84a537-e1747036352684.jpeg 1080w, https://i.qbitai.com/wp-content/uploads/replace/9f646444056befab1855c5529b84a537-e1747036352684-300x175.jpeg 300w, https://i.qbitai.com/wp-content/uploads/replace/9f646444056befab1855c5529b84a537-e1747036352684-768x447.jpeg 768w, https://i.qbitai.com/wp-content/uploads/replace/9f646444056befab1855c5529b84a537-e1747036352684-1024x596.jpeg 1024w" sizes="(max-width: 234px) 85vw, 234px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/05/281799.html" target="_blank">开源全能图像模型媲美GPT-4o！解决扩散模型误差累计问题</a></h4>
+                    <p><p>同时完成图像理解、生成和编辑</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=34">明敏</a></span>
+                                                <span class="time">2025-05-12</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e9%ad%94%e6%90%ad%e7%a4%be%e5%8c%ba" rel="tag">魔搭社区</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/04/276754.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2025/04/WechatIMG33-e1749480525521.jpg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2025/04/WechatIMG33-e1749480525521.jpg 753w, https://i.qbitai.com/wp-content/uploads/2025/04/WechatIMG33-e1749480525521-300x175.jpg 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/04/276754.html" target="_blank">可媲美GPT-4o的开源图像生成框架来了！腾讯联手InstantX解决角色一致性难题</a></h4>
+                    <p><p>保证推理效率和文本可编辑性同时，完美实现角色个性化创作</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47845">鹭羽</a></span>
+                                                <span class="time">2025-04-25</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e8%85%be%e8%ae%af%e6%b7%b7%e5%85%83" rel="tag">腾讯混元</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2025/04/276640.html" target="_blank"><img width="138" height="136" src="https://i.qbitai.com/wp-content/uploads/replace/c23515ae7b755a0cedb3c4ee1f312f5a.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/replace/c23515ae7b755a0cedb3c4ee1f312f5a.png 1057w, https://i.qbitai.com/wp-content/uploads/replace/c23515ae7b755a0cedb3c4ee1f312f5a-300x297.png 300w, https://i.qbitai.com/wp-content/uploads/replace/c23515ae7b755a0cedb3c4ee1f312f5a-768x759.png 768w, https://i.qbitai.com/wp-content/uploads/replace/c23515ae7b755a0cedb3c4ee1f312f5a-1024x1012.png 1024w" sizes="(max-width: 138px) 85vw, 138px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2025/04/276640.html" target="_blank">UniToken：多模态AI的“全能选手”，一次编码搞定图文理解与图像生成！</a></h4>
+                    <p></p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=47846">闻乐</a></span>
+                                                <span class="time">2025-04-25</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e5%a4%9a%e6%a8%a1%e6%80%81" rel="tag">多模态</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2024/08/183575.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2024/08/WX20240825-135159@2x-e1724565155515.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2024/08/WX20240825-135159@2x-e1724565155515.png 531w, https://i.qbitai.com/wp-content/uploads/2024/08/WX20240825-135159@2x-e1724565155515-300x175.png 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2024/08/183575.html" target="_blank">Midjourney地位不稳？AI绘图又一黑马出现，附4款产品一手实测</a></h4>
+                    <p><p>AI圈，再次开卷图像生成。</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=24">白交</a></span>
+                                                <span class="time">2024-08-25</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2023/12/104715.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2023/12/-2-e1702010852917.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2023/12/-2-e1702010852917.png 478w, https://i.qbitai.com/wp-content/uploads/2023/12/-2-e1702010852917-300x175.png 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2023/12/104715.html" target="_blank">何恺明新作：简单框架达成无条件图像生成新SOTA！与MIT合作完成</a></h4>
+                    <p><p>和最好的条件生成方法也可媲美</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2023-12-08</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e4%bd%95%e6%81%ba%e6%98%8e" rel="tag">何恺明</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2023/04/46903.html" target="_blank"><img width="272" height="136" src="https://i.qbitai.com/wp-content/uploads/2023/04/111-1-e1681650292288.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2023/04/111-1-e1681650292288.png 732w, https://i.qbitai.com/wp-content/uploads/2023/04/111-1-e1681650292288-300x150.png 300w" sizes="(max-width: 272px) 85vw, 272px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2023/04/46903.html" target="_blank">OpenAI当红新星宋飏：最新研究获评「终结扩散模型」，16岁上清华</a></h4>
+                    <p><p>对扩散模型也有早期贡献</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=24">白交</a></span>
+                                                <span class="time">2023-04-16</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/openai" rel="tag">OpenAI</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e6%89%a9%e6%95%a3%e6%a8%a1%e5%9e%8b" rel="tag">扩散模型</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2023/01/41666.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2023/01/5fac7655-da3e-4ff9-87c5-84fcb6d9d897-e1675054363309.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2023/01/5fac7655-da3e-4ff9-87c5-84fcb6d9d897-e1675054363309.png 918w, https://i.qbitai.com/wp-content/uploads/2023/01/5fac7655-da3e-4ff9-87c5-84fcb6d9d897-e1675054363309-300x175.png 300w, https://i.qbitai.com/wp-content/uploads/2023/01/5fac7655-da3e-4ff9-87c5-84fcb6d9d897-e1675054363309-768x448.png 768w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2023/01/41666.html" target="_blank">英伟达超快StyleGAN回归，比Stable Diffusion快30多倍，网友：GAN好像只剩下快了</a></h4>
+                    <p><p>“让GAN再次伟大？”</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=27">萧箫</a></span>
+                                                <span class="time">2023-01-30</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/gan" rel="tag">GAN</a> <a href="https://www.qbitai.com/tag/stylegan" rel="tag">stylegan</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2022/11/39264.html" target="_blank"><img width="234" height="136" src="https://i.qbitai.com/wp-content/uploads/2022/11/2022-11-06-14.17.07-e1667715548460.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2022/11/2022-11-06-14.17.07-e1667715548460.png 1096w, https://i.qbitai.com/wp-content/uploads/2022/11/2022-11-06-14.17.07-e1667715548460-300x175.png 300w, https://i.qbitai.com/wp-content/uploads/2022/11/2022-11-06-14.17.07-e1667715548460-768x447.png 768w, https://i.qbitai.com/wp-content/uploads/2022/11/2022-11-06-14.17.07-e1667715548460-1024x596.png 1024w" sizes="(max-width: 234px) 85vw, 234px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2022/11/39264.html" target="_blank">谷歌P图神器来了！不用学不用教，输入一句话，分分钟给结果</a></h4>
+                    <p><p>能变换姿势，还能改构图</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=48">alex</a></span>
+                                                <span class="time">2022-11-06</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e6%89%a9%e6%95%a3%e6%a8%a1%e5%9e%8b" rel="tag">扩散模型</a> <a href="https://www.qbitai.com/tag/%e8%b0%b7%e6%ad%8c" rel="tag">谷歌</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2022/07/36275.html" target="_blank"><img width="294" height="136" src="https://i.qbitai.com/wp-content/uploads/2022/07/-e1658471263182.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2022/07/36275.html" target="_blank">千万别让富坚义博看到这个</a></h4>
+                    <p><p>一句话生成动漫</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=34">明敏</a></span>
+                                                <span class="time">2022-07-22</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/ai%e7%94%bb%e7%94%bb" rel="tag">AI画画</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e6%96%87%e6%9c%ac%e8%bd%ac%e8%a7%86%e9%a2%91" rel="tag">文本转视频</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2022/06/35068.html" target="_blank"><img width="234" height="136" src="https://i.qbitai.com/wp-content/uploads/2022/06/FUNVcAkWUAYJDff-e1654319061177.jpeg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2022/06/FUNVcAkWUAYJDff-e1654319061177.jpeg 906w, https://i.qbitai.com/wp-content/uploads/2022/06/FUNVcAkWUAYJDff-e1654319061177-300x175.jpeg 300w, https://i.qbitai.com/wp-content/uploads/2022/06/FUNVcAkWUAYJDff-e1654319061177-768x447.jpeg 768w" sizes="(max-width: 234px) 85vw, 234px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2022/06/35068.html" target="_blank">DeepMind谷歌研究员力荐：扩散模型效率&#038;生成质量提升窍门，来自StyleGAN原作者</a></h4>
+                    <p><p>“玩扩散模型必看”</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2022-06-04</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e6%89%a9%e6%95%a3%e6%a8%a1%e5%9e%8b" rel="tag">扩散模型</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2022/06/35004.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910.png 1278w, https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910-300x175.png 300w, https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910-768x448.png 768w, https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910-1024x598.png 1024w, https://i.qbitai.com/wp-content/uploads/2022/06/15221654061015_.pic_-e1654062087910-1200x700.png 1200w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2022/06/35004.html" target="_blank">博士意外发现秘密：DALL-E 2自创语言，人看不懂但能生成特定图像，可能会被用来搞事！</a></h4>
+                    <p><p>“Apoploe vesrreaitais”代表鸟类</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2022-06-01</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/dall%c2%b7e" rel="tag">DALL·E</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2022/03/33584.html" target="_blank"><img width="159" height="136" src="https://i.qbitai.com/wp-content/uploads/2022/03/4530ff9fbe90403c869600de26876413-e1647998438870.jpeg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2022/03/33584.html" target="_blank">字节最新文本生成图像AI，训练集里居然没有一张带文字描述的图片？！</a></h4>
+                    <p><p>这是怎么训练出来的？</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2022-03-23</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2021/12/31362.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2021/12/-e1640328390459.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2021/12/31362.html" target="_blank">OpenAI又出了一个文本生成图像模型，参数比DALL·E少85亿，质量却更逼真｜可试玩</a></h4>
+                    <p><p>年初DALL·E，年末GLIDE</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2021-12-24</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/openai" rel="tag">OpenAI</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2021/06/25225.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2021/06/2-e1623657380324.jpg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2021/06/2-e1623657380324.jpg 916w, https://i.qbitai.com/wp-content/uploads/2021/06/2-e1623657380324-300x175.jpg 300w, https://i.qbitai.com/wp-content/uploads/2021/06/2-e1623657380324-768x448.jpg 768w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2021/06/25225.html" target="_blank">视频台词现在不用背也不用配，连对口型都免了</a></h4>
+                    <p><p>图像质量比其他方法更高</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=31">子豪</a></span>
+                                                <span class="time">2021-06-14</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e8%ae%a1%e7%ae%97%e6%9c%ba%e8%a7%86%e8%a7%89" rel="tag">计算机视觉</a> <a href="https://www.qbitai.com/tag/%e9%85%8d%e9%9f%b3" rel="tag">配音</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2021/05/24252.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2021/05/u18661304493419970000fm26gp0-e1621926018433.jpeg" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2021/05/u18661304493419970000fm26gp0-e1621926018433.jpeg 496w, https://i.qbitai.com/wp-content/uploads/2021/05/u18661304493419970000fm26gp0-e1621926018433-300x175.jpeg 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2021/05/24252.html" target="_blank">如果让AI根据文字画「抽象画」，那得成什么样？｜DeepMind新算法</a></h4>
+                    <p></p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=36">丰色</a></span>
+                                                <span class="time">2021-05-25</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/deepmind" rel="tag">DeepMind</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%bc%96%e7%a0%81%e5%99%a8" rel="tag">图像编码器</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                                    <div class="picture_text">
+                <div class="picture"><a href="https://www.qbitai.com/2021/03/22425.html" target="_blank"><img width="233" height="136" src="https://i.qbitai.com/wp-content/uploads/2021/03/image-3-e1616142808573.png" class="attachment-744x136 size-744x136 wp-post-image" alt="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2021/03/image-3-e1616142808573.png 599w, https://i.qbitai.com/wp-content/uploads/2021/03/image-3-e1616142808573-300x175.png 300w" sizes="(max-width: 233px) 85vw, 233px" /></a></div>
+                <div class="text_box">
+                    <h4><a href="https://www.qbitai.com/2021/03/22425.html" target="_blank">无需向量监督的矢量图生成算法，入选CVPR 2021 | 代码开源</a></h4>
+                    <p><p>用栅格图像训练模型，重建保真度更高</p>
+</p>
+                    <div class="info">
+                        <span class="author"><a href="/?author=31">子豪</a></span>
+                                                <span class="time">2021-03-19</span>
+                        <div class="tags_s">
+                                                        <i></i>
+                            <a href="https://www.qbitai.com/tag/%e5%90%91%e9%87%8f%e7%9b%91%e7%9d%a3" rel="tag">向量监督</a> <a href="https://www.qbitai.com/tag/%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" rel="tag">图像生成</a> <a href="https://www.qbitai.com/tag/%e7%9f%a2%e9%87%8f%e5%9b%be" rel="tag">矢量图</a>                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="more_btn">
+                <a href="javascript:void(0);" id="more_news">加载更多</a>
+            </div>
+            <input type="hidden" name="paged" value="1" id="paged">
+        </div>
+    </div>
+    <div class="content_right display_n">
+                <!--热门文章 start-->
+        <div class="yaowen">
+            <h3>热门文章</h3>
+                      <div class="picture_text">
+<a href="https://www.qbitai.com/2026/10/501605.html" target="_blank">
+<div class="picture"><img width="128" height="51" src="https://i.qbitai.com/wp-content/uploads/2026/10/e2984150ec85437b3bdb47545d79cc74.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" 0="" decoding="async" /></div>
+<div class="text_box"><h4>AI算力硬合作，马斯克还是更相信中国制造</h4></div>
+<div class="info">2026-10-04</div>
+</a>
+</div><div class="picture_text">
+<a href="https://www.qbitai.com/2026/10/501451.html" target="_blank">
+<div class="picture"><img width="128" height="78" src="https://i.qbitai.com/wp-content/uploads/2026/10/截屏2026-10-04-08.45.23.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" 0="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2026/10/截屏2026-10-04-08.45.23.png 1076w, https://i.qbitai.com/wp-content/uploads/2026/10/截屏2026-10-04-08.45.23-768x470.png 768w" sizes="(max-width: 128px) 85vw, 128px" /></div>
+<div class="text_box"><h4>GPT-6要“吃掉”3D公司？这家公司不到2年ARR翻百倍，破1亿美元</h4></div>
+<div class="info">2026-10-04</div>
+</a>
+</div><div class="picture_text">
+<a href="https://www.qbitai.com/2026/10/501506.html" target="_blank">
+<div class="picture"><img width="128" height="92" src="https://i.qbitai.com/wp-content/uploads/2026/10/2bd7f0d422ccc3ca5f1af6c019301bb1.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" 0="" decoding="async" srcset="https://i.qbitai.com/wp-content/uploads/2026/10/2bd7f0d422ccc3ca5f1af6c019301bb1.jpeg 1080w, https://i.qbitai.com/wp-content/uploads/2026/10/2bd7f0d422ccc3ca5f1af6c019301bb1-768x552.jpeg 768w" sizes="(max-width: 128px) 85vw, 128px" /></div>
+<div class="text_box"><h4>最火AI岗位FDE：月薪5万，都干这些…</h4></div>
+<div class="info">2026-10-04</div>
+</a>
+</div><div class="picture_text">
+<a href="https://www.qbitai.com/2026/10/501705.html" target="_blank">
+<div class="picture"><img width="99" height="96" src="https://i.qbitai.com/wp-content/uploads/2026/10/142c5d9dbafecd557b203832b4122607.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" 0="" decoding="async" /></div>
+<div class="text_box"><h4>刚刚，Hinton发了首篇RSI论文</h4></div>
+<div class="info">2026-10-05</div>
+</a>
+</div><div class="picture_text">
+<a href="https://www.qbitai.com/2026/10/501700.html" target="_blank">
+<div class="picture"><img width="107" height="96" src="https://i.qbitai.com/wp-content/uploads/2026/10/afa618972ec1fa4f1e3182e80247ee4b.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" 0="" decoding="async" /></div>
+<div class="text_box"><h4>限时28天！OpenAI承诺没新功能就重置，网友：只想要Opus</h4></div>
+<div class="info">2026-10-05</div>
+</a>
+</div>                    </div>
+        <!--热门文章 end-->
+    </div>
+</div>
+<script>
+    var pagenew = parseInt($("#paged").val()) + 1;
+    if(pagenew > 1)
+    {
+        $(".more_btn a").hide();
+        $(".more_btn").append("<p>(●`ω`●)没有更多啦～</p>");
+    }
+    $("#more_news").click(function(){
+        var pagenew = parseInt($("#paged").val()) + 1;
+        $.ajax({
+            async : false,
+            type: "GET",
+            url: "https://www.qbitai.com?tag=%e5%9b%be%e5%83%8f%e7%94%9f%e6%88%90" + "&page=" + pagenew,
+            success:function(data,XMLHttpRequest){
+                if(data){
+                    html = $(data).find(".article_list .picture_text");
+                    for (var i = 0; i < html.length; i++) {
+                        $(".more_btn").before(html[i]);
+                    }
+                    if(pagenew >= 1)
+                    {
+                        $(".more_btn a").hide();
+                        $(".more_btn").append("<p>(●`ω`●)没有更多啦～</p>");
+                    }else{
+                        $("#paged").val(pagenew);
+                    }
+                }
+            }
+        })
+    });
+</script>
+<!--底部版权-->
+<div class="footer">
+	<div class="footer_con">
+        <div class="footer_r">
+        	<ul class="links"><li><a href="/?page_id=99" target="_blank">关于量子位</a></li><li><a href="/?page_id=101" target="_blank">加入我们</a></li><li><a href="/?page_id=103" target="_blank">寻求报道</a></li><li><a href="/?page_id=105" target="_blank">商务合作</a></li></ul>
+            
+            <div class="icon_btns">
+            <!-- <a href="/?page_id=183"target="_blank"><i class="weixin_icon"></i></a> -->
+            <a href="javascript:void(0)" class="footer_weixin"><div class="fa fa-weixin"id="biaojiwei2"><i class="weixin_icon"></i></div>
+    <div class="weixin_pop" id="popfoot" style="display:none">
+       <p>扫码关注量子位</p>
+       <img src="https://www.qbitai.com/wp-content/uploads/2019/01/qrcode_QbitAI_1.jpg">
+    </div>
+</a>
+            <a href="https://weibo.com/qbitai?is_all=1"target="_blank"><i class="weibo_icon"></i></a>
+            <a href="https://www.zhihu.com/org/liang-zi-wei-48/activities"target="_blank"><div class="share_zhihu"></div></a>
+            <a href="https://www.toutiao.com/c/user/53624121633/#mid=1556041376883713"target="_blank"><div class="share_toutiao"></div></a>
+            </div>
+            <script type="text/javascript">
+         $('#biaojiwei2').click(function(event){
+                event.stopPropagation();
+               $('#popfoot').show();
+                })
+             $('#popfoot').click(function(){
+               $('#popfoot').hide();
+                })
+        </script>
+        </div>
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/liangziwei/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" id="liangziwei-script-js-extra">
+/* <![CDATA[ */
+var screenReaderText = {"expand":"\u5c55\u5f00\u5b50\u83dc\u5355","collapse":"\u6298\u53e0\u5b50\u83dc\u5355"};
+//# sourceURL=liangziwei-script-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.qbitai.com/wp-content/themes/liangziwei/js/functions.js?ver=20160816" id="liangziwei-script-js"></script>
+<script type="text/javascript" src="//qzonestyle.gtimg.cn/qzone/qzact/common/share/share.js?ver=6.9" id="wxcs-js"></script>
+	<script id="wxcs-script">
+	WX_Custom_Share = function(){
+		
+		var xhr = null;
+		var url = 'https://www.qbitai.com/wp-admin/admin-ajax.php';
+		var signature_url = window.location.href.split('#')[0];
+		var formData = {
+			action: 'wxcs_get_share_info',
+			type: 'other',
+			id: 'null',
+			signature_url: signature_url
+		};
+		
+		this.init = function(){
+			if( window.XMLHttpRequest ){
+				xhr = new XMLHttpRequest();
+			}
+			else if( window.ActiveXObject ){
+				xhr = new ActiveXObject('Microsoft.XMLHTTP');
+			}
+			
+			get_share_info();
+		}
+		
+		function formatPostData( obj ){
+			
+			var arr = new Array();
+			for (var attr in obj ){
+				arr.push( encodeURIComponent( attr ) + '=' + encodeURIComponent( obj[attr] ) );
+			}
+			
+			return arr.join( '&' );
+		}
+		
+		function get_share_info(){
+			
+			if( xhr == null ) return;
+			
+			xhr.onreadystatechange = function(){
+				if( xhr.readyState == 4 && xhr.status == 200 ){
+					
+					var data = eval('(' + xhr.responseText + ')');
+					
+					if( data == null ){
+						return;
+					}
+					
+					var info = {
+						title: data.title,
+						summary: data.desc,
+						pic: data.img,
+						url: data.url
+					};
+					
+					if( formData.type == 'other' ){
+						info.title = document.title;
+						info.summary = location.href;
+						info.url = location.href;
+					}
+					
+					if( data.use_actual_url == true ){
+						info.url = location.href;
+					}
+
+					if( data.error ){
+						console.error( '自定义微信分享: ', data.error );
+					}
+					else if( data.appid ){
+						info.WXconfig = {
+							swapTitleInWX: data.swapTitleInWX,
+							appId: data.appid,
+							timestamp: data.timestamp,
+							nonceStr: data.nonceStr,
+							signature: data.signature
+						};
+					}
+					
+					setShareInfo( info );
+				}
+			};
+			
+			xhr.open( 'POST', url, true);
+			xhr.setRequestHeader( 'Content-Type', 'application/x-www-form-urlencoded' );
+			xhr.send( formatPostData( formData ) );
+		}
+	}
+	
+	new WX_Custom_Share().init();
+	</script>
+	<script>
+                        (function(){
+                            var bp = document.createElement('script');
+                            var curProtocol = window.location.protocol.split(':')[0];
+                            if (curProtocol === 'https') {
+                                bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+                            }
+                            else {
+                                bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+                            }
+                            var s = document.getElementsByTagName("script")[0];
+                            s.parentNode.insertBefore(bp, s);
+                        })();
+                        </script>        <div class="footer_l">
+        	<div class="footer_logo"><a href="#" target="_blank"></a><span>追踪人工智能新趋势，报道科技行业新突破</span></div>
+            <div class="line3"></div>
+            <!--<p>量子位 QbitAI 版权所有&copy;北京极客伙伴科技有限公司 京ICP备17005886号-1</p>-->
+            <p>量子位 QbitAI 版权所有&copy;北京极客伙伴科技有限公司 <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备17005886号-1</a ></p >
+        </div>
+    </div>
+</div>
+</body>
+</html>

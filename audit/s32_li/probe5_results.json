@@ -1,0 +1,510 @@
+[
+ {
+  "company": "Govee",
+  "kw": "govee",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "VeSync",
+  "kw": "vesync",
+  "http": 200,
+  "cards": 10,
+  "matches": 3,
+  "sample": [
+   [
+    "VeSync",
+    "Social Media Manager",
+    "Tustin, CA"
+   ],
+   [
+    "VeSync",
+    "Creative Services Project Manager",
+    "Tustin, CA"
+   ],
+   [
+    "VeSync",
+    "Director, Growth Marketing",
+    "Tustin, CA"
+   ]
+  ]
+ },
+ {
+  "company": "VAVA",
+  "kw": "vava",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "EVE Energy",
+  "kw": "eve energy",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "JinkoSolar",
+  "kw": "jinkosolar",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Renogy",
+  "kw": "renogy",
+  "http": 429,
+  "cards": 0,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Jackery",
+  "kw": "jackery",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "HeyTea",
+  "kw": "heytea",
+  "http": 200,
+  "cards": 10,
+  "matches": 9,
+  "sample": [
+   [
+    "heytea",
+    "\u6d77\u5916\u57f9\u8bad\u603b\u76d1",
+    "Los Angeles County, CA"
+   ],
+   [
+    "heytea",
+    "Senior Visual Designer",
+    "New York, United States"
+   ],
+   [
+    "heytea",
+    "Regional Store Operations Supervisor",
+    "Philadelphia, PA"
+   ]
+  ]
+ },
+ {
+  "company": "HeyGen",
+  "kw": "heygen",
+  "http": 200,
+  "cards": 10,
+  "matches": 5,
+  "sample": [
+   [
+    "HeyGen",
+    "IT Engineer",
+    "San Francisco, CA"
+   ],
+   [
+    "HeyGen",
+    "Software Engineer, GPU Performance",
+    "Palo Alto, CA"
+   ],
+   [
+    "HeyGen",
+    "Full-Cycle Technical Recruiter",
+    "Palo Alto, CA"
+   ]
+  ]
+ },
+ {
+  "company": "TigerGraph",
+  "kw": "tigergraph",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "TDengine",
+  "kw": "tdengine",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Temu",
+  "kw": "temu",
+  "http": 200,
+  "cards": 10,
+  "matches": 9,
+  "sample": [
+   [
+    "Temu",
+    "Public Relations Manager",
+    "New York City Metropolitan Area"
+   ],
+   [
+    "Temu",
+    "Software Engineer, Payments",
+    "United States"
+   ],
+   [
+    "Temu",
+    "Software Engineer (Data Privacy)",
+    "United States"
+   ]
+  ]
+ },
+ {
+  "company": "UniUni",
+  "kw": "uniuni",
+  "http": 200,
+  "cards": 10,
+  "matches": 3,
+  "sample": [
+   [
+    "UniUni",
+    "Operations Assistant-Mandarin Preferred",
+    "Irving, TX"
+   ],
+   [
+    "UniUni",
+    "Operations Assistant - Medford, Oregon",
+    "Troutdale, OR"
+   ],
+   [
+    "UniUni",
+    "Warehouse EHS Specialist-Mandarin Required",
+    "Irving, TX"
+   ]
+  ]
+ },
+ {
+  "company": "Century Games",
+  "kw": "century games",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "GrubMarket",
+  "kw": "grubmarket",
+  "http": 200,
+  "cards": 10,
+  "matches": 1,
+  "sample": [
+   [
+    "GrubMarket Inc.",
+    "Senior Director, SEC Financial Reporting",
+    "San Francisco Bay Area"
+   ]
+  ]
+ },
+ {
+  "company": "Shokz",
+  "kw": "shokz",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Renpho",
+  "kw": "renpho",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Dreo",
+  "kw": "dreo",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Bluetti",
+  "kw": "bluetti",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Zendure",
+  "kw": "zendure",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Olight",
+  "kw": "olight",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Hollyland",
+  "kw": "hollyland",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Aputure",
+  "kw": "apture",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Zepp Health",
+  "kw": "zepp",
+  "http": 200,
+  "cards": 10,
+  "matches": 1,
+  "sample": [
+   [
+    "Zepp Health",
+    "Industrial Designer",
+    "San Francisco Bay Area"
+   ]
+  ]
+ },
+ {
+  "company": "XREAL",
+  "kw": "xreal",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Anycubic",
+  "kw": "anycubic",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Elegoo",
+  "kw": "elegoo",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Creality",
+  "kw": "creality",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Baseus",
+  "kw": "baseus",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "MINISO",
+  "kw": "miniso",
+  "http": 200,
+  "cards": 10,
+  "matches": 10,
+  "sample": [
+   [
+    "MINISO USA",
+    "Financial Analyst",
+    "West Covina, CA"
+   ],
+   [
+    "MINISO USA",
+    "Assistant Store Manager",
+    "Kansas City, MO"
+   ],
+   [
+    "MINISO USA",
+    "Assistant Store Manager",
+    "Osseo, MN"
+   ]
+  ]
+ },
+ {
+  "company": "Tims China",
+  "kw": "tims",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "XTransfer",
+  "kw": "xtransfer",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "LianLian",
+  "kw": "lianlian",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Skyworth",
+  "kw": "skyworth",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "Otter.ai",
+  "kw": "otter.ai",
+  "http": 200,
+  "cards": 10,
+  "matches": 10,
+  "sample": [
+   [
+    "Otter.ai",
+    "Sales Development Representative",
+    "Phoenix, AZ"
+   ],
+   [
+    "Otter.ai",
+    "Head of Brand &amp; Storytelling",
+    "San Francisco, CA"
+   ],
+   [
+    "Otter.ai",
+    "Growth Marketing Manager, Paid Acquisition",
+    "Mountain View, CA"
+   ]
+  ]
+ },
+ {
+  "company": "BentoML",
+  "kw": "bentoml",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "AFFiNE",
+  "kw": "affine",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "OpusClip",
+  "kw": "opusclip",
+  "http": 200,
+  "cards": 10,
+  "matches": 5,
+  "sample": [
+   [
+    "OpusClip",
+    "Creative Technologist",
+    "Mountain View, CA"
+   ],
+   [
+    "OpusClip",
+    "Senior Product Designer",
+    "Mountain View, CA"
+   ],
+   [
+    "OpusClip",
+    "Data Science Lead",
+    "Mountain View, CA"
+   ]
+  ]
+ },
+ {
+  "company": "Retell AI",
+  "kw": "retell",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "LlamaIndex",
+  "kw": "llamaindex",
+  "http": 200,
+  "cards": 10,
+  "matches": 3,
+  "sample": [
+   [
+    "LlamaIndex",
+    "Head of Engineering",
+    "San Francisco, CA"
+   ],
+   [
+    "LlamaIndex",
+    "Member of Technical Staff, Applied Research",
+    "San Francisco, CA"
+   ],
+   [
+    "LlamaIndex",
+    "Member of Technical Staff, Infrastructure",
+    "San Francisco, CA"
+   ]
+  ]
+ },
+ {
+  "company": "Onyx",
+  "kw": "danswer",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "GPTZero",
+  "kw": "gptzero",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "PixVerse",
+  "kw": "pixverse",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ },
+ {
+  "company": "FinalRound AI",
+  "kw": "finalround",
+  "http": 200,
+  "cards": 10,
+  "matches": 0,
+  "sample": []
+ }
+]

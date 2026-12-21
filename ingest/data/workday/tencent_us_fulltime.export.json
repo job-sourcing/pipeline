@@ -1,18 +1,18 @@
 {
  "label": "tencent_us_fulltime",
- "rows": 43,
- "kept": 43,
+ "rows": 50,
+ "kept": 50,
  "new": 0,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
- "pending": 0,
- "terminal_err": 25,
- "gate_dropped": 195,
+ "pending": 2,
+ "terminal_err": 31,
+ "gate_dropped": 257,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 195,
+ "gate_dropped_new": 257,
  "feed_excluded_state": 4,
- "state_rows": 242,
- "banded": 2,
+ "state_rows": 313,
+ "banded": 3,
  "lca_pools": 42,
- "snapshot": "2026-12-21"
+ "snapshot": "2026-12-16"
 }

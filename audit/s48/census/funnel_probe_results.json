@@ -1,0 +1,2328 @@
+{
+ "task": "S48-C funnel probe results (the 100-slice)",
+ "candidates_file": "/home/z/jsr/repo/audit/s47/census/board_seed_candidates.json",
+ "probed": {
+  "584263": {
+   "company": "BROADWAY MECHANICAL - CONTRACTORS INC",
+   "license_no": "584263",
+   "domain": "broadwaymechanical.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://broadwaymechanical.com/careers/",
+   "direct_apply_contacts": {
+    "email": [
+     "info@broadwaymechanical.com",
+     "jobs@broadwaymechanical.com"
+    ],
+    "tel": [
+     "5107464000"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://broadwaymechanical.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 46035
+    },
+    {
+     "url": "https://broadwaymechanical.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 32972
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://broadwaymechanical.com/careers/",
+    "[apply] email=['info@broadwaymechanical.com', 'jobs@broadwaymechanical.com'] tel=['5107464000']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "broadway"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:23:43Z",
+   "trade": "A",
+   "city": "OAKLAND",
+   "county": "Alameda"
+  },
+  "142219": {
+   "company": "FRANK M BOOTH INC",
+   "license_no": "142219",
+   "domain": "appeal-democrat.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "http://classifieds.appeal-democrat.com/ca/employment/",
+   "direct_apply_contacts": {
+    "email": [
+     "?subject=%5BAppealdemocrat.com%5D%20Yuba%20City%20man%20who%20murdered%20area%20farmer%20denied%20parole&body=https%3A%2F%2Fwww.appeal-democrat.com%2Fnews%2Fyuba-city-man-who-murdered-area-farmer-denied-parole%2Farticle_a0bd4dc9-0e38-41b6-97c1-aee49db1845b.html%3Futm_medium%3Dsocial%26utm_source%3Demail%26utm_campaign%3Duser-share",
+     "info@appealdemocrat.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://appeal-democrat.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 378890
+    },
+    {
+     "url": "http://classifieds.appeal-democrat.com/ca/employment/",
+     "path": "/ca/employment/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 17232
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] http://classifieds.appeal-democrat.com/ca/employment/",
+    "[careers-link] https://appeal-democrat.com/news/yuba-city-native-directs-music-video-that-was-a-full-circle-opportunity/article_87d42c22-5028-11ef-9a60-87b9637dc9c7.html",
+    "[apply] email=['?subject=%5BAppealdemocrat.com%5D%20Yuba%20City%20man%20who%20murdered%20area%20farmer%20denied%20parole&body=https%3A%2F%2Fwww.appeal-democrat.com%2Fnews%2Fyuba-city-man-who-murdered-area-farmer-denied-parole%2Farticle_a0bd4dc9-0e38-41b6-97c1-aee49db1845b.html%3Futm_medium%3Dsocial%26utm_source%3Demail%26utm_campaign%3Duser-share', 'info@appealdemocrat.com'] tel=[]"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": true,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:23:53Z",
+   "trade": "A",
+   "city": "MARYSVILLE",
+   "county": "Yuba"
+  },
+  "143778": {
+   "company": "EXPERTS IN YOUR HOME",
+   "license_no": "143778",
+   "domain": "expertsinyourhome.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "adp"
+   ],
+   "careers_url": "https://expertsinyourhome.com/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "+18883044674",
+     "+15309245564",
+     "+188883044674"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://expertsinyourhome.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 181623
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[ats:adp] lass=\"header_hiring_button\"> <a href=\"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8228cca-82f5-4d61-81a3-6f560013efda&",
+    "[apply] email=[] tel=['+18883044674', '+15309245564']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "experts",
+     "your"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:24:08Z",
+   "trade": "B",
+   "city": "CHICO",
+   "county": "Butte"
+  },
+  "215233": {
+   "company": "ONGARO & SONS",
+   "license_no": "215233",
+   "domain": "sacbee.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://sacbee.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "?subject=See%20the%20crowd%20for%20inaugural%20Halloween%20fly-in%20at%20Sacramento%20Executive%20Airport&amp;body=https://www.sacbee.com/entertainment/living/article317792846.html"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://sacbee.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 143951
+    },
+    {
+     "url": "https://sacbee.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 4191
+    },
+    {
+     "url": "https://sacbee.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 56459
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[careers-link] https://jobs.sacbee.com/",
+    "[careers-link] https://www.sacbee.com/",
+    "[external] https://www.jobcase.com/"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:24:12Z",
+   "trade": "C-10",
+   "city": "PETALUMA",
+   "county": "Sonoma"
+  },
+  "652825": {
+   "company": "ANNING - JOHNSON COMPANY",
+   "license_no": "652825",
+   "domain": "anningjohnson.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "ukg/ultipro"
+   ],
+   "careers_url": "https://anningjohnson.com/careers/construction-management-jobs-for-experienced-hires/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://anningjohnson.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 96612
+    },
+    {
+     "url": "https://anningjohnson.com/careers/construction-management-jobs-for-experienced-hires/",
+     "path": "/careers/construction-management-jobs-for-experienced-hires/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=js_wall",
+     "bytes": 20400
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[ats:ukg/ultipro] <a href=\"https://recruiting2.ultipro.com/ANS1004ANSI/JobBoard/32825356-937f-4c9a-9f67-3952e2757966/?q=&o=postedDateDesc&w=",
+    "[careers-link] https://anningjohnson.com/careers/",
+    "[careers-link] https://anningjohnson.com/careers/construction-and-engineering-internships/",
+    "[external] http://www.anson-careers.com/",
+    "[external] http://anson-careers.com/"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "anning",
+     "johnson"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:24:54Z",
+   "trade": "B",
+   "city": "HAYWARD",
+   "county": "Alameda"
+  },
+  "101981": {
+   "company": "O'KEEFFE'S INC",
+   "license_no": "101981",
+   "domain": "okeeffes.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://okeeffes.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12153
+    },
+    {
+     "url": "https://okeeffes.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12233
+    },
+    {
+     "url": "https://okeeffes.com/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12146
+    },
+    {
+     "url": "https://okeeffes.com/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12149
+    }
+   ],
+   "transport_summary": {
+    "direct": 4,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://okeeffes.com/ (direct, 12153B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "keeffe"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:25:06Z",
+   "trade": "B",
+   "city": "BRISBANE",
+   "county": "San Mateo"
+  },
+  "517925": {
+   "company": "STONECO CONSTRUCTION INC",
+   "license_no": "517925",
+   "domain": "stoneco.net",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://stoneco.net/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://stoneco.net/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 43625
+    },
+    {
+     "url": "https://stoneco.net/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 16038
+    },
+    {
+     "url": "https://stoneco.net/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9115
+    },
+    {
+     "url": "https://stoneco.net/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9115
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[external] https://www.michiganpaving.com/careers/#fl-main-content",
+    "[external] https://jobs.crh.com/"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "stoneco"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:25:21Z",
+   "trade": "A",
+   "city": "SUSANVILLE",
+   "county": "Lassen"
+  },
+  "688058": {
+   "company": "THORSEN'S-NORQUIST INC",
+   "license_no": "688058",
+   "domain": "carrier.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "workday"
+   ],
+   "careers_url": "https://jobs.carrier.com/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://carrier.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 142991
+    },
+    {
+     "url": "https://jobs.carrier.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 59819
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[ats:workday] heck your application's status. Log In",
+    "[careers-link] https://carrier.com/us/en/careers/",
+    "[careers-link] https://jobs.carrier.com/",
+    "[external] http://www.carrierjobs.cn",
+    "[external] https://carrier.wd5.myworkdayjobs.com/jobs/login"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:25:52Z",
+   "trade": "B",
+   "city": "TURLOCK",
+   "county": "Stanislaus"
+  },
+  "849837": {
+   "company": "DESERT CONCEPTS CONSTRUCTION INC A CALIFORNIA CORPORATION",
+   "license_no": "849837",
+   "domain": "plumbregistry.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [
+     "listings@plumbregistry.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://plumbregistry.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 10486
+    },
+    {
+     "url": "https://plumbregistry.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 978
+    },
+    {
+     "url": "https://plumbregistry.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 978
+    },
+    {
+     "url": "https://plumbregistry.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 978
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] https://plumbregistry.com/ (direct, 10486B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:25:58Z",
+   "trade": "A",
+   "city": "INDIO",
+   "county": "Riverside"
+  },
+  "854523": {
+   "company": "HOMESITE SERVICES INC A CALIFORNIA CORPORATION",
+   "license_no": "854523",
+   "domain": "homesiteservices.net",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://homesiteservices.net/careers/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "+19252373050",
+     "+12093237770",
+     "+12093237770"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://homesiteservices.net/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 262657
+    },
+    {
+     "url": "https://homesiteservices.net/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 105304
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://homesiteservices.net/careers/",
+    "[careers-link] https://homesiteservices.net/",
+    "[external] https://homesiteplumbingservices.net/",
+    "[apply] email=[] tel=['+19252373050', '+12093237770']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "homesite"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:26:30Z",
+   "trade": "B",
+   "city": "LIVERMORE",
+   "county": "Alameda"
+  },
+  "1019296": {
+   "company": "ROCK CONSTRUCTION AND CONSULTING INC",
+   "license_no": "1019296",
+   "domain": "bizprofile.net",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://bizprofile.net/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 25234
+    },
+    {
+     "url": "https://bizprofile.net/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 1503
+    },
+    {
+     "url": "https://bizprofile.net/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 1503
+    },
+    {
+     "url": "https://bizprofile.net/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 1503
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 4
+   },
+   "firecrawl_spend": 4,
+   "evidence": [
+    "[root-ok] https://bizprofile.net/ (firecrawl, 25234B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:26:39Z",
+   "trade": "A",
+   "city": "REDWOOD CITY",
+   "county": "San Mateo"
+  },
+  "104881": {
+   "company": "RAYMOND GEORGE M CO",
+   "license_no": "104881",
+   "domain": "familysearch.org",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "http://familysearch.org/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=js_wall",
+     "bytes": 58117
+    },
+    {
+     "url": "http://familysearch.org/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=js_wall",
+     "bytes": 6525
+    },
+    {
+     "url": "http://familysearch.org/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=js_wall",
+     "bytes": 4770
+    },
+    {
+     "url": "http://familysearch.org/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=js_wall",
+     "bytes": 4770
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 4
+   },
+   "firecrawl_spend": 4,
+   "evidence": [
+    "[root-ok] http://familysearch.org/ (firecrawl, 58117B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:27:12Z",
+   "trade": "B",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "1053447": {
+   "company": "ELEGANT CONSTRUCTION INC",
+   "license_no": "1053447",
+   "domain": "elegantcon.com",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://elegantcon.com/",
+   "direct_apply_contacts": {
+    "email": [
+     "info@elegantcon.com",
+     "Bidding@ElegantCon.com"
+    ],
+    "tel": [
+     "9494445161"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://elegantcon.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 30694
+    },
+    {
+     "url": "https://elegantcon.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 41
+    },
+    {
+     "url": "https://elegantcon.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 41
+    },
+    {
+     "url": "https://elegantcon.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 41
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=['info@elegantcon.com', 'Bidding@ElegantCon.com'] tel=['9494445161']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "elegant"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:28:23Z",
+   "trade": "A",
+   "city": "IRVINE",
+   "county": "Orange"
+  },
+  "1133002": {
+   "company": "RCR TRAFFIC SPECIALIST",
+   "license_no": "1133002",
+   "domain": "rcrtraffic.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://rcrtraffic.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "Sales@rcrtraffic.com"
+    ],
+    "tel": [
+     "+16573040008"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://rcrtraffic.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 198334
+    },
+    {
+     "url": "https://rcrtraffic.com/blogs/news/traffic-control-rental-equipment-built-for-real-world-job-sites",
+     "path": "/blogs/news/traffic-control-rental-equipment-built-for-real-world-job-sites",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 171865
+    },
+    {
+     "url": "https://rcrtraffic.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 90779
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://rcrtraffic.com/blogs/news/traffic-control-rental-equipment-built-for-real-world-job-sites",
+    "[careers-link] https://rcrtraffic.com/careers#MainContent",
+    "[apply] email=['Sales@rcrtraffic.com'] tel=['+16573040008']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "traffic"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:28:49Z",
+   "trade": "B",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "114040": {
+   "company": "SOUTHLAND INDUSTRIES",
+   "license_no": "114040",
+   "domain": "southlandind.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://southlandind.com/careers/job-openings",
+   "direct_apply_contacts": {
+    "email": [
+     "recruiting@southlandind.com"
+    ],
+    "tel": [
+     "18006136240"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://southlandind.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 92922
+    },
+    {
+     "url": "https://southlandind.com/careers/job-openings",
+     "path": "/careers/job-openings",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 69768
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://southlandind.com/article/advancing-opportunities-young-engineers-continuing-legacy-david-cj-peters",
+    "[careers-link] https://southlandind.com/careers/careers",
+    "[apply] email=['recruiting@southlandind.com'] tel=['18006136240']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "southland"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:29:06Z",
+   "trade": "B",
+   "city": "GARDEN GROVE",
+   "county": "Orange"
+  },
+  "162382": {
+   "company": "MURRAY COMPANY",
+   "license_no": "162382",
+   "domain": "murraycompany.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "workable"
+   ],
+   "careers_url": "https://murraycompany.com/careers/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://murraycompany.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 151792
+    },
+    {
+     "url": "https://murraycompany.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 128136
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[ats:workable] great compensation and benefits, and a matched 401K retirement plan. Search Jobs",
+    "[careers-link] https://murraycompany.com/careers/",
+    "[external] https://apply.workable.com/murray-company/"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "murray"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:29:12Z",
+   "trade": "A",
+   "city": "CYPRESS",
+   "county": "Orange"
+  },
+  "226767": {
+   "company": "MAGGIORA AND GHILOTTI INC",
+   "license_no": "226767",
+   "domain": "carshipio.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://carshipio.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "+1267-270-2248"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://carshipio.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 51262
+    },
+    {
+     "url": "https://carshipio.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2485
+    },
+    {
+     "url": "https://carshipio.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2485
+    },
+    {
+     "url": "https://carshipio.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2485
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=[] tel=['+1267-270-2248']"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:29:24Z",
+   "trade": "A",
+   "city": "SAN RAFAEL",
+   "county": "Marin"
+  },
+  "262349": {
+   "company": "WEST COAST AIR CONDITIONING COMPANY INC",
+   "license_no": "262349",
+   "domain": "westcoastheatingairsolar.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://westcoastheatingairsolar.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "support@wchacs.com"
+    ],
+    "tel": [
+     "6193494189",
+     "6193494189",
+     "6193494189"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://westcoastheatingairsolar.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 66385
+    },
+    {
+     "url": "https://westcoastheatingairsolar.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 42445
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://westcoastheatingairsolar.com/careers",
+    "[apply] email=['support@wchacs.com'] tel=['6193494189', '6193494189']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "coast"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:30:00Z",
+   "trade": "A",
+   "city": "EL CAJON",
+   "county": "San Diego"
+  },
+  "268688": {
+   "company": "SUTTLES PLUMBING & MECHANICAL CORP",
+   "license_no": "268688",
+   "domain": "suttlesplumbing.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "bamboohr"
+   ],
+   "careers_url": "https://suttlesplumbing.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "bid@suttlesplumbing.com",
+     "marketing@suttlesplumbing.com"
+    ],
+    "tel": [
+     "8187189779"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://suttlesplumbing.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 229926
+    },
+    {
+     "url": "https://suttlesplumbing.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 402575
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[ats:bamboohr] \"buttonLink\": \"https://suttlesplumbing.bamboohr.com/careers/25\"",
+    "[careers-link] https://suttlesplumbing.com/careers",
+    "[careers-link] https://suttlesplumbing.com/careers/#apply",
+    "[external] https://suttlesplumbing.bamboohr.com/careers/25",
+    "[external] https://suttlesplumbing.bamboohr.com/careers/24",
+    "[apply] email=['bid@suttlesplumbing.com', 'marketing@suttlesplumbing.com'] tel=['8187189779']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "suttles"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:30:09Z",
+   "trade": "B",
+   "city": "SIMI VALLEY",
+   "county": "Ventura"
+  },
+  "299880": {
+   "company": "ALBANESE JOSEPH J INC",
+   "license_no": "299880",
+   "domain": "jjalbanese.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.jjalbanese.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@alliedconcretemt.com",
+     "info@jjalbanese.com",
+     "Info@starchconcrete.com"
+    ],
+    "tel": [
+     "408.727.5700",
+     "406.404.8840",
+     "208.370.3530"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://jjalbanese.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 1669673
+    },
+    {
+     "url": "https://www.jjalbanese.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 994024
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.jjalbanese.com/careers",
+    "[careers-link] https://www.jjalbanese.com/careerstories",
+    "[apply] email=['info@alliedconcretemt.com', 'info@jjalbanese.com'] tel=['408.727.5700', '406.404.8840']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "albanese",
+     "joseph"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:30:17Z",
+   "trade": "A",
+   "city": "SANTA CLARA",
+   "county": "Santa Clara"
+  },
+  "329632": {
+   "company": "BENICIA PLUMBING INC",
+   "license_no": "329632",
+   "domain": "beniciaplumbers.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://beniciaplumbers.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 11816
+    },
+    {
+     "url": "https://beniciaplumbers.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 11816
+    },
+    {
+     "url": "https://beniciaplumbers.com/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 11816
+    },
+    {
+     "url": "https://beniciaplumbers.com/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 11816
+    }
+   ],
+   "transport_summary": {
+    "direct": 4,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://beniciaplumbers.com/ (direct, 11816B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:30:27Z",
+   "trade": "A",
+   "city": "BENICIA",
+   "county": "Solano"
+  },
+  "336095": {
+   "company": "DALEY'S DRYWALL AND TAPING INC",
+   "license_no": "336095",
+   "domain": "daleysdrywall.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://daleysdrywall.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@daleysdrywall.com"
+    ],
+    "tel": [
+     "408-374-7626",
+     "408-374-7626"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://daleysdrywall.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 173827
+    },
+    {
+     "url": "https://daleysdrywall.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 12506
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://daleysdrywall.com/careers#",
+    "[careers-link] https://daleysdrywall.com/careers#genesis-content",
+    "[apply] email=['info@daleysdrywall.com'] tel=['408-374-7626', '408-374-7626']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "daley",
+     "drywall",
+     "taping"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:30:42Z",
+   "trade": "B",
+   "city": "CAMPBELL",
+   "county": "Santa Clara"
+  },
+  "411173": {
+   "company": "MCCARTHY BUILDING COMPANIES INC",
+   "license_no": "411173",
+   "domain": "scenethink.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://scenethink.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 28732
+    },
+    {
+     "url": "https://scenethink.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 6335
+    },
+    {
+     "url": "https://scenethink.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 6335
+    },
+    {
+     "url": "https://scenethink.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 6335
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] https://scenethink.com/ (direct, 28732B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:30:58Z",
+   "trade": "A",
+   "city": "NEWPORT BEACH",
+   "county": "Orange"
+  },
+  "492862": {
+   "company": "MARINA LANDSCAPE INC",
+   "license_no": "492862",
+   "domain": "cityofmarina.org",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://cityofmarina.org/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://cityofmarina.org/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=conn_fail(https+http); ",
+     "bytes": 11609
+    },
+    {
+     "url": "https://cityofmarina.org/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=direct_fail:Timeout",
+     "bytes": 27663
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://cityofmarina.org/careers#contentarea"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:31:28Z",
+   "trade": "A",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "572986": {
+   "company": "FREDRICK TOWERS INC",
+   "license_no": "572986",
+   "domain": "fredrickconstruction.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "http://fredrickconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 39343
+    },
+    {
+     "url": "http://fredrickconstruction.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 199
+    },
+    {
+     "url": "http://fredrickconstruction.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 199
+    },
+    {
+     "url": "http://fredrickconstruction.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "fc_fail:http500",
+     "http_code": null,
+     "note": "direct=error_http404; fleet status http500",
+     "bytes": 0
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[root-ok] http://fredrickconstruction.com/ (direct, 39343B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "fredrick"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:33:04Z",
+   "trade": "A",
+   "city": "LA CRESCENTA",
+   "county": "Los Angeles"
+  },
+  "591767": {
+   "company": "CARAWAY CONSTRUCTION INC",
+   "license_no": "591767",
+   "domain": "carawayconstruction.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://carawayconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7188
+    },
+    {
+     "url": "https://carawayconstruction.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7130
+    },
+    {
+     "url": "https://carawayconstruction.com/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7232
+    },
+    {
+     "url": "https://carawayconstruction.com/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7261
+    }
+   ],
+   "transport_summary": {
+    "direct": 4,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://carawayconstruction.com/ (direct, 7188B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "caraway"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:33:39Z",
+   "trade": "A",
+   "city": "TRONA",
+   "county": "San Bernardino"
+  },
+  "623379": {
+   "company": "WESTERN METAL BUILDINGS",
+   "license_no": "623379",
+   "domain": "metalbuildingoutlet.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://metalbuildingoutlet.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://metalbuildingoutlet.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 95558
+    },
+    {
+     "url": "https://metalbuildingoutlet.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 5050
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.metalbuildingoutlet.com/careers#top"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "metal",
+     "buildings"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:33:53Z",
+   "trade": "B",
+   "city": "OAKDALE",
+   "county": "Stanislaus"
+  },
+  "632667": {
+   "company": "DIEDE CONSTRUCTION INC",
+   "license_no": "632667",
+   "domain": "diedeconstruction.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.diedeconstruction.com/employment/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://diedeconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 73085
+    },
+    {
+     "url": "https://www.diedeconstruction.com/employment/",
+     "path": "/employment/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 133867
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.diedeconstruction.com/employment/",
+    "[careers-link] https://diedeconstruction.com/employment/"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "diede"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:34:13Z",
+   "trade": "A",
+   "city": "WOODBRIDGE",
+   "county": "San Joaquin"
+  },
+  "714569": {
+   "company": "YANCEY HOME IMPROVEMENTS INC",
+   "license_no": "714569",
+   "domain": "yanceyhomeimprovements.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://yanceyhomeimprovements.com/about/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "(916) 848-6624",
+     "9165734272",
+     "9165734272"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://yanceyhomeimprovements.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 1935316
+    },
+    {
+     "url": "https://yanceyhomeimprovements.com/about/careers",
+     "path": "/about/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 1343953
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://yanceyhomeimprovements.com/about/careers",
+    "[apply] email=[] tel=['(916) 848-6624', '9165734272']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "yancey"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:34:22Z",
+   "trade": "B",
+   "city": "SACRAMENTO",
+   "county": "Sacramento"
+  },
+  "746742": {
+   "company": "ALL VALLEY HOUSING SERVICES INC",
+   "license_no": "746742",
+   "domain": "brokersnapshot.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://brokersnapshot.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 46344
+    },
+    {
+     "url": "https://brokersnapshot.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2052
+    },
+    {
+     "url": "https://brokersnapshot.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2052
+    },
+    {
+     "url": "https://brokersnapshot.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 2052
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] https://brokersnapshot.com/ (direct, 46344B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:34:32Z",
+   "trade": "A",
+   "city": "TULARE",
+   "county": "Tulare"
+  },
+  "769921": {
+   "company": "BROWNCO CONSTRUCTION COMPANY INC",
+   "license_no": "769921",
+   "domain": "browncoinc.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://browncoinc.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "brownco@browncoinc.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://browncoinc.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 77983
+    },
+    {
+     "url": "https://browncoinc.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 20014
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.browncoinc.com/careers#ajax-content-wrap",
+    "[careers-link] https://www.browncoinc.com/careers#",
+    "[apply] email=['brownco@browncoinc.com'] tel=[]"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "brownco"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:35:01Z",
+   "trade": "A",
+   "city": "ANAHEIM",
+   "county": "Orange"
+  },
+  "853669": {
+   "company": "AMERICA'S DREAM HOMEWORKS",
+   "license_no": "853669",
+   "domain": "dreamhomeworks.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.dreamhomeworks.com/careers/",
+   "direct_apply_contacts": {
+    "email": [
+     "{{contact_email}}\\",
+     "contact@dreamhomeworks.com",
+     "adhpnw@dreamhomeworks.com"
+    ],
+    "tel": [
+     "+19167019660",
+     "+19167019660"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://dreamhomeworks.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 926067
+    },
+    {
+     "url": "https://www.dreamhomeworks.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 447773
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.dreamhomeworks.com/careers/",
+    "[careers-link] https://www.dreamhomeworks.com/cities/opportunity-wa/",
+    "[apply] email=['{{contact_email}}\\\\', 'contact@dreamhomeworks.com'] tel=['+19167019660', '+19167019660']"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "america",
+     "dream",
+     "homeworks"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:35:28Z",
+   "trade": "B",
+   "city": "NORTH HIGHLANDS",
+   "county": "Sacramento"
+  },
+  "857561": {
+   "company": "BAJA PACIFIC",
+   "license_no": "857561",
+   "domain": "dbesource.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": "https://dbesource.com/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://dbesource.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http429",
+     "bytes": 38555
+    },
+    {
+     "url": "https://dbesource.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http429",
+     "bytes": 1598
+    },
+    {
+     "url": "https://dbesource.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http429",
+     "bytes": 1598
+    },
+    {
+     "url": "https://dbesource.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http429",
+     "bytes": 1598
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 4
+   },
+   "firecrawl_spend": 4,
+   "evidence": [
+    "[root-ok] https://dbesource.com/ (firecrawl, 38555B, no markers)"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:35:38Z",
+   "trade": "A",
+   "city": "SAN MARCOS",
+   "county": "San Diego"
+  },
+  "88": {
+   "company": "GRIFFITH COMPANY",
+   "license_no": "88",
+   "domain": "griffithcompany.net",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://griffithcompany.net/careers/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://griffithcompany.net/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 199684
+    },
+    {
+     "url": "https://griffithcompany.net/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 153741
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://griffithcompany.net/careers/",
+    "[external] https://griffithcareers.applytojob.com/apply"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "griffith"
+    ],
+    "city_hit": true,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:36:11Z",
+   "trade": "A",
+   "city": "BREA",
+   "county": "Orange"
+  },
+  "901392": {
+   "company": "VORTEX CONSTRUCTION",
+   "license_no": "901392",
+   "domain": "vortexconcrete.com",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://vortexconcrete.com/",
+   "direct_apply_contacts": {
+    "email": [
+     "info@vortexconstructiontx.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://vortexconcrete.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 1002661
+    },
+    {
+     "url": "https://vortexconcrete.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 592
+    },
+    {
+     "url": "https://vortexconcrete.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 592
+    },
+    {
+     "url": "https://vortexconcrete.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http400",
+     "bytes": 610
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=['info@vortexconstructiontx.com'] tel=[]"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "vortex"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:36:18Z",
+   "trade": "A",
+   "city": "BAKERSFIELD",
+   "county": "Kern"
+  },
+  "91594": {
+   "company": "ANDERSON ROWE & BUCKLEY INC",
+   "license_no": "91594",
+   "domain": "atriam.ai",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://atriam.ai/",
+   "direct_apply_contacts": {
+    "email": [
+     "help@atriam.ai",
+     "help@atriam.ai\\"
+    ],
+    "tel": [
+     "+18582152499",
+     "+18582152499"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://atriam.ai/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 132997
+    },
+    {
+     "url": "https://atriam.ai/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 8473
+    },
+    {
+     "url": "https://atriam.ai/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 52365
+    },
+    {
+     "url": "https://atriam.ai/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 52365
+    }
+   ],
+   "transport_summary": {
+    "direct": 3,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[apply] email=['help@atriam.ai', 'help@atriam.ai\\\\'] tel=['+18582152499', '+18582152499']"
+   ],
+   "identity": {
+    "name_tokens_hit": [],
+    "city_hit": false,
+    "identity_matched": false
+   },
+   "probed_at": "2026-10-27T23:36:51Z",
+   "trade": "C-16",
+   "city": "SAN FRANCISCO",
+   "county": "San Francisco"
+  },
+  "928463": {
+   "company": "DIEDE HOMES INC",
+   "license_no": "928463",
+   "domain": "diedeconstruction.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.diedeconstruction.com/employment/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://diedeconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 73085
+    },
+    {
+     "url": "https://www.diedeconstruction.com/employment/",
+     "path": "/employment/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 133867
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.diedeconstruction.com/employment/",
+    "[careers-link] https://diedeconstruction.com/employment/"
+   ],
+   "identity": {
+    "name_tokens_hit": [
+     "diede"
+    ],
+    "city_hit": false,
+    "identity_matched": true
+   },
+   "probed_at": "2026-10-27T23:37:20Z",
+   "trade": "A",
+   "city": "WOODBRIDGE",
+   "county": "San Joaquin",
+   "domain_shared_with": "632667"
+  }
+ },
+ "order": [
+  "584263",
+  "142219",
+  "143778",
+  "215233",
+  "652825",
+  "101981",
+  "517925",
+  "688058",
+  "849837",
+  "854523",
+  "1019296",
+  "104881",
+  "1053447",
+  "1133002",
+  "114040",
+  "162382",
+  "226767",
+  "262349",
+  "268688",
+  "299880",
+  "329632",
+  "336095",
+  "411173",
+  "492862",
+  "572986",
+  "591767",
+  "623379",
+  "632667",
+  "714569",
+  "746742",
+  "769921",
+  "853669",
+  "857561",
+  "88",
+  "901392",
+  "91594",
+  "928463"
+ ],
+ "firecrawl_spend_est": 49,
+ "updated_at": "2026-10-27T23:37:20Z"
+}

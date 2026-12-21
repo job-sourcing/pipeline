@@ -1,0 +1,1849 @@
+{
+ "task": "S48-C board probe (34-candidate queue)",
+ "candidates_file": "/home/z/jsr/repo/audit/s47/census/board_seed_candidates.json",
+ "probed": {
+  "494277": {
+   "company": "REYES ENGINEERING CORP",
+   "license_no": "494277",
+   "domain": "reyeselectric.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://reyeselectric.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@reyeselectric.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://reyeselectric.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 115013
+    },
+    {
+     "url": "https://reyeselectric.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 16068
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://www.reyeselectric.com/careers#"
+   ],
+   "probed_at": "2026-10-27T22:42:08Z"
+  },
+  "1042456": {
+   "company": "KLEIN CONSTRUCTION INC",
+   "license_no": "1042456",
+   "domain": "kolinkleinconstruction.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://kolinkleinconstruction.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "(310) 384-5922",
+     "(310) 384-5922",
+     "(310) 384-5922"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://kolinkleinconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 118586
+    },
+    {
+     "url": "https://kolinkleinconstruction.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 26169
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://www.kolinkleinconstruction.com/careers#",
+    "[apply] email=[] tel=['(310) 384-5922', '(310) 384-5922']"
+   ],
+   "probed_at": "2026-10-27T22:42:38Z"
+  },
+  "1042403": {
+   "company": "ACCO-WILSON, INC",
+   "license_no": "1042403",
+   "domain": "accoes.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.accoes.com/career-paths/",
+   "direct_apply_contacts": {
+    "email": [
+     "HRSupport@accoes.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://accoes.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 43674
+    },
+    {
+     "url": "https://www.accoes.com/career-paths/",
+     "path": "/career-paths/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 56509
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.accoes.com/careers/",
+    "[careers-link] https://www.accoes.com/career-paths/",
+    "[external] https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?mode=location",
+    "[apply] email=['HRSupport@accoes.com'] tel=[]"
+   ],
+   "probed_at": "2026-10-27T22:46:10Z",
+   "trade": "C-20",
+   "city": "PASADENA",
+   "county": "Los Angeles"
+  },
+  "950443": {
+   "company": "GEO H WILSON MECHANICAL CONTRACTORS",
+   "license_no": "950443",
+   "domain": "geohwilson.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://geohwilson.com/careers/",
+   "direct_apply_contacts": {
+    "email": [
+     "HRSupport@accoes.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://geohwilson.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 31597
+    },
+    {
+     "url": "https://geohwilson.com/careers/",
+     "path": "/careers/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 29842
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://geohwilson.com/careers/",
+    "[careers-link] https://geohwilson.com/careers/#call-cta-pop",
+    "[external] http://www.accoes.com/careers",
+    "[external] https://www.accoes.com/careers/benefits/",
+    "[apply] email=['HRSupport@accoes.com'] tel=[]"
+   ],
+   "probed_at": "2026-10-27T22:46:17Z",
+   "trade": "C-20",
+   "city": "PASADENA",
+   "county": "Los Angeles"
+  },
+  "120696": {
+   "company": "ACCO ENGINEERED SYSTEMS",
+   "license_no": "120696",
+   "domain": "accoes.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.accoes.com/career-paths/",
+   "direct_apply_contacts": {
+    "email": [
+     "HRSupport@accoes.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://accoes.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 43674
+    },
+    {
+     "url": "https://www.accoes.com/career-paths/",
+     "path": "/career-paths/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 56509
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.accoes.com/careers/",
+    "[careers-link] https://www.accoes.com/career-paths/",
+    "[external] https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?mode=location",
+    "[apply] email=['HRSupport@accoes.com'] tel=[]"
+   ],
+   "probed_at": "2026-10-27T22:46:24Z",
+   "trade": "C-20",
+   "city": "PASADENA",
+   "county": "Los Angeles",
+   "domain_shared_with": "1042403"
+  },
+  "460213": {
+   "company": "UNIVERSITY MECHANICAL & ENGINEERING CONTRACTORS INC",
+   "license_no": "460213",
+   "domain": "umec-ca.com",
+   "verdict": "ats_board",
+   "ats_detected": [
+    "icims"
+   ],
+   "careers_url": "https://umec-ca.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "6199562500"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://umec-ca.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 30156
+    },
+    {
+     "url": "https://umec-ca.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 34723
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[ats:icims] . Find Your Career.",
+    "[careers-link] https://umec-ca.com/careers",
+    "[careers-link] https://umec-ca.com/projects",
+    "[external] https://careers-emcorgroup.icims.com/jobs/search?ss=1&amp;searchKeyword=%23umecca",
+    "[apply] email=[] tel=['6199562500']"
+   ],
+   "probed_at": "2026-10-27T22:46:24Z",
+   "trade": "C-20",
+   "city": "EL CAJON",
+   "county": "San Diego"
+  },
+  "967347": {
+   "company": "SOUTHWEST CONSTRUCTION SERVICES INC",
+   "license_no": "967347",
+   "domain": "swcs-inc.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://swcs-inc.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@swcs-inc.com",
+     "info@swcs-inc.com\\"
+    ],
+    "tel": [
+     "+16192589944",
+     "+16192589944",
+     "+16192589944"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://swcs-inc.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 161903
+    },
+    {
+     "url": "https://swcs-inc.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 60547
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://swcs-inc.com/careers",
+    "[apply] email=['info@swcs-inc.com', 'info@swcs-inc.com\\\\'] tel=['+16192589944', '+16192589944']"
+   ],
+   "probed_at": "2026-10-27T22:46:31Z",
+   "trade": "C-20",
+   "city": "LAKESIDE",
+   "county": "San Diego"
+  },
+  "290497": {
+   "company": "ECO SERVICES",
+   "license_no": "290497",
+   "domain": "ecoserviceca.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://ecoserviceca.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "user@domain.com",
+     "info@americanecoservices.com"
+    ],
+    "tel": [
+     "5555555555",
+     "5555555555",
+     "(805) 931-5900"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://ecoserviceca.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 121245
+    },
+    {
+     "url": "https://ecoserviceca.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 124123
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://ecoserviceca.com/careers",
+    "[apply] email=['user@domain.com', 'info@americanecoservices.com'] tel=['5555555555', '5555555555']"
+   ],
+   "probed_at": "2026-10-27T22:46:35Z",
+   "trade": "C-20",
+   "city": "SAN DIEGO",
+   "county": "San Diego"
+  },
+  "477564": {
+   "company": "MERZ CONSTRUCTION INC",
+   "license_no": "477564",
+   "domain": "merzcon.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://merzcon.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@merzcon.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://merzcon.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 27722
+    },
+    {
+     "url": "https://merzcon.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 4657
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://merzcon.com/careers#navigation",
+    "[apply] email=['info@merzcon.com'] tel=[]"
+   ],
+   "probed_at": "2026-10-27T22:46:38Z",
+   "trade": "C-20",
+   "city": "SAN DIEGO",
+   "county": "San Diego"
+  },
+  "825022": {
+   "company": "HORIZONS CONSTRUCTION COMPANY INTERNATIONAL INC",
+   "license_no": "825022",
+   "domain": "horizonscci.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://horizonscci.com/careers/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://horizonscci.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 147091
+    },
+    {
+     "url": "https://horizonscci.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 139132
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://horizonscci.com/careers/"
+   ],
+   "probed_at": "2026-10-27T22:46:48Z",
+   "trade": "C-20",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "738568": {
+   "company": "ORANGE COUNTY SANDBAGGER",
+   "license_no": "738568",
+   "domain": "ocsandbagger.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://ocsandbagger.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 4663
+    },
+    {
+     "url": "https://ocsandbagger.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "fc_fail:http500",
+     "http_code": null,
+     "note": "direct=error_http404; fleet status http500",
+     "bytes": 0
+    },
+    {
+     "url": "https://ocsandbagger.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "fc_fail:http500",
+     "http_code": null,
+     "note": "direct=error_http404; fleet status http500",
+     "bytes": 0
+    },
+    {
+     "url": "https://ocsandbagger.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "fc_fail:http500",
+     "http_code": null,
+     "note": "direct=error_http404; fleet status http500",
+     "bytes": 0
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://ocsandbagger.com/ (direct, 4663B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:47:16Z",
+   "trade": "C-20",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "311454": {
+   "company": "AIRCO MECHANICAL INC",
+   "license_no": "311454",
+   "domain": "aircomech.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://aircomech.com/careers/",
+   "direct_apply_contacts": {
+    "email": [
+     "info@aircomech.com",
+     "service@aircomech.com"
+    ],
+    "tel": [
+     "9163814523",
+     "4153912516",
+     "9163814523"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://aircomech.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 168056
+    },
+    {
+     "url": "https://aircomech.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 122854
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://aircomech.com/careers/",
+    "[careers-link] https://aircomech.com/employment-application-online/",
+    "[apply] email=['info@aircomech.com', 'service@aircomech.com'] tel=['9163814523', '4153912516']"
+   ],
+   "probed_at": "2026-10-27T22:47:36Z",
+   "trade": "C-20",
+   "city": "SACRAMENTO",
+   "county": "Sacramento"
+  },
+  "178385": {
+   "company": "LAWSON MECHANICAL CONTRACTORS",
+   "license_no": "178385",
+   "domain": "lawsonmechanical.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://lawsonmechanical.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://lawsonmechanical.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 42018
+    },
+    {
+     "url": "https://lawsonmechanical.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 7960
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.lawsonmechanical.com/careers#genesis-content"
+   ],
+   "probed_at": "2026-10-27T22:47:41Z",
+   "trade": "C-20",
+   "city": "SACRAMENTO",
+   "county": "Sacramento"
+  },
+  "365598": {
+   "company": "EFFICIENT ENERGY SOLUTIONS INC",
+   "license_no": "365598",
+   "domain": "eesolutionsinc.net",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://eesolutionsinc.net/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": [
+     "+19168042243",
+     "916-804-2243"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://eesolutionsinc.net/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 181470
+    },
+    {
+     "url": "https://eesolutionsinc.net/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 861
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://eesolutionsinc.net/careers#content",
+    "[apply] email=[] tel=['+19168042243', '916-804-2243']"
+   ],
+   "probed_at": "2026-10-27T22:47:57Z",
+   "trade": "C-20",
+   "city": "SACRAMENTO",
+   "county": "Sacramento"
+  },
+  "419626": {
+   "company": "SPEC CONSTRUCTION CO INC",
+   "license_no": "419626",
+   "domain": "specconstructionco.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://specconstructionco.com/careers/",
+   "direct_apply_contacts": {
+    "email": [
+     "INFO@SPECCONSTRUCTIONCO.COM"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://specconstructionco.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 213637
+    },
+    {
+     "url": "https://specconstructionco.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 208661
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://specconstructionco.com/careers/",
+    "[careers-link] https://specconstructionco.com/job/construction-project-manager/",
+    "[apply] email=['INFO@SPECCONSTRUCTIONCO.COM'] tel=[]"
+   ],
+   "probed_at": "2026-10-27T22:48:07Z",
+   "trade": "C-20",
+   "city": "ONTARIO",
+   "county": "San Bernardino"
+  },
+  "866797": {
+   "company": "U S T TESTING SERVICES INC",
+   "license_no": "866797",
+   "domain": "ustts.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://ustts.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://ustts.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=conn_fail(https+http); ",
+     "bytes": 17275
+    },
+    {
+     "url": "https://ustts.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=direct_fail:Timeout",
+     "bytes": 2595
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://www.ustts.com/careers#content"
+   ],
+   "probed_at": "2026-10-27T22:49:12Z",
+   "trade": "C-20",
+   "city": "CONCORD",
+   "county": "Contra Costa"
+  },
+  "834679": {
+   "company": "STRATEGIC MECHANICAL INC",
+   "license_no": "834679",
+   "domain": "strategicmechanical.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://strategicmechanical.com/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://strategicmechanical.com/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 41241
+    },
+    {
+     "url": "https://strategicmechanical.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=blocked_http403",
+     "bytes": 17484
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://strategicmechanical.com/careers#page"
+   ],
+   "probed_at": "2026-10-27T22:50:14Z",
+   "trade": "C-20",
+   "city": "FRESNO",
+   "county": "Fresno"
+  },
+  "490382": {
+   "company": "AMTEK CONSTRUCTION",
+   "license_no": "490382",
+   "domain": "amtekconstruction.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://amtekconstruction.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@amtekconstruction.com"
+    ],
+    "tel": [
+     "(562) 414-6852",
+     "(562) 414-6852",
+     "(562) 414-6852"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://amtekconstruction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 269403
+    },
+    {
+     "url": "https://amtekconstruction.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 5250
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://amtekconstruction.com/careers#top",
+    "[apply] email=['info@amtekconstruction.com'] tel=['(562) 414-6852', '(562) 414-6852']"
+   ],
+   "probed_at": "2026-10-27T22:51:51Z",
+   "trade": "C-36",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "896113": {
+   "company": "SANZ CONSTRUCTION INC",
+   "license_no": "896113",
+   "domain": "sanzconstructioninc.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://sanzconstructioninc.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "sanzconstruction@gmail.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://sanzconstructioninc.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 129805
+    },
+    {
+     "url": "https://sanzconstructioninc.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 3166
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://sanzconstructioninc.com/careers#content",
+    "[careers-link] https://sanzconstructioninc.com/careers#"
+   ],
+   "probed_at": "2026-10-27T22:52:03Z",
+   "trade": "D-*",
+   "city": "ALHAMBRA",
+   "county": "Los Angeles"
+  },
+  "246274": {
+   "company": "MARTIN BROS/MARCOWALL INC",
+   "license_no": "246274",
+   "domain": "martinbros.net",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://martinbros.net/careers",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://martinbros.net/",
+     "path": "/",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=conn_fail(https+http); ",
+     "bytes": 17296
+    },
+    {
+     "url": "https://martinbros.net/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=direct_fail:Timeout",
+     "bytes": 9892
+    }
+   ],
+   "transport_summary": {
+    "direct": 0,
+    "firecrawl": 2
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[careers-link] https://jobline.martinbros.net/login"
+   ],
+   "probed_at": "2026-10-27T22:52:13Z",
+   "trade": "D-*",
+   "city": "GARDENA",
+   "county": "Los Angeles"
+  },
+  "657790": {
+   "company": "MNG ENGINEERING & MAINTENANCE INC",
+   "license_no": "657790",
+   "domain": "mngdoors.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.mngdoors.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@mngdoors.com?subject=Inquiry",
+     "c183baa23371454f99f417f6616b724d@sentry.wixpress.com",
+     "18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com"
+    ],
+    "tel": [
+     "(562) 802-0882",
+     "562-802-0882",
+     "562-802-0882"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://mngdoors.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 740968
+    },
+    {
+     "url": "https://www.mngdoors.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 746076
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.mngdoors.com/contact",
+    "[careers-link] https://www.mngdoors.com/careers",
+    "[apply] email=['info@mngdoors.com?subject=Inquiry', 'c183baa23371454f99f417f6616b724d@sentry.wixpress.com'] tel=['(562) 802-0882', '562-802-0882']"
+   ],
+   "probed_at": "2026-10-27T22:53:24Z",
+   "trade": "D-*",
+   "city": "BUENA PARK",
+   "county": "Orange"
+  },
+  "877824": {
+   "company": "CARL RAYMOND COMPANY INC",
+   "license_no": "877824",
+   "domain": "raymondgroup.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://www.raymondgroup.com/careers/",
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://raymondgroup.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 150391
+    },
+    {
+     "url": "https://www.raymondgroup.com/careers/",
+     "path": "/careers/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 76041
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://www.raymondgroup.com/careers/",
+    "[careers-link] https://www.raymondgroup.com/careers/#open-positions"
+   ],
+   "probed_at": "2026-10-27T22:53:29Z",
+   "trade": "D-*",
+   "city": "ORANGE",
+   "county": "Orange"
+  },
+  "549999": {
+   "company": "YANCEY TOM COMPANY THE",
+   "license_no": "549999",
+   "domain": "tomyancey.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://tomyancey.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@tomyancey.com",
+     "INFO@TOMYANCEY.COM",
+     "AVALENCIA@TOMYANCEY.COM"
+    ],
+    "tel": [
+     "916-979-1888",
+     "916-979-1888",
+     "916-979-1888"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://tomyancey.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 236268
+    },
+    {
+     "url": "https://tomyancey.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 44190
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://tomyancey.com/careers#content",
+    "[careers-link] https://tomyancey.com/careers#site-content",
+    "[apply] email=['info@tomyancey.com', 'INFO@TOMYANCEY.COM'] tel=['916-979-1888', '916-979-1888']"
+   ],
+   "probed_at": "2026-10-27T22:53:37Z",
+   "trade": "D-*",
+   "city": "CARMICHAEL",
+   "county": "Sacramento"
+  },
+  "165793": {
+   "company": "YANCEY COMPANY",
+   "license_no": "165793",
+   "domain": "yanceycompany.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://yanceycompany.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "info@yanceycompany.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://yanceycompany.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 110601
+    },
+    {
+     "url": "https://yanceycompany.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 7390
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 1
+   },
+   "firecrawl_spend": 1,
+   "evidence": [
+    "[careers-link] https://www.yanceycompany.com/careers#m1",
+    "[careers-link] https://www.yanceycompany.com/careers#m2"
+   ],
+   "probed_at": "2026-10-27T22:53:52Z",
+   "trade": "D-*",
+   "city": "SACRAMENTO",
+   "county": "Sacramento"
+  },
+  "292431": {
+   "company": "STRONG CONSTRUCTION CO INC",
+   "license_no": "292431",
+   "domain": "strongconstructioncompany.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [
+     "strongconstruction.steve@gmail.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://strongconstructioncompany.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 3859
+    },
+    {
+     "url": "https://strongconstructioncompany.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 93965
+    },
+    {
+     "url": "https://strongconstructioncompany.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 93965
+    },
+    {
+     "url": "https://strongconstructioncompany.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 93965
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] https://strongconstructioncompany.com/ (direct, 3859B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:56:29Z",
+   "trade": "C-20",
+   "city": "SAN DIEGO",
+   "county": "San Diego"
+  },
+  "556812": {
+   "company": "SERVICE FIRST",
+   "license_no": "556812",
+   "domain": "service-1st.com",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://service-1st.com/",
+   "direct_apply_contacts": {
+    "email": [
+     "user@domain.com",
+     "info@service-1st.com?",
+     "info@service-1st.com"
+    ],
+    "tel": [
+     "+17145732251",
+     "7145732251",
+     "7145732251"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://service-1st.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 475985
+    },
+    {
+     "url": "https://service-1st.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9279
+    },
+    {
+     "url": "https://service-1st.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9279
+    },
+    {
+     "url": "https://service-1st.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9279
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=['user@domain.com', 'info@service-1st.com?'] tel=['+17145732251', '7145732251']"
+   ],
+   "probed_at": "2026-10-27T22:56:49Z",
+   "trade": "C-20",
+   "city": "SANTA ANA",
+   "county": "Orange"
+  },
+  "795570": {
+   "company": "AREMTECH INC",
+   "license_no": "795570",
+   "domain": "aremtech.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://aremtech.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 26358
+    },
+    {
+     "url": "https://aremtech.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 290
+    },
+    {
+     "url": "https://aremtech.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 290
+    },
+    {
+     "url": "https://aremtech.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 290
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] https://aremtech.com/ (direct, 26358B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:57:06Z",
+   "trade": "C-20",
+   "city": "SAN FRANCISCO",
+   "county": "San Francisco"
+  },
+  "761659": {
+   "company": "N V  HEATHORN CO",
+   "license_no": "761659",
+   "domain": "nvheathorn.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [
+     "user@domain.com"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://nvheathorn.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 180608
+    },
+    {
+     "url": "https://nvheathorn.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9507
+    },
+    {
+     "url": "https://nvheathorn.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "fc_fail:http429",
+     "http_code": null,
+     "note": "direct=error_http404; fleet status http429",
+     "bytes": 0
+    },
+    {
+     "url": "https://nvheathorn.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 9507
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 2,
+   "evidence": [
+    "[root-ok] https://nvheathorn.com/ (direct, 180608B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:57:24Z",
+   "trade": "C-20",
+   "city": "CONCORD",
+   "county": "Contra Costa"
+  },
+  "492481": {
+   "company": "B & L MECHANICAL INC",
+   "license_no": "492481",
+   "domain": "blminc.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [
+     "blm1@earthlink.net"
+    ],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "http://blminc.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 4063
+    },
+    {
+     "url": "http://blminc.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 47
+    },
+    {
+     "url": "http://blminc.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 47
+    },
+    {
+     "url": "http://blminc.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 47
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[root-ok] http://blminc.com/ (direct, 4063B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:57:40Z",
+   "trade": "C-20",
+   "city": "FRESNO",
+   "county": "Fresno"
+  },
+  "951234": {
+   "company": "C E M CONSTRUCTION CORPORATION",
+   "license_no": "951234",
+   "domain": "cem-construction.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://cem-construction.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 11962
+    },
+    {
+     "url": "https://cem-construction.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12106
+    },
+    {
+     "url": "https://cem-construction.com/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12049
+    },
+    {
+     "url": "https://cem-construction.com/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 12112
+    }
+   ],
+   "transport_summary": {
+    "direct": 4,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://cem-construction.com/ (direct, 11962B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:57:57Z",
+   "trade": "C-36",
+   "city": "MONTEBELLO",
+   "county": "Los Angeles"
+  },
+  "785271": {
+   "company": "BANNING AND SON INC",
+   "license_no": "785271",
+   "domain": "banningandson.com",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://banningandson.com/",
+   "direct_apply_contacts": {
+    "email": [
+     "i&#110;fo&#64;ba&#110;nin&#103;an&#100;&#115;on&#46;&#99;om",
+     "&#105;&#110;&#102;o&#64;b&#97;nninga&#110;dso&#110;.&#99;&#111;m",
+     "info@banningandson.com"
+    ],
+    "tel": [
+     "(619) 895-0055\r\n(619",
+     "6198950055",
+     "(619) 895-0055\r\n(619"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://banningandson.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 161644
+    },
+    {
+     "url": "https://banningandson.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 3456
+    },
+    {
+     "url": "https://banningandson.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 3473
+    },
+    {
+     "url": "https://banningandson.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 3456
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=['i&#110;fo&#64;ba&#110;nin&#103;an&#100;&#115;on&#46;&#99;om', '&#105;&#110;&#102;o&#64;b&#97;nninga&#110;dso&#110;.&#99;&#111;m'] tel=['(619) 895-0055\\r\\n(619', '6198950055']"
+   ],
+   "probed_at": "2026-10-27T22:58:10Z",
+   "trade": "C-36",
+   "city": "SANTEE",
+   "county": "San Diego"
+  },
+  "1072736": {
+   "company": "CALIBER RESTORATIONS INC",
+   "license_no": "1072736",
+   "domain": "caliberrestorations.com",
+   "verdict": "none_found",
+   "ats_detected": [],
+   "careers_url": null,
+   "direct_apply_contacts": {
+    "email": [],
+    "tel": []
+   },
+   "probes": [
+    {
+     "url": "https://caliberrestorations.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7186
+    },
+    {
+     "url": "https://caliberrestorations.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7221
+    },
+    {
+     "url": "https://caliberrestorations.com/jobs",
+     "path": "/jobs",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7136
+    },
+    {
+     "url": "https://caliberrestorations.com/careers.html",
+     "path": "/careers.html",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 7186
+    }
+   ],
+   "transport_summary": {
+    "direct": 4,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[root-ok] https://caliberrestorations.com/ (direct, 7186B, no markers)"
+   ],
+   "probed_at": "2026-10-27T22:58:30Z",
+   "trade": "D-*",
+   "city": "POWAY",
+   "county": "San Diego"
+  },
+  "1007814": {
+   "company": "CARDENAS J INC",
+   "license_no": "1007814",
+   "domain": "jcardenasinc.com",
+   "verdict": "direct_apply",
+   "ats_detected": [],
+   "careers_url": "https://jcardenasinc.com/",
+   "direct_apply_contacts": {
+    "email": [
+     "8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com"
+    ],
+    "tel": [
+     "760-955-8441"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://jcardenasinc.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 678017
+    },
+    {
+     "url": "https://jcardenasinc.com/careers",
+     "path": "/careers",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 590
+    },
+    {
+     "url": "https://jcardenasinc.com/jobs",
+     "path": "/jobs",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http404",
+     "bytes": 590
+    },
+    {
+     "url": "https://jcardenasinc.com/careers.html",
+     "path": "/careers.html",
+     "transport": "firecrawl",
+     "status": "ok",
+     "http_code": null,
+     "note": "direct=error_http400",
+     "bytes": 610
+    }
+   ],
+   "transport_summary": {
+    "direct": 1,
+    "firecrawl": 3
+   },
+   "firecrawl_spend": 3,
+   "evidence": [
+    "[apply] email=['8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com'] tel=['760-955-8441']"
+   ],
+   "probed_at": "2026-10-27T22:58:41Z",
+   "trade": "D-*",
+   "city": "VICTORVILLE",
+   "county": "San Bernardino"
+  },
+  "628422": {
+   "company": "UNITED CALIFORNIA GLASS & DOOR",
+   "license_no": "628422",
+   "domain": "ucgd.com",
+   "verdict": "careers_page",
+   "ats_detected": [],
+   "careers_url": "https://ucgd.com/careers",
+   "direct_apply_contacts": {
+    "email": [
+     "eben@eyebytes.com",
+     "info@ucgd.com"
+    ],
+    "tel": [
+     "4158248500",
+     "4156483838"
+    ]
+   },
+   "probes": [
+    {
+     "url": "https://ucgd.com/",
+     "path": "/",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 110930
+    },
+    {
+     "url": "https://ucgd.com/careers",
+     "path": "/careers",
+     "transport": "direct",
+     "status": "ok",
+     "http_code": 200,
+     "note": "",
+     "bytes": 123428
+    }
+   ],
+   "transport_summary": {
+    "direct": 2,
+    "firecrawl": 0
+   },
+   "firecrawl_spend": 0,
+   "evidence": [
+    "[careers-link] https://ucgd.com/careers",
+    "[apply] email=['eben@eyebytes.com', 'info@ucgd.com'] tel=['4158248500', '4156483838']"
+   ],
+   "probed_at": "2026-10-27T22:58:57Z",
+   "trade": "D-*",
+   "city": "SAN FRANCISCO",
+   "county": "San Francisco"
+  }
+ },
+ "order": [
+  "1042403",
+  "494277",
+  "950443",
+  "1042456",
+  "120696",
+  "460213",
+  "292431",
+  "967347",
+  "290497",
+  "477564",
+  "825022",
+  "556812",
+  "738568",
+  "311454",
+  "178385",
+  "365598",
+  "419626",
+  "795570",
+  "761659",
+  "866797",
+  "834679",
+  "492481",
+  "951234",
+  "785271",
+  "490382",
+  "896113",
+  "246274",
+  "1072736",
+  "657790",
+  "877824",
+  "549999",
+  "165793",
+  "1007814",
+  "628422"
+ ],
+ "firecrawl_spend_est": 40,
+ "updated_at": "2026-10-27T22:59:00Z"
+}

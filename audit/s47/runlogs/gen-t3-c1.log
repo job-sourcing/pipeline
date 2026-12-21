@@ -1,0 +1,7 @@
+[sweep:findwork            ] 1512 rows | ok
+[sweep:wellfound           ]   49 rows | ok
+[sweep:free_trio           ]  599 rows | ok
+[sweep:seed_envelope] 5480 rows (staleness-bounded)
+[sweep] kept 5521 (dropped 0, merges 56, family_other 2042, non_us 21)
+[sweep] families {'gen': 5521} | seniority {'mid': 5061, 'senior': 284, 'director+': 30, 'junior': 146}
+[sweep] verdict complete; dead: none

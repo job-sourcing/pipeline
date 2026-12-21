@@ -1,0 +1,2756 @@
+[
+ {
+  "id": "69820",
+  "name": "AirBrush - 专业级AI图像视频编辑工具",
+  "url": "https://airbrush.com/",
+  "desc": "AirBrush是基于AI技术的照片和视频编辑工具，提供了快捷AI智能工具，如AI美颜、背景虚化、对象移除等，能快速提升照片和视频的视觉效果。"
+ },
+ {
+  "id": "106",
+  "name": "Khroma - AI调色盘生成工具",
+  "url": "https://www.khroma.co/",
+  "desc": "Khroma是为设计师打造的AI色彩工具，通过AI学习用户偏好的颜色，生成个性化的无限调色板。用户能训练算法，生成喜欢的颜色组合，屏蔽不喜欢的颜色。"
+ },
+ {
+  "id": "72345",
+  "name": "AdsTurbo AI - 专为广告主与电商团队打造的 AI 视频广告生成平台",
+  "url": "https://adsturbo.ai/",
+  "desc": "AdsTurbo AI 是专为广告主与电商团队打造的 AI 视频广告生成平台，帮助用户快速、低成本地生产高转化短视频素材。用户只需输入商品链接、上传产品图片或文案，可在数分钟内生成适用于 TikTok、Meta、YouTube 等主流平台的 UGC 风格广告与产品展示视频。"
+ },
+ {
+  "id": "70059",
+  "name": "呜哩 - 阿里推出的AIGC创意生产力平台",
+  "url": "https://wuli.art/",
+  "desc": "呜哩是阿里巴巴推出的一站式AIGC创意生产力平台，用户输入创意描述可生成图片和视频，图片接入 Qwen-Image-3.0 等多模型接力，兼顾质量与速度；视频支持文生、图生及首尾帧生成，可直出 1080P。"
+ },
+ {
+  "id": "4009",
+  "name": "简单AI - 搜狐最新推出的AI图片生成平台",
+  "url": "https://ai.sohu.com/",
+  "desc": "简单AI是搜狐最新推出的智能图片生成平台和社区，是一个适合小白直接上手的AI图片生成工具，提供文生图和图生图两种模式，上手简单，且生成质量较好，允许用户每日免费生成 10 张图片。同时，该平台还提供用户作品分享社区、创作同款、提示词参考等功能。"
+ },
+ {
+  "id": "218",
+  "name": "Fotor AI Image Upscaler - Fotor推出的AI图片放大工具",
+  "url": "https://www.fotor.com/image-upscaler/",
+  "desc": "Fotor AI Image Upscaler 是免费的在线 AI 图像放大工具，无需修图技能可将图片放大 2×~4×，分辨率提升至 HD 或 4K。"
+ },
+ {
+  "id": "4667",
+  "name": "Stable Audio - Stability AI最新推出的音乐生成工具",
+  "url": "https://www.stableaudio.com/",
+  "desc": "StableAudio 是Stability AI 提供的AI音乐创作平台。平台通过文本生成音乐（Text-to-Audio）和音频生成音频（Audio-to-Audio）的方式，用户只需输入文字描述或上传音频素材，能生成符合要求的音乐。平台支持生成长达3分钟的音频，格式为44.1kHz立体声。"
+ },
+ {
+  "id": "76249",
+  "name": "Brainrot.mov - 专为创作者打造的AI视频创作平台",
+  "url": "https://brainrot.mov/",
+  "desc": "Brainrot.mov 是专为创作者打造的AI视频创作平台，能将任意脚本迅速转化为适合社交媒体传播的病毒式短视频。"
+ },
+ {
+  "id": "70008",
+  "name": "扣扣图 - 免费在线AI抠图工具，一键批量抠图",
+  "url": "https://www.koukoutu.com/?f=aigjj",
+  "desc": "抠抠图是基于AI的在线免费图片处理工具，专注于为用户提供高效、便捷的抠图服务。抠抠图通过AI技术自动识别主体与背景，实现精准AI抠图，无需复杂操作和专业软件。"
+ },
+ {
+  "id": "174",
+  "name": "Stylized",
+  "url": "https://www.stylized.ai/",
+  "desc": "AI产品图背景替换"
+ },
+ {
+  "id": "240",
+  "name": "Runway - 最强AI视频工具，绿幕抠除、视频生成、动态捕捉等功能",
+  "url": "https://runwayml.com/",
+  "desc": "Runway是一个创新的AI视频工具，提供先进的视频生成、绿幕抠除、动态捕捉、视频编辑等功能。通过Gen-3 Alpha模型，支持用户将文本描述或静态图像转化为高质量、动态视频内容。"
+ },
+ {
+  "id": "17330",
+  "name": "阿贝智能 - 一站式AI绘本创作平台，支持定制IP形象",
+  "url": "https://abeiai.com/?r=133",
+  "desc": "阿贝智能是南京阿贝智能科技有限公司推出的AI儿童有声绘本创作平台。用户只需输入故事概要，可三步生成个性化绘本，AI自动故事创作、按页生成插画、智能配音。"
+ },
+ {
+  "id": "219",
+  "name": "Img.Upscaler",
+  "url": "https://imgupscaler.com/",
+  "desc": "免费的AI图片放大工具"
+ },
+ {
+  "id": "688",
+  "name": "SnapEdit",
+  "url": "https://snapedit.app/",
+  "desc": "AI移除图片中的任何物体"
+ },
+ {
+  "id": "80357",
+  "name": "updream - 专业级一站式 AI 视频创作平台",
+  "url": "https://seko.cgref.cn/aibotbanner",
+  "desc": "updream 是新一代专业级一站式 AI 视频创作平台，面向专业内容创作者，主打长记忆 Agent 、技能库、无界画布三大核心能力，定位为创作工作台。"
+ },
+ {
+  "id": "82591",
+  "name": "PopVid - 互动式AI视频平台，用户实时控制AI角色剧情",
+  "url": "https://popvid.ai/",
+  "desc": "PopVid（前身为MemeGen）是Reverie AI团队开发的互动式AI视频平台。PopVid突破传统被动观看模式，让用户通过选择、触发动作、探索分支剧情线来实时控制AI角色，将视频消费转化为动态的游戏式冒险体验。"
+ },
+ {
+  "id": "16136",
+  "name": "刺鸟配音 - 刺鸟科技推出的专业AI配音工具",
+  "url": "https://www.icnpy.com/",
+  "desc": "刺鸟配音是刺鸟科技推出的专业AI配音工具，提供多种配音服务，深受千万用户喜爱。网站提供了热门配音作品，包括动漫、影视作品和萌宠视频等，内容丰富多样。"
+ },
+ {
+  "id": "84884",
+  "name": "AlphaVow - 一站式 AI 批量图像处理工具",
+  "url": "https://alphavow.com/?ref=aibot",
+  "desc": "AlphaVow 是专为设计师、摄影师和电商团队推出的一站式 AI 批量图像处理工具。AlphaVow 整合批量修图、批量文生图、批量发丝级抠图、批量高清修复、批量多人换脸、产品精修及素材管理等七大工具"
+ },
+ {
+  "id": "43780",
+  "name": "吐司AI消除 - 吐司TusiArt平台推出的AI消除工具",
+  "url": "https://seko.cgref.cn/aibotbanner",
+  "desc": "吐司AI消除是吐司TusiArt平台推出的AI消除工具，主要用于从照片中移除不需要的对象或元素，保持背景和其他部分的自然和完整。用户只需上传图片，在想要消除的对象上进行涂抹标记，工具基于智能算法自动填补被移除部分，生成自然、真实的效果。"
+ },
+ {
+  "id": "75606",
+  "name": "TagoMovie - 一站式 AI 漫剧与短剧创作平台",
+  "url": "https://tagomovie.bitaihub.com/",
+  "desc": "TagoMovie 是专为零基础新手打造的一站式 AI 漫剧与短剧创作平台。无需掌握复杂提示词或导演经验，只需输入小说文本或故事创意，通过\"6步走\"傻瓜式工作流，快速生成可直接发布于抖音、B站、快手等平台的\"出街级\"精美漫剧与短剧。"
+ },
+ {
+  "id": "1986",
+  "name": "鹿班：阿里推出的智能设计商品图和海报的平台",
+  "url": "https://d.design/toolbox/luban-pic?from=ab1",
+  "desc": "鹿班是由阿里巴巴智能设计实验室自主研发的一款设计产品，基于图像智能生成技术 ，鹿班可以改变传统的设计模式，使其在短时间内完成大量banner图、海报图和会场图的设计，提高工作效率。"
+ },
+ {
+  "id": "9548",
+  "name": "Deepgram - 快速低成本的AI语音文本互转API平台",
+  "url": "https://deepgram.partnerlinks.io/ai-bot",
+  "desc": "Deepgram是一个提供先进的AI语音识别和自然语言处理技术的平台，核心产品是强大的语音到文本（Speech-to-Text）和文本到语音（Text-to-Speech）API，让开发者能够快速将语音转录和理解功能集成到他们自己的应用程序和服务中。"
+ },
+ {
+  "id": "81819",
+  "name": "JoyAI - 京东旗下新一代 AIGC 创作平台",
+  "url": "https://joyai.com/?c=sdwvmytium",
+  "desc": "JoyAI是京东自主研发的一站式AIGC创作平台，基于京东算法深耕，同时接入行业顶尖生图与视频模型，将创意灵感瞬间转化为高清图像、动态视频及拟真数字人。平台支持文生图、图生图、文生视频、图生视频、数字人生成等核心创作能力，提供灵感快造、模版玩法、首尾帧、多帧参考等特色功能，拒绝无效抽卡，让创意快速落地不再有门槛。"
+ },
+ {
+  "id": "68439",
+  "name": "LiblibAI高清放大 - LiblibAI推出的AI高清放大工作流",
+  "url": "https://liblib.cgref.cn/aibot",
+  "desc": "LiblibAI高清放大是LiblibAI推出的AI高清放大工作流，基于先进的超分辨率技术，支持多种模型，能显著提升图像的清晰度和细节。主要用于将图像放大分辨率，适用于需要极高清晰度的图像输出，如专业图像展示或高清壁纸等。"
+ },
+ {
+  "id": "74718",
+  "name": "VibeKnow - 全球首个 AI 知识视频创作平台",
+  "url": "https://vibeknow.cgref.cn/s/3mnz07jeo1",
+  "desc": "VibeKnow 是全球首个 AI 知识视频创作平台，主打\"一键把文档/URL变成讲得清楚的视频\"。无需剪辑技能、无需出镜拍摄，只需丢入文字、链接、PDF、Word 或 TXT，AI 制片人自动完成分镜设计、画面生成、专业旁白和背景音乐，几分钟内即可产出高质量知识类视频。"
+ },
+ {
+  "id": "74421",
+  "name": "Miora - 腾讯推出的 AI 原生设计协作工具",
+  "url": "https://miora.design/",
+  "desc": "Miora 是腾讯推出的 AI 原生设计协作工具，专为坚守创意本质的设计师打造的AI协作平台，核心理念是\"Ideas flow. Values grow.\"（创意流动，价值生长）。Miora 强调AI不替代人类思考，而是处理繁琐工作、对齐审美偏好、延伸创意边界，让设计师能全身心投入创作。"
+ },
+ {
+  "id": "4004",
+  "name": "Motiff 妙多 - 猿辅导旗下推出的AI界面设计工具",
+  "url": "https://motiff.com/",
+  "desc": "Motiff 妙多是国内在线教育企业「猿辅导」旗下的「看云软件」推出的AI 驱动的用户界面设计工具，集成了多项AI技术，如AI复制、AI布局、AI设计系统创建与维护等，旨在提升设计效率和生产力。"
+ },
+ {
+  "id": "79056",
+  "name": "GemHues - AI 商品视觉内容生成平台，覆盖图 + 视频全链路",
+  "url": "https://www.gemhues.com/?ref=aibot",
+  "desc": "GemHues （中文名：宝图设计）是面向电商卖家的 AI 商品视觉内容生成平台，覆盖\"图 + 视频\"全链路。用户只需上传一张商品白底图，AI 即可在 30 秒内自动策划场景并批量生成主图、详情页、SKU 图、买家秀及带货短视频，无需任何设计或 PS 技能。"
+ },
+ {
+  "id": "11254",
+  "name": "OptimizerAI - AI声音效果生成工具",
+  "url": "https://www.optimizerai.xyz/",
+  "desc": "OptimizerAI是一款人工智能声音效果生成工具，能够根据文字提示自动创造出适合多种场景的声音和音效，如游戏中的射击声、动画中的雨声环境或地铁到站声等，专为视频创作者、游戏开发者、艺术家和视频制作人员设计。"
+ },
+ {
+  "id": "173",
+  "name": "Mokker AI",
+  "url": "https://mokker.ai/",
+  "desc": "AI产品图添加背景"
+ },
+ {
+  "id": "247",
+  "name": "Clipchamp AI 旁白生成器 - Clipchamp的文字转语音生成器",
+  "url": "https://clipchamp.com/zh-hans/features/ai-voice-over-generator/",
+  "desc": "Clipchamp AI 旁白生成器是Clipchamp推出的在线AI语音生成工具，能将文本快速转换为逼真的语音画外音。"
+ },
+ {
+  "id": "172",
+  "name": "Illustroke - AI SVG矢量插画生成工具",
+  "url": "https://illustroke.com/",
+  "desc": "Illustroke 是基于文本提示的 AI 矢量插画生成工具。用户只需输入文字描述，工具能在几秒内生成高质量的矢量插画，支持多种风格，如平面、等轴测等。"
+ },
+ {
+  "id": "11939",
+  "name": "Supertone Shift - AI驱动的实时语音变换软件",
+  "url": "https://product.supertone.ai/shift",
+  "desc": "Supertone Shift是由韩国的AI音频初创公司Supertone推出的一款AI驱动的实时语音变换软件，通过先进的人工智能技术，让用户能够迅速切换并个性化定制多种高品质声音。"
+ },
+ {
+  "id": "84077",
+  "name": "OnSolo - 腾讯推出的 AI 原生短剧创作平台",
+  "url": "https://onsolo.ai/",
+  "desc": "OnSolo 是腾讯推出的AI原生短剧创作平台，创作者用一句话灵感，能独立完成从剧本到成片的完整短剧。OnSolo 提供四大模式：短剧成片、互动影游、玩梗短视频和自由画布。"
+ },
+ {
+  "id": "73422",
+  "name": "AniShort - AI短剧协同创作平台，重构短剧生产流程",
+  "url": "https://anishort.cgref.cn/s/2znrlqynr7",
+  "desc": "AniShort 是八点八数字科技推出的AI短剧协同创作平台，以\"为AI短剧协作而生\"为使命，重构AI短剧生产流程。AniShort 采用独创的无限画布节点化创作模式，将剧本、分镜、资产、剪辑、审阅全流程整合于一体，支持多人实时协作与双轨并行工作流，实现从灵感到成品的\"All-in-One\"创作中枢。"
+ },
+ {
+  "id": "66545",
+  "name": "Marble - 李飞飞World Labs推出的3D世界生成平台",
+  "url": "https://marble.worldlabs.ai/",
+  "desc": "Marble 是 World Labs推出的3D世界生成平台，能通过简单的文本描述、图片、视频或3D结构生成高保真、持久的3D世界。Marble支持多种输入方式，包括文本提示、单张或多张图片、全景图、视频和基础3D布局。"
+ },
+ {
+  "id": "596",
+  "name": "Producer.ai - AI音乐创作平台，自然语言生成音乐作品",
+  "url": "https://updream.cgref.cn/aibotbanner",
+  "desc": "Producer.ai 是 AI 音乐创作平台。通过先进的 AI 技术，为用户提供了一个简单易用的音乐创作环境，帮助用户激发创造力并快速生成音乐作品。用户可以通过自然语言与平台的核心功能，Producer 进行交互，生成音乐、歌词，进行混音和替换作品中的部分段落。"
+ },
+ {
+  "id": "56061",
+  "name": "RunningHub - 基于云端ComfyUI的AI图像与视频创作平台",
+  "url": "https://www.runninghub.cn/?inviteCode=bemsxzdr",
+  "desc": "RunningHub是基于云端ComfyUI的AI图像与视频创作平台。RunningHub基于ComfyUI架构，拥有超7000个预置节点，涵盖前沿模型如Stable Diffusion、腾讯混元AI视频模型等。"
+ },
+ {
+  "id": "65752",
+  "name": "UXbot - AI产品设计工具，一键生成UI与交互式原型",
+  "url": "https://www.uxbot.cn/",
+  "desc": "UXbot 是 AI 产品设计工具，能快速将创意转化为完整的视觉设计和交互式原型。用户只需输入简单需求或创意，能快速生成多页面、复杂交互流程的高保真原型。"
+ },
+ {
+  "id": "78142",
+  "name": "Makefun - 免费无限制一站式 AI 视频生成平台",
+  "url": "https://makefun.ai/",
+  "desc": "Makefun是主打免费、无限制、隐私优先的一站式 AI 视频生成平台，提供图生视频、数字人、换脸、对口型、语音克隆等全链路 AI 视频创作工具。"
+ },
+ {
+  "id": "45413",
+  "name": "JoyPix - AI数字人创作工具，支持声音克隆",
+  "url": "https://www.joypix.ai/app/login/?utm=cg&amp;cgv=aibotcn",
+  "desc": "JoyPix 是专注于数字人和语音合成的AI创作工具。用户可以通过上传照片创建个性化的虚拟形象，支持与虚拟形象进行语音对话。"
+ },
+ {
+  "id": "7983",
+  "name": "Pixian.AI - 免费的AI图片背景抠除工具",
+  "url": "https://pixian.ai/?ref=ai-bot.cn",
+  "desc": "Pixian.AI是一个基于人工智能的在线抠图工具，专门用于自动去除图片背景。该工具利用先进的机器学习技术，能够识别并分离图片中的前景对象与背景，从而生成透明背景的图片，帮助用户高效便捷地将产品、人物或其他对象从复杂背景中分离出来以用于设计、广告或其他视觉项目。"
+ },
+ {
+  "id": "3713",
+  "name": "Vectorizer.AI - 一键智能将位图转换为矢量图片",
+  "url": "https://vectorizer.ai/",
+  "desc": "Vectorizer.AI 是AI在线图像矢量化工具，能将 PNG、JPG 等位图图像快速转换为 SVG、PDF、EPS 等矢量格式。"
+ },
+ {
+  "id": "76349",
+  "name": "Seedance - 字节跳动 Seed 团队推出的多模态 AI 视频生成模型",
+  "url": "https://volcengine.cgref.cn/aibot",
+  "desc": "Seedance 是字节跳动 Seed 团队推出的新一代多模态 AI 视频生成模型，采用统一的多模态音视频联合生成架构，原生支持文本、图像、音频、视频四种输入模态，单次前向传播即可同步输出 2K 高清画面与匹配音轨。"
+ },
+ {
+  "id": "74007",
+  "name": "Pexo - AI 视频创作Agent，个人 AI 视频伙伴",
+  "url": "https://pexo.ai/",
+  "desc": "Pexo 是对话式 AI 视频智能体，用户只需用自然语言描述想法，或粘贴 URL、图片、音频、脚本等素材，Pexo 可自动规划创意方向、调度 Seedance、Hailuo、Nano Banana 等顶级模型，完成脚本、分镜、剪辑、配音、字幕、音乐与转场，直接交付可发布的完整视频，且支持对话式修改、无时长上限。"
+ },
+ {
+  "id": "87500",
+  "name": "GstarRender AI渲染 - 浩辰软件推出的AI设计生成引擎",
+  "url": "https://www.gstarcad.com/ai/render/?clientType-GstarRender&amp;fromEvent=AIwebsite",
+  "desc": "GstarRender AI渲染是浩辰软件自研的AI设计生成引擎，用\"懂设计、懂行业、懂流程\"为核心理念，贯通灵感生成、方案迭代、专业分析、高清渲染、动态视频到成果交付全链路，覆盖建筑、室内、景观、城市规划等专业领域。"
+ },
+ {
+  "id": "304",
+  "name": "BGremover",
+  "url": "https://bgremover.vanceai.com/",
+  "desc": "Vance AI推出的图片背景移除工具"
+ },
+ {
+  "id": "2648",
+  "name": "墨刀AI - 墨刀推出的AI产品原型设计助手",
+  "url": "https://modao.cgref.cn/aibot",
+  "desc": "墨刀AI是国内知名产品设计协作平台「墨刀」最新推出的AI产品原型设计助手，帮助产品设计人高效实现和落地创意，激发无限创造力。平台支持文本、草图或截图快速生成高保真、可编辑的原型，且支持多终端适配和二次编辑，显著提升设计效率和团队协作。"
+ },
+ {
+  "id": "29186",
+  "name": "千图网 - 在线设计图片素材平台，提供多种AI工具",
+  "url": "https://www.58pic.com/",
+  "desc": "千图网是在线设计图片素材平台，拥有海量正版商用素材图库。千图网涵盖广告设计、高清图片、电商淘宝、PPT模板等多个分类，服务于多种行业。千图网提供多种AI工具，如智能抠图和云设计，提高设计效率。千图网为设计师和摄影师提供签约机会，分享版权收益。"
+ },
+ {
+  "id": "2042",
+  "name": "美图云修 - 美图推出的专业级AI人像精修软件",
+  "url": "https://yunxiu.meitu.com/",
+  "desc": "美图云修是美图公司推出的专业级AI人像精修软件，专为商业摄影行业设计。软件用美图自研的先进AI算法，提供一键式全自动修图功能，支持RAW格式转换、批量处理、智能精修和丰富预设，能快速实现人像美化、背景替换和风格化处理。"
+ },
+ {
+  "id": "49491",
+  "name": "稿定AI变清晰 - 稿定设计推出的AI图像修复工具",
+  "url": "https://www.gaoding.com/utms/2a5760f7f0d74446b2c8ef68a34d5bfc",
+  "desc": "稿定AI变清晰是稿定设计推出的AI图像修复工具，能有效提升模糊图片的清晰度。通过智能分析图像内容，精准补充画面信息，显著增强图像的细节和分辨率，让模糊照片焕然一新。"
+ },
+ {
+  "id": "74348",
+  "name": "Omma - Spline 推出的 AI 3D 内容智能创作平台",
+  "url": "https://omma.build/",
+  "desc": "Omma 是 Spline 推出的 AI 3D 内容智能创作平台，通过自然语言描述可自动生成 3D 交互网页、游戏和应用。Omma 采用多 AI Agent 并行架构，协同完成代码生成、3D 建模、图像创作等任务，支持 Blender、CSV、JSON 等多种文件导入，能将平面内容一键转为 3D 场景。"
+ },
+ {
+  "id": "76648",
+  "name": "Yoroll - LinearGame 推出的 AI 原生互动视频游戏平台",
+  "url": "https://app.yoroll.ai/",
+  "desc": "Yoroll 是 LinearGame 推出的 AI 原生互动视频游戏平台，主打「AI 快速生成 + 互动逻辑自动适配」。开发者无需编程基础可快速搭建互动剧情框架，大幅降低互动影游制作门槛。"
+ },
+ {
+  "id": "28903",
+  "name": "蚂上有创意 - 支付宝推出的AI设计工具",
+  "url": "https://idesign.alipay.com/",
+  "desc": "蚂上有创意是支付宝推出的AI设计工具，主要面向商家提供AI电商设计服务。蚂上有创意整合支付宝多年积累的高质量素材和模板，将其产品化，让商家能够轻松创建营销素材。蚂上有创意的功能特点包括免费商用素材、AI图像处理工具、口语化对话生图、创意洞察等，降低了AI使用门槛，提升设计效率和商业效果。"
+ },
+ {
+  "id": "313",
+  "name": "Adobe Image Background Remover",
+  "url": "https://www.adobe.com/express/feature/image/remove-background",
+  "desc": "Adobe Express的图片背景移除工具"
+ },
+ {
+  "id": "56",
+  "name": "Midjourney - AI文本到图像生成工具，释放你的想象力",
+  "url": "https://www.midjourney.com/home",
+  "desc": "Midjourney 是人工智能研究实验室 Midjourney, Inc. 推出的AI图像生成工具，可根据输入的文本提示生成图像。程序最早于2022年7月12日进入公开测试阶段，用户可通过 Discord 的机器人指令进行操作，创作出许多不同风格的图像作品。"
+ },
+ {
+  "id": "82628",
+  "name": "TapVid - AI 讲解视频生成工具，自动完成内容逻辑到视觉叙事",
+  "url": "https://tapvid.ai/",
+  "desc": "TapVid 是专为内容创作者打造的 AI 讲解视频生成工具。不同于 Sora、Runway 等扩散模型工具生成随机写实画面，将用户已有的文字内容，产品文案、PRD、口播稿或新闻文章，自动拆解为脚本、分镜与动效，几分钟内产出一条节奏精准、动效精美的讲解视频。"
+ },
+ {
+  "id": "14748",
+  "name": "笔格设计 - 高效的AI图片设计工具",
+  "url": "https://bigesj.com/",
+  "desc": "笔格设计（原比格设计）是一款高效的AI图片设计工具，能够根据用户输入的描述词或上传的图片，自动生成具有特定风格和尺寸的图片。主要功能包括文生图、图生图、艺术背景生成、AI文案创作、智能图片消除、图片清晰度提升以及海报设计等。"
+ },
+ {
+  "id": "24811",
+  "name": "爱设计 - AI在线设计平台，支持多端协同",
+  "url": "https://www.isheji.com/",
+  "desc": "爱设计是AiPPT母公司旗下的AI在线设计平台，提供多端在线拖拽设计工具。集合强大的工作台、智能PSD解析、一键抠图和协同创作等功能，让设计工作变得简单快捷。"
+ },
+ {
+  "id": "5560",
+  "name": "即创AI - 抖音推出的一站式智能创作平台，支持视频、图文和直播创作",
+  "url": "https://aic.oceanengine.com/",
+  "desc": "即创是抖音推出的一站式电商智能创作平台，提供AI视频创作、图文创作和直播创作三大功能，全方面满足短视频和抖音电商从业者的创作需求，节省短视频直播的成本和时间。"
+ },
+ {
+  "id": "28064",
+  "name": "音剪 - 喜马拉雅推出的一站式AI音频创作平台",
+  "url": "https://audioeditor.ximalaya.com/",
+  "desc": "音剪是喜马拉雅推出的一站式AI音频创作平台，提供多情感多模态的AI辅助工具，强大的在线剪辑能力，辅助用户轻松创作出优秀的音频作品。音剪集合了多项AI音频创作功能，包括AI音频剪辑、AI配乐、文章转语音、AI小说、音频转文字、AI分段、智能检测以及一键成片等。"
+ },
+ {
+  "id": "702",
+  "name": "网易天音 - 网易推出的一站式AI音乐创作工具",
+  "url": "https://tianyin.163.com/",
+  "desc": "网易天音是网易推出的一站式AI音乐创作工具，为用户提供简单易用的音乐创作体验。用户只需输入想法或关键词，AI 可生成完整歌曲，内置多种作词模板，生成的作品可直接发布至网易云音乐并获得收益，让普通人能轻松创作专业级音乐。"
+ },
+ {
+  "id": "68040",
+  "name": "雾象 - 免费开源的AI动画生成工具",
+  "url": "https://fogsight.ai/",
+  "desc": "雾象（Fogsight）是免费开源的AI动画生成工具，能将用户的文字描述快速转化为生动的动画作品。用户只需输入一个主题或概念，如“冒泡排序”或“熵增定律”，Fogsight能自动生成包含旁白、视觉元素和动态效果的动画，实现从抽象文字到具象影像的快速转换。"
+ },
+ {
+  "id": "79330",
+  "name": "万象有声 - AI 一站式有声内容创作平台",
+  "url": "https://www.audimind.com/",
+  "desc": "万象有声是面向有声内容产业的 AI 一站式创作平台，由原\"懒人听书\"核心团队打造。打通拆章、画本、配音、音效、后期、审听到成品导出的完整链路，独创\"双轨制\"引擎，既支持真人 CV 与 AI 协同的精品制作，也支持全自动 AI 多播量产，可将大型项目周期从数十天压缩至数天。"
+ },
+ {
+  "id": "6622",
+  "name": "Logo Diffusion - AI驱动的Logo和标志生成工具",
+  "url": "https://logodiffusion.com/?ref=ai-bot.cn",
+  "desc": "Logo Diffusion是一个利用生成式AI智能生成和创建Logo标志的工具，无需掌握专业的设计能力，输入文本提示词后即可生成多种风格的Logo和标志，如卡通、绘画、抽象、徽标、水彩、像素画等。生成的Logo还支持将图像文件导出为透明背景的PNG或矢量文件，以便后续修改或在线直接使用。"
+ },
+ {
+  "id": "154",
+  "name": "restorePhotos.io",
+  "url": "https://www.restorephotos.io/",
+  "desc": "AI老照片修复"
+ },
+ {
+  "id": "67160",
+  "name": "MakeManga - AI 在线漫画创作平台",
+  "url": "https://www.makemanga.ai/",
+  "desc": "MakeManga 是 AI 漫画创作平台，能将文字故事快速转化为精美漫画。用户只需输入故事内容，平台会自动生成分镜和角色。提供多样化的漫画风格。基于Google最新最强的Nanobanana2生图模型，把文字故事快速、漂亮地转化为漫画作品。"
+ },
+ {
+  "id": "4749",
+  "name": "商汤秒画 - 商汤科技推出的AI作画和图片生成平台",
+  "url": "https://miaohua.sensetime.com/inspiration?invite_code=9yvxNm7BR",
+  "desc": "秒画是商汤科技推出的AI绘画创作工具，基于70亿参数的Artist大模型，用户通过文本提示或上传图片，快速生成高质量画作。"
+ },
+ {
+  "id": "976",
+  "name": "Facet：AI驱动的图片编辑修图工具",
+  "url": "https://facet.ai/",
+  "desc": "Facet由Joe Reisinger和Matt Stanton创立，是一个照片和视频编辑器，使用人工智能技术提供加速编辑图像的各项信息。该技术可以学习整个照片拍摄的图像属性，并进行批量编辑，如删除所有图像的背景。"
+ },
+ {
+  "id": "73537",
+  "name": "MuseArt AI - 一站式 AI 图像和视频创作平台",
+  "url": "https://www.museartai.com/",
+  "desc": "MuseArt AI 是一站式 AI 图像与视频创作平台，集成 Seedance、Nano Banana、Kling、Sora 2、Veo 3、Hailuo 等顶尖生成式模型。MuseArt AI 支持文生视频、图生视频、视频重绘及高精度 AI 绘图，配备智能路由系统自动调度最优模型，让普通创作者能快速产出商业级视觉内容。"
+ },
+ {
+  "id": "12673",
+  "name": "Pictographic - AI插图资源库和生成平台",
+  "url": "https://pictographic.io/",
+  "desc": "Pictographic是一个AI驱动的插图资源和生成平台，为设计师和创意工作者提供了一个丰富的视觉资源库。平台上拥有近40000张不同风格和主题的图像，如线条、墨水笔、水彩等，能够满足从商业演示到个人项目的各种设计需求。"
+ },
+ {
+  "id": "38482",
+  "name": "腾讯混元3D - 腾讯推出的一站式3D内容生产AI创作平台",
+  "url": "https://3d.hunyuan.tencent.com/",
+  "desc": "腾讯混元3D是腾讯推出的一站式3D内容生产AI创作平台。混元3D AI创作引擎为普通UGC和游戏等专业场景提供了一站式3D内容生产AI创作平台，支持搭建3D基模型+3D功能矩阵+3D生成工作流+创作素材库一体的完整3D AI创作平台。"
+ },
+ {
+  "id": "176",
+  "name": "illostrationAI - AI插画生成，low poly、3D、矢量、logo、像素风、皮克斯等风格",
+  "url": "https://www.illostration.com/",
+  "desc": "illostrationAI 是AI插画生成平台。基于 AI 技术，让用户能在几秒钟内创建独特的插画。平台支持用户从多种风格中选择（如 3D 渲染、矢量图、像素艺术等），输入对象描述，即可生成高质量的插画作品。"
+ },
+ {
+  "id": "63437",
+  "name": "千问创作 - 阿里推出的AI图像与视频创作平台",
+  "url": "https://www.zaodian.com/",
+  "desc": "千问创作（原造点AI）是阿里旗下的一站式AI创作平台，底层接入通义万相Wan 3.0视频大模型与千问图像模型。"
+ },
+ {
+  "id": "211",
+  "name": "PhotoAid Image Upscaler",
+  "url": "https://photoaid.com/en/tools/ai-image-enlarger",
+  "desc": "PhotoAid出品的免费在线人工智能图片放大工具"
+ },
+ {
+  "id": "28201",
+  "name": "简单听记 - 百度网盘推出的AI语音转文字工具",
+  "url": "https://pan.baidu.com/embed/listennote",
+  "desc": "简单听记是百度网盘推出的AI语音转文字工具，能将音频文件快速转换成文字，支持编辑和格式调整，生成规范的会议纪要。简单听记支持多种音频格式，提供多种预设模板，并具备实时转录和自动化处理的能力。"
+ },
+ {
+  "id": "78487",
+  "name": "Haimeta - AI 内容创意平台，全链路 AI 生产体验",
+  "url": "https://haimeta.com/",
+  "desc": "Haimeta 是面向创作者、品牌、电商及设计团队的一站式 AI 创意平台，聚合了 30+ 顶级 AI 模型，覆盖图片生成、视频生成、3D 生成、智能编辑、爆款特效与 Agent 工作流等完整创意链路"
+ },
+ {
+  "id": "2235",
+  "name": "Vizcom - AI渲染转化手绘图为产品设计图",
+  "url": "https://www.vizcom.ai/",
+  "desc": "通常在Photoshop中用手绘出一个概念设计可能需要几个小时，而在Vizcom AI的深度学习模型帮助下，设计师可以在画图的时候快速进行高质量的渲染，并支持导入自己的图纸。"
+ },
+ {
+  "id": "86607",
+  "name": "SciDraw AI – AI 科研绘图平台，文字描述一键生成论文配图",
+  "url": "https://sci-draw.com/",
+  "desc": "SciDraw AI 是面向科研人员、研究生和高校教师的 AI 科研绘图平台。用户只需用中文或英文描述研究内容，几十秒内可生成论文配图、技术路线图、图形摘要、机制图等专业学术插图，无需 Illustrator、Inkscape 等专业绘图软件基础。"
+ },
+ {
+  "id": "217",
+  "name": "Icons8 Smart Upscaler",
+  "url": "https://icons8.com/upscaler",
+  "desc": "Icons8出品的AI图片无损放大工具"
+ },
+ {
+  "id": "76121",
+  "name": "Flova - 全球首个一体化 AI 视频创作平台",
+  "url": "https://flova.tv/zh-CN/",
+  "desc": "Flova 是 AI 原生视频创作 Agent 平台。创作者只要用自己的话来和 Agent 描述就能完成视频创作。Flova Agent 会根据项目安排制作步骤，协助完成剧本构思、镜头与故事板设计、素材生成和时间线组装。"
+ },
+ {
+  "id": "107",
+  "name": "IconifyAI - AI App图标生成器",
+  "url": "https://www.iconifyai.com/",
+  "desc": "IconifyAI 是 AI APP图标生成工具，能在几秒内根据用户描述创建独特图标。工具支持用户从 11 种风格（如金属风、纹理风、像素风等）和多种颜色中选择，生成的图标支持 1024x1024 高清下载。"
+ },
+ {
+  "id": "4189",
+  "name": "豆包 - 字节跳动推出的免费AI对话助手",
+  "url": "https://www.doubao.com/chat/?channel=hw_db_aibot&amp;source=hw_db_aibot",
+  "desc": "豆包是字节跳动公司推出的多功能AI工具和免费AI聊天机器人，基于豆包大模型构建。豆包具备文案创作、PDF问答、长文本分析、学习辅助、图像生成/智能编辑、视频生成、信息搜索与整合、AI智能体等能力，能理解用户需求并提供个性化服务。"
+ },
+ {
+  "id": "311",
+  "name": "Slazzer",
+  "url": "https://www.slazzer.com/",
+  "desc": "免费在线抠除图片背景"
+ },
+ {
+  "id": "6075",
+  "name": "像素蛋糕PixCake - 简单易用的AI图像精修软件",
+  "url": "https://www.pixcakeai.com/?ref=ai-bot.cn",
+  "desc": "像素蛋糕是一款简单易用的像素级AI图片精修软件，致力于为商业摄影提供智能影像解决方案，智能分析每一张照片，以达到商业级后期处理效果。该AI修图软件内置了丰富的一键调整和修复优化功能，借助先进的AI处理技术，提供专业的像素级细节精修能力，如祛痘祛斑、中性灰磨皮、面部重塑、妆容调整、瘦身美型等修图功能。"
+ },
+ {
+  "id": "76657",
+  "name": "RHTV - RunningHub 推出的原生 AI 无限画布创作工具",
+  "url": "https://rhtv.runninghub.cn/?inviteCode=bemsxzdr",
+  "desc": "RHTV 是 RunningHub 推出的原生 AI 无限画布创作工具，实现\"真·人机协同\"创作。RHTV 区别于传统\"假画布 Agent\"，将 AI 智能体直接嵌入画布内，用户通过自然语言指令可驱动其完成从需求分析、脚本策划、分镜生成到成片输出的全流程，无需跳转窗口。"
+ },
+ {
+  "id": "78997",
+  "name": "YOCO智能制课 - AI PPT讲解视频生成创作工具",
+  "url": "https://www.yoco.me/",
+  "desc": "YOCO智能制课是专注于PPT讲解视频生成的AI创作工具，用户只需上传PPT，自动生成专业级数字人讲解视频。平台深度解析PPT底层动画与演示逻辑，完整保留进入、强调、退出等全部动画效果及音视频、3D模型等多媒体内容，实现\"讲到哪，演到哪\"的真实课堂体验。"
+ },
+ {
+  "id": "69537",
+  "name": "多维视界 - 一站式AI音视频智能分析平台",
+  "url": "https://dwsj.cn/",
+  "desc": "多维视界是一站式AI音视频智能分析平台，将非结构化的音视频内容转化为结构化的知识资产。支持本地音视频文件上传和主流音视频网站（如B站、抖音、小红书等）的链接分析。"
+ },
+ {
+  "id": "14941",
+  "name": "Mejorar Imagen - 强大的AI图像放大增强工具",
+  "url": "https://mejorarimagen.org/",
+  "desc": "Mejorar Imagen是Better Image AI公司推出的AI图像放大工具，快速将图片放大至10倍或12K分辨率，显著提升图片的清晰度和质量。适用于摄影师、设计师和社交媒体用户，帮助他们改善作品的视觉效果。"
+ },
+ {
+  "id": "17772",
+  "name": "即梦AI - 字节跳动推出的一站式AI创作平台",
+  "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&amp;utm_source=aibot&amp;utm_campaign=null&amp;utm_content=hw_jm_aibot",
+  "desc": "即梦AI是字节跳动推出的一站式AI创作平台，支持图片生成、视频生成、音乐/配音生成、数字人及动作模仿等全链路能力，基于自研Seedance视频生成模型与图片生成模型，提供文生图、文/图生视频、智能画布等创作工具。"
+ },
+ {
+  "id": "56965",
+  "name": "Holopix AI - 专为游戏、动漫、插画设计打造的AI设计平台",
+  "url": "https://holopix.cn/?inviteCode=741737",
+  "desc": "Holopix AI是广州光绘科技推出的专为游戏、动漫、插画设计打造的在线 AI 设计平台，提供文生图、线稿生图、色块生图、姿态生图、AI 图像风格转换、一键抠图、3D 视角转换等功能。"
+ },
+ {
+  "id": "77343",
+  "name": "灵芽社区 – 腾讯推出的 AI 多模态创作者社区",
+  "url": "https://lingya.qq.com/",
+  "desc": "灵芽社区是腾讯推出的 AI 多模态创作者社区，集成可灵、Seedance 等顶尖第三方视频模型，采用积分消耗制，支持图片、视频、音乐、动作、素材等全品类AI生成。"
+ },
+ {
+  "id": "13336",
+  "name": "海绵音乐 - 字节推出的免费AI音乐创作和发现平台",
+  "url": "https://www.haimian.com/",
+  "desc": "海绵音乐是字节跳动公司推出的AI音乐创作平台，基于AI技术生成个性化音乐，海绵音乐在中文歌曲创作上表现出色，提供灵感创作和自定义创作选项，支持一键生成歌词和旋律。"
+ },
+ {
+  "id": "213",
+  "name": "Nero Image Upscaler",
+  "url": "https://ai.nero.com/image-upscaler",
+  "desc": "AI免费图片无损放大"
+ },
+ {
+  "id": "82320",
+  "name": "立刻修相片 - AI 老照片修复工具，支持网页端与微信小程序",
+  "url": "https://likexiu.dubmic.com/",
+  "desc": "立刻修相片是基于立刻 MV的生成式技术推出的老照片修复工具，支持网页端与微信小程序。与传统计算机视觉工具不同，工具采用生成式 AI 理解人脸神态，可修复发黄、褪色、破损、模糊的老照片并智能上色，严格保持原图比例。"
+ },
+ {
+  "id": "14683",
+  "name": "包图网AI素材库 - 包图网提供的特色图库服务",
+  "url": "https://ibaotu.com/tupian/shuziyishu.html?spm=aibot1",
+  "desc": "包图网AI素材库是包图网提供的特色图库服务，包图网一站式视觉创意平台，致力于提供高质量的设计素材和创意资源，旨在“让设计更简单”。"
+ },
+ {
+  "id": "72579",
+  "name": "PagePop - 面向专业工作与内容创作的 AI 智能体平台",
+  "url": "https://www.pagepop.cn/?invite_code=57065835",
+  "desc": "PagePop（PagePop Work）是面向专业工作与内容创作的 AI 智能体平台，提供电商、内容创作、教育、设计、室内设计、广告营销和职场办公等领域的 AI 专业助手。"
+ },
+ {
+  "id": "78597",
+  "name": "交织 Weave - AI全能创作平台，一站式实现你的创意",
+  "url": "https://weave.32zi.com/",
+  "desc": "交织 Weave是 AI 驱动的全能创作平台 ，集成了文生视频、图生视频、AI 绘画、智能剧本解析、360° 角色设计、分镜生成、音色配置等全流程工具，覆盖从创意构思到最终成片的完整管线，一站式实现你的创意。"
+ },
+ {
+  "id": "249",
+  "name": "Veed AI Voice Generator",
+  "url": "https://www.veed.io/tools/text-to-speech-video/ai-voice-generator",
+  "desc": "Veed推出的AI语音生成器"
+ },
+ {
+  "id": "119",
+  "name": "Audo Studio - AI音频清洗工具（噪音消除、声音平衡、音量调节）",
+  "url": "https://audo.ai/",
+  "desc": "Audo Studio 是AI音频处理工具，能快速去除背景噪音、增强语音。工具操作简单，只需一键能完成音频清理，适合播客、YouTube 创作者和音频视频制作人员使用。"
+ },
+ {
+  "id": "251",
+  "name": "Murf AI - AI文本转语音生成工具",
+  "url": "https://murf.ai/",
+  "desc": "Murf AI 是多功能的AI语音生成器，专为企业和创作者设计。工具支持 200 多种语音和 20 多种语言，能快速将文本转换为逼真的语音配音。"
+ },
+ {
+  "id": "403",
+  "name": "Voicemaker",
+  "url": "https://voicemaker.in/",
+  "desc": "AI文本到语音生成工具"
+ },
+ {
+  "id": "60138",
+  "name": "insMind - 稿定设计推出的AI图片编辑工具",
+  "url": "https://www.insmind.com/",
+  "desc": "insMind是稿定面向全球市场推出的新一代AI图片编辑工具。insMind提供多样化的编辑功能，如背景移除、图像增强、风格转换等，支持用户一键生成类似作品，简化设计流程。"
+ },
+ {
+  "id": "104",
+  "name": "Palette",
+  "url": "https://palette.fm/",
+  "desc": "AI图片调色上色"
+ },
+ {
+  "id": "2642",
+  "name": "ACE Studio - AI歌声合成工具，输入歌词与旋律即可生成宛如真人的歌声",
+  "url": "https://acestudio.cn/",
+  "desc": "ACE Studio是时域科技推出的免费AI音乐合成工具，基于AI技术帮助用户快速生成专业品质的歌声和乐器演奏。"
+ },
+ {
+  "id": "21260",
+  "name": "蜜蜂剪辑 - AI去水印工具，支持图片和30+流行短视频平台",
+  "url": "https://beecut.cn/online-watermark-remover",
+  "desc": "蜜蜂剪辑是免费的AI去水印工具，可以帮助用户去除图片、短视频中的水印。蜜蜂剪辑支持多个流行的短视频平台，如抖音、火山、皮皮虾、最右APP、皮皮搞笑、6房间、美拍及acfun等。"
+ },
+ {
+  "id": "306",
+  "name": "Cutout.Pro抠图",
+  "url": "https://www.cutout.pro/zh-cn/remove-background",
+  "desc": "AI批量抠图去背景"
+ },
+ {
+  "id": "14849",
+  "name": "TextToSpeech - 免费的AI文字转语音工具",
+  "url": "https://texttospeech.im/zh-CN",
+  "desc": "TextToSpeech是免费在线AI文字转语音工具，支持50多个国家的语言和8000多种音色。用户可以轻松输入文本，选择语言和语音风格，调整语速和音量，然后生成听起来自然的高质量语音。"
+ },
+ {
+  "id": "1396",
+  "name": "BGM猫 - 灵动音科技推出的AI智能生成BGM音乐",
+  "url": "https://bgmcat.com/home",
+  "desc": "BGM猫是北京灵动音科技有限公司推出的AI智能生成BGM音乐的工具，用户只需选择音乐时长和对应标签工具能自动生成BGM。"
+ },
+ {
+  "id": "63694",
+  "name": "萌动AI - 全球首个二次元/动漫专用 AI 创作工具",
+  "url": "https://www.animon.com?vd=qFokWH",
+  "desc": "萌动AI是全球首个二次元/动漫专用 AI 创作工具（Animon国内版），由专业动漫制作团队和顶尖AI技术团队联合打造。用户只需输入想法或上传图片，能一键生成高质量的动漫视频，提供多种风格选择。"
+ },
+ {
+  "id": "124",
+  "name": "RESEMBLE.AI - AI声音克隆和配音工具",
+  "url": "https://www.resemble.ai/",
+  "desc": "RESEMBLE.AI 是基于人工智能技术生成逼真和个性化语音的平台。通过深度学习算法分析真实人类声音样本，学习其独特的发声模式和语言特征，然后根据用户输入的文本生成相似的语音。可以用于多种应用场景，如内容创作、电影和动画产业、广告行业以及个人使用等。"
+ },
+ {
+  "id": "1957",
+  "name": "AIDesign：腾讯推出的免费在线AI Logo设计工具",
+  "url": "https://seko.cgref.cn/aibotbanner",
+  "desc": "AIDesign是腾讯设计云推出的AI在线免费设计Logo的产品功能，只需输入品牌名称，便能在10秒内生成精美的Logo。"
+ },
+ {
+  "id": "69883",
+  "name": "潮际好麦 - 专业的AI电商营销内容创作平台",
+  "url": "https://chaojihaomai.cgref.cn/s/ogeww9vep2",
+  "desc": "潮际好麦是专业的AI电商营销内容创作平台，专注于为电商行业提供高效、低成本的视觉内容解决方案。通过先进的AIGC技术，潮际好麦能快速生成高质量的模特图、商品图和营销视频，帮助商家节省大量时间和成本。"
+ },
+ {
+  "id": "32344",
+  "name": "Pic Copilot - 阿里国际推出的AI电商营销工具",
+  "url": "https://www.piccopilot.com/",
+  "desc": "Pic Copilot 是阿里巴巴国际站推出的AIGC商品营销图制作工具，该AI电商作图神器基于阿里巴巴国际站的海量外贸商品信息数据库，训练出了能凸显商品独特竞争力和卖点的图像模型，只需简单几步，即可快速生成高点击率的商品营销图，目的是帮助跨境电商和海外商家提升商品点击率。"
+ },
+ {
+  "id": "2026",
+  "name": "通义听悟 - 阿里推出的AI会议转录工具，万语千言，心领神悟",
+  "url": "https://tingwu.aliyun.com/",
+  "desc": "通义听悟是阿里云推出的工作学习AI助手，依托通义千问语言模型、音视频AI模型能力，为用户提供实时语音转写、音视频文件转写、实时翻译、智能提炼关键信息等多种功能，带来音频和视频内容记录和阅读的全新体验。"
+ },
+ {
+  "id": "26931",
+  "name": "图生生 - 专为电商设计的AI商拍工具",
+  "url": "https://tushengsheng.com/home/",
+  "desc": "图生生是专为电商设计的AI商拍作图工具，基于先进的AIGC生成式技术，帮助商家解决传统商拍成本高、耗时长的问题。图生生主要面向国内外电商与品牌商，特别是中小商家，降低成本、提高美工设计师的工作效率。"
+ },
+ {
+  "id": "123",
+  "name": "Stable Diffusion - StabilityAI推出的文本到图像生成AI模型",
+  "url": "https://cn.bing.com/search?q=Stable Diffusion&ensearch=1",
+  "desc": "Stable Diffusion 是于2022年发布的一个基于深度学习的文本到图像生成模型，该模型主要用于生成以文本描述为条件的详细图像和插画，由初创公司 StabilityAI 与一些学术研究人员和非营利组织合作开发的。"
+ },
+ {
+  "id": "7402",
+  "name": "Magnific AI - 强大的AI图像放大工具，最高支持到10K分辨率",
+  "url": "https://magnific.ai/?ref=ai-bot.cn",
+  "desc": "Magnific AI是一站式 AI 创意平台，整合图像生成、视频制作、音频合成、图像编辑等 30 余种工具，已接入 Nano Banana、Seedance、ElevenLabs 等顶尖模型。"
+ },
+ {
+  "id": "10631",
+  "name": "音虫SoundBug - 内置AI音乐编曲的音乐制作工具",
+  "url": "https://www.soundbug.com/?ref=ai-bot.cn",
+  "desc": "音虫SoundBug是一款由国内团队研发的数字音频工作站（DAW）软件，以其简洁直观的用户界面和易于上手的操作特点，为音乐爱好者提供了一套完整的音乐制作工具。SoundBug支持Windows和Mac电脑端使用，内置了AI编曲、丰富的音色库和必要的音频编辑功能。"
+ },
+ {
+  "id": "88",
+  "name": "Icons8 Background Remover",
+  "url": "https://icons8.com/bgremover",
+  "desc": "Icons8出品的免费图片背景移除工具"
+ },
+ {
+  "id": "65814",
+  "name": "TRAE – 字节跳动推出的 AI IDE 编程工具",
+  "url": "https://www.trae.cn/sem/?utm_source=advertising&amp;utm_medium=aibot_ug_cpa&amp;utm_term=hw_trae_aibot",
+  "desc": "TRAE是字节跳动推出的AI编程工具，深度融合AI能力，提供Agent与IDE双模式，Agent模式可从自然语言需求拆解到代码生成、测试、交付全流程自动推进，支持多智能体并行。"
+ },
+ {
+  "id": "6590",
+  "name": "Remini - AI智能将模糊照片变高清的图像修复工具",
+  "url": "https://remini.ai/?ref=ai-bot.cn",
+  "desc": "Remini是一个借助AI技术将模糊照片变高清和老照片修复的工具，该AI修图工具在全球累计已超过数百万人使用。Remini利用先进的AI算法，分析照片中的现有元素并智能填补缺失的图像细节，如增强纹理、校正颜色和平滑边缘等，以使照片中的主体和对象更加清晰，从而提升图像的画质和清晰度。该工具支持移动端APP和网页版使用，适用于修复家庭旧照片、提高低分辨率相机拍摄的图像质量、从网络下载的模糊图片、修复因年久失修或保存不当而损坏的照片。"
+ },
+ {
+  "id": "64880",
+  "name": "Tunee - 首个对话式音乐创作AI智能体",
+  "url": "https://www.tunee.ai/",
+  "desc": "Tunee 是天谱乐团队推出的首个对话式音乐创作Agent。以自然语言交互为核心，用户只需描述音乐需求，如风格、情绪、主题，可生成完整歌曲，包括作词、作曲、编曲及人声演唱。能理解用户模糊需求，生成主歌、副歌结构完整，情感丰富的歌曲，支持多种风格（流行、摇滚、国风等）。"
+ },
+ {
+  "id": "75615",
+  "name": "Pixmax - AI真人短剧、漫剧一站式创作引擎",
+  "url": "https://www.pixmax.cn/",
+  "desc": "Pixmax 是专为AI真人短剧、2D/3D漫剧、电商广告、数字人等赛道打造的一站式创作引擎。Pixmax 搭载无限画布创作工作流，用户可在统一界面内完成\"文、图、视、音\"的无缝转化。"
+ },
+ {
+  "id": "12987",
+  "name": "Exactly.ai - 专业的AI绘画和艺术创作平台",
+  "url": "https://exactly.ai/",
+  "desc": "Exactly.ai是一个面向艺术家和插画师的AI平台，通过机器学习技术帮助用户训练个性化的AI模型，快速生成具有个人风格的艺术作品。"
+ },
+ {
+  "id": "75064",
+  "name": "逗哥配音 - 一站式AI配音工具，抖音爆款配音始发地",
+  "url": "https://www.douge.com/companyProfile?from=J7jaYv",
+  "desc": "逗哥配音是广州有码科技推出的一站式AI配音工具，被誉为\"抖音爆款配音始发地\"。逗哥配音支持智能配音、声音克隆、文案提取、字幕生成、人声分离、视频去水印等，覆盖从文案到成片的完整创作流程。"
+ },
+ {
+  "id": "78312",
+  "name": "七色米AI - 专为中小企业打造的AI智能营销内容创作平台",
+  "url": "https://ai.qisemiyun.com/",
+  "desc": "七色米AI是专为中小企业打造的AI智能营销内容创作平台，提供AI电商主图、商品海报、视频、模特试衣、换背景等视觉创作工具，以及市场调研、竞对价格分析、卖点提炼、爆文创作等文本工具。"
+ },
+ {
+  "id": "76205",
+  "name": "Topview - 为电商与营销场景推出的 AI 视频生成Agent",
+  "url": "https://www.topview.ai/",
+  "desc": "Topview是专为电商与营销场景推出的 AI 视频生成Agent。用户只需粘贴产品链接或上传图片，AI 可自动完成脚本、分镜、配音与剪辑，分钟级生成可直接发布的 UGC 风格广告视频。"
+ },
+ {
+  "id": "25529",
+  "name": "美间AI商拍 - AI电商设计工具，一键生成高质量商品图",
+  "url": "https://www.meijian.com/ai?utm_source=mjaidhaibot",
+  "desc": "美间AI商拍是一款AI电商设计工具，通过AI技术帮助用户提高设计效率和降低成本。只需提供一张白底图，可一键更换背景，生成超真实的商品大片，适用于各类电商营销场景。"
+ },
+ {
+  "id": "69629",
+  "name": "云幕同声 - 新一代原声级专业AI视频翻译工具",
+  "url": "https://www.yunmuts.com/?from=ai-bot",
+  "desc": "云幕同声是新一代原声级专业AI视频翻译工具，适合短剧出海、跨境电商等领域。98%还原音色的AI声音克隆、精准的音画同步算法以及AI人声分离模型，能完整保留背景音乐和情感细节，让翻译后的视频与原版一样自然。"
+ },
+ {
+  "id": "79745",
+  "name": "MELO 音乐 - AI 音乐生成平台，支持多模态创作能力",
+  "url": "https://www.51melo.com/?from=aibot",
+  "desc": "MELO 音乐是北京灵犀深智科技有限公司推出的国内领先 AI 音乐生成平台，核心优势集中在中文演唱品质、多模态创作能力与商业版权合规三大维度，是目前中文 AI 写歌领域的标杆级产品。"
+ },
+ {
+  "id": "2405",
+  "name": "悦音配音 - 制片帮推出的AI智能在线配音语音合成工具",
+  "url": "https://yueyin.zhipianbang.com",
+  "desc": "悦音配音是制片帮旗下推出的一款AI智能在线配音语音合成工具，可以帮助用户在线将文字输入快速轻松转换成语音。该AI配音工具提供男声、女声、童声、普通话、方言、英文等多种真人声音，在你输入文字后便可以直接智能生成音频。"
+ },
+ {
+  "id": "84635",
+  "name": "造剧 - 一站式 AI 短剧、AI 漫剧与 AI 视频制作平台",
+  "url": "https://zaoju.art/",
+  "desc": "造剧是面向个人创作者与短剧团队的一站式 AI 短剧、AI 漫剧与 AI 视频制作平台。把剧本创作、角色与场景资产生成、智能分镜、AI 视频生成和时间线剪辑整合进同一工作流。"
+ },
+ {
+  "id": "695",
+  "name": "Pixelcut.ai",
+  "url": "https://www.pixelcut.ai/",
+  "desc": "AI产品背景移除和替换"
+ },
+ {
+  "id": "923",
+  "name": "Luma AI：基于人工智能的三维捕捉、建模和渲染工具",
+  "url": "https://lumalabs.ai/",
+  "desc": "Luma AI是一个基于人工智能的三维捕捉、建模和渲染工具，旨在帮助用户创建逼真的、高质量的3D物体。"
+ },
+ {
+  "id": "1924",
+  "name": "魔音工坊 - AI配音工具，支持文字转语音、声音克隆",
+  "url": "https://www.moyin.com/?channelCode=AIGJJ01_20240905",
+  "desc": "魔音工坊是一款专业的AI配音工具，拥有800多款声音和1000多种风格，满足从视频配音到有声书的广泛需求。魔音工坊提供丰富的功能，包括语速调整、多音字选择、停顿控制等，确保文字转语音的效果逼真自然。用户可以轻松下载无损音频文件，享受便捷的配音体验。"
+ },
+ {
+  "id": "6245",
+  "name": "Pic Copilot - 阿里国际推出的AI电商营销工具",
+  "url": "https://www.piccopilot.com/",
+  "desc": "Pic Copilot 是阿里巴巴国际站推出的AIGC商品营销图制作工具，该AI电商作图神器基于阿里巴巴国际站的海量外贸商品信息数据库，训练出了能凸显商品独特竞争力和卖点的图像模型，只需简单几步，即可快速生成高点击率的商品营销图，目的是帮助跨境电商和海外商家提升商品点击率。"
+ },
+ {
+  "id": "69647",
+  "name": "MochiAni（麻薯动画） - AI动画视频创作工具",
+  "url": "https://www.mochiani.com/",
+  "desc": "MochiAni（麻薯动画）是专为创作者打造的AI动画视频创作工具，提供从创作到出海的一站式解决方案。通过智能化手段简化动画制作流程，降低创作门槛。用户只需输入文字，MochiAni能自动生成多格分镜，提供10余种风格模板，支持角色形象锁定，保障多集内容一致性。"
+ },
+ {
+  "id": "22182",
+  "name": "Lyrics Into Song AI - 在线AI音乐创作工具，输入歌词创建个性化歌曲",
+  "url": "https://lyricsintosong.ai/zh",
+  "desc": "Lyrics Into Song AI 是一款在线AI音乐创作工具，能够将文字歌词转换成完整的歌曲。通过分析歌词的情感和节奏，自动生成旋律、和声和编曲，支持多种音乐风格。"
+ },
+ {
+  "id": "82119",
+  "name": "PixPix - 聚合全球顶级 AI 模型的跨境电商图视频创作平台",
+  "url": "https://pixpix.cgref.cn/s/5ln1zx5erw",
+  "desc": "PixPix 是专为跨境电商卖家和运营团队打造的 AI 图视频全链路创作平台。区别于绑定单一自研模型的传统设计工具，PixPix 采用多厂商模型聚合策略，将 GPT Image 2、谷歌 Veo、快手 Kling、字节 Seedream 等全球顶尖 AI 模型统一接入同一平台，用户可按场景自由选用最优引擎，不被任何单一模型的天花板所限制。"
+ },
+ {
+  "id": "75263",
+  "name": "秒悟Meoo - 阿里推出的首个对话式AI开发工具",
+  "url": "https://click.meoo.com/m/20000000664/",
+  "desc": "秒悟Meoo 是阿里ATH事业群推出的对话式AI开发工具。用户无需编程基础，通过自然语言描述需求，最快1分钟可自动生成前后端完整的网站或H5页面，并一键部署上线。"
+ },
+ {
+  "id": "1677",
+  "name": "Adobe Podcast - Adobe推出的在线AI音频录制和编辑工具",
+  "url": "https://podcast.adobe.com/",
+  "desc": "Adobe Podcast 是Adobe推出的在线AI音频录制和编辑工具，专为播客创作者、声音工作者及内容创作者设计。工具基于 AI 技术优化语音质量，去除背景噪音和回音，让声音清晰且专业。"
+ },
+ {
+  "id": "69946",
+  "name": "NextCut AI - AI视频创作工具，集成无限画布和workflow",
+  "url": "https://nextcut-ai.com/",
+  "desc": "NextCut AI 是创新的AI视频创作工具，集成了无限画布 + workflow + 剪辑轨道 + 多Agent团队，专为提升创作效率和内容质量设计。以 Agent（智能体）为核心，通过自然语言交互，用户只需输入一句话，Agent 即可生成剧情、分镜和素材，并将其转化为可执行的工作流。"
+ },
+ {
+  "id": "25213",
+  "name": "易可图 - AI图片编辑和海报设计平台",
+  "url": "https://www.yiketu.com/",
+  "desc": "易可图是一站式电商 AI 图片与视频创作平台，接入 Seedance、Wan、MiniMax 等主流模型。上传商品图即可生成主图、详情页、场景套图、AI 模特图和带货视频；同时提供对话式 AI Agent、在线图片编辑、图片与视频翻译、多语言说明书及合规标签工具。"
+ },
+ {
+  "id": "54629",
+  "name": "燕雀光年 - AI LOGO设计工具，打造专业品牌形象",
+  "url": "https://www.yanqueai.com/",
+  "desc": "燕雀光年是在线AI LOGO设计工具，帮助用户快速生成高质量的品牌标志。通过智能算法，根据用户输入的品牌信息、行业类型、设计风格等需求，一键生成多样化的原创LOGO方案。"
+ },
+ {
+  "id": "49519",
+  "name": "稿定AI商品图 - 稿定设计推出的AI商品图生成工具",
+  "url": "https://www.gaoding.com/utms/d0bf3af869c245eabb7f52bbcc85aa88",
+  "desc": "稿定AI商品图是稿定设计推出的在线AI商品图生成工具，专为需要快速更换商品图片背景的用户设计。通过先进的AI算法，能自动识别商品主体精准抠图，无需用户手动操作，节省了时间和精力。"
+ },
+ {
+  "id": "14961",
+  "name": "Fryderyk - AI音乐创作工具",
+  "url": "https://fryderyk.ai/",
+  "desc": "Fryderyk是一款AI音乐创作工具，是你的音乐创作智能伙伴。集成了多种乐器声音，包括原声吉他、尼龙弦吉他、电贝斯、钢琴和萨克斯等，为用户提供丰富的音乐元素选择。"
+ },
+ {
+  "id": "221",
+  "name": "ClipDrop Remove Background",
+  "url": "https://clipdrop.co/remove-background",
+  "desc": "ClipDrop出品的AI图片背景移除工具"
+ },
+ {
+  "id": "2462",
+  "name": "Dora AI - 在线从文本生成精美3D动画的网站",
+  "url": "https://www.dora.run/ai?ref=ai-bot.cn",
+  "desc": "Dora AI 是低代码网站设计平台「Dora」推出的AI网站设计工具。工具通过先进的 AI 算法，让用户仅需输入简单的提示文本，能快速生成生成可编辑且带有精美3D动画的网站。"
+ },
+ {
+  "id": "12763",
+  "name": "Voicenotes - AI驱动的语音笔记工具",
+  "url": "https://voicenotes.com/",
+  "desc": "Voicenotes是由Buy Me a Coffee的创始人推出的一款集成了人工智能技术的智能语音笔记工具，允许用户通过录音来记录想法和信息，并将这些录音自动转录成文本。"
+ },
+ {
+  "id": "33683",
+  "name": "美图AI消除 - 美图设计室推出的AI消除工具",
+  "url": "https://www.designkit.cn/aieraser/?channel=100102",
+  "desc": "美图AI消除是美图设计室推出的AI消除工具，通过AI技术帮助用户一键去除图片中的不想要的元素，如水印、遮挡物或多余的人物。只需简单框选或涂抹需要消除的区域，AI智能识别并去除这些元素，智能填充背景，移除效果无痕自然。"
+ },
+ {
+  "id": "11290",
+  "name": "蝉镜 - 蝉妈妈旗下的AI数字人视频制作平台",
+  "url": "https://www.chanjing.cc/refc/?type=hzBuy&amp;id=BEB41KJUj-n9rTc5kxR5WGKv6bdmvm_rv5Qpxs0XNFc",
+  "desc": "蝉镜是营销数据分析平台蝉妈妈旗下推出的一款AI数字人短视频与直播平台，通过极速克隆技术和高效的内容生产流程，使用户能够快速创建并发布数字人短视频。"
+ },
+ {
+  "id": "60993",
+  "name": "GemDesign - AI原生高保真原型设计工具",
+  "url": "https://design.gemcoder.com/?ci=bot",
+  "desc": "GemDesign是AI原生的高保真原型设计工具，作为一颗冉冉升起的AI原型工具新星，能帮助用户快速将想法、草图或者需求内容，快速转化为可交互、高保真原型，或专业的设计界面。"
+ },
+ {
+  "id": "6080",
+  "name": "Meshy - AI快速从文本或图像生成3D模型",
+  "url": "https://meshy.cn/",
+  "desc": "Meshy 是领先的 AI 3D 模型生成平台，支持文字、图片一键生成带 PBR 贴图的 3D 模型。M"
+ },
+ {
+  "id": "10982",
+  "name": "超能画布 - 百度网盘推出的AI图像摄影写真创作平台",
+  "url": "https://photo.baidu.com/photasy/home",
+  "desc": "超能画布是由百度网盘推出的一款一站式人像摄影AI创意图像写真平台工具，利用百度自研的图像处理大模型和智能人脸融合算法，允许用户通过上传一张照片并输入简短的文字指令，快速生成具有专业质感的AI写真。"
+ },
+ {
+  "id": "9195",
+  "name": "绘蛙AI - AI电商营销工具，一键生成商品图",
+  "url": "https://ihuiwa.paluai.com/aibot",
+  "desc": "绘蛙AI是国内领先的垂直深耕服饰领域的AIGC电商营销工具，专注于利用先进AIGC技术为电商卖家提供低成本、高质量的商拍图和种草文案。通过AI技术，帮助商家快速生成服装、包包、鞋子等商品的上身图和视频，支持一键换装、模特换脸、高清修复等功能，提升了出图效率，降低了制作成本。"
+ },
+ {
+  "id": "253",
+  "name": "Play.ht",
+  "url": "https://play.ht/",
+  "desc": "超真实在线AI语音生成"
+ },
+ {
+  "id": "303",
+  "name": "Hotpot AI Background Remover",
+  "url": "https://hotpot.ai/remove-background",
+  "desc": "Hotpot.ai推出的图片背景移除工具"
+ },
+ {
+  "id": "6492",
+  "name": "Imagine with Meta - Meta最新推出的在线AI图像生成器",
+  "url": "https://cn.bing.com/search?q=Imagine with Meta&ensearch=1",
+  "desc": "Imagine with Meta是由Meta公司（原Facebook）推出的一款全新的可独立使用的AI图像生成器，用户只需使用自然语言进行描述即可创建和生成图像。Imagine with Meta的能力由其增强文本到图像生成模型Emu驱动，基于 11 亿张公开的 Facebook 和 Instagram 图片来训练。除开在线版外，用户也可以通过 Meta 旗下的社交通讯平台 Messenger 和 Instagram 体验该功能，可以在群聊中即时创建和共享图像。"
+ },
+ {
+  "id": "216",
+  "name": "Zyro AI Image Upscaler",
+  "url": "https://zyro.com/tools/image-upscaler",
+  "desc": "Zyro出品的人工智能图片放大工具"
+ },
+ {
+  "id": "78196",
+  "name": "Krene - 深耕游戏/影视美术创作领域的 AIGC 创作平台",
+  "url": "https://www.krene.com/",
+  "desc": "Krene 是专注游戏/影视美术的 AIGC 创作平台。以灵感卡片式资产管理和 AI 对话共创为核心，集成 GPT Image2、Nano Banana、Seedance 等前沿模型，支持文生图、图生图、AI 融图、多模型协同等功能。"
+ },
+ {
+  "id": "58",
+  "name": "Canva - 全球领先的在线视觉设计平台",
+  "url": "https://www.canva.cn/",
+  "desc": "Canva（可画）是全球领先的在线视觉设计平台，提供海量模板和拖拽式编辑器，用户无需专业技能可制作海报、PPT、视频、社媒配图、简历等；内置AI绘画、写作、抠图、扩图等工具，让一句话出图成为现实。"
+ },
+ {
+  "id": "9772",
+  "name": "Creatie - AI驱动的UI和UX设计工具",
+  "url": "https://creatie.ai/?ref=ai-bot.cn",
+  "desc": "Creatie是一个人工智能驱动的设计工具，专门为创意人士而设计，旨在通过AI技术提升UI/UX设计流程的效率和创造力。该工具由产品设计协作平台蓝湖的前首席战略官领导的团队开发，Creatie深刻理解设计师的工作流程，并通过其AI技术，帮助设计师在从线框图到模型图，从情绪板到插图的整个设计过程中。"
+ },
+ {
+  "id": "308",
+  "name": "Cutout.Pro老照片上色",
+  "url": "https://www.cutout.pro/zh-CN/photo-colorizer-black-and-white",
+  "desc": "Cutout.Pro推出的黑白图片上色"
+ },
+ {
+  "id": "60995",
+  "name": "码上飞CodeFlying - 跨赴科技推出的零代码AI应用开发平台",
+  "url": "https://codeflying.cgref.cn/aibot",
+  "desc": "码上飞（CodeFlying）是跨赴科技推出的零代码AI应用开发平台，用户只需一句话简单描述需求，AI能自动生成小程序、APP或H5网页应用，无需编写代码。码上飞支持一键发布到多个平台，如小程序、安卓、鸿蒙OS等，并提供独立的后台管理系统，方便用户运营和管理。"
+ },
+ {
+  "id": "1301",
+  "name": "Notta - AI在线将语音转换成文字",
+  "url": "https://www.notta.ai/",
+  "desc": "Notta是语音转文本工具，能将音频和视频内容实时转录成文字，支持多达 58 种语言。工具自动生成会议摘要、提取关键信息和行动项，将重要内容剪辑成片段分享给团队成员。"
+ },
+ {
+  "id": "228",
+  "name": "Designs.ai - AI设计工具",
+  "url": "https://designs.ai/",
+  "desc": "Designs.ai 是基于生成式AI的创意设计平台，通过 AI 技术帮助用户快速、高效地创建各种设计内容，包括图片、视频、徽标等，提升社交媒体营销效果和品牌建设。"
+ },
+ {
+  "id": "17398",
+  "name": "创自由 - 比特互联推出的专业AI作图工具",
+  "url": "https://chuangziyou.com/",
+  "desc": "创自由是一款由北京比特互联推出的专业AI作图工具，专为电商、自媒体、金融、教育等行业设计。提供快速设计商品图、广告图、海报图等功能，操作简单，易于上手。"
+ },
+ {
+  "id": "42692",
+  "name": "吐司AI高清 - 吐司TusiArt推出的智能高清工具",
+  "url": "https://tusiart.com/template/820721890405622530",
+  "desc": "吐司AI高清是吐司TusiArt推出的智能图片变高清/修复工具，基于Stable Diffusion、FLUX等先进模型，能将低分辨率图像提升至高清质量。用户可以通过上传图像选择合适的模型，快速生成高分辨率的图像，适合需要高质量图像的场景，如打印和商业用途。"
+ },
+ {
+  "id": "61891",
+  "name": "椒图AI - 深度适配中文场景的AI修图智能体",
+  "url": "https://www.jiaotuai.cn/",
+  "desc": "椒图AI是武汉枫潮科技推出的AI智能修图智能体，定位为“一句话P图”的中文修图解决方案。椒图AI基于对话式交互设计，用户通过中文描述即可完成人像美化、背景替换、风格转换等多种修图任务，降低修图的技术门槛。"
+ },
+ {
+  "id": "57279",
+  "name": "Fast3D - AI 3D模型生成工具，文字或图片生成3D模型",
+  "url": "https://fast3d.io/",
+  "desc": "Fast3D 是强大的 AI 3D 模型生成平台，能通过简单的文字描述或图片输入，在几秒钟内生成高质量的 3D 模型。Fast3D 支持高保真材质合成，具备高精度几何生成能力，适合从初学者到专业人士的广泛用户群体。"
+ },
+ {
+  "id": "4246",
+  "name": "transpic - 免费的AI图像转绘插画创作平台",
+  "url": "https://transpic.cn/",
+  "desc": "transpic是一个免费的AI图像转绘插画创作平台，方便设计师寻找素材/灵感后进行转绘创作参考，普通用户也可以使用该工具来转绘头像。使用非常简单，用户只需上传图片，然后借助AI便可以将该图片转绘成其他风格。"
+ },
+ {
+  "id": "4483",
+  "name": "顽兔抠图 - 阿里推出的一键去除商品图背景工具",
+  "url": "https://d.design/toolbox/cutout?from=ab13",
+  "desc": "顽兔抠图原是阿里巴巴推出的在线AI抠图工具，原是淘宝智能设计在线工作台推出的为电商用户进行商品图背景移除的，现已上线扩容到堆友的AI工具箱中，用户可一键上传图片即可快速抠图，可精确识别需要保留的主图并移除多余背景。"
+ },
+ {
+  "id": "63255",
+  "name": "通义灵眸 - 阿里通义推出的AI数字人生产平台",
+  "url": "https://avatar.console.aliyun.com/lingmou",
+  "desc": "通义灵眸是阿里通义推出的一站式AI数字人生产与应用平台，通过多模态资产训练，支持视频、图片、3D模型输入，能快速定制专属数字人。通义灵眸生成的数字人表情自然、口型精准、动作流畅，具有高拟真和强表现力。"
+ },
+ {
+  "id": "76054",
+  "name": "Zorq AI - 多模型聚合 AI 创意生成平台",
+  "url": "https://zorqai.com/",
+  "desc": "Zorq AI 是多模型聚合的 AI 创意生成平台，专为创作者、营销人员、设计师及团队打造。将 Sora 2、Kling、Seedance、Seedream、Google Veo 3 等业界顶尖 AI 模型整合至单一工作流中，支持文生图、图生视频、AI 音频与语音合成等全链路创作。"
+ },
+ {
+  "id": "13065",
+  "name": "白日梦 - AI视频创作平台，最长可生成六分钟的视频",
+  "url": "https://aibrm.cgref.cn/aibot",
+  "desc": "白日梦AI是光魔科技推出的AI视频创作平台，通过自然语言处理技术，允许用户输入文本内容，快速生成视频，最长可生成6分钟的视频。该平台支持文生视频、动态画面、AI角色生成等功能，并能保持人物和场景的一致性。"
+ },
+ {
+  "id": "9977",
+  "name": "Collov AI - AI室内家居设计生成平台",
+  "url": "https://collov.cn/?ref=ai-bot.cn",
+  "desc": "Collov AI是一款利用人工智能技术来加速和优化家居设计过程的工具，只需简单几步即可快速生成室内布局及家居的3D视觉渲染和设计效果图。该平台利用AI和3D建模技术，为用户提供高效、精准的室内设计效果图整体方案。"
+ },
+ {
+  "id": "73695",
+  "name": "Loomy - 科大讯飞推出的桌面级 AI 智能体",
+  "url": "https://loomy.cgref.cn/s/ogewwjvep2",
+  "desc": "Loomy 是科大讯飞推出的桌面级 AI 工作搭子，面向真实办公场景，强调低门槛、高安全、强适配与主动协作。Loomy 深度适配飞书、钉钉、微信等国内办公环境，能像同事一样围绕目标主动拆解任务、串联多种工具、执行多步骤流程，在使用中逐步理解用户习惯。"
+ },
+ {
+  "id": "3006",
+  "name": "LogoliveryAI - 免费的AI Logo生成器，提供SVG矢量格式",
+  "url": "https://logolivery.ai/",
+  "desc": "LogoliveryAI是一个免费的AI Logo生成工具，类似于Midjourney，也是在Discord中输入指令使用，不同于其他的Logo生成器免费版只提供PNG/JPEG格式，LogoliveryAI为用户提供了SVG矢量图片格式，可任意缩放和后续调整。"
+ },
+ {
+  "id": "78898",
+  "name": "UniScribe - AI 免费在线音视频转文字平台",
+  "url": "https://www.uniscribe.co/",
+  "desc": "UniScribe 是 AI 免费在线音视频转文字平台，支持上传本地文件或粘贴 YouTube 链接，可将音频/视频快速转录为文本，自动生成内容摘要、思维导图与关键问答。"
+ },
+ {
+  "id": "13023",
+  "name": "Cliclic AI - 创客贴推出的AI商品图生成和编辑工具",
+  "url": "https://www.cliclic.ai/?utm_source=ai-bot",
+  "desc": "Cliclic AI是创客贴公司开发的一款AI图像编辑工具，旨在简化商品图片的背景处理和编辑工作。用户只需上传产品照片，Cliclic AI就能自动去除原有背景，并提供多种预设或自定义背景选项，实现一键更换商品背景。"
+ },
+ {
+  "id": "126",
+  "name": "Playground AI",
+  "url": "https://playgroundai.com/",
+  "desc": "AI图片生成和修图"
+ },
+ {
+  "id": "6840",
+  "name": "360智绘 - 360推出的AI图片和绘画生成工具",
+  "url": "https://aigc.360.com/?ref=ai-bot.cn",
+  "desc": "360智绘是由奇虎360科技推出的一款智能图片生成和AI绘画的工具，通过强大的算法，用户只需输入简单的关键词和文本描述便可生成专属于自己的独家图片。360智绘提供文生图、图生图、AI写真、LoRA模型训练等功能，全方面地辅助用户将想象绘制成现实。"
+ },
+ {
+  "id": "77673",
+  "name": "Lumen Flow - AI 漫剧自动生产线，AI 剧本一键成片",
+  "url": "https://lumenflow.net/register?invite=CODE-P8R7JZ4Y",
+  "desc": "Lumen Flow 是端到端 AI 漫剧自动生产线，基于 Seedance 2.0 构建首个影视 AgentOS 。用户上传剧本，可零提示词、零抽卡地完成剧本解析、角色设定、分镜生成到成片输出全流程，30 分钟产出 10 集精品漫剧。"
+ },
+ {
+  "id": "78138",
+  "name": "Flow Music - Google Labs推出的AI音乐创作平台",
+  "url": "https://www.flowmusic.app/",
+  "desc": "Flow Music是Google Labs推出的AI音乐创作平台，前身为年初收购的ProducerAI（源自Riffusion项目），现已全面整合进Google Flow创意生态。平台基于Google DeepMind的Lyria 3 Pro前沿音乐模型驱动，支持通过自然语言对话生成最长3分钟的完整歌曲，包含动态人声、歌词与专业编曲。"
+ },
+ {
+  "id": "6575",
+  "name": "咻图AI - 面向影楼的摄影后期AI修图软件",
+  "url": "https://www.aixtsy.com/?ref=ai-bot.cn",
+  "desc": "咻图AI是海南星图速云科技推出的一款面向影楼的摄影后期AI修图软件，借助AI人脸识别和先进的图像算法，可以辅助影楼摄影师快速高效地进行图片处理和批量精修，用户只需导入图片文件夹，即可一键完成转档、美肤、液化等功能，轻松完成图片的初修。相较于人工修图效率提高了数十倍，最快可实现当天选片。"
+ },
+ {
+  "id": "1965",
+  "name": "BeatBot：输入文本提示AI快速生成歌曲和音乐",
+  "url": "https://beatbot.fm/?ref=ai-bot.cn",
+  "desc": "BeatBot是一个AI歌曲和音乐生成工具，用户只需输入文本描述，点击Generate按钮便可以快速生成不同风格的音乐。"
+ },
+ {
+  "id": "2515",
+  "name": "图宇宙 - 计算美学推出的高品质AI智能设计平台",
+  "url": "https://www.nolibox.com/introduction?ref=ai-bot.cn",
+  "desc": "图宇宙是「Nolibox 计算美学」推出的国产智能设计平台。通过自主研发的智能设计引擎，图宇宙深度整合行业经验，满足用户的设计需求和审美喜好。"
+ },
+ {
+  "id": "49506",
+  "name": "稿定AI消除 - 稿定设计推出的AI图像杂物消除工具",
+  "url": "https://www.gaoding.com/utms/a98ffea27c9145089671bb8a06037423",
+  "desc": "稿定AI消除是稿定设计推出的在线AI图像杂物消除工具，能快速识别并去除图片中的文字、水印、污点、多余物体等元素，智能修复背景，让画面保持自然美观。"
+ },
+ {
+  "id": "4294",
+  "name": "ElevenLabs - AI 文本转语音工具，支持包含中文在内的29种语言",
+  "url": "https://try.elevenlabs.io/mqbahm8egbk8",
+  "desc": "ElevenLabs 是AI文字转语音平台，为开发者、创作者和企业提供逼真的语音合成解决方案。核心产品包括文本转语音（支持包括中文在内的 29+ 语言、10,000+ 声音）、AI 配音、语音克隆、音乐生成等功能。"
+ },
+ {
+  "id": "73776",
+  "name": "LibTV - LiblibAI 推出的一站式AI视频创作平台",
+  "url": "https://libtv.cgref.cn/aibot",
+  "desc": "LibTV 是 LiblibAI 推出的一站式 AI 视频创作平台，首个同时面向人类创作者和 Agent 的双入口系统。人类可通过无限画布完成从剧本、分镜到成片的完整创作流程，享受角色控制、灯光运镜等 20+ 专业功能；Agent 可通过 Skill 接口调用平台能力，一句话生成短剧、复刻视频或制作 MV。"
+ },
+ {
+  "id": "76823",
+  "name": "VibePaper - 短剧制作团队的AI协作工作台，节点式无限画布",
+  "url": "https://vibepaper-ai.com/",
+  "desc": "VibePaper是面向短剧制作公司和专业创作者的AI协作工作台。别人的画布上只有你一个人，VibePaper的画布上有你，还有一支AI团队——策划、编剧、视觉、剪辑四个Agent各司其职，由Gemini 3.1 Pro、GPT-5.4、Claude Opus 4.6、Seedance 2.0、Kling 3.0 Omni等顶级模型驱动，在节点式无限画布上透明协作。"
+ },
+ {
+  "id": "11026",
+  "name": "Udio - 免费的AI音乐创作工具，每月可生成1200首歌曲",
+  "url": "https://www.udio.com/",
+  "desc": "Udio是一款由前Google DeepMind研究人员创立的人工智能音乐生成器，旨在让任何人都能够轻松地创作出具有情感共鸣的音乐。该AI音乐生成工具能够根据用户输入的文本提示，包括音乐风格、主题、歌词等信息，快速生成包含人声的完整音轨。"
+ },
+ {
+  "id": "75094",
+  "name": "万镜一刻 - 阿里云推出的AI视频创作平台",
+  "url": "https://www.yikeai.com/",
+  "desc": "万镜一刻是阿里云推出的AI视频创作平台，以\"万镜生辉·一刻成片\"为核心理念，通过智能技术重构影视创作流程。万镜一刻集成剧本智能解析、AI故事板生成、主体内容创作（生图生视频）、在线剪辑及资产管理五大模块，支持从文字到成片的一站式闭环。"
+ },
+ {
+  "id": "14695",
+  "name": "Vidu - 生数科技推出的AI视频生成大模型",
+  "url": "https://www.vidu.cn/",
+  "desc": "Vidu是生数科技推出的AI视频生成平台，集成Vidu Q2、Vidu Q3等先进模型，支持图生视频、文生视频和参考生视频功能。用户能通过上传图片、输入文字或参考视频生成具有细腻表情和生动演技的数字角色视频。"
+ },
+ {
+  "id": "2780",
+  "name": "Realibox AI - Realibox推出的AI将草图/模型生成3D渲染图",
+  "url": "https://www.realibox.com/product/ai",
+  "desc": "Realibox引力波是一个一站式在线 3D 设计与协同平台，提供一站式3D建模、3D渲染，多人同时编辑设计作品，随时在线评审，海量设计模版素材，设计一键交付等功能。Realibox最新推出AI造物功能，将生成式 AI 与产品设计融合，白模生成渲染、草图生成渲染图、文字生成材质贴图，Realibox AI 助你快速提案，用AI重塑产品设计生产力。"
+ },
+ {
+  "id": "1903",
+  "name": "Uberduck： 开源的AI语音生成社区，5000多种不同的声音",
+  "url": "https://uberduck.ai/?via=ai-bot",
+  "desc": "Uberduck是一个开源的AI语音生成和合成的社区，该平台提供了超过5000多种声音帮助用户制作AI配音和语音，甚至你还可以使用自己的自定义语音克隆进行合成。"
+ },
+ {
+  "id": "70251",
+  "name": "Neural4D - DreamTech推出的AI一站式3D模型生成平台",
+  "url": "https://www.neural4d.com/",
+  "desc": "Neural4D 是 DreamTech 团队（汇集牛津大学、南京大学等顶尖高校研究人才）推出的 AI  3D 模型生成平台，基于全球领先的 Neural4D-2.5 大模型，能通过文字描述或图片输入快速生成高质量的 3D 模型和动画。"
+ },
+ {
+  "id": "12550",
+  "name": "Wondercraft - AI音频内容生成工具，可创建播客有声书等",
+  "url": "https://www.wondercraft.ai/?via=ai-bot",
+  "desc": "Wondercraft是一款多功能的AI音频内容创作平台，通过生成式AI语音技术，允许用户将文本内容迅速转化为播客、有声书、广告等多种音频形式。"
+ },
+ {
+  "id": "687",
+  "name": "Cleanup.pictures",
+  "url": "https://cleanup.pictures/",
+  "desc": "智能移除图片中的物体、文本、污迹、人物或任何不想要的东西"
+ },
+ {
+  "id": "1412",
+  "name": "AI改图神器 -  AI在线图像编辑工具",
+  "url": "https://img.logosc.cn/",
+  "desc": "AI改图神器是基于AI技术的图像处理工具，能简化和加速图片编辑过程。工具能自动完成抠图、去水印、图片美化等任务，同时支持格式转换、背景模糊等多种功能。"
+ },
+ {
+  "id": "84670",
+  "name": "海艺剧场 - 一站式 AI 短剧与视频创作平台",
+  "url": "https://www.seavideo.tv/",
+  "desc": "海艺剧场（seavideo）是面向AI短剧、漫剧与视频创作者的一站式Agent创作平台。海艺剧场以短剧Agent和自由画布双入口覆盖规范化制作与灵感探索，支持从剧本导入、AI提取角色场景、分镜生成到剪辑导出的完整工作流。"
+ },
+ {
+  "id": "691",
+  "name": "Bg Eraser",
+  "url": "https://bgeraser.com/",
+  "desc": "图片物体抹除和清理"
+ },
+ {
+  "id": "64276",
+  "name": "HitPaw - 专注于AI视频、图像和音频处理工具",
+  "url": "https://www.hitpaw.com/",
+  "desc": "HitPaw是专注于AI视频、图像和音频处理工具，帮助全球创作者提升内容质量，降低专业级多媒体处理技术的使用门槛。HitPaw Univd 支持超过1000种格式的无损视频、音频、图片转换，并集成了压缩、剪辑、去水印、AI去背景等多种工具。HitPaw VikPea（影片画质修复软件） 能利用AI模型将模糊或老旧的影片修复至4K/8K高清，为黑白影片上色；HitPaw牛小影是专注于视频画质增强与创意编辑的AI工具。"
+ },
+ {
+  "id": "82106",
+  "name": "V2Fun - Vertex Lab 推出的全链路 AI 3D 内容创作平台",
+  "url": "https://v2fun.art/",
+  "desc": "V2Fun 是 Vertex Lab（极顶数创）推出的全链路 AI 3D 内容创作平台，将 AI 图像生成、AI 3D 建模、AI 自动绑骨、AI PBR 贴图与 AI 3D 动画整合为一条连续工作流。用户无需任何专业建模经验，通过文本描述、参考图片或多视角图像，在浏览器端数分钟内生成结构严谨、细节丰富的生产级 3D 资产。"
+ },
+ {
+  "id": "21562",
+  "name": "Gemini Notebook - 谷歌推出的AI笔记应用，5分钟生成一段对话播客",
+  "url": "https://notebooklm.google/",
+  "desc": "Gemini Notebook（原名NotebookLM ）是谷歌推出的 AI 笔记应用，基于大型语言模型（LLM）帮助用户管理和吸收信息。用户可以上传文档、链接和文本，NotebookLM 能理解内容并生成摘要、回答提问，提出创造性想法。"
+ },
+ {
+  "id": "86919",
+  "name": "Vivix - 专注实时互动多模态模型的AI创作平台",
+  "url": "https://vivix.ai/",
+  "desc": "Vivix是专注实时互动多模态模型的AI创作平台，核心产品包括：Vivix-A1，全球首个实时全双工模型，可生成有全身动作、能听、能说、能做的交互式AI角色；Vivix-W1，流式原生多模态模型。"
+ },
+ {
+  "id": "11193",
+  "name": "Sonauto - AI音乐生成和歌曲创作工具",
+  "url": "https://sonauto.ai/",
+  "desc": "Sonauto是一款基于人工智能技术的免费在线音乐创作工具，能够根据用户提供的文本提示、歌词或旋律，转换成具有特定风格的完整歌曲。"
+ },
+ {
+  "id": "12165",
+  "name": "PhotoStudio AI - 虹软科技推出的AI商拍工具",
+  "url": "https://psai.cn/",
+  "desc": "PhotoStudio AI是虹软倾力打造的一款基于业内领先前沿技术的智能商拍摄影软件，结合了虹软AIGC专属商拍摄影大模型和高性能控制引擎，赋予专业摄影师的眼光和技巧，旨在为商家提供卓越的商拍图生成与优化服务。"
+ },
+ {
+  "id": "72152",
+  "name": "小云雀 - 字节跳动旗下剪映推出的AI内容创作Agent",
+  "url": "https://cn.bing.com/search?q=小云雀&ensearch=1",
+  "desc": "小云雀是字节跳动旗下剪映团队推出的AI内容创作Agent，主打\"一句话打造一个爆款\"的零门槛创作体验。用户只需输入一句指令，可自动生成15-60秒短视频、数字人口播视频、风格化海报等内容，支持200+可商用数字人形象和19种语言及方言。"
+ },
+ {
+  "id": "121",
+  "name": "IBM Watson文字转语音",
+  "url": "https://www.ibm.com/cloud/watson-text-to-speech",
+  "desc": "IBM Watson文字转语音"
+ },
+ {
+  "id": "83981",
+  "name": "Epixa - 一站式 AI 图像创作聚合平台",
+  "url": "https://epixa.cn/?adtag=aibot",
+  "desc": "Epixa是一站式 AI 图像创作聚合平台，集即梦、Midjourney、香蕉、GPT Image 2、千问等国内外主流图像大模型于一体，提供文生图、图生图、智能编辑、批量生图、高清放大、局部重绘、背景移除等全流程创作能力，支持 1K/2K/4K 画质、15 种画幅比例与单次数张并发。"
+ },
+ {
+  "id": "6474",
+  "name": "LiblibAI·哩布哩布AI - 国内领先的AI图像创作平台和模型分享社区",
+  "url": "https://liblib.cgref.cn/aibotimage",
+  "desc": "LiblibAI·哩布哩布AI是国内领先的一站式AI创作平台，将图像、视频、灵感激发、AI应用和模型训练五大核心模块整合在一起，为用户提供一个统一且强大的创作环境。"
+ },
+ {
+  "id": "13019",
+  "name": "创客贴设计 - AI辅助的智能在线设计工具",
+  "url": "https://chuangkit.cgref.cn/s/2znrq69kr7",
+  "desc": "创客贴设计是一站式在线设计平台，无需专业技能可通过拖拽模板快速制作海报、PPT、电商图、日签等视觉内容。"
+ },
+ {
+  "id": "76253",
+  "name": "QuiverAI - 专注矢量图形生成的AI设计工具",
+  "url": "https://quiver.ai",
+  "desc": "QuiverAI 是专注矢量图形生成的AI设计工具 ，基于自研基础模型 Arrow 构建的\"视觉代码生成\"平台，能直接输出可编辑的 SVG 代码，非传统像素图像。"
+ },
+ {
+  "id": "66771",
+  "name": "LiblibAI官网 - 一站式 AI 内容创作生成平台",
+  "url": "https://liblib.cgref.cn/s/dqndpmwn2z",
+  "desc": "LiblibAI 是一站式 AI 内容创作生成平台，提供图片生成、视频生成、视频特效和资产管理等功能。LiblibAI整合顶级 AI 模型，如混元 3.0、海螺 2.3、通义万相 2.5等，将图像、视频、灵感、AI应用、模型训练5大模块一站打通。"
+ },
+ {
+  "id": "82126",
+  "name": "天工短剧工作台 - 昆仑万维推出的一站式AI短剧创作平台",
+  "url": "https://www.skyproduction.cn/",
+  "desc": "天工短剧工作台（SkyProduction）是昆仑万维旗下天工AI团队推出的一站式AI短剧创作平台，以\"不只是生成视频，是一整个剧组\"为核心理念。平台基于多智能体协同技术，将编剧、导演、摄影、美术、剪辑、音效等影视全流程能力封装为彼此协作的独立AI Agent，深度融合Seedance、SkyReels、可灵、Vidu四大视频模型。"
+ },
+ {
+  "id": "3433",
+  "name": "Fabrie AI - 在线白板平台Fabrie推出的AI设计助手，支持多种渲染模式",
+  "url": "https://kebuxi.datasink.sensorsdata.cn/r/dF",
+  "desc": "Fabrie是一个面向全球设计团队打造的白板协作平台，该产品已推出AI设计助手Fabrie AI，帮助设计师在白板上更便捷地获取灵感、快速渲染、迭代设计方案。只需选择预设场景模板，补充颜色、材质、背景细节即可生成不错的设计效果图。"
+ },
+ {
+  "id": "67190",
+  "name": "Morisot - 不用复杂 Prompt 的AI图片生成工具",
+  "url": "https://morisot.ai/",
+  "desc": "Morisot 是不用复杂 Prompt 的AI图片生成工具，只需输入模糊的想法或上传一张参考图，能在 10 秒内生成一整屏风格多样的图像。用户能通过直观的选择和简单指令对图像进行迭代优化，最终得到满意的视觉效果。"
+ },
+ {
+  "id": "13002",
+  "name": "可灵AI - 快手推出的AI图像和视频创作平台",
+  "url": "https://app.klingai.com/cn/",
+  "desc": "可灵AI是快手推出的AI图像和视频创作平台，提供网页版和手机APP。支持AI图片和AI视频生成功能，AI图片生成支持文生图和图生图，用户可以输入描述或上传图片，AI据此生成新的图片。AI视频生成能将文本或图片转化为生动视频，具备视频延长和高清画质升级特性。用户能自定义首尾帧生成视频，享受丰富的视频编辑功能，如多种镜头控制选项。"
+ },
+ {
+  "id": "2976",
+  "name": "WHEE - 美图最新推出的AI图片和绘画创作生成平台",
+  "url": "https://www.whee.com/",
+  "desc": "WHEE是美图基于视觉大模型MiracleVision推出的AI图片和绘画创作平台，提供一站式AI视觉创作服务。平台支持网页端和移动端，具备文生图、图生图、AI海报、AI改图等多种功能，满足不同用户的创作需求。"
+ },
+ {
+  "id": "400",
+  "name": "Voicemod - AI变声工具",
+  "url": "https://www.voicemod.net/ai-voices/",
+  "desc": "Voicemod 是强大的AI实时语音变声工具，提供音效控制界面。工具基于先进的 AI 技术，让用户能在语音通话、游戏、直播等场景中轻松改变声音，提供超过150种变声效果和数千种音效。"
+ },
+ {
+  "id": "78158",
+  "name": "Interiorize  - 专注于空间改造的 AI 室内设计工具",
+  "url": "https://interiorize.ai/",
+  "desc": "Interiorize 是专注于空间改造的 AI 室内设计工具，用户只需上传房间照片，选择心仪的设计风格，即可在数秒内获得 AI 重新设计后的高清效果图。"
+ },
+ {
+  "id": "50029",
+  "name": "妙思 - 腾讯广告推出的一站式AI广告创意平台",
+  "url": "https://admuse.qq.com/",
+  "desc": "妙思是腾讯广告推出的基于腾讯混元大模型的一站式AI广告创意平台。为广告主提供文生图、图生图、商品背景合成、妙思衍生、特定风格LORA等多种创意工具，简化广告制作与投放流程。"
+ },
+ {
+  "id": "42689",
+  "name": "吐司AI抠图 - 吐司TusiArt推出的智能抠图工具",
+  "url": "https://tusiart.com/template/807760005523577813",
+  "desc": "吐司AI抠图是吐司TusiArt推出的智能抠图工具，基于ComfyUI Workflow实现的，帮助用户快速去除图像背景，同时保持主体的完整性。用户只需上传图片，吐司AI抠图会自动识别并分离主体与背景，生成清晰的去背景图像。"
+ },
+ {
+  "id": "6968",
+  "name": "Suno - 高质量的AI音乐创作平台",
+  "url": "https://www.suno.ai/?ref=ai-bot.cn",
+  "desc": "Suno是一个专业高质量的AI歌曲和音乐创作平台，用户只需输入简单的文本提示词，即可根据流派风格和歌词生成带有人声的歌曲。该AI音乐生成器由来自Meta、TikTok、Kensho等知名科技公司的团队成员开发，目标是不需要任何乐器工具，让所有人都可以创造美妙的音乐。近期，Suno AI还与微软合作，支持直接通过微软的Copilot调用其插件生成音乐。"
+ },
+ {
+  "id": "13186",
+  "name": "可灵AI - 快手推出的AI图像和视频创作平台",
+  "url": "https://app.klingai.com/cn/",
+  "desc": "可灵AI是快手推出的AI图像和视频创作平台，提供网页版和手机APP。支持AI图片和AI视频生成功能，AI图片生成支持文生图和图生图，用户可以输入描述或上传图片，AI据此生成新的图片。AI视频生成能将文本或图片转化为生动视频，具备视频延长和高清画质升级特性。用户能自定义首尾帧生成视频，享受丰富的视频编辑功能，如多种镜头控制选项。"
+ },
+ {
+  "id": "165",
+  "name": "Color Wheel - AI灰度logo或插画上色工具",
+  "url": "https://brandmark.io/color-wheel/",
+  "desc": "Color Wheel 是AI配色工具，能自动为标志、插图、线框图等图形艺术作品快速生成配色方案。用户只需上传设计文件，工具能基于经典和现代艺术风格提供数千种独特的配色变体。"
+ },
+ {
+  "id": "6263",
+  "name": "Pika - Pika Labs推出的AI视频生成和编辑工具",
+  "url": "https://pika.art/",
+  "desc": "Pika是近期热门的人工智能初创公司Pika Labs推出的AI视频生成和编辑工具，该工具可以将任何创意转化为视频，用户只需输入文字或图像，即可快速生成3D动画、动漫、卡通、电影等风格的视频。"
+ },
+ {
+  "id": "68087",
+  "name": "KomikoAI - 一站式AI动漫内容创作平台",
+  "url": "https://komiko.app/",
+  "desc": "KomikoAI 是 AI 动漫内容创作平台，提供多种创作工具，如 AI 动漫角色生成器、动画生成器、漫画创作工具等，帮助用户轻松创作动漫风格的图片、GIF 和视频。"
+ },
+ {
+  "id": "84288",
+  "name": "漫小芽 - 免费的一站式 AI 漫剧创作平台",
+  "url": "https://www.manxiaoya.com/",
+  "desc": "漫小芽是一站式 AI 漫剧创作平台，主打\"零门槛\"创作。用户只需输入一句话创意，或直接导入已有剧本，AI 可自动完成从编剧、角色设计、分镜、配音到剪辑成片的全流程，真正实现\"一个人也能完成一整部漫剧\"。"
+ },
+ {
+  "id": "63488",
+  "name": "Calicat - ProcessOn团队推出的一站式产设研协作平台",
+  "url": "https://www.calicat.cn/",
+  "desc": "Calicat是ProcessOn团队推出的一站式产设研协作平台，以“AI提效+灵活定制”为核心，帮助用户零门槛画高保真原型图。用户只需用自然语言描述需求，AI能快速生成初稿，支持迭代编辑。Calicat搭配全场景组件库，包括TDesign组件库等，及样式替换和自动布局等功能，让产品小白能快速验证想法，设计师聚焦创意优化。"
+ },
+ {
+  "id": "108",
+  "name": "Appicons AI - AI生成精美App图标",
+  "url": "https://appicons.ai/",
+  "desc": "Appicons AI 是基于AI技术的App图标生成工具。用户只需输入应用名称和风格偏好，工具能快速生成多种专业图标选项，图标支持在线编辑，调整颜色、字体等元素。"
+ },
+ {
+  "id": "2029",
+  "name": "稿定AI - 稿定设计推出的一站式AI设计工具集合",
+  "url": "https://www.gaoding.art/utms/9f9e3162fb274b11810089a93ea547f1",
+  "desc": "稿定AI是稿定设计推出的在线多功能 AI 设计工具，面向电商运营、品牌营销和内容创作者，提供AI商品精修、海报复刻、模特试穿、多图融合、视频生成及空间设计等一站式解决方案。"
+ },
+ {
+  "id": "10145",
+  "name": "蓝藻AI - 云知声旗下的AI配音和声音克隆平台",
+  "url": "https://aigc.unisound.com/?ref=ai-bot.cn",
+  "desc": "蓝藻AI是云知声公司开发的人工智能内容创作平台，专注于AI声音克隆、文字配音和文案创作服务。用户可以通过该平台训练克隆个性化的语音模型，生成与原音相似的合成音频，或选择多样的AI发音人进行文字配音，同时提供细致的声音调节选项。"
+ },
+ {
+  "id": "80177",
+  "name": "几何AI - 面向全品类电商的AI视觉生成平台",
+  "url": "https://jihegeo.com/",
+  "desc": "几何AI是面向全品类电商的AI视觉生成平台，专注帮助电商卖家和设计师高效完成主图、详情页、场景图、模特图等电商视觉素材的生成。"
+ },
+ {
+  "id": "76595",
+  "name": "剧火AI - AI短剧创作者的一站式创作Agent",
+  "url": "https://juhuo.cn/",
+  "desc": "剧火AI是面向AI短剧创作者的一站式创作Agent，定位为\"AI 编剧 + 导演，一人短剧工作室\"。用户只需提供一句话想法、一部小说或一份剧本，AI Agent 可自动完成从剧本策划、分镜设计、角色场景搭建到视频合成、配音配乐的全流程。"
+ },
+ {
+  "id": "66271",
+  "name": "音潮 - 全栈自研的AI音乐创作平台",
+  "url": "https://www.yinchaoyongxian.com/",
+  "desc": "音潮是全栈自研的AI音乐创作平台，用音乐传递美好瞬间。通过强大的AI技术，支持文本、图片、哼唱等多种输入方式，能快速将用户的灵感转化为高品质的音乐作品。"
+ },
+ {
+  "id": "299",
+  "name": "Relight",
+  "url": "https://clipdrop.co/relight",
+  "desc": "ClipDrop推出的AI图像打光工具"
+ },
+ {
+  "id": "78902",
+  "name": "OhYesAI - AI 音乐 MV 一体化创作智能体平台",
+  "url": "https://ohyesai.com/",
+  "desc": "OhYesAI 是专注于 AI 音乐 MV 创作的音视一体化智能体平台，让每一个声音找到属于它的画面。用户只需上传音频或输入自然语言生成原创歌曲。"
+ },
+ {
+  "id": "255",
+  "name": "FakeYou - Deep Fake文本转语音",
+  "url": "https://fakeyou.com/",
+  "desc": "FakeYou 是AI文本转语音平台，用户输入文本，选择喜欢的卡通角色或名人声音，角色能“说出”自己想要的内容。平台支持文本到语音、语音转换、语音克隆等多种功能，且提供零样本语音合成技术，没有大量样本也能生成逼真的声音。"
+ },
+ {
+  "id": "2505",
+  "name": "画宇宙 - 人工智能AI作画网站",
+  "url": "https://creator.nolibox.com/",
+  "desc": "画宇宙是由「Nolibox 计算美学」推出的人工智能AI作画网站，该平台集成全球新兴的 AIGC 技术，赋予用户随心所欲、自然流畅、高能硬核的AI创作力量，致力于——让每个人都能享受无限的 AIGC 创作乐趣与创作成就。"
+ },
+ {
+  "id": "80",
+  "name": "Soundraw - 专为创作者打造的AI音乐生成器",
+  "url": "https://soundraw.io/",
+  "desc": "Soundraw是专为创作者打造的AI音乐生成器，能根据用户设置的参数（如流派、情绪、乐器、时长等）快速生成背景音乐。用户可以通过简单的操作，选择音乐风格（如流行、嘻哈、古典等），调整节奏、音量、乐器组合等，生成符合需求的音乐片段。"
+ },
+ {
+  "id": "151",
+  "name": "Stockimg AI",
+  "url": "https://cn.bing.com/search?q=Stockimg AI&ensearch=1",
+  "desc": "AI生成各种类型的图像和插画"
+ },
+ {
+  "id": "18104",
+  "name": "鲜艺AI抠图 - 免费AI抠图工具，支持离线下载使用",
+  "url": "https://kt.94xy.com/",
+  "desc": "鲜艺AI抠图是一款功能强大的免费AI抠图工具，能快速去除图片背景，支持本地和在线图片处理。鲜艺AI抠图具备毫秒级处理速度、无需联网确保隐私安全、支持批量操作、多格式兼容，以及Photoshop二次编辑功能。用户界面简洁直观，支持皮肤和语言切换，支持Windows和macOS系统，广受创意工作者好评。"
+ },
+ {
+  "id": "72631",
+  "name": "音述AI - 全球首个AI音乐社区",
+  "url": "https://yinshu.cgref.cn/aibot",
+  "desc": "音述AI是全球首个AI音乐社区，致力让每个人都能用音乐表达自我。音述AI提供零门槛AI创作工具，独创GETI法则帮助用户精准定义音乐风格，AI润色功能支持自动优化作品质感。"
+ },
+ {
+  "id": "69515",
+  "name": "imgAK -  一站式在线 AI 图像处理平台",
+  "url": "https://www.imgak.com/",
+  "desc": "imgAK是强大的在线 AI 图像处理工具，专注于通过 AI 技术修复和增强图像，让模糊、破损的老照片重焕新生。用户只需上传图片，imgAK 可一键修复模糊、褪色、破损、折痕、水印等问题，能为黑白照片精准上色。"
+ },
+ {
+  "id": "84644",
+  "name": "立刻成片 - AI 短视频生成工具，先声音后画面",
+  "url": "https://lickv.com/",
+  "desc": "立刻成片（LickV）是音频先行的 AI 短视频生成工具。用户输入一句创意、一篇文稿或一段音频，AI 可依次完成文案整理、声音设计、定时分镜、分镜设计稿确认、自动视频脚本生成，最终合成带画面的讲述短视频。"
+ },
+ {
+  "id": "2733",
+  "name": "MasterGo AI - 国产产品设计工具MasterGo推出的AI设计助手",
+  "url": "https://mastergo.com/ai",
+  "desc": "MasterGo AI是知名国产产品设计工具MasterGo（莫高设计）推出的智能UI设计助手，通过智能布局和素材填充简化设计流程，支持原型线框图、流程图和交互式模型设计。工具具备设计系统管理功能，支持设计师高效管理设计资源，实现一处修改全局同步。"
+ },
+ {
+  "id": "312",
+  "name": "Quicktools Background Remover",
+  "url": "https://tools.picsart.com/image/background-remover/",
+  "desc": "Picsart旗下的Quicktools推出的图片背景移除工具"
+ },
+ {
+  "id": "4212",
+  "name": "网易AI创意工坊 - 网易云课堂推出的AI作画平台，在线使用Stable Diffusion出图",
+  "url": "https://ke.study.163.com/artWorks/painting",
+  "desc": "AI创意工坊是网易云课堂官方推出的AI作画平台，基于Stable Diffusion，提供网页版的原生SD界面，无需本地安装配置环境，并提供丰富的模型和插件，帮助用户快速出图。"
+ },
+ {
+  "id": "73361",
+  "name": "Seede AI - 面向普通人的 AI 原生设计工具",
+  "url": "https://seede.ai/",
+  "desc": "Seede AI 是面向普通人的 AI 原生设计工具，只需提供文字内容，无需写 Prompt 或懂设计，AI 可自动生成专业排版的设计稿，且输出的是可编辑源文件——每行文字、每张图片都是独立图层，支持直接修改文字、调整样式、替换素材，可导出 PSD、PPT、PDF 等格式。"
+ },
+ {
+  "id": "118",
+  "name": "LALAL.AI - AI人声乐器分离和提取",
+  "url": "https://www.lalal.ai/",
+  "desc": "LALAL.AI是AI音乐音频处理工具，能快速、精准地将音频或视频中的人声、伴奏、鼓、贝斯等不同音轨分离，支持多种音频和视频格式（如MP3、WAV、MP4等）。"
+ },
+ {
+  "id": "69917",
+  "name": "TurboScribe - 专业 AI 音视频转文字工具",
+  "url": "https://turboscribe.ai/",
+  "desc": "TurboScribe是强大的AI音视频转文字工具，专为高效处理音频和视频文件设计。采用先进的Whisper技术，能以高达99.8%的准确率将语音内容快速转换为文本，支持超过98种语言，提供翻译功能。"
+ },
+ {
+  "id": "83621",
+  "name": "Renoise - AI 视频创作平台，一站式视频制作工作流",
+  "url": "https://renoise.ai/",
+  "desc": "Renoise 是前月之暗面 Noisee 负责人明超平推出的 AI 视频创作平台，整合 Seedance、Minimax、Kling 等多款底层模型，提供从脚本生成、素材管理、多模型调度到成片剪辑的一站式工作流。"
+ },
+ {
+  "id": "78843",
+  "name": "Open Design - 开源本地优先的 AI 设计工作空间",
+  "url": "https://open-design.ai/",
+  "desc": "Open Design 是开源本地优先的 AI 设计工作空间，定位为 Claude Design 的替代品。不捆绑 AI 模型，是直接调用你电脑上已有的编程 Agent，如 Claude Code、Cursor、Kimi、Codex 等 21+个，通过 SKILL.md 技能和 DESIGN.md 设计系统驱动工作流。"
+ },
+ {
+  "id": "122",
+  "name": "Uizard - AI 原型图设计工具，快速生成多屏可编辑原型",
+  "url": "https://uizard.io/ai-design/",
+  "desc": "Uizard是AI驱动的UX/UI设计工具，能快速生成应用和网站原型。用户只需输入文本描述，AI可自动创建设计。支持实时协作、截图转设计、手绘草图数字化等功能，适合设计师、产品经理等。"
+ },
+ {
+  "id": "65354",
+  "name": "音秘 - 百度推出的AI播客创作工具",
+  "url": "https://audiomyst.baidu.com/",
+  "desc": "音秘是百度推出的AI播客创作工具，让用户轻松创作个性化播客内容。音秘以“让创作更聪明，让声音更动人”为理念，结合UGC和PGC模式，降低播客制作门槛，赋能创作者。"
+ },
+ {
+  "id": "12385",
+  "name": "KreadoAI - AI数字人视频营销创作平台",
+  "url": "https://www.kreadoai.com/zh?via=aibot",
+  "desc": "KreadoAI是一个AIGC数字营销视频创作平台，专注于利用人工智能技术简化和优化视频内容的创作流程。用户只需输入文本或关键词，Kreado AI便能创作出真实或虚拟人物的视频内容。"
+ },
+ {
+  "id": "2400",
+  "name": "美图设计室 - 美图推出的在线AI设计工具",
+  "url": "https://www.designkit.cn/?channel=10026",
+  "desc": "美图设计室是美图公司推出的集合多种AI设计工具的在线服务平台，专为商家和创作者提供一站式智能视觉内容生产解决方案。平台集成AI商品套图、智能模特试衣、AI带货视频、一键抠图、LivePPT等核心功能，覆盖商品拍摄、详情页设计、营销海报、社媒素材等全链路需求。"
+ },
+ {
+  "id": "398",
+  "name": "WellSaid - AI文本转语音工具",
+  "url": "https://www.wellsaid.io/",
+  "desc": "WellSaid 是 AI 语音生成工具，提供高质量、自然逼真的语音生成服务。工具拥有超过120种自然声音，涵盖多种语言和风格，基于专业配音演员的授权录音，确保语音的高质量和多样性。"
+ },
+ {
+  "id": "79657",
+  "name": "MeloLab - 一站式 AI 音乐生成与编辑平台",
+  "url": "https://melolab.ai/",
+  "desc": "MeloLab是一站式 AI 音乐生成与编辑平台，支持通过文字、图片、哼唱或音频输入，一键生成带人声的完整歌曲、伴奏及分轨。MeloLab集成 AI 混音、翻唱、音轨分离、人声消除与母带处理等专业工具，配备多轨 Studio 编辑器，让创作者从零到成品全程在线完成。"
+ },
+ {
+  "id": "87385",
+  "name": "miya.fm - ACE 推出的个人 AI 音乐 Agent",
+  "url": "https://miya.fm/",
+  "desc": "miya.fm 是 ACE 公司 推出的个人AI音乐 Agent ，用户无需描述音乐需求，只需给出心情、经历，或粘贴 X 账号/帖子链接，AI 能生成定制歌单、完整歌曲、Diss 视频或 Remix 作品。"
+ },
+ {
+  "id": "61292",
+  "name": "光子AI抠图 - 光子AI推出的AI图片背景抠除工具",
+  "url": "https://www.photonaiclub.com/workspace/cutout?invitationType=register&amp;inviterId=7328241868114231444",
+  "desc": "光子AI抠图是光子AI推出的AI图片背景抠除工具，用户在进行商拍图片制作生成时，可以使用背景抠除功能，轻松地将商品从原始背景中分离出来，实现背景的快速更换。"
+ },
+ {
+  "id": "59040",
+  "name": "智谱清影 - 智谱推出的免费AI视频生成工具",
+  "url": "https://chatglm.cn/video",
+  "desc": "智谱清影是智谱推出的AI视频生成工具，能根据用户输入的文本描述或上传的图片，快速生成动态视频内容。用户只需输入不超过1000字的文本，清影可生成符合语义的视频，支持多种风格切换。"
+ },
+ {
+  "id": "1087",
+  "name": "Magic Design：在线设计工具Canva推出的AI设计工具",
+  "url": "https://www.canva.com/magic-design/",
+  "desc": "Magic Design (Beta) 是热门的在线设计工具Canva推出的一个免费的人工智能设计工具，它可以让你从其海量的精美模板中智能将你的设计理念可视化。只需上传你自己的媒体文件或从一个空白的区域开始，输入你的设计想法，Magic Design便会魔法般的定制好你的设计并呈现在你面前。"
+ },
+ {
+  "id": "14885",
+  "name": "TTSMaker - 马克配音推出的免费AI文字转语音工具",
+  "url": "https://ttsmaker.cn/",
+  "desc": "TTSMaker是马克配音（MakVoice）推出的免费AI文字转语音工具，提供多语言和多种语音风格的AI配音服务。用户可以输入文本，选择语言和声音，然后一键转换成自然流畅的语音。平台支持50+语种和300+语音包，满足个性化配音需求。"
+ },
+ {
+  "id": "17485",
+  "name": "PicMa Studio - AI照片增强工具，提升图片质量",
+  "url": "https://picma.magictiger.ai/zh",
+  "desc": "PicMa Studio 是一个AI照片增强工具，提升照片质量。基于AI技术，支持用户通过一键操作增强、恢复、彩色化照片，以及去除照片中的划痕和不需要的元素。PicMa Studio支持批量处理，用户可以同时上传多张照片进行编辑，简化工作流程，适合专业摄影师和摄影爱好者使用，支持网页和移动端使用。"
+ },
+ {
+  "id": "88290",
+  "name": "稿好了 - 面向电商场景的在线AI设计工具",
+  "url": "https://www.gaohaole.com/",
+  "desc": "稿好了是面向电商场景的在线AI设计工具，用户上传商品图片并描述需求，可一键生成商品主图、场景图、卖点图、整套商品图，支持商品精修、白底图制作、模特穿搭与配饰试戴、详情页及A+页面素材、营销海报设计、SKU变体与图片文字修改。"
+ },
+ {
+  "id": "401",
+  "name": "Listnr - AI文本到语音生成器",
+  "url": "https://www.listnr.tech/",
+  "desc": "Listnr 是先进的AI语音合成工具，能将文本快速转化为自然流畅的语音。工具支持超过142种语言和1000多种声音风格，支持用户克隆自己的声音。"
+ },
+ {
+  "id": "6309",
+  "name": "酷家乐AI - 功能强大的AI家居设计软件",
+  "url": "https://www.kujiale.cn/activities/AI-kujiale?ref=ai-bot.cn",
+  "desc": "酷家乐AI是一款功能强大的AI家居设计软件，由国产3D室内设计平台酷家乐推出。用户可以上传房间照片，快速生成不同风格的装修效果图，并进行局部修改。支持免费使用，没有专业设计软件能力，也能快速制作和生成AI效果图。"
+ },
+ {
+  "id": "83110",
+  "name": "纳逗Pro - 爱奇艺推出的专业级影视制作AI智能体平台",
+  "url": "https://nadoupro.iqiyi.com/",
+  "desc": "纳逗Pro是爱奇艺推出的专业级影视制作AI智能体平台，是国内首个面向长篇影视创作的全流程AI制片厂。平台集成爱奇艺自研奇智大模型与即梦、可灵、Vidu等主流商用大模型，内置近70个按影视分工打造的岗位智能体，覆盖编剧、导演、美术、摄影、剪辑全链路。"
+ },
+ {
+  "id": "71317",
+  "name": "Vemus未音 - 腾讯音乐旗下首款一站式AI音乐创作工具",
+  "url": "https://y.qq.com/vemus/index.html?adtag=aibot_ai_musictool_homepage",
+  "desc": "Vemus未音是腾讯音乐旗下首款一站式AI音乐创作工具，零门槛多模态音乐创作，人人都能玩音乐。把“写歌”压缩成三步：输入一句话、一张图或一段哼唱，AI在几秒内自动完成作词、作曲、编曲、演唱，支持流行、国风、电子等任意风格秒切换。"
+ },
+ {
+  "id": "912",
+  "name": "微软必应推出AI图片生成工具：Microsoft Bing Image Creator",
+  "url": "https://www.bing.com/images/create",
+  "desc": "微软必应推出的基于DALL·E的AI图像生成工具"
+ },
+ {
+  "id": "223",
+  "name": "Upscalepics",
+  "url": "https://upscalepics.com/",
+  "desc": "在线图片放大工具"
+ },
+ {
+  "id": "59706",
+  "name": "造好物 - 全球首个一站式AI造物平台",
+  "url": "https://zaohaowu.com/",
+  "desc": "造好物是全球首个一站式AI造物平台，能帮用户快速实现从创意灵感到实物。造好物支持首饰、潮玩、文创等全品类生产交付，通过造好物的AI工具，零基础用户能轻松上手，快速生成独一无二的设计。"
+ },
+ {
+  "id": "16162",
+  "name": "巨日禄 - 一站式AI动漫视频创作平台",
+  "url": "https://ai.jurilu.com/",
+  "desc": "巨日禄是一站式AI动漫视频创作平台，基于自然语言处理技术和图像生成技术，支持用户将文本转化为情节连贯的漫画视频和短视频。巨日禄支持从文案到视频的一站式制作，提供多种画风选择和配音配乐服务，适合各类创作者使用。"
+ },
+ {
+  "id": "2333",
+  "name": "Let's Enhance - AI在线免费放大图片并保持图像质量",
+  "url": "https://letsenhance.io/",
+  "desc": "Let's Enhance 是一个由人工智能驱动的在线AI图片放大工具，可以在不降低质量的情况下改善图像和缩放图像。该工具使用了机器学习的超分辨率技术，在大量真实照片基础上训练的神经网络，依靠其对现实世界中存在的典型物体和纹理的了解，学习恢复细节并保持清晰的线条和轮廓。"
+ },
+ {
+  "id": "210",
+  "name": "BigJPG - 免费的在线AI图片无损放大工具",
+  "url": "https://bigjpg.com/",
+  "desc": "BigJPG是AI图片放大工具，能通过深度学习算法实现图片的高质量无损放大。适合对动漫、插画等图片进行放大处理，能有效减少放大后的噪点和锯齿，保持图片的清晰度和细节。"
+ },
+ {
+  "id": "275",
+  "name": "Image Enlarger",
+  "url": "https://magicstudio.com/zh/enlarger",
+  "desc": "AI无损放大图片"
+ },
+ {
+  "id": "6463",
+  "name": "Visual Electric - 专业的高质量AI图像创作工具",
+  "url": "https://cn.bing.com/search?q=Visual Electric&ensearch=1",
+  "desc": "Visual Electric是一个面向创意人员和设计师的专业的AI图像创作工具，由来自苹果、微软、Facebook、Dropbox等知名公司的前员工创立，该工具可以帮助用户将脑海中的想法和愿景转换为高质量图像。相较于其他的AI图片和绘画工具，Visual Electric提供了一个更加简洁直观易上手的操作界面和更多个性化调整的功能。"
+ },
+ {
+  "id": "4435",
+  "name": "Pixso AI - 国产在线设计工具Pixso的内置AI助手",
+  "url": "https://paico.cn/?utm_source=referrals&amp;utm_content=aibot&amp;_channel_track_key=e20XAlbs",
+  "desc": "Pixso AI是AI设计工具，专为设计师和团队打造，覆盖产品设计全流程。用户通过简单的文本描述能快速生成高质量的UI设计稿，包括网页、移动应用等界面。"
+ },
+ {
+  "id": "69990",
+  "name": "LuxReal - 群核科技推出的AI 3D视频创作平台",
+  "url": "https://www.luxreal.ai/",
+  "desc": "LuxReal 是群核科技推出的 AI 3D 视频创作平台，基于自研的 Lux3D 模型和多智能体协同系统，能快速生成高质量、主体一致且画面可控的视频。"
+ },
+ {
+  "id": "58360",
+  "name": "Seko - 首个创编一体的AI视频创作Agent",
+  "url": "https://seko.cgref.cn/s/1oe7lzgn23",
+  "desc": "Seko是商汤科技推出的行业首个\"创编一体、多剧集生成\"AI视频创作智能体，定位\"一人剧组\"的AI导演系统。用户只需用自然语言描述创意或上传剧本，Seko可自动完成剧本创作、美术风格定位、分镜图绘制、配音配乐到成片导出的全流程，无需任何专业影视制作经验。"
+ },
+ {
+  "id": "82755",
+  "name": "Lumina - 字节跳动旗下 BytePlus 推出的一站式 AI 创意平台",
+  "url": "https://ai.byteplus.com/lumina/",
+  "desc": "Lumina（ByteDance Lumina）是字节跳动旗下 BytePlus（火山引擎国际版）推出的一站式 AI 创意平台，官方定位为「从灵感获取到批量交付」的全链路视觉内容生产工具。"
+ },
+ {
+  "id": "83187",
+  "name": "青虎AI - 电商AI视觉内容与智能运营一站式平台",
+  "url": "https://www.iqinghu.com/",
+  "desc": "青虎AI是面向电商行业的AI视觉内容与智能运营一站式平台，支持LinkPix、AI工作流、Agent、SoClaw、云设备。"
+ },
+ {
+  "id": "35756",
+  "name": "SoundView - 讯飞推出的AI短视频智能创作平台",
+  "url": "https://soundviewai.com/invitation?inviteCode=H6tVloZUV&amp;from=aibot",
+  "desc": "SoundView（声动视界）是讯飞推出的AI短视频智能创作平台，专注于视频出海本地化。平台集成智能擦除、多语言翻译、情感配音、语音克隆、口型同步、视频换脸等核心能力，覆盖字幕提取、翻译、校对、配音、渲染等全译制流程。"
+ },
+ {
+  "id": "404",
+  "name": "MetaVoice",
+  "url": "https://themetavoice.xyz/",
+  "desc": "AI实时变声工具"
+ },
+ {
+  "id": "12132",
+  "name": "Dzine - 一站式AI图像编辑和设计工具",
+  "url": "https://www.dzine.ai/?via=ai-bot",
+  "desc": "Dzine（原名Stylar）是一款集成了人工智能技术的在线图像编辑和设计创作平台，提供了包括AI照片滤镜、图像合并、生成填充、对象移除、背景去除以及文本效果和Logo制作等系列工具，简化和增强创意设计流程，用户能轻松实现复杂的图像编辑和设计任务。"
+ },
+ {
+  "id": "222",
+  "name": "Media.io AI Image Upscaler",
+  "url": "https://www.media.io/image-upscaler.html",
+  "desc": "Media.io推出的AI图片放大工具"
+ },
+ {
+  "id": "16181",
+  "name": "匠紫 - 一站式AI设计工具",
+  "url": "https://jiangziai.com/",
+  "desc": "匠紫是一站式AI设计工具。通过在线预览和编辑功能，用户能够轻松创作和修改设计作品。"
+ },
+ {
+  "id": "82771",
+  "name": "图改改 - 免费 AI 在线图片文字编辑工具，对话式AI编辑",
+  "url": "https://tugaigai.com/",
+  "desc": "图改改是基于 AI 的在线图片文字编辑工具，英文版是PhoText，点击图片中的文字即可直接修改，无需 Photoshop 等专业设计技能。用户上传图片后，系统自动识别文字区域，点击即可替换内容，可调整字体、颜色、大小和位置；AI 会智能匹配原图的字体风格，无痕修复背景，面对木纹、织物、光影等复杂纹理也不留残影和色块。"
+ },
+ {
+  "id": "75762",
+  "name": "灵绘AI - 专业级 AI 短剧漫剧视频创作平台",
+  "url": "https://linghuiai.net/go/bXd92z",
+  "desc": "灵绘AI 是面向全球市场的专业级 AI 视频生成平台，支持中英文转换。基于可灵 3.0 Omni 视频/图片模型与通义万相 2.7 图像模型联合驱动，专注于 AI 短剧、AI 漫剧及 AI 唱歌视频的创作。"
+ },
+ {
+  "id": "2906",
+  "name": "网易云音乐·X Studio - 网易云音乐与小冰智能联合推出的免费AI歌手音乐创作软件",
+  "url": "https://xstudio.music.163.com/",
+  "desc": "“网易云音乐·X Studio”是由网易云音乐与小冰公司最新联合推出的AI歌手音乐创作软件，面向广大音乐人和音乐爱好者免费使用。该软件可帮助音乐人轻松创作高质量的AI新世代音乐作品，是全球主流音乐平台与人工智能公司联手打造的首个同类产品。"
+ },
+ {
+  "id": "2576",
+  "name": "GoProd - Icons8推出的智能图片背景移除和无损放大二合一Mac应用",
+  "url": "https://icons8.com/goprod",
+  "desc": "GoProd 是 Icons8 推出的一款集图像无损放大和背景移除于一体的Mac应用程序，在人工智能的支持下，用户只需简单的操作，把想要编辑的图像拖放到应用窗口，片刻后就能得到所需的图像。"
+ },
+ {
+  "id": "11251",
+  "name": "天工SkyMusic - 昆仑万维发布的国内首个AI音乐生成大模型",
+  "url": "https://www.tiangong.cn/music",
+  "desc": "天工SkyMusic是昆仑万维推出的国内首个音乐SOTA模型，采用自研的大模型音乐音频生成技术，能够实现端到端的音乐创作，包括乐器、人声、旋律等元素的一体化生成。"
+ },
+ {
+  "id": "74161",
+  "name": "Ribbi - 专为设计师打造的自进化创意 AI Agent",
+  "url": "https://ribbi.ai/",
+  "desc": "Ribbi 是专为设计师打造的自进化创意 AI Agent，无需本地部署。相比 OpenClaw 节省 73% Token 消耗，零系统权限风险。核心功能 Pond 可自动保存参考图和反推提示词。"
+ },
+ {
+  "id": "214",
+  "name": "Pixelhunter",
+  "url": "https://pixelhunter.io/",
+  "desc": "AI智能调整图片尺寸用于社交媒体平台发帖"
+ },
+ {
+  "id": "1683",
+  "name": "WatermarkRemover：AI智能删除照片中的水印",
+  "url": "https://www.watermarkremover.io/zh",
+  "desc": "AI智能删除照片中的水印"
+ },
+ {
+  "id": "595",
+  "name": "Looka - 免费在线的智能AI Logo生成工具",
+  "url": "https://looka.com/",
+  "desc": "Looka是在线的AI Logo生成工具，基于人工智能和机器学习算法帮助企业和个人创建定制化的Logo。操作简单直观，任何人可以轻松创建出专业精美的Logo，不需要任何设计经验。使用Looka，用户可以从各种设计模板中选择，自定义Logo的颜色、字体和图标，获取可用于各种用途的高分辨率图形。"
+ },
+ {
+  "id": "10754",
+  "name": "135 AI排版 - 公众号AI图文排版工具",
+  "url": "https://www.135editor.com/ai_editor/?track_id=34&amp;hmmd=ai-bot.cn",
+  "desc": "135 AI排版是135编辑器旗下一款专为公众号设计的AI图文排版工具，操作简便，只需输入主题，即可一键生成高颜值排版。该工具提供海量版权素材，支持AI智能文案生成和一键智能排版，整体模板和局部样式均可自由切换。"
+ },
+ {
+  "id": "284",
+  "name": "PhotoScissors",
+  "url": "https://photoscissors.com/",
+  "desc": "免费自动图片背景去除"
+ },
+ {
+  "id": "2382",
+  "name": "造梦日记 - 西湖心辰推出的AI插画图片生成工具",
+  "url": "https://zmrj.art/",
+  "desc": "造梦日记是西湖大学深度学习实验室与西湖心辰联合推出的AI 图片生成平台，基于Stable Diffusion深度优化。用户输入文字或上传图片，可生成高质量画作。"
+ },
+ {
+  "id": "71123",
+  "name": "小墨鹰编辑器 - 首创的AI公众号全自动排版平台",
+  "url": "https://www.xmyeditor.com/",
+  "desc": "小墨鹰编辑器（原名小蚂蚁编辑器）是专业AI公众号排版工具，深耕微信生态10年累计服务500万用户。行业首创的AI全自动排版平台，AI快排可在30秒内完成从文档导入到精美排版的全流程，AI自动识别文章结构（标题、引言、图文关系等）准确率达96%。"
+ },
+ {
+  "id": "24841",
+  "name": "千鹿AI - AI商品图设计工具，专为跨境营销设计",
+  "url": "https://qianlu.cc/",
+  "desc": "千鹿AI是专为跨境电商提供设计和AI服务的设计工具。提供产品精修、万物迁移、图片翻译、商品换色、AI模特图、图片去水印等AI图像处理功能。注册送免费算力。千鹿AI提供在线设计器及丰富的素材模板，帮助用户快速制作爆款营销图。"
+ },
+ {
+  "id": "78886",
+  "name": "Oiiyao 千影万音 - AI视频本地化平台，一次上传生成70+语种版本",
+  "url": "https://www.oiiyao.com/?utm_source=aibot&amp;utm_medium=referral",
+  "desc": "Oiiyao 千影万音是合肥未沐科技有限公司推出的 AI 视频创作与本地化平台，提供视频生成、生成式编辑与转绘，以及视频翻译、配音、口型同步、字幕处理、智能擦除、换脸等能力。"
+ },
+ {
+  "id": "79821",
+  "name": "蛙蛙漫剧 - 蛙蛙写作推出的AI漫剧创作工具",
+  "url": "https://wawawriter.cgref.cn/aibot",
+  "desc": "蛙蛙漫剧是蛙蛙写作推出的AI漫剧创作工具，打通小说-剧本-漫剧视频全链路生产。用户可通过新建空白、改编已有作品或本地上传三种入口，用Character-ID角色一致性引擎与导演级分镜编辑，将文字内容一键转化为带配音字幕的连续漫剧视频。"
+ },
+ {
+  "id": "27582",
+  "name": "Logoai - AI LOGO创建设计平台，一站式品牌打造",
+  "url": "https://www.logoai.com/",
+  "desc": "Logoai是在线AI品牌建设平台，可以帮助用户创建具有专业性并与品牌风格相匹配的Logo，通过品牌社交媒体内容自动进行品牌推广。LogoAI提供一站式品牌打造，基于AI生成的Logo可创建视觉系统、品牌中心、名片、社交媒体宣传图、海报/传单等品牌资产。"
+ },
+ {
+  "id": "67673",
+  "name": "花生AI - B站推出的AI视频创作工具",
+  "url": "https://huasheng.cgref.cn/s/41evjv1ev8",
+  "desc": "花生AI是B站推出的视频创作智能体。用户只需粘贴一段口播稿或直接上传口播音频，AI会自动配音并生成完整视频，全程无需任何剪辑技巧。"
+ },
+ {
+  "id": "68305",
+  "name": "LiblibAI去水印 - LiblibAI推出的AI去水印工作流",
+  "url": "https://liblib.cgref.cn/aibot",
+  "desc": "LiblibAI去水印是LiblibAI推出的AI去水印工作流，用户只需简单输入指令，如“把（水印颜色和位置）移除掉”，可快速去除图片中的水印，保持与原图的高精度融合和自然效果。LiblibAI去水印支持指定区域的水印移除，例如“把红色线框内的水印移除掉”，操作灵活且精准。"
+ },
+ {
+  "id": "80173",
+  "name": "Tavafa塔维法 - AI 在线设计平台，内置 PS 像素级精修",
+  "url": "http://www.tavafa.com/",
+  "desc": "Tavafa塔维法是新一代 AI 在线设计平台，集 AI 生成、AI 修图与 PS 级像素精修于一体。用户可通过自然语言对话快速生成和修改图片，同时借助内置的 PS 功能对图像进行像素级精修，在无限画布上自由排版。"
+ },
+ {
+  "id": "71063",
+  "name": "Nafy AI - 在线 AI 音乐生成器，支持扩展、替换、翻唱",
+  "url": "https://nafy.ai/",
+  "desc": "Nafy AI 是在线 AI 音乐生成器，主打广播级、免版税，支持从一句话到成品的端到端创作，也能对已有歌曲进行扩展、替换或翻唱。输入描述或歌词可生成带人声、伴奏的成品，自动母带处理，可直接商用。可续写桥段、延长尾奏、插入间奏，新段落与原曲情绪、节奏保持一致。"
+ },
+ {
+  "id": "33867",
+  "name": "美图无损放大 - 美图设计室推出的图片变清晰AI工具",
+  "url": "https://www.designkit.cn/upscale/?channel=100101",
+  "desc": "美图无损放大是美图设计室推出的AI图片变清晰工具，AI无损放大功能支持JPG、JPEG、PNG、HEIC等多种图片格式，能将图片放大至8倍清晰度，同时保留细节。2倍放大功能完全免费，4倍放大功能可免费使用两次，8倍放大则需要付费。"
+ },
+ {
+  "id": "726",
+  "name": "Adobe Firefly：Adobe最新推出的AI图像生成工具",
+  "url": "https://cn.bing.com/search?q=Adobe Firefly&ensearch=1",
+  "desc": "Adobe于3月21日推出了名为Adobe Firefly的创意生成AI模型，类似于DALL-E或Midjourney，可以仅使用文本提示即可按需生成图像。Adobe 表示，该模型仅针对获得许可或不受版权保护的内容进行训练，而不是来自互联网艺术家的作品。"
+ },
+ {
+  "id": "66554",
+  "name": "造次 - 专为创作者打造的 AI 原创 IP 视频社区",
+  "url": "https://www.zaoci.tv/",
+  "desc": "造次是专为创作者打造的 AI 原创 IP 视频社区。用户能通过自然语言描述，快速生成个性化的 IP 视频。造次打破传统动画和建模的技术壁垒，让每个人都能轻松创作。造次支持用户能创建属于自己的次元，与其他创作者共建故事。"
+ },
+ {
+  "id": "87789",
+  "name": "意流 eluai - 面向电商商家、设计师和内容创作者的 AI 视觉创作平台",
+  "url": "https://eluai.cn/",
+  "desc": "意流 eluai 是面向电商商家、设计师和内容创作者的 AI 视觉创作平台，集图片生成、参考图创作、视频生成与灵感模板于一体。"
+ },
+ {
+  "id": "150",
+  "name": "Galileo AI - AI高保真原型设计工具",
+  "url": "https://www.usegalileo.ai/",
+  "desc": "Galileo AI是基于人工智能技术，帮助用户快速创建网站和应用程序的智能设计工具。能根据简单的文本描述自动生成站点地图、线框图，进一步将线框图转化为精美的设计。"
+ },
+ {
+  "id": "84777",
+  "name": "MetaDig - 一站式 AI 视频专业创作平台",
+  "url": "https://waytometa.cn/",
+  "desc": "MetaDig是一站式 AI 视频专业创作平台，是面向创作者的无限画布工作流工具。将文生视频、图生视频、AI数字人、AI配音配乐与剪辑合成整合到同一块画布中。"
+ },
+ {
+  "id": "72331",
+  "name": "讯飞译制 - 科大讯飞推出的AI音视频本地化平台",
+  "url": "https://yizhi.iflyrec.com/?regFrom=XFTJ932&amp;id=XFTJ932",
+  "desc": "讯飞译制是科大讯飞推出的AI音视频本地化平台，专注于视频字幕制作、多语种翻译与智能配音服务。基于科大讯飞在语音识别、机器翻译和语音合成领域的核心技术，可将传统\"周级\"的译制周期压缩至\"小时级\"，语音转写准确率达97.5%，1小时音视频最快5-10分钟即可生成字幕。"
+ },
+ {
+  "id": "54633",
+  "name": "美间AI - 新一代AI画布式创意设计平台",
+  "url": "https://www.meijian.com/ai",
+  "desc": "美间AI是新一代AI画布式创意设计平台，用户只需一句话就能创建场景、修改内容、调整细节，可进行替换材质与风格、更换背景、修改文字、删除或添加场景元素、替换主题对象等操作。主要面向电商设计师、创意工作者、企业营销人员以及零基础用户。"
+ },
+ {
+  "id": "6797",
+  "name": "Pimento - 人工智能驱动的设计创意和视觉参考平台",
+  "url": "https://www.pimento.design/?ref_id=TU7BJC0X4",
+  "desc": "Pimento是一个由生成式人工智能驱动的设计创意和视觉参考平台，该工具更加专注于设计的第一步，即创意构思、头脑风暴、情绪/灵感板，可以快速生成图像、文本效果和色彩等激发创意，为设计项目和团队提供灵感和指南。"
+ },
+ {
+  "id": "84770",
+  "name": "ChatArt - 一站式 AI 创作工具，聚合国内外主流 AI 模型",
+  "url": "https://www.chatartpro.com/tw/?utm_medium=link&amp;utm_source=aibot&amp;utm_campaign=FYTChatArt&amp;utm_term=chatart20260825",
+  "desc": "ChatArt 是一站式 AI 创作工具，支持 AI 聊天、AI 写作、AI 图片生成与编辑、AI 视频生成、AI 小说创作及 AI 智能体等全链路能力。用户无需切换多个平台，可完成从构思到成品的全流程创作。"
+ },
+ {
+  "id": "86544",
+  "name": "绘梦AI - 面向短剧、漫剧的一站式AIGC创作平台",
+  "url": "https://huimengi.com/",
+  "desc": "绘梦工坊AI是面向短剧、漫剧和商业内容生产的一站式AIGC创作平台，提供从剧本解析到成片导出的模板化工作流和可自由搭建节点的DreamoTV画布，通过API聚合平台开放多种主流模型能力。"
+ },
+ {
+  "id": "6544",
+  "name": "快转字幕 - AI语音视频转文字和字幕的工具",
+  "url": "https://www.kzzimu.com/?ref=ai-bot.cn",
+  "desc": "快转字幕是由广州比高网络科技推出的一款语音视频转文字字幕的平台，可智能识别音视频内容，将其转录为文字版本。该工具通过先进的语音识别技术，高效省时地为无字幕音视频添加高准确率的字幕，避免了传统手工打字或使用低质量转录工具后所需的繁琐手动校正，提升了自媒体工作者在视频制作中的工作效率。此外，快转字幕不仅提供快速、准确的字幕服务，还支持多种语言和字幕翻译功能，使内容创作者能够更容易地触及全球观众。"
+ },
+ {
+  "id": "2891",
+  "name": "Framer AI - Framer推出的AI网站自动设计、生成和上线",
+  "url": "https://www.framer.com/ai",
+  "desc": "Framer原是一个多合一的网页和移动端原型设计工具，后转型为无代码的网站设计和发布平台，可以帮助用户快速上线高颜值的网站页面。Framer最新推出AI功能，用户只需输入文本描述，便可以自动设计、排版、生成和上线网站。"
+ },
+ {
+  "id": "87",
+  "name": "Removal.AI",
+  "url": "https://removal.ai/",
+  "desc": "AI图片背景移除工具"
+ },
+ {
+  "id": "5198",
+  "name": "触手AI - 免费专业的AI绘画/模型/分享平台",
+  "url": "https://acgnai.art/",
+  "desc": "触手AI是为插画、漫画、设计等用户打造的国产AI绘画创作平台，并已通过国内第二批深度合成服务算法备案。支持文生图、图生图、参考生图、lora在线模型训练、海量模型可使用。"
+ },
+ {
+  "id": "61515",
+  "name": "AI设计神器 - 一站式创意图片设计编辑平台",
+  "url": "https://www.logosc.cn/design/",
+  "desc": "AI设计神器是一站式创意图片设计编辑平台，能快速生成设计方案，如Logo、海报、名片等，支持进行图片编辑，如裁剪、去背景等。"
+ },
+ {
+  "id": "242",
+  "name": "BgSub - 完全免费的在线AI抠图工具",
+  "url": "https://bgsub.cn/",
+  "desc": "BgSub是一个完全免费的在线AI抠图工具，使用先进的人工智能技术，自动替换图像的背景。不仅可以自动去除图像背景，而且无需上传你的图像数据，从根本上保护用户隐私。BgSub拥有着丰富的抠图功能，支持去除图像背景、替换图像背景、AI调色、自由调整、艺术滤镜等。"
+ },
+ {
+  "id": "162",
+  "name": "ColorMagic",
+  "url": "https://www.obviously.ai/",
+  "desc": "AI调色板生成工具"
+ },
+ {
+  "id": "274",
+  "name": "Background Eraser",
+  "url": "https://magicstudio.com/zh/backgrounderaser",
+  "desc": "AI自动删除图片背景"
+ },
+ {
+  "id": "8204",
+  "name": "蛙蛙写作 - 免费的AI小说和内容创作工具",
+  "url": "https://seko.cgref.cn/aibotbanner",
+  "desc": "蛙蛙写作是杭州引力智航科技推出的全能AI创作助手，用智能技术激发创作灵感。蛙蛙写作深度融合小说写作、剧本创作、漫剧视频与通用办公场景，内置五千余个专业工作流，支持长短篇一键生文、小说转剧本及文本到视频全链路生产。"
+ },
+ {
+  "id": "701",
+  "name": "Poly",
+  "url": "https://withpoly.com/browse/textures",
+  "desc": "AI生成3D材质"
+ },
+ {
+  "id": "82",
+  "name": "Lemonaid - AI音乐生成工具",
+  "url": "https://www.lemonaide.ai/",
+  "desc": "Lemonaid是一款AI音乐生成工具，专为专业音乐人设计，能自动生成具有旋律、和声和节奏的音乐作品。提供多种风格的音乐生成模式，用户可以根据个人喜好选择音乐类型和节拍，自定义音乐生成过程。"
+ },
+ {
+  "id": "4487",
+  "name": "FigJam AI - Figma推出的AI白板协作设计工具",
+  "url": "https://www.figma.com/figjam/ai/",
+  "desc": "FigJam AI 是在线设计协作平台 Figma 为其白板工具 FigJam 最新推出的 AI 套件，基于此前的 Jambot 插件进化升级而来，可为常见设计和规划项目创建开箱即用的模板，帮助设计人员或团队协作激发灵感，快速进行头脑风暴和可视化想法。"
+ },
+ {
+  "id": "3400",
+  "name": "通义万相 - 阿里推出的AI创意内容生成平台",
+  "url": "https://tongyi.aliyun.com/wan/",
+  "desc": "通义万相是阿里云推出的AI创意内容生成平台，基于先进的人工智能技术，帮助用户将创意转化为艺术作品。用户可以通过简单的操作，实现个性化的绘画和视频创作。"
+ },
+ {
+  "id": "78606",
+  "name": "立刻MV - 一站式 AI 音乐视频（MV）创作工具",
+  "url": "https://lickmv.cgref.cn/s/qmnoyy3e29",
+  "desc": "立刻MV（LickMV） 是一站式 AI 音乐视频（MV）创作工具，提供网页端 Studio 和 iPhone App 双版本。覆盖从歌曲、歌词、分镜、AI 图像、图生视频、字幕到最终合成的完整 MV 工作流。"
+ },
+ {
+  "id": "1531",
+  "name": "Upscayl - 免费开源的AI图片无损放大工具",
+  "url": "https://www.upscayl.org/",
+  "desc": "Upscayl是一个精美的免费开源的AI图片无损放大工具，同时支持Windows、Mac、Linux等桌面系统，超过百万用户都在使用。借助最先进的人工智能，Upscayl 可以帮助你将低分辨率图像转换为高分辨率。"
+ },
+ {
+  "id": "68318",
+  "name": "LiblibAI电商营销 - LiblibAI推出的电商营销场景模型工具",
+  "url": "https://liblib.cgref.cn/s/dqndpmwn2z",
+  "desc": "LiblibAI电商营销是LiblibAI平台内专业创作者围绕电商场景训练的专业级LoRA模型，专注于电商领域的图像生成和处理。通过先进的LoRA模型，LiblibAI电商营销板块提供从主图到详情页的一站式图像解决方案。"
+ },
+ {
+  "id": "87281",
+  "name": "PixoLet - 专为电商卖家推出的AI商品图与视频创作工具",
+  "url": "https://www.pixolet.ai/",
+  "desc": "PixoLet是专为电商卖家推出的AI商品图与视频创作工具。搭载GPT-image-2.5模型，用户只需上传一张产品图，用自然语言描述需求，可快速生成商品主图、场景图、模特图、详情页配图、营销海报及爆款复刻图等全套电商素材。"
+ },
+ {
+  "id": "81",
+  "name": "Boomy - 帮助用户释放创意快速生成原创音乐的平台",
+  "url": "https://boomy.com/",
+  "desc": "Boomy是AI驱动的音乐创作平台，支持用户通过选择不同的音乐风格和流派，快速生成原创音乐作品。平台提供直观的界面和强大的编辑工具，支持音乐的个性化定制和分发。"
+ },
+ {
+  "id": "83764",
+  "name": "知漫剧 - 专注漫剧创作的一站式AI智能制作平台",
+  "url": "https://aw.jiaxunai.cn/",
+  "desc": "知漫剧是专注于漫剧创作的一站式AI智能制作平台，能将静态漫画素材快速转化为动态漫剧视频。"
+ },
+ {
+  "id": "14585",
+  "name": "琅琅配音 - 智能文本转语音工具",
+  "url": "https://lang123.top/?rmd=64546",
+  "desc": "琅琅配音是一款智能文本转语音工具，提供语音合成服务。支持中文、英语、德语、法语等30多种语言，以及高兴、悲伤、兴奋等10多种情感风格。平台功能丰富，操作简单，支持SSML标签，实现多音字、多人配音等高级功能。"
+ },
+ {
+  "id": "168",
+  "name": "Eva Design System - 基于深度学习的色彩生成工具",
+  "url": "https://colors.eva.design/",
+  "desc": "Eva Design System 是智能配色工具，专为品牌设计师打造。工具用深度学习技术，通过输入品牌主色，自动生成四种衍生颜色（成功、信息、警告、危险），支持颜色深浅调整。"
+ },
+ {
+  "id": "88050",
+  "name": "Quady3D - 一站式 AI 生成 3D 模型创作平台",
+  "url": "https://quady3d.com",
+  "desc": "Quady3D 是一站式 AI 3D 创作平台，支持把文字、图片、草图和多视角参考图生成 3D 模型。Quady3D聚合 Meshy 、Tripo 、Rodin 、腾讯混元3D 等模型，支持在线预览、AI 纹理、重新贴图、格式转换、拆分、绑定与导出 GLB/OBJ/STL 等能力。"
+ },
+ {
+  "id": "87074",
+  "name": "PixTV - Pixpix推出的一站式 AI 多模态创作工具",
+  "url": "https://pixtv.cgref.cn/s/2znrdr6er7 ",
+  "desc": "PixTV 是Pixpix推出的一站式 AI 多模态创作工具，集成 Seedance、Kling、Nano Banana Pro、Seedream 等顶级图像、视频、音频模型，覆盖从灵感生成到剪辑成片的完整流程。"
+ },
+ {
+  "id": "9943",
+  "name": "千图设计室AI海报 - 在线AI生成海报工具",
+  "url": "https://hihaibao.com?from=ai-bot",
+  "desc": "千图设计室丨AI海报是图库素材平台千图推出的AI海报宣传图生成工具，能一键生成支持在线编辑的带货海报，覆盖热点、节日、多创意风格等100+真实营销场景。"
+ },
+ {
+  "id": "88365",
+  "name": "EveryGen AI - AI 视频生成与创作工作室",
+  "url": "https://everygen-ai.com/",
+  "desc": "EveryGen AI 是集视频、图片和音频生成于一体的 AI 创作平台，支持文生视频、图生视频、图片生成与编辑，以及配音、音乐和音效创作。用户通过对话描述创意，可自动完成分镜规划、素材生成与多镜头视频编排。"
+ },
+ {
+  "id": "38477",
+  "name": "Hitems - 数美万物推出的AI创意物品生成社区",
+  "url": "https://hitems.ai/",
+  "desc": "Hitems 是数美万物推出的AI创意物品生成社区，基于前沿的生成式人工智能（GenAI）技术，用户通过关键词、图片或手绘稿快速生成高保真度的物品图像，基于自研的 AI 3D 建模技术和成熟的供应链体系，将创意物品迅速投入生产。"
+ },
+ {
+  "id": "15196",
+  "name": "魔力工作室 - Canva可画推出的一站式AI创作套件",
+  "url": "https://www.canva.cn/magic/",
+  "desc": "魔力工作室是Canva可画推出的一站式AI创作套件，魔力工作室通过AI技术简化设计流程，让设计变得触手可及。用户只需输入文字描述，即可快速生成图片插画、花字特效和演示文稿等。魔力工作室支持文案生成、图片编辑和动画设计。"
+ },
+ {
+  "id": "70438",
+  "name": "Pollo AI - 一站式AI图像和视频创作平台",
+  "url": "https://fas.st/t/nFLHVC4T",
+  "desc": "Pollo AI 是一站式 AI 图像与视频创作平台。平台集成多种先进的 AI 模型，如 Pollo 2.5、Veo 3 等，支持从文本生成视频、图片转视频、视频风格转换等多种功能。"
+ },
+ {
+  "id": "33149",
+  "name": "笔魂AI - AI设计工具，支持AI抠图、消除、无损放大",
+  "url": "https://ibihun.com/",
+  "desc": "笔魂AI是AI图像处理和设计工具，具有多种AI技术图像处理功能，简化日常图片编辑流程，让用户更专注于创意。提供AI抠图、AI无损放大、智能扩图、AI消除图片中不需要的元素等功能，帮助用户轻松实现图像编辑。"
+ },
+ {
+  "id": "32253",
+  "name": "Pic Copilot AI抠图 - Pic Copilot推出的AI抠图工具",
+  "url": "https://www.piccopilot.com/create/",
+  "desc": "Pic Copilot AI抠图是Pic Copilot专为电商卖家设计推出的AI抠图工具，支持批量抠图。能快速从图片中抠出所需元素，去除杂乱背景，保留产品主体，方便二次编辑。基于先进的AI算法和大量数据训练，实现了一键抠图，提升了图片处理的效率和精准度。用户可以轻松生成聚焦于产品主体的图像，优化电商营销效果。"
+ },
+ {
+  "id": "66332",
+  "name": "TapNow  - AI视觉内容创作平台，提供多种预设工作流",
+  "url": "https://www.tapnow.ai/",
+  "desc": "TapNow 是专业的 AI 视觉内容创作平台，能为创作者提供高效、自由的创作体验。TapNow通过灵活的画布和前沿的 AI 模型（如Hailuo2.3、Veo 3.1、Wan 2.5等），支持从脚本撰写、分镜头设计到成片输出的全流程创作。"
+ },
+ {
+  "id": "6297",
+  "name": "Civitai（C站官网） - 免费的AI图像绘画作品和模型社区",
+  "url": "https://civitai.com/",
+  "desc": "Civitai 是全球最大的 AI 生成模型与作品分享社区。用户可上传、下载和分享 Stable Diffusion、Flux、Pony、SDXL 等各类基座模型的 Checkpoint、LoRA 等模型资源，展示用其生成的图像、视频作品。"
+ },
+ {
+  "id": "24579",
+  "name": "豆绘AI - AI绘图设计平台，一键生成720°VR全景图",
+  "url": "https://www.douhuiai.com/",
+  "desc": "豆绘AI是南京豆绘科技有限公司推出的AI绘图设计平台，通过人工智能技术简化创作流程，让用户能轻松地将创意转化为视觉作品。平台提供AI绘图、设计助手、全景合成等功能，支持从文本到图像的快速创作，适用于室内设计、商品图设计等多个领域。"
+ },
+ {
+  "id": "67092",
+  "name": "Style3D - AI服装设计工具，将草图转为3D服装模型",
+  "url": "https://www.style3d.ai/",
+  "desc": "Style3D 是专为设计师和品牌打造的AI服装设计工具。通过AI技术，将创意草图快速转化为逼真的3D服装模型，支持从设计到生产的全流程操作。用户只需输入文字描述，AI能生成3D设计，能进行虚拟试穿、快速迭代款式，生成用于营销的高质量图片和视频。"
+ },
+ {
+  "id": "61378",
+  "name": "堆友AI - 专为设计师打造的AI设计服务平台",
+  "url": "https://d.design/?from=ab13",
+  "desc": "堆友AI是Alibaba Design专为设计师打造的AI设计服务平台，集成海报Agent、图片/视频生成、AI工具箱（智能抠图、高清放大等）功能，针对中文商业场景深度优化。"
+ },
+ {
+  "id": "11123",
+  "name": "摩笔马良 - 摩尔线程推出的AI图像绘画创作平台",
+  "url": "https://maliang.mthreads.com/",
+  "desc": "摩笔马良是由国产GPU芯片初创公司摩尔线程推出的一款人工智能图像生成和绘画创作工具，能够根据用户输入的文本描述自动创作出符合主题和风格的图片。该文生图工具支持中英双语提示词，提供多种风格选择。"
+ },
+ {
+  "id": "12026",
+  "name": "Ilus AI - AI插画插图生成工具",
+  "url": "https://ilus.ai/",
+  "desc": "Ilus AI是一款基于人工智能的插画生成工具，能够快速生成多种风格的插画，包括Ink Drawing墨线画、Doodle涂鸦和Flat扁平化风格。用户可以选择预设的插图风格，通过输入关键词来自动生成插图，或者上传自己的插画样本来训练个性化的AI模型。生成的插画支持导出为SVG和PNG格式，方便在不同场景下使用。"
+ },
+ {
+  "id": "12769",
+  "name": "奇域AI - 中式审美国风AI绘画创作平台",
+  "url": "https://www.qiyuai.net/",
+  "desc": "奇域AI是一个专注于中式审美的国风AI绘画创作平台，扎根于中国传统文化，旨在为艺术家和创作者提供一个能够轻松创作出符合中式美学作品的环境。平台提供了丰富的风格咒语模板，用户可以通过文字描述来生成具有中国文化特色的绘画作品。"
+ },
+ {
+  "id": "81083",
+  "name": "西米AI - 专门面向印花行业打造的AI图案提取工具",
+  "url": "https://ximixiang.com/home?invite_code=9961",
+  "desc": "西米AI是专门面向印花行业打造的AI图案提取工具。核心适配服装、家纺、数码印花等从业者的日常图案处理需求，专为服装、手机壳、窗帘、毛毯、抱枕等各类POD印花行业需求开发的一站式印花AI解决方案。"
+ },
+ {
+  "id": "254",
+  "name": "NaturalReader - AI文本转语音工具",
+  "url": "https://www.naturalreaders.com/",
+  "desc": "NaturalReader 是AI文本转语音工具，能将各类文本转换为自然流畅的语音，支持 PDF 等 20 多种格式和 50 多种语言。"
+ },
+ {
+  "id": "81218",
+  "name": "莓图AI - 电商详情图生成与爆款视觉风格复刻",
+  "url": "https://ai.iiit.cn/",
+  "desc": "莓图AI是专注于AI图片生成与视觉风格复刻的智能创作平台，核心定位为电商详情图生成与爆款视觉风格复刻，能帮助商家快速产出高质量商品展示素材，作为面向工作与学习场景的通用AI Agent平台，覆盖旅游手账、教育图解、创意艺术、人物写真等多元场景。"
+ },
+ {
+  "id": "1059",
+  "name": "即时AI - 文本描述生成原型设计稿的AI设计工具",
+  "url": "https://jsai.cc/ai/create?source=ai-bot.cn",
+  "desc": "即时AI是一款AI设计工具，能根据用户的自然语言描述快速生成可编辑的UI设计稿。大幅提升设计效率，提供设计灵感，支持二次编辑和多人协作。适用于UI/UX设计、品牌设计、产品原型制作等多个场景，适合设计师及需要快速完成设计任务的用户。"
+ },
+ {
+  "id": "2342",
+  "name": "6pen Art - AI驱动的从文本描述生成绘画艺术作品",
+  "url": "https://6pen.art/",
+  "desc": "6pen Art 是由北京毛线球科技推出的一个基于 AI 驱动的技术，利用文本生成绘画作品的工具。用户可以通过文字描述画面内容和风格，就可以得到和生成天马行空，令人惊艳的作品和画面（最高支持4K分辨率）。用户可以通过在线网站、iOS或Android应用程序访问并使用6pen Art。"
+ },
+ {
+  "id": "60917",
+  "name": "HeyGen - 专业的AI数字人视频创作平台",
+  "url": "https://heygen.com/?sid=rewardful&amp;via=ai-bot",
+  "desc": "HeyGen是全球领先的AI数字人视频创作平台，致力于简化视频制作过程，让用户能迅速制作出具有专业水准的数字人视频。HeyGen能将文本、图像或音频快速转化为高质量视频。"
+ },
+ {
+  "id": "73831",
+  "name": "Ardot - 腾讯推出的 AI 智能设计工具",
+  "url": "https://d.qq.com/",
+  "desc": "Ardot 是腾讯推出的 AI 智能设计工具，定位\"Figma + Lovart\"结合体。Ardot 通过文生 UI、图转设计、即时生成等功能，让用户用自然语言快速生成可编辑的界面原型，同时保留专业矢量编辑、组件库管理和开发交付能力。"
+ },
+ {
+  "id": "12503",
+  "name": "Wegic - AI网页设计和建站开发工具",
+  "url": "https://try.wegic.ai/sf415pbzl8ub",
+  "desc": "Wegic是一款基于人工智能技术的AI网页设计和开发工具，用户可通过自然语言对话的方式轻松创建个性化的网站。用户可以根据自己的需求，进行个性化定制和生成各种类型的网站。"
+ },
+ {
+  "id": "212",
+  "name": "VanceAI Image Resizer",
+  "url": "https://vanceai.com/image-resizer/",
+  "desc": "VanceAI推出的在线图片尺寸调整工具"
+ },
+ {
+  "id": "86692",
+  "name": "妙响 - 汽水音乐旗下 AI 音乐创作发行平台",
+  "url": "https://music.douyin.com/studio",
+  "desc": "妙响是汽水音乐旗下的一站式AI音乐创作发行平台，由\"抖音音乐创作实验室\"升级更名而来。平台搭载Sway、SeedMusic等自研模型，支持灵感作曲、AI作词、音乐改编、多轨精编、虚拟歌手及AI MV，灵感模式与专业模式兼顾新手与专业创作者。"
+ },
+ {
+  "id": "402",
+  "name": "Voice.ai - 实时AI变声工具",
+  "url": "https://voice.ai/",
+  "desc": "Voice.ai 是先进的实时AI变声工具，提供高质量的语音解决方案。平台支持文本到语音（TTS）、语音克隆、语音变声等多种功能，能生成高度逼真的语音，支持多种语言和方言。"
+ },
+ {
+  "id": "70208",
+  "name": "献丑AI - 首个 AI 视频开源社区，支持一键Fork与共创",
+  "url": "https://xianchou.com/",
+  "desc": "献丑AI是首个 AI 视频开源社区，也是专业级 AI 视频创作工具。核心打破 AI 视频创作的信息壁垒，公开作品的提示词、模型参数等完整创作流程，支持一键复用（Fork）与共创；搭载无限画布工作流，可在单一平台完成从脚本构思到视频合成的全流程操作，无需切换多软件，兼具可视化、可调整、可积累的优势。"
+ },
+ {
+  "id": "6630",
+  "name": "Audiobox - Meta推出的免费AI语音和声音生成模型",
+  "url": "https://audiobox.metademolab.com/?ref=ai-bot.cn",
+  "desc": "Audiobox是Meta推出的免费AI语音和声音生成模型，能结合语音输入和自然语言文本提示生成语音和音效。模型包含Audiobox Speech（专注语音生成）和Audiobox Sound（专注音效生成）等专业模型，底层基于共享的自监督模型Audiobox SSL。"
+ },
+ {
+  "id": "175",
+  "name": "Pebblely",
+  "url": "https://pebblely.com/",
+  "desc": "AI产品图精美背景添加"
+ },
+ {
+  "id": "74132",
+  "name": "轻析 LiteSight - AI 视频内容提取工具，自动转文字",
+  "url": "https://qx.utiliverse.site/",
+  "desc": "轻析 LiteSight 是 AI 视频内容提取工具，支持抖音、B站、快手、小红书等主流短视频平台链接解析。用户只需粘贴视频链接，AI 可自动完成转录、提炼、结构化，输出纯净文案、结构化大纲和思维导图，全程无需人工干预。"
+ },
+ {
+  "id": "3171",
+  "name": "Recraft AI - 免费无限AI画板，生成矢量艺术画、图标、3D图片和插画",
+  "url": "https://www.recraft.ai/?ref=ai-bot.cn",
+  "desc": "Recraft AI 是一个无限的人工智能画板，用户可以使用其生成和编辑矢量艺术画、图标、3D图像和插画等资源，提供多种样式的可选风格，适合网站、印刷品和网络营销等设计用途。Rrecraft 对所有用户都是免费的，并允许对生成的图像进行商业使用。"
+ },
+ {
+  "id": "87527",
+  "name": "改稿鸦 - 免费AI辅助图片编辑器",
+  "url": "https://lovepsai.com/?f=aigjj",
+  "desc": "改稿鸦是免费的在线AI图片编辑器，主打\"对话式修图\"，用户用中文描述需求或涂抹标记区域，可去路人、换背景、改衣服颜色、修图改字、扩图去水印。"
+ },
+ {
+  "id": "61408",
+  "name": "绘蛙AI转3D - 绘蛙推出的平铺图AI转3D图工具",
+  "url": "https://www.ihuiwa.com/workspace/ai-image/func/to-3d?huiwaInviteCode=EMRCAL",
+  "desc": "绘蛙AI转3D是绘蛙推出的“平铺转3D”功能，能将服装平铺图快速转换为3D立体展示图。用户仅需上传一张服装平铺图，选择合适的模特姿势或场景模板，可一键生成3D效果。直观展示了服装的细节和立体感，通过多样化模板满足了不同的展示需求。"
+ },
+ {
+  "id": "69913",
+  "name": "A2E -  一站式AI视频生成平台",
+  "url": "https://a2e.ai/",
+  "desc": "A2E是一站式AI视频生成平台，提供多种创新功能，包括声音克隆、唇形同步、图像到视频转换以及多语言支持等。用户可以通过简单上传图片或文本，快速生成高质量的视频内容。"
+ },
+ {
+  "id": "310",
+  "name": "ClippingMagic",
+  "url": "https://clippingmagic.com/",
+  "desc": "魔术般地去除图片背景"
+ },
+ {
+  "id": "61482",
+  "name": "星流AI - LiblibAI推出的一站式 AI 设计与创作工具",
+  "url": "https://lovart.cgref.cn/s/j7n6jwme1g",
+  "desc": "星流AI是LiblibAI推出的一站式 AI 设计与创作工具，提供AI生成图片、AI生成音频、AI生成视频等智能创作服务。星流AI提供了快捷的智能图片编辑服务，如高清放大、智能扩图、擦除等，帮助用户高效处理图像。"
+ },
+ {
+  "id": "63158",
+  "name": "SekoTalk - 商汤科技推出的AI对口型工具",
+  "url": "https://sekotalk.com/",
+  "desc": "SekoTalk 是商汤科技旗下 Seko 视频创作智能体中的AI对口型工具。能根据用户的创意描述，自动生成与音频匹配的口型动画，支持中、英、日等多种语言。在视频创作过程中，SekoTalk 可确保角色的口型与台词完美同步，提升视频的连贯性和专业性。"
+ },
+ {
+  "id": "307",
+  "name": "Cutout.Pro Retouch",
+  "url": "https://www.cutout.pro/zh-CN/image-retouch-remove-unwanted-objects",
+  "desc": "Cutout.Pro推出的AI图片物体涂抹去除工具"
+ },
+ {
+  "id": "21255",
+  "name": "HitPaw Watermark Remover - AI驱动的图片和视频去水印工具",
+  "url": "https://www.hitpaw.com/remove-watermark.html",
+  "desc": "HitPaw Watermark Remover 是一款强大的AI驱动的图片和视频去水印工具，能自动检测并移除各种水印、标志、文字和其他不需要的对象。支持Windows和Mac操作系统，提供简单易用的界面和高效的处理能力。"
+ },
+ {
+  "id": "18898",
+  "name": "讯飞听见 - 科大讯飞推出的在线AI语音转文字工具",
+  "url": "https://www.iflyrec.com/zhuanwenzi.html?from=ai-bot_zwz",
+  "desc": "讯飞听见是科大讯飞公司开发的一款语音转文字服务，它通过先进的语音识别技术，能够将语音实时准确地转换成文字。"
+ },
+ {
+  "id": "13896",
+  "name": "Figma AI - Figma推出的原生AI设计工具",
+  "url": "https://www.figma.com/ai/",
+  "desc": "Figma AI是由在线设计和协作平台Figma推出的一系列原生的人工智能设计工具，提供视觉搜索、AI增强的资产搜索、自动文本和图像生成等创新功能，帮助设计师突破创意障碍，提高工作效率。"
+ },
+ {
+  "id": "2762",
+  "name": "Freepik AI Image Generator - Freepik最新推出的AI图片生成工具",
+  "url": "https://www.freepik.com/ai/image-generator?ref=ai-bot.cn",
+  "desc": "Freepik AI Image Generator是由知名创意素材（视频、照片、插画等）网站Freepik最新推出的在线AI图片生成工具，该AI图片生成器允许用户使用文字创建独特的图像，只需要在输入框中输入文本描述，就可以得到对应艺术风格的令人惊叹的图像。"
+ },
+ {
+  "id": "84693",
+  "name": "OJO -  全球首个 AI 设计 Agent 团队工作台",
+  "url": "https://ojo.art/",
+  "desc": "OJO 是全球首个 AI 设计 Agent 团队工作台，用户可自由组建 AI 设计团队，调用 200 多种可插拔 Skills，在一张画布上完成从创意探索、可交互原型到代码交付的全链路设计。"
+ },
+ {
+  "id": "148",
+  "name": "Magician",
+  "url": "https://magician.design/",
+  "desc": "Figma插件，AI生成图标、图片和UX文案"
+ },
+ {
+  "id": "10847",
+  "name": "有言 - 一站式AI视频创作和3D数字人生成平台",
+  "url": "https://www.youyan3d.com/login/?utm_source=zhanwaidaoliu&amp;utm_campaign=zwj&amp;utm_content=aigongjuji&amp;from=aigongjuji",
+  "desc": "有言是由魔珐科技推出的一个一站式AIGC视频创作和3D数字人生成平台，通过提供海量超写实3D虚拟人角色，帮助用户无需真人出镜即可制作视频。"
+ },
+ {
+  "id": "285",
+  "name": "Erase.bg - 优质的在线AI抠图工具，利用人工智能的技术自动消除图像背景",
+  "url": "https://www.erase.bg/zh",
+  "desc": "Erase.bg是一款优质的在线AI抠图工具，利用人工智能的技术自动消除图像背景，让从图像中删除分散注意力或杂乱的背景变得更加容易。Erase.bg 只需几秒钟就可以识别前景对象并擦除周围的背景，省去了使用复杂图片编辑软件的麻烦，最高支持5000*5000分辨率。"
+ },
+ {
+  "id": "81968",
+  "name": "泡泡AI - 专为服装与电商行业打造的AI图片创作与编辑平台",
+  "url": "https://paopaoai.art/?utm_source=aibot",
+  "desc": "泡泡AI是专为服装与电商行业打造的AI图片创作与编辑平台，集商品图生成、智能试衣、虚拟模特定制、商详长图、商品笔记、AI改图、白底图处理及高清放大等能力于一体。"
+ },
+ {
+  "id": "1991",
+  "name": "美图抠图：美图秀秀推出的AI智能抠图工具，一键移除背景",
+  "url": "https://cutout.designkit.com/?channel=100104",
+  "desc": "美图抠图是由美图秀秀推出的 AI 智能抠图工具，用户只需上传图片，便能一键快速去除图片背景。该工具支持全品类 AI 智能抠图，如人像、宠物、商品、图标等。"
+ },
+ {
+  "id": "62311",
+  "name": "磁力开创 - 快手推出的AI创意生产平台",
+  "url": "https://kc.kuaishou.com/",
+  "desc": "磁力开创是快手推出的AI创意生产平台，帮助用户实现剪同款、一键成片等便捷能力，让创意制作更简单。磁力开创提供行业优质案例，接入可灵大模型，AI生成更多灵感素材，结构化视频内容，深度学习行业优秀案例，自动匹配镜头和景别。"
+ },
+ {
+  "id": "46196",
+  "name": "腾讯混元AI视频 - 腾讯推出的AI视频生成工具",
+  "url": "https://aivideo.hunyuan.tencent.com/",
+  "desc": "腾讯混元AI视频是腾讯推出的强大的AI视频生成工具，具备高度的创新性和实用性。用户可以通过平台生成高质量的视频内容，支持创意视频制作、特效生成，动画与游戏开发，满足多样化的需求。"
+ },
+ {
+  "id": "67498",
+  "name": "Lovart - LiblibAI推出的全球首个设计智能体",
+  "url": "https://lovart.cgref.cn/s/j7n6jwme1g",
+  "desc": "Lovart 是 LiblibAI 推出的全球首个设计 Agent，实现从概念到图像、视频、3D等的自动设计。Lovart 通过Edit Elements分层图像编辑功能，支持用户直接对图像进行精准修改，无需复杂的图像编辑软件。"
+ },
+ {
+  "id": "268",
+  "name": "Hama",
+  "url": "https://www.hama.app/zh",
+  "desc": "在线抹除图片中不想要的物体"
+ },
+ {
+  "id": "1414",
+  "name": "标小智LOGO生成器 - AI Logo设计平台，一键生成企业Logo",
+  "url": "https://www.logosc.cn/",
+  "desc": "标小智LOGO生成器是AI logo设计平台，基于AI技术为用户提供快速、专业的LOGO设计服务。用户只需输入相关信息，平台能基于设计原理和大量数据生成原创LOGO方案。"
+ },
+ {
+  "id": "160",
+  "name": "Logomaster.ai - 一站式设计专业Logo解决方案平台",
+  "url": "https://logomaster.ai/",
+  "desc": "Logomaster.ai是提供一站式设计专业Logo解决方案的网站，无需任何设计技能，可以帮助用户轻松创建和编辑Logo。在人工智能技术的帮助下，只需5分钟，Logomaster.ai可以创建精致的Logo。"
+ },
+ {
+  "id": "945",
+  "name": "Microsoft Designer：微软推出的人工智能AI图形设计工具",
+  "url": "https://designer.microsoft.com/",
+  "desc": "作为Microsoft 365的一部分，Microsoft Designer是一个用于创建任意类型的图像设计的工具，从标志和邀请函到博客横幅和社交媒体帖子。"
+ },
+ {
+  "id": "17815",
+  "name": "简单设计 - 免费的在线设计、图片处理工具",
+  "url": "https://www.jiandan.link/?rel=DB2V2320",
+  "desc": "简单设计是一款免费的在线设计、图片处理工具。支持设计封面图片、海报、LOGO等。有丰富的图片处理功能，如图片剪裁，压缩，转换格式等。"
+ },
+ {
+  "id": "83281",
+  "name": "妙呀 - 面向潮玩创作者的AI设计平台",
+  "url": "https://www.miaoyaai.cn/activityDetail?activityId=431&amp;sqm=miaoya.aibot.ls.pc  ",
+  "desc": "妙呀是大麦娱乐与阿里Token Foundry联合推出的全球首个潮玩创作者AI设计平台，底层依托阿里自研Wan2.7-Image大模型。"
+ },
+ {
+  "id": "47",
+  "name": "Krisp - AI音频处理工具，实时消除背景噪音",
+  "url": "https://krisp.ai/",
+  "desc": "Krisp是人工智能驱动的音频处理软件，提升通话和会议的语音质量。通过先进的AI技术，能实时消除背景噪音和人声干扰，让通话更加清晰。Krisp支持双向降噪，能消除你听到的噪音，能确保对方听不到你的背景杂音。"
+ },
+ {
+  "id": "8516",
+  "name": "办公小浣熊 - 商汤推出的专业 AI 办公智能体",
+  "url": "https://xiaohuanxiong.com/work/home?utm_source=blmay1",
+  "desc": "办公小浣熊是商汤科技推出的AI办公智能体，基于自研日日新大模型，定位为\"能搞定工作的AI助手\"。核心功能包括数据分析、AI PPT生成、任务规划、知识库问答及\"一图读懂\"，支持自然语言处理Excel、PDF等20余种文件。"
+ },
+ {
+  "id": "2160",
+  "name": "beatoven.ai - 免版税AI音乐创建平台",
+  "url": "https://www.beatoven.ai/",
+  "desc": "beatoven.ai是AI音乐生成平台，旨在为视频、播客和游戏制作者提供版权免费的背景音乐。用户只需输入音乐想法，能快速生成超过250种风格的音乐。平台支持个性化定制，包括音乐长度、风格、情绪和乐器选择，满足不同创作需求。"
+ },
+ {
+  "id": "81153",
+  "name": "TDream - 腾讯推出的AI互动内容创作平台",
+  "url": "https://tdream.qq.com/",
+  "desc": "TDream是腾讯推出的AI互动内容创作平台，目前处于早期内测阶段，核心定位\"互动影游化创作\"，区别于传统文生视频工具，让用户一键创作带有分支剧情与交互体验的互动影游内容。"
+ },
+ {
+  "id": "1989",
+  "name": "阿里云智能logo设计：阿里云企业设计中心推出的智能AIGC Logo设计",
+  "url": "https://seko.cgref.cn/aibotbanner",
+  "desc": "阿里云智能logo设计为中小企业、创业者提供了一款快捷、智能的logo设计产品。用户仅需要输入logo名称、所属行业、logo描述等关键参数，阿里云就可以为您匹配出上百种logo设计供您自主选择。"
+ },
+ {
+  "id": "273",
+  "name": "Magic Eraser - Magic Studio推出的AI图片编辑工具",
+  "url": "https://magicstudio.com/zh/magiceraser/",
+  "desc": "Magic Eraser是Magic Studio推出的AI图片编辑工具，能快速删除图片背景并保存为PNG或JPG格式。用户可以通过简单勾勒来智能抠图，软件还内置了丰富的背景图库供用户选择。"
+ },
+ {
+  "id": "80706",
+  "name": "Pavo - Agnes AI 推出的 AI 短剧视频创作平台",
+  "url": "https://app.pavo-ai.work/",
+  "desc": "Pavo 是 Agnes AI 推出的AI短剧视频创作平台，用户输入一句话创意，AI自动拆解为完整方案，依次完成角色设计、场景构建、分镜故事板、关键帧到视频成片。"
+ },
+ {
+  "id": "60378",
+  "name": "Keevx - AI数字人视频创作工具，海量数字人形象",
+  "url": "https://www.keevx.com/",
+  "desc": "Keevx是AI数字人视频创作工具，帮助用户快速生成多语言、高质量的视频内容。Keevx提供丰富的功能，包括爆款视频裂变、URL 转视频、视频翻译、AI 脚本生成、PPT/PDF 转视频等。用户可以用 210+ 海外原生数字人形象和 40+ 视频模板，结合 70+ 种语言和 180+ 口音，轻松制作出符合需求的视频。"
+ },
+ {
+  "id": "11541",
+  "name": "花生图像 - AI电商产品图生成和背景抠图工具",
+  "url": "https://www.hsphoto.cn/",
+  "desc": "花生图像是一个专为电商卖家设计的AI图片编辑器，利用深度学习技术提供智能抠图、图片翻译、图片编辑、智能消除和商品图生成等功能。用户可以一键精准抠图，将图片中的文字翻译成多国语言，调整图片色彩和尺寸，去除瑕疵，以及生成精美的商品展示图。"
+ },
+ {
+  "id": "86660",
+  "name": "莱诺鸟 - AI 电商图和详情页生成工具",
+  "url": "https://www.lainuoniao.com/",
+  "desc": "莱诺鸟是AI电商图和详情页生成工具，面向跨境电商卖家、美妆品牌方和新消费团队。莱诺鸟不止于用AI做图做视频，更把包装包材供应链搬到线上。"
+ },
+ {
+  "id": "85990",
+  "name": "LightX2V Studio - 集数字人、图生视频、音频生成于一体的AI创作平台",
+  "url": "https://x2v.light-ai.top/features/agent",
+  "desc": "LightX2V Studio 是从灵感到生产的一站式 AI 创作平台。产品起步于轻量、高性能的开源图像与视频生成推理框架，目前正在建立连接模型、算力、开发者与创作者的 AI 视觉生产平台。"
+ },
+ {
+  "id": "33694",
+  "name": "美图商拍 - 美图设计室推出的AI商拍工具",
+  "url": "https://www.designkit.cn/product-shoot/?channel=100103",
+  "desc": "美图商拍是美图设计室推出的AI商拍工具，提供“AI商品图”、“AI模特试衣”等功能，配合“服装换色”、“电商海报”等辅助功能，帮助电商用户快速生成逼真的商品场景图和模特上身图。只需上传简单拍摄的产品图，AI商拍能自动生成场景图和模特图，基于美图自研的视觉大模型MiracleVision，AI商拍提供高质量的图片生成。"
+ },
+ {
+  "id": "81461",
+  "name": "MVLAND - 美图旗下面向创作者的 AI 音乐视频创作平台",
+  "url": "https://mvland.cn/",
+  "desc": "MVLAND 是美图旗下面向创作者的 AI 音乐视频创作平台，支持从灵感到成片的完整 MV 工作流。MVLAND集成创意画布、多轨剪辑台、MV 创作、视频生成、AI 超清等模块，内置 Seedance、可灵、Seedream 等主流模型。"
+ },
+ {
+  "id": "120",
+  "name": "AssemblyAI",
+  "url": "https://www.assemblyai.com/",
+  "desc": "转录和理解语音的AI模型"
+ },
+ {
+  "id": "1202",
+  "name": "Spline AI：3D设计软件Spline推出的AI生成3D物体、动画、材质",
+  "url": "https://spline.design/ai",
+  "desc": "Spline是一款基于浏览器的免费在线3D编辑器，该网站基于Stable Diffusion v2的AI生成技术，推出了Spline AI，该AI 3D设计工具允许用户输入文本自动创建和生成3D物体、动画、材质等，以加速3D设计人员的设计速度。"
+ },
+ {
+  "id": "68669",
+  "name": "魔珐星云 - 具身智能3D数字人开放平台",
+  "url": "https://www.xingyun3d.com/?utm_source=zhanwaidaoliu&amp;utm_campaign=zwj&amp;utm_content=aibot",
+  "desc": "魔珐星云是魔珐科技推出的具身智能3D数字人开放平台，致力于让AI从“有大脑”升级到“有身体”，实现自然表达和交互。魔珐星云基于文本输入，能实时生成3D数字人的语音、表情、动作，支持多模态生成、低成本运行、低延时交互及多终端适配。"
+ },
+ {
+  "id": "65041",
+  "name": "内容特工队 - 全球首款移动端AI营销视频智能体",
+  "url": "https://www.reelsagent.com/",
+  "desc": "内容特工队是全球首款移动端AI营销视频生成智能体，专为中小微企业、个体创业者及跨境营销人员设计。用户只需输入一句话需求，内容特工队即可全流程自动化生成营销视频，涵盖市场调研、脚本撰写、数字人拍摄、声音克隆、视频剪辑及多平台发布等环节。"
+ },
+ {
+  "id": "9056",
+  "name": "IOPaint - 免费开源的AI图像修复、擦除和处理工具",
+  "url": "https://www.iopaint.com/?ref=ai-bot.cn",
+  "desc": "IOPaint 是一个免费开源的基于最新人工智能技术的图像修复工具，允许用户通过简单的涂抹操作来编辑和改善他们的图片，如图像抹除、对象替换、文字绘制和图像扩展等。该工具由 SOTA AI 模型驱动，利用了当前最先进的机器学习技术来提供高质量的图像处理功能。"
+ },
+ {
+  "id": "2048",
+  "name": "羚珑： 京东推出的商品图智能设计小工具",
+  "url": "https://ling.jd.com/",
+  "desc": "京东羚珑是京东推出的营销内容创意平台，可以帮助电商运营一键抠图、免费抠图、商品打腰带、改尺寸、商品主图设计、线上广告banner设计、店铺首页设计、活动页设计、页面设计、互动营销设计、小程序设计、动图视频设计、视频广告设计、商品主图视频设计、海报设计、公众号配图设计、二维码名片设计、DM传单设计、物流面贴设计、易拉宝设计、张贴海报设计，海量精美模板，免费设计，免费素材，专区，致力于成为商家经营的设计合作伙伴。"
+ },
+ {
+  "id": "1818",
+  "name": "创客贴AI画匠： 创客贴推出的AI艺术画生成工具",
+  "url": "https://aiart.chuangkit.com/landingpage?utm_source=aibotQD",
+  "desc": "创客贴AI画匠是在线平面设计创作神器「创客贴」推出的在线AI艺术画生成工具，用户只需输入关键词，便可以生成精美的插画，CG、彩绘、国画，油画等多样的画面风格自由生成，灵活多变。"
+ },
+ {
+  "id": "7993",
+  "name": "Kittl - AI驱动的平面图形设计工具",
+  "url": "https://www.kittl.com/?ref=ai-bot.cn",
+  "desc": "Kittl是一个简单好用的AI平面图形设计工具，融合了AI的智能与设计的灵活性，为设计师和非专业用户提供了一站式的解决方案。类似于备受欢迎的Canva，该平台不仅内置了海量精致的模板资源，覆盖了Logo、海报、贺卡、T恤、贴纸、书籍封面、社交媒体内容等多种设计需求，还提供了矢量化工具、Logo生成器、产品背景生成器等AI小工具，旨在简化设计流程，提升效率与创意的结合。"
+ },
+ {
+  "id": "82679",
+  "name": "ReelFork - AI 原生互动视频与短剧创作平台",
+  "url": "https://www.reelfork.com/",
+  "desc": "ReelFork 是 AI 原生互动视频与AI短剧创作平台，创作者无需编程或拍摄团队即可构建分支叙事互动剧。可将自然语言描述自动转化为包含多节点、多选择的完整剧本；配合可视化分支画布编辑器，用户可精修每个剧情节点与选项，自动填充场景画面。"
+ },
+ {
+  "id": "65909",
+  "name": "秒哒 - 百度推出的无代码AI应用开发平台",
+  "url": "https://www.miaoda.cn/?invitecode=ai-bot.cn",
+  "desc": "秒哒是百度推出的无代码应用开发平台，依托大模型技术，无需编程背景，只需通过自然语言对话或简单拖拽操作，5分钟内能快速创建H5、网站、小程序等应用，真正实现“零门槛”开发。"
+ },
+ {
+  "id": "10172",
+  "name": "Fable Prism - AI动效设计和动画效果制作工具",
+  "url": "https://www.fable.app/prism?ref=ai-bot.cn",
+  "desc": "Fable Prism是由在线动效设计和协作平台Fable推出的一款AI动画效果制作工具，专注于将动效设计与生成式AI结合在一起，可快速生成动画元素和不同的视觉风格，以增强和加速实现设计创意和动画制作过程。"
+ },
+ {
+  "id": "302",
+  "name": "Zyro AI Background Remover",
+  "url": "https://zyro.com/tools/image-background-remover",
+  "desc": "Zyro推出的AI图片背景移除工具"
+ },
+ {
+  "id": "18655",
+  "name": "音疯 - 昆仑万维推出的AI音乐创作平台，一键生成原创歌曲",
+  "url": "https://www.yinfeng.cn/home",
+  "desc": "音疯是昆仑万维推出的AI音乐创作平台，基于人工智能技术简化音乐创作流程。用户只需输入歌词，即可一键生成原创歌曲，或通过提供参考音乐来创作风格相似的作品。平台支持多种音乐风格，提供创作灵感，并且支持创作者将作品上架销售，获得收益。"
+ },
+ {
+  "id": "60471",
+  "name": "Tripo AI - AI 3D模型生成平台，文本、图像一键转3D模型",
+  "url": "https://www.tripo3d.ai/",
+  "desc": "Tripo AI是AI 3D模型创作平台，文本、图像一键生成3D模型。Tripo AI支持与Flux和GPT-4o图像生成器集成，能通过文本、图片或涂鸦快速生成高精度3D模型，支持GLB、FBX、OBJ等全主流格式，一键导出至Blender、Unity、Unreal等引擎，适用于游戏、3D打印、元宇宙等领域。"
+ },
+ {
+  "id": "178",
+  "name": "Booth.ai",
+  "url": "https://www.booth.ai/",
+  "desc": "高质量AI产品展示效果图生成"
+ },
+ {
+  "id": "397",
+  "name": "Mubert - 简单好用的人工智能生成音乐的在线网站",
+  "url": "https://mubert.com/",
+  "desc": "Mubert 是AI音乐生成平台，通过简单易用的方式为用户提供个性化的音乐创作和使用体验。用户可以通过输入关键词（如音乐风格、情绪、场景等）来生成符合需求的免版税音乐，适用于视频背景、播客配乐、商业项目等多种场景。"
+ },
+ {
+  "id": "80804",
+  "name": "Digen AI - 一站式 AI 视频创作平台",
+  "url": "https://digen.ai/",
+  "desc": "Digen AI 是 AI 视频创作平台，集成 字节 Seedance、Google Veo 3.1 等主流视频大模型，提供文生视频、图生视频、AI 视频超分、去水印、FPS 加速、口形同步及文字转语音等工具。"
+ },
+ {
+  "id": "70979",
+  "name": "蕉点AI - 多品类AI电商商品图生成平台",
+  "url": "https://www.jiaodianai.com/",
+  "desc": "蕉点AI是武汉光瞳科技推出的多品类AI电商商品图生成平台，聚焦“让电商像吃香蕉一样简单”。蕉点AI是电商商品素材一站式制作工具，支持女装/饰品/母婴/宠物等多品类AI虚拟上身图生成，提供AI换背景、白底图制作、商品图精修等功能"
+ },
+ {
+  "id": "81048",
+  "name": "SkildArt - 一站式 AI 视觉创作平台，为商业营销而生",
+  "url": "https://skildart.cgref.cn/s/rpexor3e90",
+  "desc": "SkildArt 是一站式 AI 视觉创作平台，为商业营销而生，覆盖从创意构思、商品出图、海报设计、模板套图到短视频生成的完整视觉生产流程。平台主打 “无限画布 + Agent 双模式”：画布模式适合进行更精细、可控的视觉创作与素材编排；Agent 模式则支持用自然语言快速发起任务，让没有设计基础的用户也能快速生成专业营销素材。"
+ },
+ {
+  "id": "1954",
+  "name": "智绘设计：腾讯推出的智能设计平台，让内容更精彩",
+  "url": "https://taishan.qq.com/brand/?ref=ai-bot.cn",
+  "desc": "智绘设计是腾讯推出的多场景智能设计平台，提供特有的AI创意创作功能，包括智能人像与商品抠图、风格动漫化、智能消除笔、智能多尺寸、智能配色等。"
+ },
+ {
+  "id": "1680",
+  "name": "jpgHD： 人工智能老照片上色和修复",
+  "url": "https://jpghd.com/zh",
+  "desc": "人工智能老照片上色和修复"
+ },
+ {
+  "id": "250",
+  "name": "Typecast - 在线AI文字转语音生成工具",
+  "url": "https://typecast.ai/",
+  "desc": "Typecast 是先进的AI语音生成平台，支持将文本高效转化为自然流畅的语音内容。平台提供丰富多样的语音风格，涵盖不同年龄、性别和场景，支持多语言生成，能通过智能情感识别技术，根据文本上下文自动调整语音的情感和语调。"
+ },
+ {
+  "id": "86173",
+  "name": "Motiofy - 一站式 AI 图生视频工作台",
+  "url": "https://motiofy.ai/zh/",
+  "desc": "Motiofy 是聚合 Seedance、Kling、MiniMax、Wan 等旗舰模型的一站式 AI 图生视频工作台。上传图片或输入文字可生成视频，支持精准运镜、首尾帧过渡、参考图锁定主体及真人动作迁移。"
+ },
+ {
+  "id": "246",
+  "name": "讯飞智作 - 科大讯飞推出的AIGC内容创作平台",
+  "url": "https://xfzhizuo.cgref.cn/aibot",
+  "desc": "讯飞智作是科大讯飞推出的一站式AIGC内容创作平台，基于人工智能技术提供文字转语音、虚拟数字人视频制作等服务。用户可以轻松实现音视频内容的快速生成，无需专业技能即可创作出高质量的媒体作品。"
+ },
+ {
+  "id": "1780",
+  "name": "图可丽：AI图片和视频抠图，一键抠图神器",
+  "url": "https://www.tukeli.net/",
+  "desc": "图可丽是一款集图片&视频处理的在线网站，可提供批量抠图、去水印、视频抠图、一键生成漫画、视频转漫画、图像修复、模糊视频变高清、AI绘画、AI更换背景等功能。"
+ },
+ {
+  "id": "220",
+  "name": "ClipDrop Image Upscaler",
+  "url": "https://clipdrop.co/image-upscaler",
+  "desc": "ClipDrop出品的AI图片放大工具"
+ },
+ {
+  "id": "11164",
+  "name": "VoxCraft - 免费的AI生成3D模型的工具",
+  "url": "https://voxcraft.ai/",
+  "desc": "VoxCraft是由生数科技推出的一款免费的人工智能3D资产生成工具，能够通过图像或文本描述快速创建3D模型，极大地提高了3D设计和建模的效率。"
+ },
+ {
+  "id": "73947",
+  "name": "Stitch - Google Labs 推出的 AI 原生设计工具",
+  "url": "https://stitch.withgoogle.com/",
+  "desc": "Stitch 是谷歌实验室（Google Labs）推出的 AI 原生设计工具，定位为\"氛围设计伙伴\"。Stitch 通过 AI Agent、语音交互与无限画布，将图像、文档和代码转化为高保真交互原型。"
+ },
+ {
+  "id": "9946",
+  "name": "千图设计室AI助手 - 135个AI图片处理创意应用",
+  "url": "https://hisheai.com/?from=ai-bot",
+  "desc": "千图设计室丨AI设计助手是由千图推出的一个在线设计神器，内置135个AI图片处理创意应用，包括AI抠图、图片美化、AI绘画、AI对话、AI写作等，专为设计师和营销从业者量身打造。"
+ },
+ {
+  "id": "59035",
+  "name": "Higgsfield – 具备专业运镜效果的AI视频生成工具",
+  "url": "https://higgsfield.ai/",
+  "desc": "Higgsfield 是专注于AI视频生成的创新工具，能将静态图片转化为具有专业运镜效果的动态视频。用户只需上传一张图片，可选择多种电影级运镜模式，如子弹时间、360°环绕拍摄等，通过参数微调实现个性化效果。"
+ },
+ {
+  "id": "41196",
+  "name": "蜂鸟AI - 跨境电商AI营销工具",
+  "url": "https://fengniaoai.com/",
+  "desc": "蜂鸟AI是赶海科技推出的跨境电商AI营销工具。蜂鸟AI基于领先的AI视觉模型和多模态技术，为商家提供AI翻译（支持图片和视频）、AI图片创作（包括素材生成、编辑排版、智能商拍等）及AI文案写作等功能。"
+ },
+ {
+  "id": "6112",
+  "name": "大饼AI变声 - 免费专业的AI变声软件，一键实时语音变声",
+  "url": "https://dubbing.tech/?ref=ai-bot.cn",
+  "desc": "大饼AI变声（Dubbing.tech）是一款功能强大、免费专业的实时语音变声软件，是国内首款基于AI深度学习的声音引擎，并且支持全场景切入，兼容和支持多种游戏以及语音客户端。大饼AI变声的音色丰富，有数百种音色可供选择，每期提供免费的变声音色。除了实时变声，大饼声音引擎SaaS版还提供了文字转语音、声音克隆、声音定制、声音转换等功能，全方位地满足对多元声音的需求。"
+ },
+ {
+  "id": "248",
+  "name": "speechify - 超5000万人都在用的文字转语音朗读器",
+  "url": "https://speechify.com/zh-hans/",
+  "desc": "Speechify 是强大的文字转语音（TTS）工具，支持多平台（如 iPhone、iPad、Android、Mac、网页版、Chrome 扩展等），能轻松朗读任何文档、文章、书籍、PDF和电子邮件。"
+ },
+ {
+  "id": "84107",
+  "name": "Preview - AI 视频制作平台，内置无限画布与Agent助手",
+  "url": "https://preview.io/",
+  "desc": "Preview 是 AI 视频制作平台，将脚本、分镜、AI 生成、审片整合到同一无限画布工作区，内置 Preview Agent 创意 AI 助手协助创作。"
+ },
+ {
+  "id": "3632",
+  "name": "模袋云AI - 建筑AI创作和模型训练平台",
+  "url": "https://www.modaiyun.com/mdy/ai",
+  "desc": "模袋云是一个设计、协同、可视化全链路建筑云平台，已推出建筑AI创作的模袋云AI，专注于大型建筑、小型住宅、室内设计、景观的出图和AI模型训练，注册即可免费无限量使用。"
+ },
+ {
+  "id": "17999",
+  "name": "MemoAI - 免费的AI语音转文字工具",
+  "url": "https://memo.ac/",
+  "desc": "MemoAI是免费的AI语音转文字工具，支持YouTube、播客及本地音视频文件转文本。MemoAI具备多语言转录、翻译、语音合成、说话人分离、实时字幕等功能。支持NVIDIA和AMD GPU加速，快速处理媒体文件。提供浮动笔记、剪辑分割、AI摘要和多种导出选项。MemoAI注重隐私，完全离线工作，跨平台支持Windows和macOS。"
+ },
+ {
+  "id": "252",
+  "name": "LOVO AI - 专业的AI文字转语音工具",
+  "url": "https://lovo.ai/",
+  "desc": "LOVO AI是专业的AI文字转语音工具，提供500+声音和100种语言的文本转语音服务。专为营销、培训、社交媒体等视频内容创作设计，支持无缝音频视频同步、自动字幕生成、AI写作辅助和声音克隆技术。"
+ },
+ {
+  "id": "68297",
+  "name": "LiblibAI抠图 - LiblibAI推出的AI抠图工作流",
+  "url": "https://liblib.cgref.cn/aibot",
+  "desc": "LiblibAI抠图是LiblibAI（哩布哩布AI）推出的AI抠图工作流，主要应用在电商工作流的“一键去除背景”功能上。用户只需上传商品图片，LiblibAI抠图即可智能识别商品主体并自动抠图。"
+ },
+ {
+  "id": "80397",
+  "name": "HighReach - AI 广告创意生成平台，全链路创意覆盖",
+  "url": "https://highreach.ai/",
+  "desc": "HighReach 是面向视频、图像、虚拟人及产品创意的 AI 生成套件（AI Gen Suite），定位为电商与付费营销团队的创意加速器。平台整合了图生视频、文生视频、视频编辑、背景替换、重打光、动作同步、唇形同步、视频超分、角色替换、视频延长、图像生成与编辑等全链路能力"
+ },
+ {
+  "id": "164",
+  "name": "Huemint - AI调色生成工具",
+  "url": "https://huemint.com/",
+  "desc": "Huemint 是AI配色工具，根据设计上下文生成和谐的配色方案。Huemint 提供多种设计模板（如图标、网页、渐变色等），能让用户锁定特定颜色，调节生成的多样性。"
+ },
+ {
+  "id": "8681",
+  "name": "Reecho睿声 - 超拟真的中英文AI语音克隆/生成平台",
+  "url": "https://www.reecho.ai/?ref=ai-bot.cn",
+  "desc": "Reecho睿声是一个超拟真瞬时AI语音克隆平台，利用先进的AI语音技术，允许用户通过上传或录制一段音频样本，来创建并克隆特定的声音角色。该平台的特点是能够快速地从较短的音频样本中克隆声音，而不需要长时间的训练过程"
+ },
+ {
+  "id": "80060",
+  "name": "ArtarchStudio  - 一站式 AI 内容创作画布平台",
+  "url": "https://artarchstudio.cgaff.link/s/3mnz8v5no1",
+  "desc": "ArtarchStudio 是一站式 AI 内容创作画布平台，集成图像生成、视频生成及创意设计工具于一体，通过统一界面聚合 Happyhorse、Seedance 等主流 AI 模型，帮助创作者以更低成本、更高效率完成从概念到成品的全流程内容生产，无需在多个工具间切换。"
+ },
+ {
+  "id": "215",
+  "name": "Upscale.media",
+  "url": "https://www.upscale.media/zh",
+  "desc": "AI图片放大和分辨率修改"
+ }
+]

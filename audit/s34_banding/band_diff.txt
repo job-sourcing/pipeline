@@ -1,0 +1,11 @@
+banded rows in OLD: 1525
+CHANGED (band mutated): 0  [must be 0]
+LOST   (band removed):  0   [must be 0]
+GAINED (empty→band):    287  [>= 280]
+gained by company: {'bytedance_us_fulltime': 132, 'nvidia_us_fulltime': 99, 'netflix_us_fulltime': 29, 'omnivision_us_fulltime': 7, 'anthropic_us_fulltime': 6, 'fuyao_us_fulltime': 5, 'gotion_us_fulltime': 3, 'openai_us_fulltime': 2, 'genscript_us_fulltime': 1, 'joyson_us_fulltime': 1, 'unitedimaging_us_fulltime': 1, 'wuxibio_us_fulltime': 1}
+title drift rows (info only): 0
+rows gone in NEW: 2 (0 previously-banded — empty-row ghosts are the exporter's legitimate ghosts_dropped class)
+  amcrest_us_fulltime/2
+  amcrest_us_fulltime/3
+
+VERDICT: PASS

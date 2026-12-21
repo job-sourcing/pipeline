@@ -1,0 +1,126 @@
+[
+  {
+    "name": "greenhouse_stripe",
+    "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?count=true",
+    "status": 200,
+    "size": 369021,
+    "content_type": "application/json",
+    "duration_s": 0.21,
+    "job_count": 590,
+    "sample": {
+      "absolute_url": "https://stripe.com/jobs/search?gh_jid=7532733",
+      "data_compliance": "[{'type': 'gdpr', 'requires_consent': False, 'requires_processing_consent': Fals",
+      "education": "education_required",
+      "internal_job_id": "3336216",
+      "location": "{'name': 'San Francisco, CA'}",
+      "metadata": "None"
+    },
+    "preview": "{\"jobs\":[{\"absolute_url\":\"https://stripe.com/jobs/search?gh_jid=7532733\",\"data_compliance\":[{\"type\":\"gdpr\",\"requires_consent\":false,\"requires_processing_consent\":false,\"requires_retention_consent\":fal"
+  },
+  {
+    "name": "greenhouse_airbnb",
+    "url": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?count=true",
+    "status": 200,
+    "size": 144115,
+    "content_type": "application/json",
+    "duration_s": 0.19,
+    "job_count": 187,
+    "sample": {
+      "absolute_url": "https://careers.airbnb.com/positions/7995199?gh_jid=7995199",
+      "data_compliance": "[{'type': 'gdpr', 'requires_consent': False, 'requires_processing_consent': Fals",
+      "internal_job_id": "3468226",
+      "location": "{'name': 'Paris, France'}",
+      "metadata": "[{'id': 9245691, 'name': 'Is this job part of ACC?', 'value': False, 'value_type",
+      "id": "7995199"
+    },
+    "preview": "{\"jobs\":[{\"absolute_url\":\"https://careers.airbnb.com/positions/7995199?gh_jid=7995199\",\"data_compliance\":[{\"type\":\"gdpr\",\"requires_consent\":false,\"requires_processing_consent\":false,\"requires_retentio"
+  },
+  {
+    "name": "lever_plaid",
+    "url": "https://api.lever.co/v0/postings/plaid?mode=json&limit=50",
+    "status": 200,
+    "size": 2,
+    "content_type": "application/json; charset=utf-8",
+    "duration_s": 0.74,
+    "job_count": 0,
+    "sample": null,
+    "preview": "[]"
+  },
+  {
+    "name": "lever_dropbox",
+    "url": "https://api.lever.co/v0/postings/dropbox?mode=json&limit=50",
+    "status": 404,
+    "size": 41,
+    "content_type": "application/json; charset=utf-8",
+    "duration_s": 0.67,
+    "job_count": null,
+    "sample": null,
+    "preview": "{\"ok\":false,\"error\":\"Document not found\"}"
+  },
+  {
+    "name": "lever_notion",
+    "url": "https://api.lever.co/v0/postings/notion?mode=json&limit=50",
+    "status": 404,
+    "size": 41,
+    "content_type": "application/json; charset=utf-8",
+    "duration_s": 0.67,
+    "job_count": null,
+    "sample": null,
+    "preview": "{\"ok\":false,\"error\":\"Document not found\"}"
+  },
+  {
+    "name": "smartrecruiters_ibm",
+    "url": "https://api.smartrecruiters.com/v1/companies/ibm/jobs?limit=10",
+    "status": 404,
+    "size": 183,
+    "content_type": "text/html; charset=utf-8",
+    "duration_s": 0.26,
+    "job_count": null,
+    "sample": null,
+    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-posting-api/api-v1/companies/ibm/jobs</pre>\n</body>\n</html>\n"
+  },
+  {
+    "name": "smartrecruiters_visa",
+    "url": "https://api.smartrecruiters.com/v1/companies/visa/jobs?limit=10",
+    "status": 404,
+    "size": 184,
+    "content_type": "text/html; charset=utf-8",
+    "duration_s": 0.25,
+    "job_count": null,
+    "sample": null,
+    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-posting-api/api-v1/companies/visa/jobs</pre>\n</body>\n</html>\n"
+  },
+  {
+    "name": "workable_apply_endpoint",
+    "url": "https://apply.workable.com/api/v1/smartjobs/jobs?state=published",
+    "status": 404,
+    "size": 9,
+    "content_type": "text/plain; charset=utf-8",
+    "duration_s": 0.26,
+    "job_count": null,
+    "sample": null,
+    "preview": "Not Found"
+  },
+  {
+    "name": "personio_personio_xml",
+    "url": "https://personio.jobs.personio.de/xml",
+    "status": 200,
+    "size": 815,
+    "content_type": "text/xml",
+    "duration_s": 1.01,
+    "job_count": null,
+    "sample": null,
+    "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\n<workzag-jobs>\n\n<position>\n    <id>1834171</id>\n    <subcompany>Personio SE &amp; Co. KG</subcompany>\n    <office>Munich</office>\n    <additionalOffices>\n      "
+  },
+  {
+    "name": "jobvite_lever",
+    "url": "https://www.jobvite.com/api/v1/jobs?company=lever",
+    "status": 200,
+    "size": 3036,
+    "content_type": "text/html; charset=utf-8",
+    "duration_s": 0.18,
+    "job_count": null,
+    "sample": null,
+    "preview": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style"
+  }
+]

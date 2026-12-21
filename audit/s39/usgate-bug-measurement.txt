@@ -1,0 +1,47 @@
+sanity: NY/DC/Austin now: us us us us non_us non_us us
+baseline bug check: non_us non_us
+
+dice: 1163 raw / 899 pm-family, verdict=ok
+  usgate drops: OLD 0 -> FIXED 0  (recovered 0)
+
+jooble: 1050 raw / 905 pm-family, verdict=ok
+  usgate drops: OLD 688 -> FIXED 34  (recovered 654)
+    recovered: 'Senior Technical Product Manager' @ 'Richardson, TX'
+    recovered: 'Technical Product Manager' @ 'Irving, TX'
+    recovered: 'Senior Product Manager - Technical, Iden' @ 'Seattle, WA'
+    recovered: 'Associate Director, Product Owner (Toron' @ 'Toronto, OH'
+    recovered: 'Technical Product Owner (Data & Payments' @ 'Fort Lauderdale, FL'
+
+findwork: 1000 raw / 101 pm-family, verdict=ok
+  usgate drops: OLD 4 -> FIXED 2  (recovered 2)
+    recovered: 'Technical PM, ML Infra, Research Scienti' @ 'Berlin, Freiburg, NYC'
+    recovered: 'Senior Product Manager or Staff Product ' @ 'San Francisco (hybrid)'
+
+talent: 20 raw / 20 pm-family, verdict=ok
+  usgate drops: OLD 1 -> FIXED 0  (recovered 1)
+    recovered: 'Product Manager - Product Manager' @ 'Orlando, FL'
+
+yc: 205 raw / 19 pm-family, verdict=ok
+  usgate drops: OLD 9 -> FIXED 3  (recovered 6)
+    recovered: 'Founding Product Manager' @ 'San Francisco'
+    recovered: 'Technical Product Manager' @ 'San Francisco / New York City'
+    recovered: 'Technical Product Manager' @ 'San Francisco'
+    recovered: 'Senior Product Manager' @ 'San Francisco'
+    recovered: 'Agent Product Manager' @ 'San Francisco'
+
+wellfound: 80 raw / 5 pm-family, verdict=ok
+  usgate drops: OLD 5 -> FIXED 0  (recovered 5)
+    recovered: 'Principal Product Manager' @ 'San Francisco'
+    recovered: 'Senior Product Manager, Invest' @ 'New York City, Washington DC, Washington'
+    recovered: 'Lead Product Manager ' @ 'San Francisco'
+    recovered: 'Applied Product Manager' @ 'San Francisco'
+    recovered: 'Growth Product Manager' @ 'San Francisco'
+
+hn: 166 raw / 9 pm-family, verdict=ok
+  usgate drops: OLD 4 -> FIXED 1  (recovered 3)
+    recovered: 'Technical PM, ML Infra, Research Scienti' @ 'Berlin, Freiburg, NYC'
+    recovered: 'Technical CSMs, Product Managers, AI Res' @ 'PostHog makes your product self-driving.'
+    recovered: 'Senior Technical Program Manager · Senio' @ 'Brooklyn Navy Yard, NYC'
+
+=== TOTALS ===
+pm-family rows: 1958; usgate drops OLD 711 -> FIXED 40 (recoverable: 671)

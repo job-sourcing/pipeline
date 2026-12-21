@@ -1,0 +1,152 @@
+name: ATS Directory Name Backfill
+
+# Second instance of the durable-collection pattern (SKILL §A3 / S12).
+# Reference implementation: ats-drain.yml + scripts/gha_drain.py —
+# this workflow mirrors it for one-shot data cleanup: backfilling
+# company names for live greenhouse boards (the jobs endpoint's meta
+# lacks company_name — audit findings-data.md DATA-BUG 1; fix source
+# verified live 2026-09-08: GET /v1/boards/{slug} → {"name": ...}).
+#
+# Same guarantees as the drain: state in the committed DB, race-proof
+# checkpoint commits, self-retrigger while work remains, cheap no-op
+# gate for the daily safety cron, public ATS API only (no secrets).
+#
+# BUDGET GUARDS (audit B1 — the 2026-09-09 incident: this chain
+# self-retriggered 31 legs x 40 min and blew the 2,000 min/mo
+# allowance, because failed name-lookups never left the pending set
+# and nothing capped the legs):
+# - the gate counts only RECLAIMABLE nameless rows (name_attempts < 3;
+#   3 failed lookups = permanently skipped — 27 of the 28 committed
+#   nameless boards are hard 404s, marked at 3 strikes in the DB)
+# - the runner bumps a date-keyed leg counter (BACKFILL_LEGS_MAX_PER_DAY,
+#   default 6, in the committed DB) and reports 'pending' only while
+#   (reclaimable rows remain AND legs remain) — tomorrow's cron resumes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 6 * * *"   # 30 min after the drain cron — never overlaps
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ats-drain   # SAME group as the drain: serialize against it too
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60   # 40-min budget + install/export/checkpoint headroom
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check nameless greenhouse boards (cheap no-op gate)
+        run: |
+          python3 - <<'EOF'
+          import pathlib, os, sqlite3
+          db = pathlib.Path("ingest/data/ats_directory.db")
+          if not db.exists():
+              raise SystemExit("ats_directory.db missing — seed first")
+          # Audit B1 (2026-09-09 budget burn): the gate must count only
+          # RECLAIMABLE nameless rows. A slug with name_attempts >= 3 (3
+          # failed /v1/boards lookups — 27 of the 28 committed nameless
+          # boards are hard 404s) is permanently skipped: keeping them in
+          # this count re-ignited 31 x 40-min self-retriggered legs.
+          conn = sqlite3.connect(db)
+          cols = {r[1] for r in conn.execute("PRAGMA table_info(directory)")}
+          if "name_attempts" not in cols:   # pre-migration DB: heal in place
+              conn.execute("ALTER TABLE directory "
+                           "ADD COLUMN name_attempts INTEGER DEFAULT 0")
+              conn.commit()
+          conn.close()
+          n = sqlite3.connect(f"file:{db}?mode=ro", uri=True).execute(
+              "SELECT COUNT(*) FROM directory WHERE ats='greenhouse' "
+              "AND status='live' AND (company IS NULL OR company = '') "
+              "AND (name_attempts IS NULL OR name_attempts < 3)"
+          ).fetchone()[0]
+          print(f"reclaimable nameless greenhouse boards: {n}")
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write(f"BACKFILL_PENDING={n}\n")
+          EOF
+
+      - uses: actions/setup-python@v5
+        if: env.BACKFILL_PENDING && env.BACKFILL_PENDING != '0'
+        with:
+          python-version: "3.12"
+
+      - name: Backfill names (time-budgeted, resumable)
+        if: env.BACKFILL_PENDING && env.BACKFILL_PENDING != '0'
+        run: python3 scripts/gha_name_backfill.py
+
+      - name: Export snapshot
+        if: always() && env.BACKFILL_PENDING && env.BACKFILL_PENDING != '0'
+        run: pip install -e ingest && python3 scripts/export_ats_directory.py
+
+      - name: Checkpoint state to git
+        if: always() && env.BACKFILL_PENDING && env.BACKFILL_PENDING != '0'
+        run: |
+          set -e
+          # 1) sanity-check the DB before touching it
+          python3 -c "import sqlite3; c=sqlite3.connect('file:ingest/data/ats_directory.db?mode=ro', uri=True); assert c.execute('SELECT COUNT(*) FROM directory').fetchone()[0] > 0, 'directory table empty/missing'"
+          # 2) rescue state outside the worktree FIRST
+          cp ingest/data/ats_directory.db /tmp/state.db
+          cp ingest/data/ats_directory_snapshot.json /tmp/state_snapshot.json
+          # 3) WAL truncate, belt-and-braces
+          python3 -c "import sqlite3; sqlite3.connect('ingest/data/ats_directory.db').execute('PRAGMA wal_checkpoint(TRUNCATE)')" || true
+          # 4) race-proof re-commit on latest main (pattern: SKILL §A3)
+          git config user.name "ats-drain-bot"
+          git config user.email "actions@github.com"
+          push_ok=0
+          for i in 1 2 3; do
+            git fetch origin || true
+            git reset --hard origin/main
+            cp /tmp/state.db ingest/data/ats_directory.db
+            cp /tmp/state_snapshot.json ingest/data/ats_directory_snapshot.json
+            git add ingest/data/ats_directory.db ingest/data/ats_directory_snapshot.json
+            if git diff --cached --quiet; then
+              echo "no state change to commit"
+              push_ok=1
+              break
+            fi
+            STATS=$(python3 -c "import sqlite3; print(dict(sqlite3.connect('file:ingest/data/ats_directory.db?mode=ro', uri=True).execute('SELECT status, COUNT(*) FROM directory GROUP BY status').fetchall()))")
+            git commit -m "ats-name-backfill checkpoint: $STATS [skip ci]"
+            if git push; then push_ok=1; break; fi
+            echo "push attempt $i failed — refetching and retrying"
+            sleep 5
+          done
+          if [ "$push_ok" != "1" ]; then
+            echo "::error::push failed after 3 attempts — this leg's backfill is lost; the safety cron retries"
+            exit 1
+          fi
+
+      - name: Fail loudly on persistent backfill failure
+        # Audit B3 (P1, SKILL §A3/S12 honest-failure doctrine): the runner
+        # emits BACKFILL_RESULT=failed on a missing DB or an unexpected
+        # exception — but always exits 0, so without this step a persistent
+        # failure runs GREEN (only the watch had the guard). always() so it
+        # also fires when an earlier step failed.
+        if: always() && env.BACKFILL_RESULT == 'failed'
+        run: |
+          echo "::error::name-backfill reported BACKFILL_RESULT=failed — see the logs above (persistent backfill failure must be RED, not a green silent no-op)"
+          exit 1
+
+      - name: Re-trigger next backfill leg
+        # always() so a failed checkpoint (exit 1 above) does not skip us:
+        # a plain custom if: gets implicit success() && prepended (audit
+        # B4) — the re-trigger MUST survive a red checkpoint so the chain
+        # keeps self-healing instead of stalling ≤24h on the cron.
+        if: always() && env.BACKFILL_RESULT == 'pending'
+        run: |
+          if curl -sf -X POST \
+              -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/ats-backfill.yml/dispatches" \
+              -d '{"ref":"main"}'; then
+            echo "next backfill leg dispatched"
+          else
+            echo "::warning::failed to dispatch the next leg — the daily safety cron will resume"
+          fi

@@ -1,0 +1,198 @@
+{
+ "resolved": {
+  "Govee": {
+   "urn": "82532514",
+   "entity": "Govee"
+  },
+  "VAVA": {
+   "urn": "89680414",
+   "entity": "VAVA"
+  },
+  "EVE Energy": {
+   "urn": "79941492",
+   "entity": "Eve-Energy"
+  },
+  "JinkoSolar": {
+   "urn": "107384249",
+   "entity": "JinkoSolar Europe"
+  },
+  "Renogy": {
+   "urn": "2039334",
+   "entity": "RENOGY"
+  },
+  "Jackery": {
+   "urn": "3586843",
+   "entity": "Jackery"
+  },
+  "TigerGraph": {
+   "urn": "3693966",
+   "entity": "TigerGraph"
+  },
+  "TDengine": {
+   "urn": "74276373",
+   "entity": "TDengine"
+  },
+  "Century Games": {
+   "urn": "14523383",
+   "entity": "Century Games"
+  },
+  "DREO": {
+   "urn": "96943605",
+   "entity": "DREO"
+  },
+  "BLUETTI": {
+   "urn": "74359099",
+   "entity": "BLUETTI"
+  },
+  "Zendure": {
+   "urn": "3280993",
+   "entity": "Zendure"
+  },
+  "Hollyland": {
+   "urn": "3652142",
+   "entity": "Hollyland Technology"
+  },
+  "XREAL": {
+   "urn": "79101465",
+   "entity": "xreal"
+  },
+  "Anycubic": {
+   "urn": "73793049",
+   "entity": "ANYCUBIC"
+  },
+  "Elegoo": {
+   "urn": "13756996",
+   "entity": "ELEGOO"
+  },
+  "Baseus": {
+   "urn": "7796164",
+   "entity": "Baseus"
+  },
+  "XTransfer": {
+   "urn": "18215108",
+   "entity": "XTransfer"
+  },
+  "LianLian": {
+   "urn": "8448273",
+   "entity": "LianLian"
+  },
+  "Skyworth": {
+   "urn": "14573471",
+   "entity": "SKYWORTH"
+  },
+  "AFFiNE": {
+   "urn": "122783955",
+   "entity": "AFFINE"
+  },
+  "LlamaIndex": {
+   "urn": "1500334",
+   "entity": "LlamaIndex"
+  },
+  "PixVerse": {
+   "urn": "99075429",
+   "entity": "PixVerse"
+  },
+  "Databend": {
+   "urn": "79502817",
+   "entity": "Databend"
+  },
+  "Notta": {
+   "urn": "105436348",
+   "entity": "notta"
+  },
+  "Pollo AI": {
+   "urn": "109632440",
+   "entity": "Pollo AI"
+  },
+  "Vidnoz": {
+   "urn": "91115441",
+   "entity": "Vidnoz"
+  },
+  "Fotor": {
+   "urn": "18128937",
+   "entity": "Fotor"
+  },
+  "BougeRV": {
+   "urn": "143534950",
+   "entity": "BougeRV"
+  },
+  "Sengled": {
+   "urn": "2682145",
+   "entity": "Sengled"
+  },
+  "Moondrop": {
+   "urn": "108436864",
+   "entity": "Moondrop"
+  },
+  "Sharge": {
+   "urn": "10949919",
+   "entity": "Sharge"
+  },
+  "XGIMI": {
+   "urn": "31955044",
+   "entity": "XGIMI Technology"
+  },
+  "TORRAS": {
+   "urn": "2480970",
+   "entity": "Torras"
+  },
+  "Timekettle": {
+   "urn": "13345480",
+   "entity": "Timekettle"
+  },
+  "Zhiyun": {
+   "urn": "10369569",
+   "entity": "Zhiyun-Tech"
+  },
+  "Aqara": {
+   "urn": "13635222",
+   "entity": "Aqara"
+  },
+  "SwitchBot": {
+   "urn": "100923201",
+   "entity": "SWITCHBOT\u682a\u5f0f\u4f1a\u793e"
+  },
+  "Petlibro": {
+   "urn": "54363614",
+   "entity": "Petlibro"
+  },
+  "Merach": {
+   "urn": "35947146",
+   "entity": "Merach"
+  },
+  "Onyx": {
+   "urn": "11120",
+   "entity": "Onyx"
+  },
+  "Sider": {
+   "urn": "11045109",
+   "entity": "SIDER"
+  },
+  "HeyTea": {
+   "urn": "29502606",
+   "entity": "heytea"
+  }
+ },
+ "no_entity": [
+  [
+   "BentoML",
+   "hits=['BentoML (Acquired by Modular)']"
+  ],
+  [
+   "MINISO Group",
+   "hits=[]"
+  ],
+  [
+   "Tims China",
+   "hits=[]"
+  ],
+  [
+   "Retell AI",
+   "hits=[]"
+  ],
+  [
+   "FinalRound AI",
+   "hits=[]"
+  ]
+ ]
+}

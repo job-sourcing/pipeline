@@ -1,0 +1,1306 @@
+{
+ "finalroundai": {
+  "company": "FinalRound AI",
+  "url": "https://api.ashbyhq.com/posting-api/job-board/finalroundai",
+  "status": 404,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "aptura": {
+  "company": "Aputure",
+  "url": "https://api.ashbyhq.com/posting-api/job-board/aptura",
+  "status": 200,
+  "platform": "ashby",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "api7": {
+  "company": "API7",
+  "url": "https://mymoose.wd1.myworkdayjobs.com/wday/cxs/mymoose/careers/jobs",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "anycubic_wd": {
+  "company": "Anycubic",
+  "url": "https://cubic.wd1.myworkdayjobs.com/wday/cxs/cubic/cubic_USA_careers/jobs",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "imab_sr": {
+  "company": "I-Mab",
+  "url": "https://api.smartrecruiters.com/v1/companies/I-MabBiopharma/postings?limit=100",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "adagene": {
+  "company": "Adagene",
+  "url": "https://app.trinethire.com/companies/33812-adagene-incorporated/jobs",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 1,
+  "page_title": "Careers at Adagene Incorporated",
+  "titles": [
+   "Director, Study Physician (U.S. Remote)"
+  ],
+  "sample_links": [
+   "/companies/33812-adagene-incorporated/jobs/52040-director-study-physician-u-s-remote"
+  ],
+  "deep": {
+   "sr_rows": 1,
+   "sr_row_samples": [
+    [
+     "/companies/33812-adagene-incorporated/jobs/52040-director-study-physician-u-s-remote",
+     "Director, Study Physician (U.S. Remote)"
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "tineco": {
+  "company": "Tineco",
+  "url": "https://app.trinethire.com/companies/27406-tineco/jobs",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 2,
+  "page_title": "Careers at Tineco",
+  "titles": [
+   "Senior Sales Director",
+   "Demand Planner - Greater Toronto Area"
+  ],
+  "sample_links": [
+   "/companies/27406-tineco/jobs/116360-demand-planner-greater-toronto-area",
+   "/companies/27406-tineco/jobs/122782-senior-sales-director"
+  ],
+  "deep": {
+   "sr_rows": 2,
+   "sr_row_samples": [
+    [
+     "/companies/27406-tineco/jobs/122782-senior-sales-director",
+     "Senior Sales Director"
+    ],
+    [
+     "/companies/27406-tineco/jobs/116360-demand-planner-greater-toronto-area",
+     "Demand Planner - Greater Toronto Area"
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "tigermed": {
+  "company": "Tigermed",
+  "url": "https://hire-r1.mokahr.com/social-recruitment/tigermed/100004122?locale=en-US",
+  "status": 200,
+  "platform": "mokahr",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Tigermed Consulting Ltd",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "hidden_blob": true,
+   "cjk_chars": 127
+  }
+ },
+ "genetron": {
+  "company": "Genetron Health",
+  "url": "https://openpost.genetronhealth.com/social-recruitment/genetronhealth/47202",
+  "status": 200,
+  "platform": "mokahr",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "\u5317\u4eac\u6cdb\u751f\u5b50\u57fa\u56e0\u79d1\u6280\u6709\u9650\u516c\u53f8 - \u793e\u4f1a\u62db\u8058",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "hidden_blob": true,
+   "cjk_chars": 709
+  }
+ },
+ "pharmaron_isolved": {
+  "company": "Pharmaron",
+  "url": "https://pharmaron.isolvedhire.com/jobs/",
+  "status": 200,
+  "platform": "isolved",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 2,
+  "page_title": "Job Listings - Pharmaron Jobs",
+  "titles": [
+   "Pharmaron External Jobs"
+  ],
+  "sample_links": [
+   "/jobs/",
+   "https://pharmaron.isolvedhire.com/jobs/"
+  ],
+  "deep": {
+   "sr_rows": 1,
+   "sr_row_samples": [
+    [
+     "/jobs/",
+     "Pharmaron External Jobs"
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "pharmaron_tribepad": {
+  "company": "Pharmaron",
+  "url": "https://careerssearch.pharmaron.com/",
+  "status": 200,
+  "platform": "tribepad",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 15,
+  "page_title": "Jobs and careers with Pharmaron",
+  "titles": [
+   "Page number 2",
+   "Page number 3",
+   "Page number 4",
+   "Next results page >"
+  ],
+  "sample_links": [
+   "https://careerssearch.pharmaron.com/jobs/job/Analytical-Chemist/767",
+   "https://careerssearch.pharmaron.com/jobs/job/Associate-Director-Director-Medicinal-Chemistry-New-Modalities/772",
+   "https://careerssearch.pharmaron.com/jobs/job/Associate-Director-Director-Medicinal-Chemistry/770",
+   "https://careerssearch.pharmaron.com/jobs/job/Associate-Principal-Scientist-Medicinal-Chemistry/766",
+   "https://careerssearch.pharmaron.com/jobs/job/Principal-Scientist-PKPD-Leader/777",
+   "https://careerssearch.pharmaron.com/jobs/job/Scientific-Associate-Process-Sciences/768",
+   "https://careerssearch.pharmaron.com/jobs/job/Senior-Associate-Sales-Order-Management/775",
+   "https://careerssearch.pharmaron.com/jobs/job/Senior-Disease-Expert-Oncology/769"
+  ],
+  "deep": {
+   "rss_links": [
+    "https://careerssearch.pharmaron.com/application/assets/379/images/favico.ico",
+    "https://careerssearch.pharmaron.com/assets/main?version=7",
+    "https://careerssearch.pharmaron.com/application/assets/x/css/print.css?version=7&brand=379",
+    "https://careerssearch.pharmaron.com/application/assets/x/font-awesome-6/css/fontawesome.css"
+   ],
+   "cjk_chars": 0,
+   "form_actions": [
+    "https://careerssearch.pharmaron.com/jobs/search"
+   ]
+  }
+ },
+ "burningrock": {
+  "company": "Burning Rock Biotech",
+  "url": "https://www.brbiotech.com/careers.php",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Burning Rock Dx | Your Reliable Diagnostic Partner",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 4
+  }
+ },
+ "structuretx": {
+  "company": "Structure Therapeutics",
+  "url": "https://careers.structuretx.com/",
+  "status": 200,
+  "platform": "wordpress",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Find open job opportunities near you | Structure Therapeutics Careers",
+  "titles": [],
+  "sample_links": []
+ },
+ "oncoc4": {
+  "company": "OncoC4",
+  "url": "https://www.oncoc4.com/en/careers/job-opportunities/",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Job Opportunities | OncoC4",
+  "titles": [
+   "Job Opportunities",
+   "Job Opportunities",
+   "United States",
+   "Guangzhou"
+  ],
+  "sample_links": [],
+  "deep": {
+   "sr_rows": 14,
+   "sr_row_samples": [
+    [
+     "/en/careers/",
+     "Careers"
+    ],
+    [
+     "/en/careers/",
+     "Careers"
+    ],
+    [
+     "/en/careers/job-opportunities/",
+     "Job Opportunities"
+    ],
+    [
+     "/en/careers/job-opportunities/",
+     ""
+    ],
+    [
+     "/cn/careers/job-opportunities/",
+     ""
+    ],
+    [
+     "/hk/careers/job-opportunities/",
+     ""
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "catl": {
+  "company": "CATL",
+  "url": "https://www.catl-career.com/viewalljobs/?locale=en_US",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "View all jobs - CATL",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "sr_rows": 2,
+   "sr_row_samples": [
+    [
+     "/CATH/go/Full-Time-Jobs/9282755/",
+     "Full Time Jobs"
+    ],
+    [
+     "/CATH/go/Intern-Positions/9282955/",
+     "Intern Positions"
+    ]
+   ],
+   "cjk_chars": 0,
+   "form_actions": [
+    "/search/",
+    "/search/"
+   ]
+  }
+ },
+ "aqara": {
+  "company": "Aqara",
+  "url": "https://erp.aqara.com/en_US/jobs",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "xcmg": {
+  "company": "XCMG",
+  "url": "https://www.xcmgglobal.com/career/north-america-region/",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 1,
+  "page_title": "XCMG Apprentice S9-Xuzhou Construction Machinery Group Global",
+  "titles": [],
+  "sample_links": [
+   "https://www.linkedin.com/jobs/view/4033333726/?capColoOverride=true"
+  ],
+  "deep": {
+   "cjk_chars": 12
+  }
+ },
+ "longi": {
+  "company": "LONGi Solar",
+  "url": "https://www.longi.com/us/jobs/",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 3,
+  "page_title": "Jobs -LONGi",
+  "titles": [],
+  "sample_links": [
+   "/us/career/",
+   "/us/jobs/",
+   "https://www.longi.com/us/jobs/"
+  ],
+  "deep": {
+   "sr_rows": 7,
+   "sr_row_samples": [
+    [
+     "/us/solutions/detail/eco-friendly-solar/",
+     "Eco-friendly PV Power Plants"
+    ],
+    [
+     "/us/solutions/detail/solar-plus-energy-storage/",
+     "Solar-plus-Energy Storage Plants"
+    ],
+    [
+     "/us/solutions/detail/hybrid-power-plants/",
+     "Hybrid Power Plants"
+    ],
+    [
+     "/us/solutions/detail/ecology/",
+     "Ecological Restoration"
+    ],
+    [
+     "/us/solutions/detail/standardization/",
+     "Standard Residential"
+    ],
+    [
+     "/us/solutions/detail/multi-scene/",
+     "Custom Residential"
+    ]
+   ],
+   "cjk_chars": 17
+  }
+ },
+ "pingpong": {
+  "company": "PingPong",
+  "url": "https://www.pingpongx.com/global/career",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers at PingPong | Join Our Team",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 122
+  }
+ },
+ "sfus": {
+  "company": "SF Express US",
+  "url": "https://www.sf-international.com/us/en/about/careers",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 27
+  }
+ },
+ "crrcma": {
+  "company": "CRRC MA",
+  "url": "https://www.crrcma.com/careers",
+  "status": 404,
+  "platform": "wordpress",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Page not found - CRRC",
+  "titles": [],
+  "sample_links": []
+ },
+ "cscec": {
+  "company": "China Construction America",
+  "url": "https://www.chinaconstructionamericas.com/careers/",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "mce": {
+  "company": "HaoYuan MedChemExpress",
+  "url": "https://www.medchemexpress.com/careers.html",
+  "status": 403,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Attention Required! | Cloudflare",
+  "titles": [],
+  "sample_links": []
+ },
+ "pharmablock": {
+  "company": "PharmaBlock",
+  "url": "https://www.pharmablock.com/careers",
+  "status": 404,
+  "platform": "spa-shell",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "\u5357\u4eac\u836f\u77f3\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+  "titles": [],
+  "sample_links": []
+ },
+ "xreal": {
+  "company": "XREAL",
+  "url": "https://www.xreal.com/career",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 5,
+  "page_title": "XREAL Careers | Join Us",
+  "titles": [],
+  "sample_links": [
+   "https://resource.xreal.com/www-xreal-com/images/career/JoinUs_Desktop.webp",
+   "https://resource.xreal.com/www-xreal-com/images/career/JoinUs_Mobile.webp",
+   "https://resource.xreal.com/www-xreal-com/images/career/environment_01_mobile.webp",
+   "https://resource.xreal.com/www-xreal-com/images/career/environment_02_mobile.webp",
+   "https://resource.xreal.com/www-xreal-com/images/career/environment_03_mobile.webp"
+  ],
+  "deep": {
+   "ldjson_blocks": 1,
+   "ldjson_jobposting": 0,
+   "next_f_chunks": 13,
+   "next_f_jobpattern": 0,
+   "cjk_chars": 0
+  }
+ },
+ "infold": {
+  "company": "Paper Games (Infold)",
+  "url": "https://career.infoldgames.com/EN",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Infold Games Careers",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 0
+  }
+ },
+ "lilith": {
+  "company": "Lilith Games",
+  "url": "https://jobs.lilith.com/",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "\u8389\u8389\u4e1d\u6e38\u620f\u62db\u8058\u5b98\u7f51",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 641
+  }
+ },
+ "zepp": {
+  "company": "Zepp Health",
+  "url": "https://www.zepp.com/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 48
+  }
+ },
+ "zeekr": {
+  "company": "Zeekr",
+  "url": "https://www.zeekr.com/us/careers",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Digital House of Zeekr",
+  "titles": [],
+  "sample_links": []
+ },
+ "microportortho": {
+  "company": "MicroPort Orthopedics",
+  "url": "https://www.microportortho.com/about-us/microport-orthopedics-careers/careers-north-america",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers North America | MicroPort Orthopedics",
+  "titles": [],
+  "sample_links": []
+ },
+ "microportsurgical": {
+  "company": "MicroPort Surgical",
+  "url": "https://www.microportsurgical.com/talent/",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 1,
+  "page_title": "Careers-MicroPort",
+  "titles": [
+   "Job Application"
+  ],
+  "sample_links": [
+   "/talent/job/"
+  ],
+  "deep": {
+   "sr_rows": 3,
+   "sr_row_samples": [
+    [
+     "/talent/#job",
+     "Career Opportunities"
+    ],
+    [
+     "/talent/#job",
+     "Career Opportunities"
+    ],
+    [
+     "/talent/#job",
+     "Career Opportunities"
+    ]
+   ],
+   "cjk_chars": 37,
+   "form_actions": [
+    "/search"
+   ]
+  }
+ },
+ "hutchmed": {
+  "company": "HUTCHMED",
+  "url": "https://www.hutch-med.com/career-opportunities/",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "innovent": {
+  "company": "Innovent Biologics",
+  "url": "https://en.innoventbio.com/Careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "innovent",
+  "titles": [],
+  "sample_links": []
+ },
+ "fosunpharma": {
+  "company": "Fosun Pharma",
+  "url": "https://fosunpharma.com/en/careers/",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers_Fosun Pharma",
+  "titles": [
+   "Job Applicants",
+   "Talent Concept",
+   "Incentives",
+   "Life At Fosun Pharma",
+   "Job Applicants"
+  ],
+  "sample_links": [],
+  "deep": {
+   "sr_rows": 4,
+   "sr_row_samples": [
+    [
+     "/en/careers/",
+     "Job Applicants"
+    ],
+    [
+     "/en/careers/talent.html",
+     "Talent Concept"
+    ],
+    [
+     "/en/careers/life.html",
+     "Life At Fosun Pharma"
+    ],
+    [
+     "/en/careers/",
+     "Job Applicants"
+    ]
+   ],
+   "cjk_chars": 187
+  }
+ },
+ "henlius": {
+  "company": "Henlius",
+  "url": "https://www.henlius.com/job-opportunities.html",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "\u4eba\u529b\u8d44\u6e90-\u62db\u8058\u804c\u4f4d",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 822
+  }
+ },
+ "briibio": {
+  "company": "Brii Biosciences",
+  "url": "https://www.briibio.com/en/careers/",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers | Brii Biosciences",
+  "titles": [
+   "Clinical Research Associate II / Sr. Clinical Research Associate",
+   "Clinical Research Associate II / Sr. Clinical Research Associate",
+   "Procurement Manager"
+  ],
+  "sample_links": [],
+  "deep": {
+   "sr_rows": 34,
+   "sr_row_samples": [
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/",
+     "Committee Composition"
+    ],
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/zhi-hong-phd/",
+     ""
+    ],
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/ankang-li-phd-jd-cfa/",
+     ""
+    ],
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/dr-martin-j-murphy-jr/",
+     ""
+    ],
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/ms-grace-hui-tang/",
+     ""
+    ],
+    [
+     "/en/investor-relations/corporate-governance/committee-composition/mr-yiu-wa-alec-tsui/",
+     ""
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "asymchem": {
+  "company": "Asymchem",
+  "url": "https://www.asymchem.com/careers",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "bioduro": {
+  "company": "BioDuro-Sundia",
+  "url": "https://www.bioduro-sundia.com/careers/",
+  "status": 200,
+  "platform": "wordpress",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers at BioDuro: Working With Us | BioDuro",
+  "titles": [
+   "Careers at BioDuro",
+   "Careers at BioDuro"
+  ],
+  "sample_links": []
+ },
+ "chempartner": {
+  "company": "ChemPartner",
+  "url": "https://www.chempartner.com/careers/",
+  "status": 200,
+  "platform": "wordpress",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers - ChemPartner",
+  "titles": [],
+  "sample_links": []
+ },
+ "medicilon": {
+  "company": "Medicilon",
+  "url": "https://www.medicilon.com/careers",
+  "status": 200,
+  "platform": "wordpress",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Careers - Medicilon",
+  "titles": [],
+  "sample_links": []
+ },
+ "sirnaomics": {
+  "company": "Sirnaomics",
+  "url": "https://www.sirnaomics.com/en/careers/",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers | Sirnaomics",
+  "titles": [
+   "Working at Sirnaomics",
+   "Working at Sirnaomics",
+   "Working at Sirnaomics"
+  ],
+  "sample_links": []
+ },
+ "porton": {
+  "company": "Porton Pharma",
+  "url": "https://www.portonpharma.com/career",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "\u4ee5\u4eba\u4e3a\u672c\u7684\u4f01\u4e1a\u6587\u5316 | \u535a\u817e\u5236\u836f",
+  "titles": [],
+  "sample_links": []
+ },
+ "regor": {
+  "company": "Regor Therapeutics",
+  "url": "https://www.regortx.com/",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "gigacloud": {
+  "company": "GigaCloud Technology",
+  "url": "https://www.gigacloudtech.com/careers/",
+  "status": 403,
+  "platform": "static-listing",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Attention Required! | Cloudflare",
+  "titles": [],
+  "sample_links": []
+ },
+ "topalliancebio": {
+  "company": "Junshi Biosciences (TopAlliance)",
+  "url": "https://www.topalliancebio.com/careers",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "One moment, please...",
+  "titles": [],
+  "sample_links": []
+ },
+ "biomere": {
+  "company": "JOINN (Biomere)",
+  "url": "https://biomere.com/careers/",
+  "status": 200,
+  "platform": "wordpress",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Careers - Biomere",
+  "titles": [],
+  "sample_links": []
+ },
+ "trina": {
+  "company": "Trina Solar US",
+  "url": "https://www.trinasolar.com/us-en/careers",
+  "status": 404,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "patpat": {
+  "company": "PatPat",
+  "url": "https://www.patpat.com/pages/careers",
+  "status": 403,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Just a moment...",
+  "titles": [],
+  "sample_links": []
+ },
+ "emqx": {
+  "company": "EMQ",
+  "url": "https://www.emqx.com/en/careers",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers | EMQ",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 0
+  }
+ },
+ "juicefs": {
+  "company": "JuiceFS",
+  "url": "https://www.juicefs.com/en/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers - JuiceFS",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 1,
+   "ldjson_jobposting": 0,
+   "cjk_chars": 4
+  }
+ },
+ "greptime": {
+  "company": "Greptime",
+  "url": "https://greptime.com/careers",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Careers at Greptime | Greptime",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 1,
+   "ldjson_jobposting": 0,
+   "rss_links": [
+    "https://www.greptime.com/blogs/rss.xml"
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "sphereex": {
+  "company": "SphereEx",
+  "url": "https://sphere-ex.com/about",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Pioneering the Future of Data with Innovative Technology and Open Ecosystems",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "sr_rows": 2,
+   "sr_row_samples": [
+    [
+     "/about/#careers",
+     ""
+    ],
+    [
+     "/about/#careers",
+     ""
+    ]
+   ],
+   "cjk_chars": 587
+  }
+ },
+ "timecho": {
+  "company": "Timecho",
+  "url": "https://www.timecho-global.com/aboutus",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "cjk_chars": 175
+  }
+ },
+ "sharge": {
+  "company": "Sharge",
+  "url": "https://www.sharge.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "edifier": {
+  "company": "Edifier",
+  "url": "https://www.edifier.com/en/global/careers",
+  "status": 404,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 page - Page not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "elegoo": {
+  "company": "Elegoo",
+  "url": "https://www.elegoo.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found\n      \n      \n      \n        \u2013 ELEGOO Official",
+  "titles": [],
+  "sample_links": []
+ },
+ "petlibro": {
+  "company": "Petlibro",
+  "url": "https://www.petlibro.com/pages/careers",
+  "status": 200,
+  "platform": "shopify-page",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Petlibro: Designed better for your lives together",
+  "titles": [],
+  "sample_links": []
+ },
+ "creality": {
+  "company": "Creality",
+  "url": "https://www.creality.com/pages/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Home-Creality Recruits Genius",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 2,
+   "ldjson_jobposting": 0,
+   "next_f_chunks": 9,
+   "next_f_jobpattern": 0,
+   "rss_links": [
+    "/user-feedback"
+   ],
+   "cjk_chars": 9
+  }
+ },
+ "baseus": {
+  "company": "Baseus",
+  "url": "https://www.baseus.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "laserpecker": {
+  "company": "LaserPecker",
+  "url": "https://www.laserpecker.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "anycubic": {
+  "company": "Anycubic (main site)",
+  "url": "https://www.anycubic.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "amcrest": {
+  "company": "Amcrest",
+  "url": "https://amcrest.com/careers/",
+  "status": 403,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Just a moment...",
+  "titles": [],
+  "sample_links": []
+ },
+ "jackery": {
+  "company": "Jackery",
+  "url": "https://www.jackery.com/pages/careers",
+  "status": 503,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Something went wrong",
+  "titles": [],
+  "sample_links": []
+ },
+ "minisforum": {
+  "company": "Minisforum",
+  "url": "https://www.minisforum.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "atlascloud": {
+  "company": "Atlas Cloud",
+  "url": "https://atlascloud.ai/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "400+ AI Models, One API for Image, Video, Audio and Chat | Atlas Cloud",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 3,
+   "ldjson_jobposting": 0,
+   "next_f_chunks": 14,
+   "next_f_jobpattern": 0,
+   "cjk_chars": 0
+  }
+ },
+ "mixue": {
+  "company": "Mixue US",
+  "url": "https://join.mixueusfranchise.com/",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "MIXUE Franchise USA Cost & Fee | Soft Serve & Tea Franchise Price 2026",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 4,
+   "ldjson_jobposting": 0,
+   "cjk_chars": 0
+  }
+ },
+ "supercell": {
+  "company": "Supercell",
+  "url": "https://supercell.com/en/careers/",
+  "status": 200,
+  "platform": "spa-shell",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 30,
+  "page_title": "Careers \u00d7 Supercell",
+  "titles": [
+   "Open Positions",
+   "Why You Might Love It Here",
+   "Our Offices",
+   "Joining Supercell",
+   "Living in Helsinki",
+   "Living in London",
+   "Living in Shanghai",
+   "See positions",
+   "our offices",
+   "See how taking your next career step begins"
+  ],
+  "sample_links": [
+   "/en/careers/art-director-clash-of-clans/f5eddac0-3d89-4224-8301-bde715e2dde2/?source=Supercell.com",
+   "/en/careers/competitive-experience-manager-clash-royale/b6b6d432-e4dc-41de-a814-7dee7f1d0adc/?source=Supercell.com",
+   "/en/careers/game-lead-boom-beach/ececc5c4-9332-4e3d-9c78-36f59f82644e/?source=Supercell.com",
+   "/en/careers/gameplay-capture-video-artist-creative-studio/a91f0f17-3e71-4767-a448-94bd86dbb525/?source=Supercell.com",
+   "/en/careers/head-of-editor-tools/fc3bfdb7-e09a-4a66-b2fe-00e47e57e56b/?source=Supercell.com",
+   "/en/careers/head-of-performance-marketing/4f664144-8f5f-4b80-b3e6-ed59f1814e7e/?source=Supercell.com",
+   "/en/careers/live-ops-designer-hay-day/09df5324-2d80-44a0-82ab-df13a7f1c5a7/?source=Supercell.com",
+   "/en/careers/marketing-creative-lead/76e56d65-9884-4c86-b616-f9c70c4a7a34/?source=Supercell.com"
+  ],
+  "deep": {
+   "next_data": true,
+   "next_data_jobs_key": [],
+   "next_data_cjk": false,
+   "sr_rows": 38,
+   "sr_row_samples": [
+    [
+     "/en/careers/#join",
+     "Open Positions"
+    ],
+    [
+     "/en/careers/why-you-might-love-it-here/",
+     "Why You Might Love It Here"
+    ],
+    [
+     "/en/careers/joining-supercell/",
+     "Joining Supercell"
+    ],
+    [
+     "/en/careers/living-helsinki/",
+     "Living in Helsinki"
+    ],
+    [
+     "/en/careers/living-london/",
+     "Living in London"
+    ],
+    [
+     "/en/careers/living-shanghai/",
+     "Living in Shanghai"
+    ]
+   ],
+   "cjk_chars": 0
+  }
+ },
+ "pixverse": {
+  "company": "PixVerse",
+  "url": "https://pixverse.ai/en/careers",
+  "status": 200,
+  "platform": "html-other",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Join Us | PixVerse",
+  "titles": [],
+  "sample_links": []
+ },
+ "ehang": {
+  "company": "EHang",
+  "url": "https://www.ehang.com/talent/",
+  "status": 404,
+  "platform": "static-listing",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "EHang | Page Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "ugreen": {
+  "company": "Ugreen",
+  "url": "https://www.ugreen.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found\n \u2013 UGREEN Official Site",
+  "titles": [],
+  "sample_links": []
+ },
+ "shokz": {
+  "company": "Shokz",
+  "url": "https://www.shokz.com/pages/careers",
+  "status": 200,
+  "platform": "shopify-page",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "JOIN OUR TEAM\n\n\n        \u2013 Shokz",
+  "titles": [],
+  "sample_links": []
+ },
+ "renogy": {
+  "company": "Renogy",
+  "url": "https://www.renogy.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found | Renogy US",
+  "titles": [],
+  "sample_links": []
+ },
+ "dreo": {
+  "company": "Dreo",
+  "url": "https://dreo.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found",
+  "titles": [],
+  "sample_links": []
+ },
+ "olight": {
+  "company": "Olight",
+  "url": "https://www.olightworld.com/pages/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "Olight Official Premium Flashlights & Illumination Tools - Olight",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "ldjson_blocks": 1,
+   "ldjson_jobposting": 0,
+   "next_data": true,
+   "next_data_jobs_key": [],
+   "next_data_cjk": false,
+   "cjk_chars": 0
+  }
+ },
+ "zendure": {
+  "company": "Zendure",
+  "url": "https://www.zendure.com/pages/careers",
+  "status": 404,
+  "platform": "shopify-page",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 Not Found\n\u2013 Zendure EU",
+  "titles": [],
+  "sample_links": []
+ },
+ "liugongna": {
+  "company": "Liugong NA",
+  "url": "https://www.liugongna.com/jobs-and-careers/",
+  "status": 403,
+  "platform": "html-other",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "Just a moment...",
+  "titles": [],
+  "sample_links": []
+ },
+ "morehealth": {
+  "company": "More Health",
+  "url": "https://morehealth.com/careers",
+  "status": 200,
+  "platform": "static-listing",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "MORE Health",
+  "titles": [],
+  "sample_links": [],
+  "deep": {
+   "next_f_chunks": 1,
+   "next_f_jobpattern": 0,
+   "cjk_chars": 0
+  }
+ },
+ "viva_workable": {
+  "company": "Viva Biotech (workable widget)",
+  "url": "https://apply.workable.com/api/v1/widget/accounts/viva?details=true",
+  "status": 200,
+  "platform": "workable",
+  "tier": "t0-curl_cffi",
+  "n_job_links": 0,
+  "page_title": "",
+  "titles": [],
+  "sample_links": []
+ },
+ "torras": {
+  "company": "Torras",
+  "url": "https://www.itorras.com/pages/careers",
+  "status": null,
+  "platform": null,
+  "tier": "",
+  "n_job_links": 0,
+  "page_title": null,
+  "titles": [],
+  "sample_links": []
+ },
+ "hollyland": {
+  "company": "Hollyland",
+  "url": "https://www.hollyland.com/careers",
+  "status": 404,
+  "platform": "wordpress",
+  "tier": "t2-netlify",
+  "n_job_links": 0,
+  "page_title": "404 - Page not found - Hollyland",
+  "titles": [],
+  "sample_links": []
+ }
+}

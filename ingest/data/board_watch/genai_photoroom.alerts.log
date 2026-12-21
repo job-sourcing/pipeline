@@ -41,7 +41,3 @@ board-watch genai_photoroom CORROBORATION-BLOCKED: LinkedIn corroboration index 
 board-watch genai_photoroom CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Photoroom&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-05T16:00:22)
 
-Photoroom board-watch 2026-12-18: +0 new, -1 gone (7 active [genai_photoroom])
-GONE Senior People Ops Manager (International) (first seen 2026-10-31)
-(2026-12-18T13:30:57)
-

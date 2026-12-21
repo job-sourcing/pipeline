@@ -1,0 +1,136 @@
+[
+  {
+    "name": "indeed",
+    "engine": "fetch",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote",
+    "status": 200,
+    "size": 2224,
+    "content_type": "application/json",
+    "duration_s": 1.94,
+    "challenges": [],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "batch_id",
+      "status",
+      "processed",
+      "succeeded",
+      "failed",
+      "skipped",
+      "elapsed_ms",
+      "results"
+    ],
+    "preview": "{\"batch_id\":\"batch-1787698928403-0hrudo\",\"status\":\"failed\",\"processed\":1,\"succeeded\":0,\"failed\":1,\"skipped\":0,\"elapsed_ms\":219,\"results\":[{\"index\":0,\"ok\":false,\"status\":401,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=Remote\",\"engine\":\"fetch\",\"method\":\"GET\",\"size\":1675,\"content_type\":\"te"
+  },
+  {
+    "name": "indeed",
+    "engine": "chrome_impersonate",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote",
+    "status": 200,
+    "size": 514,
+    "content_type": "application/json",
+    "duration_s": 0.67,
+    "challenges": [],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "batch_id",
+      "status",
+      "processed",
+      "succeeded",
+      "failed",
+      "skipped",
+      "elapsed_ms",
+      "results"
+    ],
+    "preview": "{\"batch_id\":\"batch-1787698931153-ak403j\",\"status\":\"failed\",\"processed\":1,\"succeeded\":0,\"failed\":1,\"skipped\":0,\"elapsed_ms\":126,\"results\":[{\"index\":0,\"ok\":false,\"status\":0,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=Remote\",\"engine\":\"chrome_impersonate\",\"method\":\"GET\",\"size\":0,\"elapsed_m"
+  },
+  {
+    "name": "indeed",
+    "engine": "puppeteer",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote",
+    "status": 400,
+    "size": 374,
+    "content_type": "application/json",
+    "duration_s": 0.65,
+    "challenges": [],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "error",
+      "job_url",
+      "valid_engines",
+      "valid_result_modes",
+      "limits"
+    ],
+    "preview": "{\"error\":\"puppeteer engine is only available in build mode. Set queue=true.\",\"job_url\":\"https://www.indeed.com/jobs?q=software+engineer&l=Remote\",\"valid_engines\":[\"fetch\",\"chrome_impersonate\",\"puppeteer (queue mode only)\"],\"valid_result_modes\":[\"blob\",\"inline\",\"metadata\",\"auto\"],\"limits\":{\"sync_max_"
+  },
+  {
+    "name": "linkedin",
+    "engine": "fetch",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=software%20engineer",
+    "status": 200,
+    "size": 35584,
+    "content_type": "application/json",
+    "duration_s": 1.89,
+    "challenges": [
+      "captcha"
+    ],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "batch_id",
+      "status",
+      "processed",
+      "succeeded",
+      "failed",
+      "skipped",
+      "elapsed_ms",
+      "results"
+    ],
+    "preview": "{\"batch_id\":\"batch-1787698939125-rfnwt0\",\"status\":\"complete\",\"processed\":1,\"succeeded\":1,\"failed\":0,\"skipped\":0,\"elapsed_ms\":722,\"results\":[{\"index\":0,\"ok\":true,\"status\":200,\"url\":\"https://www.linkedin.com/jobs/search/?keywords=software%20engineer\",\"engine\":\"fetch\",\"method\":\"GET\",\"size\":283792,\"cont"
+  },
+  {
+    "name": "linkedin",
+    "engine": "chrome_impersonate",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=software%20engineer",
+    "status": 200,
+    "size": 532,
+    "content_type": "application/json",
+    "duration_s": 0.52,
+    "challenges": [],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "batch_id",
+      "status",
+      "processed",
+      "succeeded",
+      "failed",
+      "skipped",
+      "elapsed_ms",
+      "results"
+    ],
+    "preview": "{\"batch_id\":\"batch-1787698942349-fb1d1o\",\"status\":\"failed\",\"processed\":1,\"succeeded\":0,\"failed\":1,\"skipped\":0,\"elapsed_ms\":60,\"results\":[{\"index\":0,\"ok\":false,\"status\":0,\"url\":\"https://www.linkedin.com/jobs/search/?keywords=software%20engineer\",\"engine\":\"chrome_impersonate\",\"method\":\"GET\",\"size\":0,\""
+  },
+  {
+    "name": "linkedin",
+    "engine": "puppeteer",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=software%20engineer",
+    "status": 400,
+    "size": 384,
+    "content_type": "application/json",
+    "duration_s": 0.4,
+    "challenges": [],
+    "job_markers_found": [],
+    "has_job_content": false,
+    "json_keys": [
+      "error",
+      "job_url",
+      "valid_engines",
+      "valid_result_modes",
+      "limits"
+    ],
+    "preview": "{\"error\":\"puppeteer engine is only available in build mode. Set queue=true.\",\"job_url\":\"https://www.linkedin.com/jobs/search/?keywords=software%20engineer\",\"valid_engines\":[\"fetch\",\"chrome_impersonate\",\"puppeteer (queue mode only)\"],\"valid_result_modes\":[\"blob\",\"inline\",\"metadata\",\"auto\"],\"limits\":{"
+  }
+]

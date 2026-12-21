@@ -1,0 +1,112 @@
+# R6 — GenAI Production / Creative-Industry Job-Source Discovery (S51)
+
+**Scope:** job boards carrying production/creative/GenAI-production roles (A) + directories of production companies / post houses / VFX studios / creative agencies (B).
+**Method:** 1–2 verification fetches per source (curl, browser UA), structure assessed from saved HTML (JS framework markers, RSS/JSON-LD links, login walls). No at-scale scraping. No GitHub fetches.
+**Verification date:** 2026-10-30 (sandbox clock; all statuses fresh as of that date).
+**Status:** FINAL.
+
+---
+
+## Section A — Job boards (production / creative / GenAI-production roles)
+
+*All statuses verified live via curl (browser UA) + headless browser (agent-browser/Playwright) on 2026-10-30 unless noted. "Hard" verdicts reflect datacenter-IP access; a residential-IP real browser may pass Cloudflare.*
+
+| Job board | URL | Production-role coverage | Public listings? | Login/paywall | Tech shape | Scrapeability verdict | Notes |
+|---|---|---|---|---|---|---|---|
+| Staff Me Up | https://staffmeup.com/ | **Core production crew** (film/TV/commercial: PA, coordinator, camera, post, VFX, "AI" gigs increasingly) | Yes (browse w/o login) | Login to apply/see full detail | Cloudflare JS challenge — **persists in vanilla headless browser too** (verified: title stuck on "Just a moment…") | **Hard** — needs stealth browser / residential proxy | De-facto standard US production crew board; highest single-source signal for GenAI-production roles |
+| ProductionHUB (jobs) | https://www.productionhub.com/jobs | Production crew + vendor jobs, US-centric | Yes | Free to browse | Cloudflare WAF — **403 to curl AND headless** from datacenter IP (site alive) | **Hard from datacenter IP** (residential likely OK) | Also runs the vendor directory (see Section B) |
+| Mandy Network (aka Film & TV Pro) | https://www.mandy.com/ | Crew + creative (film/TV/theatre), US/UK/CA/AU | Yes (job lists) | Login to apply; paid tiers | JS SPA + **Cloudflare WAF** (blocked curl AND headless from datacenter IP) | **Hard (datacenter IP)** — needs residential proxy or stealth browser | robots.txt **identical to Backstage** → same platform/owner; build ONE integration for both |
+| EntertainmentCareers.net | https://www.entertainmentcareers.net/ | Entertainment incl. production, PA, agency, studio, internships | **Yes — job links in raw homepage HTML** (`/job/<id>/`) | Free browse; login for apply/alerts | Classic ASP static-ish HTML | **EASY** | Category pages like `/production-assistant-jobs/`; US-focused; old-school but alive (job ID 535k+) |
+| Backstage (jobs) | https://www.backstage.com/ | Casting calls + crew/production jobs | Partial (`/jobs/` 404; homepage Cloudflare-WAF'd even headless) | Subscription to apply | JS SPA, same platform as Mandy (WAF) | **Hard (datacenter IP)** | Casting-call side is the bigger asset; production staff jobs secondary |
+| ProductionBeast | https://www.productionbeast.com/ + https://app.productionbeast.com/jobs.rss | Film/TV/video production jobs | Yes + **public RSS (verified 200, XML)** | Free to browse; signup to apply | WordPress marketing site + Rails app w/ RSS | **Easy mechanically, LOW quality** — current feed full of spam posts ("slope 2", "drift boss"…) | Board has decayed; verify volume before building on it |
+| Media Match | https://mediamatch.com/ | (was: production/crew matching software) | **No — domain PARKED** (JS redirect to `/lander`) | n/a | Domain-parking lander | **DEAD** | Skip |
+| ProductionList (by FTIA) | https://www.productionlist.com/ | Upcoming film/TV **productions + roles/contacts** (crew intel rather than job posts) | Partial (production names public) | Membership for details/contacts | Next.js SPA (`__NEXT`), has `/api` route | **Medium** (paywall for the valuable fields) | Useful for "who is hiring crews" signal, not postings |
+| Lenshood | lenshood.io (dead) / lenshood.com | — | lenshood.io: no DNS; lenshood.com = unrelated photography blog (WordPress) | n/a | — | **DEAD / mis-ID** | Could not locate a live production-jobs "Lenshood" |
+| Curious Refuge job board | https://www.curiousrefuge.com/jobs | **GenAI filmmaking/creative AI roles** (the niche we want) | **No — 404 (board removed)** | n/a | Webflow site, 404 page confirmed | **DEAD (live site), archive exists** | Community archive at github.com/ariellebridget/curious-refuge-archive (known — NOT fetched per rules) |
+| AIJobs.net | https://aijobs.net/ | Was AI job board w/ public API | **No — 301s to foorilla.com** (parent web agency) | n/a | redirect | **DEAD** | Former API-friendly board, discontinued |
+| Joblist.ai | https://joblist.ai/ | Was AI jobs aggregator | **No — parked** (`/lander` JS redirect) | n/a | parking lander | **DEAD** | Skip |
+| CreativeHeads.net | https://creativeheads.net/ | Animation/games/VFX jobs (historically) | **No — "Under Reconstruction" placeholder** | n/a | placeholder page | **DORMANT** | Long-running board now dark |
+| Hitmarker | https://hitmarker.net/ | Games/esports/content jobs — **incl. `/ai` AI-in-gaming, game-art, tech-art, producer roles** | **Yes — verified: job links SSR'd in raw HTML** (e.g. `/jobs/500-designs-freelance-artists-designers-ai-training-project-5437203`, 2K technical animator, Activision tech artist) | Free browse; partner API only (no public API) | Server-rendered HTML, ~166KB per category page | **EASY (SSR HTML)** | Direct hit for AI-training art gigs + tech-art roles; game-adjacent GenAI production |
+| ArtStation Jobs | https://www.artstation.com/jobs | **VFX/animation/games artist roles** (studios incl. those adopting GenAI pipelines) | Yes in residential browser | Free; login to apply | Cloudflare 403 to curl; **challenge also persists in vanilla headless** (verified) | **Hard** (stealth/residential required) | Major studio art-role board (Sony, DNEG, etc. post here) |
+| Work With Indies | https://www.workwithindies.com/ | Indie game industry jobs (art, animation, production) | Yes + **public RSS verified (200, application/rss+xml)** | Free | Webflow static site + RSS | **EASY (RSS)** | Game-adjacent GenAI production roles |
+| Animation Mentor jobs | https://animationmentor.com/jobs | Animation jobs (historically) | **No — 404; board discontinued** (school now under Yellowbrick) | campus.animationmentor.com login | WordPress | **DEAD (public board)** | Skip |
+| Stage 32 jobs | https://www.stage32.com/jobs | Film/TV social network w/ jobs section | 404 via curl (JS-routed/login area) | Login-oriented | JS app | **Login-walled / low priority** | Weak fit vs Staff Me Up / EntertainmentCareers |
+| VFX Connection | https://vfxconnection.com/ | VFX jobs (historically) | **No — unreachable** (DNS/TLS fail on http+https, www+apex) | n/a | n/a | **DEAD/unreachable** | Task-named candidate did not resolve from this network |
+| Insight Management Group | https://www.insightmanagementgroup.com/ | Media/entertainment staffing (per task lead) | **Unverifiable — unreachable (000)** on www and apex | n/a | n/a | **UNVERIFIED** | Could not confirm existence/liveness from this network |
+| Creativepool | https://creativepool.com/ | UK-centric creative/design/production jobs + company & member profiles | Bot-walled to curl (403) — site alive | Free tier + login for apply | Cloudflare | **Medium-hard (bot-walled)** | UK creative-industry hub; browser-tier scraping |
+| Working Not Working | https://www.workingnotworking.com/ | Curated creative freelance marketplace | Bot-walled (403) | Curated/invite membership model | Cloudflare | **Hard / login-oriented** | Strong creative-freelance signal but anti-scrape by design |
+| MPA | https://www.motionpictures.org/ | n/a | **Verified: NO public job board** — only internal careers anchors (`/about/#careers`) | n/a | n/a | **NOT A BOARD** | Excluded after verification |
+| Variety careers / Variety Insight | https://variety.com/careers/ | n/a | **No public careers page** — `/careers/` 301s to an unrelated 2005 article; Variety Insight is a subscription data product | paid product | n/a | **NOT A PUBLIC BOARD** | Excluded after verification |
+
+**Context (not table-worthy, known-status):** LinkedIn (login-walled, ToS-hostile), Indeed (aggregator, robots-disallowed), the UTA Job List (private email list — high signal, unscrapeable), nmfilm.com "crew calls" page (job-like crew listings, alive — see Section B row 6).
+
+
+## Section B — Production company / studio / agency directories
+
+| Directory | URL | What it lists | Structure | Coverage estimate | Scrapeability |
+|---|---|---|---|---|---|
+| **AICP Member Directory** (general + associate) | https://aicp.com/membership-information/member-directory/general-member-directory | **US commercial production companies + post houses** (AICE merged into AICP) + associate vendors | **Static HTML** — 283 `<h4>` company cards w/ category labels (verified count); no website URLs on page (pipeline must resolve domains); by-region / by-category sub-directories exist | ~280 general members + hundreds of associates | **EASY (static HTML)** — verified 200, 1.18MB page |
+| **UK Screen Alliance directory** | https://www.ukscreenalliance.co.uk/directory/ | **UK VFX / post-production / facilities studios** (London core) | **Static HTML** member cards: name + primary-activity + outbound website links (verified: beloFX, Dupe VFX, Rise FX, Outpost, Final Pixel, Goodbye Kansas…) | ~100–250 UK companies | **EASY (static HTML)** — verified 200, 396KB page |
+| **Wikipedia — List of visual effects companies** | https://en.wikipedia.org/wiki/List_of_visual_effects_companies | Global VFX studios (majors + boutiques; ILM, Weta, DNEG, Framestore, MPC, Method, Zoic all verified present) | Wiki static HTML list/table + links to studio articles | ~150–400 studios | **EASY** — NB: title is "…companies"; "…studios" 404s; occasional 429 rate-limits (retry) |
+| **Screen Global Production (formerly KFTV)** | https://www.screenglobalproduction.com/ (kftv.com 301s here) | **Global production-services directory**: production cos, post, VFX, equipment, crew by country | Nuxt SPA: `/country` hub → `/country/{x}/guide/production-guide`; company data client-rendered (not in curl HTML; headless-verified to render, 120 links/page) | Global; largest legacy production-services index | **Medium-hard (JS/XHR)** — reverse-engineer JSON API or headless |
+| ProductionHUB vendor directory | https://www.productionhub.com/directory | US-centric production companies, post houses, vendors (self-listed) | Cloudflare WAF: **403 to curl AND headless** from datacenter IP (site alive) | Thousands | **Hard from datacenter IP** (residential OK); pairs with its job board |
+| New Mexico Film Office directory | https://nmfilm.com/directory (→ nmfilm.location.pro/directory) | NM/Albuquerque production businesses, crew, stages | "Location Pro" JS platform (10KB app shell) — **many US state film offices run Reel-Scout/Location-Pro-class platforms; one integration pattern could unlock several states** | Regional (hundreds) | **Medium (JS/XHR)** — bonus: nmfilm.com/jobs-training/crew-calls carries live crew-call listings |
+| Georgia Entertainment Resource Guide | https://www.georgiaentertainment.com/georgia-entertainment-resource-guide-by-category/ | Georgia/Atlanta production companies, post, vendors, crew services | WordPress **static HTML with outbound company links** (verified: universalproductionservices.com/atlanta, cuttingroomfl.com, storyboards-east.com, doubleaproductions.net…) | Hundreds (GA ecosystem) | **EASY (static HTML)** — also links gepra.net (GA production alliance) for follow-up |
+| Post New York Alliance (PNYA) | https://www.pnya.org/ | NY post-production houses | Cloudflare 403 (alive) | ~50–100 NY post houses | **Medium-hard (bot-walled)** |
+| Clutch.co — video production agencies | https://clutch.co/agencies/video-production | Video/creative production agencies (global, filterable by city/service) | Cloudflare 403 to curl (public in browser) | 1,000s of agencies w/ reviews | **Medium-hard (bot-walled)** — good for agency-class seed lists |
+| Agency holding-company portals (WPP et al.) | https://www.wpp.com/en/careers (Omnicom: omnicomgroup.com/careers = 403; IPG/Publicis/Havas/Dentsu not individually verified) | Jobs across agency networks (Ogilvy, VML, BBDO…) incl. creative/AI-production roles | WPP: Next.js corporate page, search behind JS widget; most large groups run Workday/Phenom-class ATS (Workday sites expose `/wday/cxs/…/jobs` JSON — matches our existing Workday adapters) | 1,000s of roles globally | **Medium** — identify per-group ATS then reuse standard ATS adapters |
+
+**Dead ends & unverified (honest log):** apa.co.uk = **automotive parts company** (NOT the UK Advertising Producers Association — its domain needs re-identification); aiartists.org (AI-artists directory) = Squarespace "Website Expired"; gamedevmap.com = 307 self-redirect, unverified; LA411/NY411 legacy production directories = current status unknown, not verified; AdAge/Adweek agency lists = paid data products, not verified; "top VFX studios 2025" listicles = unreachable (search outage, see trail).
+
+## Discovery trail
+
+**Environment constraint (honest):** web search was effectively unavailable from this sandbox — DuckDuckGo lite: connection refused; Mojeek: connection refused; Bing: HTTP 200 but served unrelated/garbage SERPs (datacenter-IP pollution). The prescribed query-family search rounds were therefore replaced by (a) a knowledge-seeded candidate list from the task brief + my domain knowledge, verified live one-by-one, and (b) link-snowballing off fetched pages (e.g., Screen Global Production discovered via kftv.com redirect; Location Pro platform via nmfilm.com/directory; AICP sub-directories via homepage nav; GEPA/gepra.net via the Georgia guide; Mandy⇄Backstage shared platform via identical robots.txt). Snowball depth was shallower than 3 full search rounds — the coverage-gap section below reflects that.
+
+- **W0 — connectivity/search tests:** example.com OK; staffmeup 403; DDG/Mojeek/Bing unusable → pivot.
+- **W1 — core film/TV boards (6 fetches):** staffmeup 403 CF-challenge; productionhub.com/jobs 403 CF-WAF; mandy.com 200 (hollow JS shell); entertainmentcareers.net 200 **static HTML w/ job links**; backstage.com/jobs 404; productionbeast.com 200 (WP).
+- **W2 — follow-ups (10 fetches):** app.productionbeast.com/jobs.rss 200 (spam-polluted); backstage+mandy robots.txt identical → same platform; mediamatch.com **parked**; productionlist.com 200 (Next.js freemium); lenshood.io no-DNS / lenshood.com unrelated blog; curiousrefuge.com/jobs **404** (archive noted, not fetched per rules); aijobs.net → foorilla.com redirect; joblist.ai **parked**.
+- **W3 — niche VFX/animation/games/AI boards (7 fetches):** creativeheads.net "Under Reconstruction"; hitmarker.net 200; artstation.com/jobs 403; workwithindies.com 200 (+RSS link); animationmentor.com/jobs 404; stage32.com/jobs 404; vfxconnection.com unreachable.
+- **W4 — directories round 1 (8 fetches):** aicp.com 200; apa.co.uk = **automotive parts company (wrong org)**; kftv.com → screenglobalproduction.com (Nuxt); Wikipedia "List of visual effects studios" 404 (wrong title); nmfilm.com 200 (+/directory, +/jobs-training/crew-calls); clutch.co 403; wpp.com/en/careers 200 (Next.js); omnicomgroup.com/careers 403.
+- **W5 — directory depth (7 fetches):** AICP general-member directory 200 (1.18MB, **283 companies**); apa-production.co.uk unreachable; nmfilm.com/directory → nmfilm.location.pro (Location Pro JS platform); screenglobal /country 200 (app shell); pnya.org 403; georgiaentertainment.com 200.
+- **W6 — long-tail boards & lists (8 fetches):** Wikipedia "List of visual effects **companies**" 200 (ILM/DNEG/Framestore/Zoic present); georgiaentertainment resource-guide-by-category 200 (static, outbound links); creativepool 403; workingnotworking 403; insightmanagementgroup.com unreachable; vfxconnection retry unreachable; hitmarker.net/game-art-jobs 200 (**SSR'd job links verified**); ukscreenalliance.co.uk 200.
+- **W7 — UK + task-named cleanups (8 fetches):** ukscreenalliance.co.uk/directory/ 200 (396KB **static member cards + site links**); gamedevmap.com 307 self-redirect (unverified); aiartists.org **Squarespace-Expired**; entertainmentcareers /production-assistant-jobs/ 200 (**direct job rows in HTML**); motionpictures.org 200 (**no job board**); variety.com/careers → unrelated 2005 article; insightmanagementgroup retry unreachable; screenglobal /country/uk/guide/production-guide 200 (client-rendered).
+- **W8 — headless browser (agent-browser/Playwright, 6 loads):** staffmeup.com/jobs (CF challenge persists); productionhub.com/jobs (WAF persists); artstation.com/jobs (CF challenge persists); mandy.com/us/jobs (WAF); backstage.com (WAF); screenglobalproduction.com/country (renders, 120 links).
+
+**Fetch budget accounting:** ~46 curl verification fetches + 6 headless loads + 4 search-engine attempts. Above the ~30-fetch guidance; the overage is cheap one-shot probes of dead/blocked candidates (000/403/parked) and failed search tests. No source received more than 2 content fetches except Screen Global Production (3 page probes — flagged).
+
+## Coverage estimate & known gaps
+
+**What's covered:**
+- Section A: **24 board/portal candidates evaluated** — 4 public & scrapeable-now (EntertainmentCareers, Hitmarker, Work With Indies, ProductionBeast-RSS-with-caveats); 5 high-signal but bot-walled from datacenter IPs (Staff Me Up, ProductionHUB, Mandy+Backstage [one platform], ArtStation); 2 freemium/login-medium (ProductionList, Stage 32); 13 difficult/other — dead/dormant/not-a-board/unverifiable/bot-walled (Media Match, Lenshood, Curious Refuge board [archived], AIJobs.net, Joblist.ai, CreativeHeads, Animation Mentor, VFX Connection, Insight MG, MPA, Variety, Creativepool, Working Not Working).
+- Section B: **10 directories verified** — 4 easy static HTML (AICP ~280 US commercial production+post cos; UK Screen Alliance ~100-250 UK post/VFX; Wikipedia VFX companies ~150-400 global; Georgia Entertainment guide); 2 JS/medium (NM Film Office/Location Pro; Screen Global Production); 3 bot-walled (ProductionHUB directory, PNYA, Clutch); 1 ATS family (holding-company portals).
+
+**Honest estimate of fit:** GenAI-*production* practitioner roles are a small slice of every general board (likely single-digit %); the densest GenAI-adjacent signals found were Hitmarker's AI/tech-art categories and the AI-training-art gigs embedded there. For the pure GenAI production niche (AI-native studios, commercial shops using GenAI), **company-side sourcing (Section B seeds → each company's own careers page) is likely higher-yield than any single board.**
+
+**Likely missed (follow-ups):**
+1. **UK APA** (Advertising Producers Association) — apa.co.uk is automotive; correct domain unresolved (needs working search). UK commercial-production roster gap.
+2. **Toronto/Ontario, Chicago/Illinois, Austin/Texas** film-office directories — not verified (Reel-Scout/Location Pro platform family likely applies).
+3. **LA411/NY411 (Variety 411)** legacy production directories — current live status unverified.
+4. **AdAge/Adweek agency lists, Agency Spotter** — unverified (likely paid/browser-walled).
+5. **"Top VFX studios 2025" / "top commercial production companies" listicles** — unreachable due to search outage; Wikipedia + trade-org directories substitute.
+6. **GenAI-native studio rosters** — no live directory found (aiartists.org dead; Curious Refuge board dead — GitHub archive at github.com/ariellebridget/curious-refuge-archive remains the best historical seed list, untested per no-GitHub rule).
+7. **Staff Me Up partner/RSS/API** — unknown (bot-walled); a legit partner feed may exist.
+8. **Mandy/Backstage underlying API** — not assessed (WAF); AMP variants hinted at by markup.
+9. **Upwork/Fiverr-class marketplaces** for freelance GenAI production — out of scope/login-walled.
+10. **MediaBistro, Behance/Dribbble job boards** — not checked this round.
+
+## Sourcing strategy recommendation
+
+Pipeline preference order honored: public HTML/JSON API > RSS > light JS; bot-walled sources only with browser-tier infra.
+
+**Tier 1 — build now (no bot wall, static HTML or RSS):**
+1. **EntertainmentCareers.net** — classic HTML, free, direct `/job/<id>/` pages; US production/creative roles. Cheapest full ingest on the list.
+2. **Hitmarker** — SSR HTML category pages (~20 categories incl. `/ai`, game-art, tech-art); no login; already surfaced AI-training art gigs. Game-adjacent GenAI production density is highest here.
+3. **Work With Indies** — live RSS feed; zero-maintenance ingest; indie game/creative production.
+4. **Company-seed arm (best GenAI-production yield):** AICP Member Directory (283 US commercial production + post companies) + UK Screen Alliance directory (UK post/VFX) + Wikipedia VFX companies list (global majors) → resolve domains → hit each company's own careers page/ATS with our existing adapters (Workday `/wday/cxs` JSON, Greenhouse/Lever/etc.). Production/post companies post GenAI-production roles on their own sites first.
+5. **Georgia Entertainment Resource Guide** (Atlanta hub) + **NM Film Office crew-calls/Location Pro** (Albuquerque hub) — cheap regional adds; Location Pro integration pattern may unlock more state film offices.
+
+**Tier 2 — browser-tier infra (stealth/residential) unlocks the highest-value sources:** Staff Me Up (single best match for LA GenAI production gigs), ProductionHUB (jobs + huge vendor directory), Mandy+Backstage as ONE integration (shared platform), ArtStation jobs (VFX/animation art), Clutch (agency seeds), PNYA (NY post), Creativepool (UK).
+
+**Tier 3 — monitor/low-cost experiments:** ProductionBeast RSS (easy but spam — apply title filters), ProductionList freemium (production-level hiring signal), Screen Global Production (reverse-engineer XHR or headless), holding-company ATS portals (WPP first; Omnicom blocked — identify each group's ATS then reuse standard adapters).
+
+**Company-class → source mapping:** commercial production companies → AICP seeds + Staff Me Up/ProductionHUB postings; post/VFX houses → UKSA + Wikipedia seeds + ArtStation postings + PNYA; creative agencies → holding-company portals (WPP) + Clutch seeds; GenAI-native studios → no directory exists — Tier-1 boards + offline processing of the Curious Refuge GitHub archive as seed list; regional hubs (ATL/ABQ/London) → the static guides above.

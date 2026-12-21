@@ -1,0 +1,308 @@
+{
+  "free_aggregators": [
+    {
+      "name": "adzuna_test",
+      "url": "https://api.adzuna.com/v1/api/what-works?app_id=test&app_key=test",
+      "status": 404,
+      "size": 170,
+      "content_type": "application/json; charset=utf8",
+      "duration_s": 0.63,
+      "job_count": null,
+      "json_keys": [
+        "__CLASS__",
+        "doc",
+        "exception",
+        "display"
+      ],
+      "sample": null,
+      "preview": "{\"__CLASS__\":\"Adzuna::API::Response::Exception\",\"doc\":\"https://api.adzuna.com/v1/doc\",\"exception\":\"UNKNOWN_METHOD\",\"display\":\"Unknown API end-point called: 'what-works'\"}"
+    },
+    {
+      "name": "adzuna_jobs_us",
+      "url": "https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=test&app_key=test&what=software%20engineer",
+      "status": 401,
+      "size": 143,
+      "content_type": "application/json; charset=utf8",
+      "duration_s": 0.7,
+      "job_count": null,
+      "json_keys": [
+        "display",
+        "exception",
+        "__CLASS__",
+        "doc"
+      ],
+      "sample": null,
+      "preview": "{\"display\":\"Authorisation failed\",\"exception\":\"AUTH_FAIL\",\"__CLASS__\":\"Adzuna::API::Response::Exception\",\"doc\":\"https://api.adzuna.com/v1/doc\"}"
+    },
+    {
+      "name": "jsearch_rapidapi_root",
+      "url": "https://jsearch.p.rapidapi.com/search?query=software+engineer+in+us&page=1&num_pages=1",
+      "status": 429,
+      "size": 31,
+      "content_type": "application/json",
+      "duration_s": 0.19,
+      "job_count": null,
+      "json_keys": [
+        "message"
+      ],
+      "sample": null,
+      "preview": "{\"message\":\"Too many requests\"}"
+    },
+    {
+      "name": "usajobs_search",
+      "url": "https://data.usajobs.gov/api/search?Keyword=software+engineer&ResultsPerPage=5",
+      "error": "TypeError: requests.api.get() got multiple values for keyword argument 'headers'"
+    },
+    {
+      "name": "usajobs_search_noauth",
+      "url": "https://data.usajobs.gov/api/search?Keyword=software+engineer&ResultsPerPage=5",
+      "status": 403,
+      "size": 418,
+      "content_type": "text/html",
+      "duration_s": 0.27,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;data&#46;usajobs&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;a"
+    },
+    {
+      "name": "findwork_jobs",
+      "url": "https://findwork.dev/api/jobs/?search=software",
+      "status": 401,
+      "size": 58,
+      "content_type": "application/json",
+      "duration_s": 1.09,
+      "job_count": null,
+      "json_keys": [
+        "detail"
+      ],
+      "sample": null,
+      "preview": "{\"detail\":\"Authentication credentials were not provided.\"}"
+    },
+    {
+      "name": "jooble_about",
+      "url": "https://jooble.org/api/about",
+      "status": 403,
+      "size": 5483,
+      "content_type": "text/html; charset=UTF-8",
+      "duration_s": 0.04,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
+    },
+    {
+      "name": "careerjet_partners",
+      "url": "https://www.careerjet.com/partners/",
+      "status": 200,
+      "size": 36937,
+      "content_type": "text/html;charset=UTF-8",
+      "duration_s": 0.82,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"format-detection\" content=\"telephone=no\">\n  \n\n\n\n\n  \n\n\n\n"
+    }
+  ],
+  "ats_direct": [
+    {
+      "name": "greenhouse_openai",
+      "url": "https://boards-api.greenhouse.io/v1/boards/openai/jobs?count=true",
+      "status": 404,
+      "size": 38,
+      "content_type": "application/json",
+      "duration_s": 0.19,
+      "job_count": null,
+      "json_keys": [
+        "status",
+        "error"
+      ],
+      "sample": null,
+      "preview": "{\"status\":404,\"error\":\"Job not found\"}"
+    },
+    {
+      "name": "lever_openai",
+      "url": "https://api.lever.co/v0/postings/openai?mode=json&limit=50",
+      "status": 404,
+      "size": 41,
+      "content_type": "application/json; charset=utf-8",
+      "duration_s": 0.74,
+      "job_count": null,
+      "json_keys": [
+        "ok",
+        "error"
+      ],
+      "sample": null,
+      "preview": "{\"ok\":false,\"error\":\"Document not found\"}"
+    },
+    {
+      "name": "ashby_openai",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/openai",
+      "status": 200,
+      "size": 12314443,
+      "content_type": "application/json; charset=utf-8",
+      "duration_s": 0.2,
+      "job_count": 751,
+      "json_keys": [
+        "jobs",
+        "apiVersion"
+      ],
+      "sample": {
+        "id": "8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3",
+        "title": "Technical Program Manager, Compute Infrastructure",
+        "department": "Technical Program Management",
+        "team": "Technical Program Management",
+        "employmentType": "FullTime"
+      },
+      "preview": "{\"jobs\":[{\"id\":\"8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3\",\"title\":\"Technical Program Manager, Compute Infrastructure\",\"department\":\"Technical Program Management\",\"team\":\"Technical Program Management\",\"emp"
+    },
+    {
+      "name": "smartrecruiters_openai",
+      "url": "https://api.smartrecruiters.com/v1/companies/openai/jobs?limit=10",
+      "status": 404,
+      "size": 186,
+      "content_type": "text/html; charset=utf-8",
+      "duration_s": 0.27,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-posting-api/api-v1/companies/openai/jobs</pre>\n</body>\n</html>\n"
+    },
+    {
+      "name": "workable_openai",
+      "url": "https://www.workable.com/sp/v1/jobs/?account=openai",
+      "status": 404,
+      "size": 31823,
+      "content_type": "text/html; charset=utf-8",
+      "duration_s": 0.46,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<html>\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta httpequiv=\"Content-Type\" content=\"text/html; charSet=utf-8\" />\n    <meta httpequiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"viewpor"
+    },
+    {
+      "name": "personio_openai_xml",
+      "url": "https://openai.jobs.personio.com/xml",
+      "status": 429,
+      "size": 31047,
+      "content_type": "text/html; charset=utf-8",
+      "duration_s": 0.9,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    },
+    {
+      "name": "personio_openai_html",
+      "url": "https://openai.jobs.personio.com/",
+      "status": 429,
+      "size": 31041,
+      "content_type": "text/html; charset=utf-8",
+      "duration_s": 0.96,
+      "job_count": 0,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>V"
+    }
+  ],
+  "nokey_aggregators": [
+    {
+      "name": "hn_whoshiring",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=who%20is%20hiring",
+      "status": 200,
+      "size": 78625,
+      "content_type": "application/json",
+      "duration_s": 0.58,
+      "job_count": null,
+      "json_keys": [
+        "exhaustive",
+        "exhaustiveNbHits",
+        "exhaustiveTypo",
+        "hits",
+        "hitsPerPage",
+        "nbHits",
+        "nbPages",
+        "page",
+        "params",
+        "processingTimeMS"
+      ],
+      "sample": null,
+      "preview": "{\"exhaustive\":{\"nbHits\":false,\"typo\":false},\"exhaustiveNbHits\":false,\"exhaustiveTypo\":false,\"hits\":[{\"_highlightResult\":{\"author\":{\"matchLevel\":\"none\",\"matchedWords\":[],\"value\":\"xiongjy2104\"},\"story_t"
+    },
+    {
+      "name": "remoteok",
+      "url": "https://remoteok.com/api",
+      "status": 200,
+      "size": 351967,
+      "content_type": "application/json",
+      "duration_s": 0.87,
+      "job_count": 100,
+      "json_keys": [
+        "list_len=100"
+      ],
+      "sample": {
+        "last_updated": "1787683715",
+        "legal": "API Terms of Service: Please link back (with follow, and without nofollow!) to t"
+      },
+      "preview": "[{\"last_updated\":1787683715,\"legal\":\"API Terms of Service: Please link back (with follow, and without nofollow!) to the URL on Remote OK and mention Remote OK as a source, so we get traffic back from "
+    },
+    {
+      "name": "wwr_rss",
+      "url": "https://weworkremotely.com/remote-jobs.rss",
+      "status": 200,
+      "size": 786317,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "duration_s": 0.79,
+      "job_count": 90,
+      "json_keys": [],
+      "sample": null,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:media=\"http://search.yahoo.com/mrss\">\n  <channel>\n    <title>We Work Remotely: Remote jobs i"
+    },
+    {
+      "name": "remotive",
+      "url": "https://remotive.com/api/remote-jobs?limit=10",
+      "status": 200,
+      "size": 215138,
+      "content_type": "application/json; charset=utf-8",
+      "duration_s": 0.08,
+      "job_count": 18,
+      "json_keys": [
+        "00-warning",
+        "0-legal-notice",
+        "job-count",
+        "total-job-count",
+        "jobs"
+      ],
+      "sample": {
+        "id": "2091105",
+        "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-english-us-2091105",
+        "title": "Content Reviewer - English US",
+        "company_name": "TELUS Digital",
+        "company_logo": "https://remotive.com/job/2091105/logo"
+      },
+      "preview": "{\"00-warning\": \"Remotive main domain moved to remotive.com ! Please make your API calls on remotive.com/api/remote-jobs instead of remotive.io now ;) Legacy endpoint remotive.io/api/remote-jobs will b"
+    },
+    {
+      "name": "arbeitnow",
+      "url": "https://www.arbeitnow.com/api/job-board-api",
+      "status": 200,
+      "size": 1667724,
+      "content_type": "application/json",
+      "duration_s": 0.06,
+      "job_count": 175,
+      "json_keys": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "sample": {
+        "slug": "senior-product-manager-czech-republic-the-uk-france-244275",
+        "company_name": "Emplifimonster",
+        "title": "Senior Product Manager",
+        "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;About Emplifi&lt;/h3&gt;\n&l",
+        "remote": "False"
+      },
+      "preview": "{\"data\":[{\"slug\":\"senior-product-manager-czech-republic-the-uk-france-244275\",\"company_name\":\"Emplifimonster\",\"title\":\"Senior Product Manager\",\"description\":\"&lt;div class=&quot;content-intro&quot;&gt"
+    }
+  ]
+}

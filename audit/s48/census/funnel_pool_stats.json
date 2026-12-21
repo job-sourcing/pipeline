@@ -1,0 +1,22 @@
+{
+ "master_rows": 245545,
+ "clear": 233668,
+ "clear_with_phone": 233427,
+ "ca_hire_capable_with_class": 113432,
+ "ca_hire_capable_by_business_type": {
+  "Corporation": 73227,
+  "Sole Owner": 31475,
+  "Limited Liability": 7272,
+  "Partnership": 1303,
+  "JointVenture": 153,
+  "": 2
+ },
+ "ca_clear_phone_by_business_type": {
+  "Sole Owner": 105923,
+  "Corporation": 104513,
+  "Limited Liability": 11507,
+  "Partnership": 3255,
+  "JointVenture": 391,
+  "": 2
+ }
+}

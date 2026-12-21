@@ -1,0 +1,16 @@
+configsFromHost = {"sessionJWT":"<REDACTED-2675-char-RS256-JWT>","libConfig":"{\"isDevEnvironment\":false,\"isQaEnvironment\":false,\"atsClMantlePreambleUrl\":\"\",\"portalCustomizationPreviewPreambleUrl\":\"\",\"atsClMantleServiceUrl\":\"\",\"atsPortalMantlePreambleUrl\":\"https:\\\/\\\/portal-applicant-tracking.us-cent.paycomonline.net\\\/career-portal\\\/sprawl.json\",\"atsPortalMantleServiceUrl\":\"https:\\\/\\\/portal-applicant-tracking.us-cent.paycomonline.net\\\/\",\"textMessagingPreviewPreambleUrl\":\"\",\"candidateApplicationPreambleUrl\":\"https:\\\/\\\/portal-applicant-tracking.us-cent.paycomonline.net\\\/candidate-application\\\/sprawl.json\",\"createAndManageApplicationsPreambleUrl\":\"\",\"globalApplicationsSearchBarPreambleUrl\":\"\",\"applicantTrackingNotificationsPreambleUrl\":\"\",\"googleMapsApiKey\":\"AIzaSyDdeAAD5ob5w3WTmTMiekIVnr_mcCVfc2w\",\"locale\":\"en-US\",\"translationHighlights\":false}","primaryColor":"#ebebeb","secondaryColor":"#329b65","loadingElement":"<div class=\"portal-sprawl-loader-container\"><div class=\"portal-sprawl-loader\"><\/div><\/div>","i18n":"en-US-translation-set.json"};
+    var Mountable = Sprawl('@paycom/sprawl')('Mountable');
+    configsFromHost['loading'] = new Mountable(element => {
+        element.innerHTML = configsFromHost.loadingElement;
+        return element;
+    });
+    Sprawl.mount(
+        document.getElementById('a9a0c3ebd4fbcc77'),
+        new URL('https://portal-applicant-tracking.us-cent.paycomonline.net/career-portal/sprawl.json', String(window.location)),
+        configsFromHost
+    );</script>
+</body>
+</html>
+<style>
+    .portal-sprawl-loader-container {
+     

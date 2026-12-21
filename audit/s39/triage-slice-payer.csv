@@ -1,0 +1,15 @@
+company,rows,companyKey,sampleTitles,sampleLocs,sources,jdMaxLen,jdRowsNonEmpty,staffingFlagged,knownSectorWave1
+UnitedHealth Group,5,unitedhealth-group,Director of Network Programs (Sr. Product Manager) - Remote | Lead Technical Product Manager - Remote Indiana | Principal Technical Product Manager | Principal Technical Product Manager - Machine & Agentic Identity - Remote,"Eden Prairie, Hennep / Eden Prairie, Minnes / Uptown, Marion Count","adzuna,dice",0,0,,healthcare-providers/payers
+HCA Healthcare,4,hca-healthcare,Senior Product Manager | Technical Product Management Dir - Mobile Apps | Technical Product Management Director | Technical Product Manager,"Nashville, Davidson ",adzuna,0,0,,healthcare-providers/payers
+Athenahealth,4,athenahealth,"Manager, Product Management - athenaEDI | Senior Manager of Product Management, CoreAI | Senior Product Manager - AI Trust & Transparency | Senior Product Manager - Payer Enrollment & Core Configuration","Boston, Thomas Count / Burlington, Kit Cars",adzuna,0,0,,medical-devices/healthtech-equipment
+CVS Health,3,cvs-health,"Product Owner, Interoperability | Senior Technical Product Manager - ServiceNow HRSD & Employee Center Pro | Senior Technical Product Manager-Documents Domain-Epic","Anywhere / Topeka, Shawnee Coun","adzuna,gj",0,0,,healthcare-providers/payers
+athenahealth,3,athenahealth,"Manager, Product Management | Senior Manager, Product Management - Medications | Senior Product Manager - Specialties","Boston, Thomas Count",adzuna,0,0,,medical-devices/healthtech-equipment
+Humana,2,humana,Senior Product Manager,"Helena, Lewis and Cl / Strathmoor Manor, Je",adzuna,0,0,,healthcare-providers/payers
+CHG Healthcare,2,chg-healthcare,"Technical Product Manager | Technical Product Manager, Quality Engineering","Midvale, Salt Lake C",adzuna,0,0,,
+Intermountain Health,1,intermountain-health,Group Product Manager - Clinical Analytics,"Murray, Salt Lake Co",adzuna,0,0,,healthcare-providers/payers
+Cedar,1,cedar,Group Lead Product Manager (Patient Data Platform),"New York, US",adzuna,0,0,,
+Penn Medicine,1,penn-medicine,Lead Product Manager,"Elkins Park, Montgom",adzuna,0,0,,healthcare-providers/payers
+The Cigna Group,1,cigna,"Director, Technical Product Management - Applied AI","Bloomfield, Hartford",adzuna,0,0,,
+Kaiser Permanente,1,kaiser-permanente,Healthcare Technology Product Manager,"Portland, Oregon, US",dice,0,0,,
+CIGNA,1,cigna,Technical Product Manager - Applied AI,"Bloomfield, Hartford",adzuna,0,0,,
+Epic Games,1,epic-games,Technical Product Management Intern,"Cary, Wake County",adzuna,0,0,,

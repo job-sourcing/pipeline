@@ -1,0 +1,1351 @@
+{
+  "companies": {
+    "agora_us_fulltime": {
+      "A": [
+        "Account Executive"
+      ],
+      "pool_count": 3
+    },
+    "alluxio_us_fulltime": {
+      "A": [
+        "Engineering Manager"
+      ],
+      "pool_count": 2
+    },
+    "amersports_us_fulltime": {
+      "A": [
+        "IT Field Services & Support Technician",
+        "Senior Analyst, SAP FI/CO",
+        "Manager, OneStream Administrator",
+        "Manager, OneStream Administrator",
+        "Manager, Financial Controller (Inventory) ",
+        "Director, Financial Controller (Corporate)",
+        "Manager, Workforce Planning & Controlling",
+        "HR Business Partner ",
+        "Systems Coordinator",
+        "Senior Manager, Finance AI Enablement",
+        "Senior Manager, Finance AI Enablement",
+        "Manager, Technical Accounting"
+      ],
+      "pool_count": 11
+    },
+    "ankerus_us_fulltime": {
+      "A": [
+        "Business Developemet & Account Manager - Portable Power Station",
+        "MKT Specialist",
+        "Offline Sales Specialist",
+        "Head of Regional Sales_Zhixin",
+        "Human Resources Specialist",
+        "Regional Sales_Zhixin",
+        "Key Account Manager - Projector Experience",
+        "GTM Specialist_Soundcore",
+        "Business Development Specialist_Soundcore",
+        "Business Development Specialist - Vancouver/Toronto Area",
+        "Channel Development Manager - Security Solutions",
+        "Experiential Marketing Partnerships Manager - eufyMake",
+        "Key Account Manager",
+        "Service Partner Operations Manager - Contractor",
+        "Key Account Manager (Telecom) - Charging",
+        "GTM Manager_eufy",
+        "Senior Failure Analysis Engineer - Electronics",
+        "Senior Failure Analysis Engineer \u2013 Mechanical",
+        "Sr. System Engineer - eufy B2B Security Solutions",
+        "Retail Marketing Specialist - Freelance",
+        "Product Security Test Engineer \u2014 Connected Devices",
+        "Product Security Engineer \u2014 Connected Devices",
+        "Store Development Manager"
+      ],
+      "pool_count": 25
+    },
+    "antintl_us_fulltime": {
+      "A": [
+        "Ant International-SRE Engineer (US)-Americas & EMEA Tech",
+        "Ant International-Antom US Senior Business Development Lead-General Industry",
+        "Ant International-U.S. Software Engineer-Antom",
+        "Ant International-Business Development Manage-U.S. Offline Payments",
+        "Ant International-Site Reliability Engineer (SRE)-Americas & EMEA Tech",
+        "Ant International-US Marketing Manager-Antom"
+      ],
+      "pool_count": 23
+    },
+    "ascentage_us_fulltime": {
+      "A": [
+        "Senior Instructional Designer",
+        "Associate Director/Director, Quality Assurance",
+        "Regulatory CMC Lead",
+        "Project Lead, Regulatory Affairs"
+      ],
+      "pool_count": 1
+    },
+    "baidu_us_fulltime": {
+      "A": [
+        "Account Executive (New Business)",
+        "Advertising Sales Associate (Contractor)",
+        "Advertising Sales Manager",
+        "Business Development Manager - App Advertisers",
+        "Business Development & Partnerships Specialist",
+        "Client Manager",
+        "CPU Design Architect / Principal Digital Design Engineer",
+        "CPU Digital Design Engineer",
+        "CPU/GPU/Processor Hardware Architect",
+        "Design Verification Engineer",
+        "Forward Deployed Engineer Intern",
+        "Forward Deployment Engineer",
+        "GTM Strategy & Operations (AI Desktop & Mobile App)",
+        "Head of Sales \u2013 North America",
+        "Low Power SoC Hardware Architect",
+        "Machine Learning System Hardware Architect",
+        "Machine Learning System Software Architect",
+        "R&D Software Engineer Lead & CISO",
+        "Senior RTL Design Engineer",
+        "SoC Memory Subsystem Architect",
+        "SoC System Hardware Architect",
+        "System Software Engineer \u2013 Lead Engineer",
+        "Ad Operations & Campaign Manager"
+      ],
+      "pool_count": 2
+    },
+    "bambulab_us_fulltime": {
+      "A": [
+        " Technical Writer for 3D Printing Content",
+        "Global Customer Experience Specialist",
+        "Technical Writer (German) \u2013 3D Printing",
+        "Data Engineer - US",
+        " Database Administrator (DBA / DBRE) - Cloud Database Operations & Reliability Engineering",
+        "SRE Engineer - Cloud Environment",
+        "IT & Security Operations Engineer"
+      ],
+      "pool_count": 1
+    },
+    "bitdeer_us_fulltime": {
+      "A": [
+        "AI & Cloud Infra Software Engineer (Fresh Grad)",
+        "AI Cloud Senior DevOps Engineer",
+        "Account Manager - Mining Datacenter / Seal Miner",
+        "Applied Scientist, Agent Evaluation & Adaptive Model Routing",
+        "Cloud Network / SDN Engineer",
+        "Cloud Storage Integration Engineer (Storage / Image / Registry)",
+        "Cloud Validation & Release Engineer",
+        "Control Plane / Portal / API Engineer",
+        "Data Center Operations Engineer",
+        "Data Center Site Manager / Supervisor",
+        "Electrician (Mining Data Center)",
+        "GPU Compute & Bare Metal / DPU Engineer",
+        "Linux System Engineer",
+        "Operations Technician (Night Shift-Mining Data Center)",
+        "Payroll Manager",
+        "Principal Kubernetes Control Plane Engineer",
+        "Repair Technician (Mining Data Center - Rockdale TX)",
+        "Research Kernel Engineer",
+        "Research Scientist-Model Efficiency",
+        "Research Scientist-Model Efficiency (Intern)",
+        "SRE L1 Support/Cloud Platform Ops Engineer",
+        "SRE Monitoring Platform Software Engineer (Entry Level)",
+        "SVP / VP / Director of Product, AI Cloud",
+        "Senior AI Data Center Network Engineer",
+        "Senior AI Storage Infrastructure Engineer",
+        "Senior Design Engineer (CAD & Methodology)",
+        "Senior GPU Systems & Fabric Engineer",
+        "Senior Patent Engineer",
+        "Senior Power Consultant",
+        "Senior Treasury Analyst",
+        "Sr GPU Cloud K8S Expert (SRE SME)",
+        "Sr GPU Cloud South-North Network SRE Expert (SRE SME)",
+        "Sr SRE & Automation Engineer (Customer Facing)",
+        "Sr. GPU Cloud Storage Solutions Expert (SRE SME)",
+        "Staff AI Observability & Telemetry Engineer",
+        "Staff AI Scheduling & Orchestration Engineer",
+        "Staff MaaS Backend Engineer",
+        "Staff Slurm Cluster & HPC Engineer",
+        "U.S. Tax Manager",
+        "Global Data Center Operation Analyst",
+        "SMT Engineer",
+        "AI Engineering \u2013 New College Graduate 2027"
+      ],
+      "pool_count": 7
+    },
+    "bosonai_us_fulltime": {
+      "A": [
+        "Frontend Engineer",
+        "Member of Technical Staff - Agent Platform (Agent OS)",
+        "Senior Software Engineer - Systems",
+        "Software Engineer - Platform & Application",
+        "Developer Relations Manager"
+      ],
+      "pool_count": 5
+    },
+    "cainiao_us_fulltime": {
+      "A": [
+        "Administrative Operations Specialist\u2014GA",
+        "Administrative Support Specialist",
+        "warehouse team leader",
+        "warehouse team leader"
+      ],
+      "pool_count": 30
+    },
+    "canadiansolar_us_fulltime": {
+      "A": [
+        "IE Engineer",
+        "Operator I, Material Center",
+        "Equipment Technician",
+        "Indirect Sourcing Supervisor",
+        "Quality System Supervisor",
+        "Supplier Quality Supervisor",
+        "Facility Supervisor - Waste Water",
+        "Production Operator",
+        "Sr. Commissioning Technician",
+        "Commissioning Engineer",
+        "Project Engineer",
+        "Sr. Project Engineer",
+        "Lab Engineer",
+        "Financial Supervisor",
+        "Business Strategy Analyst, Commercial Operations",
+        "Customer Quality Engineer",
+        "Sr. Commissioning Manager, North America",
+        "Raw Material Laboratory Engineer",
+        "Human Resources Generalist",
+        "Material Planning Specialist",
+        "Supply Quality Engineer",
+        "Raw Material Test Engineer (INTERN)",
+        "Purchasing, Buyer Specialist",
+        "Manager, Planning",
+        "IT Manager",
+        "Document Control Specialist",
+        "Quality System Engineer",
+        "Sr. Financial Analyst",
+        "EHS Specialist",
+        "IT Engineer",
+        "Documentation Specialist - Contractor",
+        "Facility Technician",
+        "Accounting Financial Analyst",
+        "Sr. SAP S/4HANA PCE Operations & Integration Lead",
+        "Accountant I",
+        "Sourcing Specialist",
+        "Material Handler - Manufacturing",
+        "Sr. Process Engineer",
+        "Process Technician",
+        "Logistics and Transportation Manager",
+        "Forklift Driver, I",
+        "EHS Technician - Manufacturing",
+        "Quality Engineer",
+        "Project Coordinator",
+        "Production Supervisor - Manufacturing",
+        "Material Handler",
+        "Forklift Driver, Warehouse",
+        "Production Operator",
+        "Credit Manager",
+        "Sales Operations Specialist",
+        "Sr. Corporate FP&A Manager",
+        "Accountant I, Accounting",
+        "Procurement Data Analyst",
+        "Credit Controller",
+        "Supplier Quality Specialist",
+        "Quality Inspector",
+        "Facility Technician",
+        "Logistics Specialist",
+        "Industrial Electrical Technician - Manufacturing",
+        "Equipment Engineer",
+        "Regional Sales Manager",
+        "Quality Technician",
+        "Industrial Engineer",
+        "Sr. Safety Engineer",
+        "Sr. Equipment Engineer",
+        "Equipment Shift Engineer",
+        "Production Supervisor",
+        "Process Technican",
+        "Equipment Technician",
+        "Equipment Shift Supervisor",
+        "Senior Engineer I, SAP",
+        "Engineer, SAP",
+        "Applications Engineer",
+        "Technician II, Process",
+        "IE Engineer Intern",
+        "Sr. Project Engineer",
+        "Forklift Driver, I",
+        "Senior BESS Performance Analyst",
+        "Sr. Service Technician - Dallas/North TX",
+        "Sr. Service Technician - Greater Houston",
+        "Sr. Service Technician - Greater San Antonio",
+        "EHS Engineer",
+        "Industrial HVAC Technician - Manufacturing",
+        "Equipment Technician",
+        "Project Admin - Construction (Mandarin Required)",
+        "Process Engineer",
+        "Equipment Technician",
+        "Security Specialist I",
+        "Logistics Specialist, I",
+        "Quality Engineer",
+        "Director of Business Development",
+        "Capital Markets Manager",
+        "Sr. Technical Solutions Engineer",
+        "Electrical Engineer - Facility",
+        "Facility Gas & Chemical Supervisor",
+        "Gas and Chemical Engineer - Manufacturing",
+        "EHS Environmental Engineer",
+        "Shift Supervisor, Facility",
+        "Quality Technician",
+        "Project Management, Manufacturing",
+        "Order Fulfillment Specialist II (Manufacturing)"
+      ],
+      "pool_count": 10
+    },
+    "chagee_us_fulltime": {
+      "A": [
+        "Manager, Social & Creator Marketing",
+        "Sr. Facilities & Equipment Specialist (Contract)",
+        "Manager, Operations Integration & Training",
+        "Director, Supply Chain",
+        "Network & Store Technology Engineer"
+      ],
+      "pool_count": 4
+    },
+    "cofco_us_fulltime": {
+      "A": [
+        "Business Analyst",
+        "Head of Compliance for North America and Derivatives"
+      ],
+      "pool_count": 3
+    },
+    "ecoflowus_us_fulltime": {
+      "A": [
+        "Key Account BD Manager-New Home Division",
+        "Regional Product Manager - North America",
+        "Distribution Channel Manager",
+        "Technical Service Engineer",
+        "Technical Support Engineer - T3",
+        "Field Sales"
+      ],
+      "pool_count": 1
+    },
+    "faradayfuture_us_fulltime": {
+      "A": [
+        "Accounting Intern",
+        "AI Corporate Strategy Director",
+        "AI IT Infrastructure Director ",
+        "AI Operations Specialist / AI Native Operator",
+        "Assistant Corporate Controller ",
+        "Community Operations Intern ",
+        "Corporate FP&A Manager",
+        "Data-Driven Growth Specialist ",
+        "Developer Acquisition Manager ",
+        "Developer Platform Marketing Operations ",
+        "Developer Platform Operations ",
+        "Director of Open Source & Open Developer Platform ",
+        "Director of Technical Accounting ",
+        "Embodied AI Lead / Robot Brain Lead",
+        "Embodied AI Tooling Engineer",
+        "Executive Assistant",
+        "Facility Service Driver",
+        "Finance & AI Automation Intern",
+        "Head of Delivery Center",
+        "Head of UES (User Ecosystem), Robotics ",
+        "Head of User Acquisition, Robotics ",
+        "Head of User Operation, Robotics ",
+        "Human Resources Operations Specialist, Bilingual Chinese",
+        "IT Microsoft Product Expert",
+        "Key Account Manager, Education, EAI Robotics Regional Sales",
+        "Key Account Manager, Events & Hospitality, EAI Robotics Regional Sales",
+        "Key Account Manager, Industrial & Manufacturing, EAI Robotics Regional Sales",
+        "Key Account Manager, Public Safety & Security, EAI Robotics Regional Sales",
+        "Livestream Host & Short-Form Video Content Creator",
+        "Manager, PAR Commercial Operations & Governance",
+        "Manager, PAR Ecosystem Enablement ",
+        "Manager, Social Content Production",
+        "Marketing Creative Strategist",
+        "Order to Delivery, Senior Manager",
+        "PAR Development Manager, EAI Robotics Regional Sales",
+        "Part Time Facility Driver",
+        "Part Time Facility Driver",
+        "Portal & Infrastructure Tech Lead ",
+        "Pre-Sales Support Engineer ",
+        "Product Marketing Intern ",
+        "Project Management specialist ",
+        "Purchasing & Digital Operations Specialist",
+        "Robotics Data Operator",
+        "Robotics Data Operator Intern",
+        "Robotics Marcom Sales Specialist",
+        "Robotics Operations & SW Test Engineer",
+        "Robotics Solutions Engineer",
+        "Senior AI & Business Operations Engineer",
+        "Senior Analyst, SOX and Internal Controls",
+        "Senior Engineering Manager (Frontend)",
+        "Senior FP&A Analyst",
+        "Senior General Ledger Accountant",
+        "Senior Legal Counsel",
+        "Senior Locomotion Control Engineer",
+        "Senior Manager, FP&A \u2014 Assistant to the President ",
+        "Senior Manager, Product Marketing  ",
+        "Senior Network Engineer ",
+        "Senior Specialist, Logistics & Customs Compliance",
+        "Social Content Production Specialist, MarCom & Video Sales",
+        "Specialist, Sales Mid-End",
+        "Sr. Director, Community Sales, Robotics ",
+        "Sr. Director, Content Commerce, Robotics ",
+        "Sr Manager, Data Factory Operation ",
+        "Sr. Manager, Tech Direct Sales",
+        "Staff Software Engineer, Backend (Affiliate Platform)",
+        "Supervisor, Event Marketing",
+        " Tax Manager ",
+        "Tech Lead, Robotic AI Model",
+        "Videographer \u2014 Short-Form Content & Product Visual Production ",
+        "Sales Operation Manager",
+        "Investor Relations Analyst",
+        "Regional Sales Director",
+        "Regional Sales Director",
+        "Regional Sales Director",
+        "Head of New York and Northeast Region",
+        "Transactions Counsel",
+        "Securities Counsel"
+      ],
+      "pool_count": 0
+    },
+    "foxit_us_fulltime": {
+      "A": [
+        "Data Engineer-Marketing Technology",
+        "FP&A Manager",
+        "Marketing Manager, AI Growth"
+      ],
+      "pool_count": 4
+    },
+    "gea_us_fulltime": {
+      "A": [
+        "Manufacturing Assembly Operator-Lafayette, GA",
+        "General Manager, Residential Products Business",
+        "Senior Advanced Manufacturing Engineer \u2013 Plastics",
+        "Advanced Manufacturing Engineer \u2013 Finishes COE",
+        "Process Tech's",
+        "Control Technician II - Support Operations",
+        "\u200b\u200bOccupational Health Nurse- RN\u200b (2nd Shift)",
+        "Senior Manager, Manufacturing Quality",
+        "Principal Digital Technology Site Leader-DPO",
+        "Central Quality Process Senior Manager",
+        "Principal Site Supplier Quality Engineer",
+        "Senior Product Service Specialist \u2013 Water Heaters",
+        "Veteran Development Program",
+        "Senior Advanced Quality Engineer",
+        "Principal Manufacturing Engineer - Stamping",
+        "Senior Manufacturing Engineer (Manufacturing Engineer \u2013 Basket Fabrication)",
+        "Finance Summer Intern (Shared Services)",
+        "Director, Product Management \u2013 Residential HVAC & Ductless Portfolio",
+        "Senior Manager, Product - Residential HVAC- Remote or Hybrid",
+        "Appliance Service Technician (Gilbert/Chandler/Mesa/Queen Creek, AZ)",
+        "Director, State Government Affairs- Remote",
+        "Production Associate - Fabrication",
+        "Seam Weld",
+        "Monogram Refrigeration, LLC General Factory Operator",
+        "Advanced Manufacturing Engineer \u2013 Plastics",
+        "HRIS Representative",
+        "Principal Field Quality Engineer",
+        "Senior Metrology Engineer",
+        "Principal Harness Design Engineer- Clothes Care Products",
+        "Associate General Counsel \u2013 Sourcing",
+        "Associate General Counsel \u2013 Intellectual Property & Business Strategy",
+        "\u200b\u200bSenior Internal Auditor\u200b",
+        "Internal Auditor",
+        "Principal Controls Engineer",
+        "\u200b\u200bSenior Advanced Manufacturing Engineer\u200b",
+        "\u200b\u200bPrincipal Advanced Manufacturing Engineer- Plastics Tooling\u200b",
+        "\u200b\u200bPrincipal Tooling Engineer\u200b",
+        "\u200b\u200bPrincipal Advanced Manufacturing Engineer- Test\u200b",
+        "\u200b\u200bPrincipal Advanced Manufacturing Engineer- Plastics Tooling\u200b",
+        "\u200b\u200bAdvanced Manufacturing Engineer- Robotics\u200b",
+        "\u200b\u200bPrincipal Advanced Manufacturing Engineer \u200b",
+        "\u200b\u200bPrincipal Advanced Manufacturing Engineer- Finishes\u200b",
+        "Senior Advanced Manufacturing Engineer",
+        "\u200b\u200bPrincipal Manufacturing Engineer\u200b",
+        "\u200b\u200bSenior Controls Engineer\u200b",
+        "\u200b\u200bAdvanced Manufacturing Engineer- Simulation\u200b",
+        "\u200b\u200bAdvanced Manufacturing Engineer\u200b",
+        "Senior Pricing Support Specialist",
+        "Commercial Internship - Summer 2027",
+        "Senior Director & Chief Engineer, Advanced Manufacturing Engineering (AME)",
+        "Engineering Model Maker/ CNC Tech",
+        "Appliance Service Technician (Gulf Shores, AL)",
+        "Financial Development Program Intern (Summer 2027)",
+        "3rd Shift Team Leader",
+        "Sr. Business Systems Analyst \u2013 DT Physical Security",
+        "Senior Manager,  Maintenance & Facilities. 2nd Shift",
+        "EHS Specialist",
+        "Project Engineer- Construction & Renovation",
+        "Appliance Service Technician (Newark, DE)",
+        "Principal AI Enablement Partner",
+        "Senior AI Enablement Partner, AI Lab",
+        "Principal Advanced Manufacturing Engineer",
+        "Engineering Co-op_Fall 2027",
+        "Mechanical Engineering Technology Co-op_Fall 2027",
+        "Electrical Engineering Co-op_Fall 2027",
+        "Mechanical Engineering Co-op_Fall 2027",
+        "Software Engineering Co-op_Fall 2027",
+        "Engineering/Manufacturing Co-op_Fall 2027",
+        "Engineering/Manufacturing Co-op_Fall 2027",
+        "Engineering/Manufacturing Co-op_Fall 2027",
+        "Appliance Service Technician (Queen Anne's Court, MD)",
+        "Senior Trade Analyst, Post-Entry Compliance",
+        "Senior Trade Analyst, Tariff Classification & Free Trade Agreements",
+        "Principal Design Engineer",
+        "Advanced Quality Engineer- Cooking",
+        "Capital Equipment Program Lead \u2013 Metal Stamping",
+        "Senior Tooling Engineer",
+        "Senior Tooling Engineer",
+        "Principal Tooling Engineer",
+        "Principal National Account Manager- Air & Water Solutions Sales",
+        "Engineering Lab Technician",
+        "Principal Design Engineer - Advanced Development & Strategic Projects",
+        "Senior Program Engineer \u2013 OEM and Strategic Projects",
+        "Savannah Hiring Event Monogram General Factory Operator",
+        "Appliance Service Technician (Brooklyn/Queen, NY)",
+        "Service Technician",
+        "Appliance Service Technician (Laurel, MD)",
+        "Appliance Service Technician (Rockville, MD)",
+        "\u200b\u200bSenior Plastics Process Engineer\u200b",
+        "Industrial Maintenance Technician",
+        "Engineering/Manufacturing Co-op_Summer 2027",
+        "Engineering/Manufacturing Co-op_Summer 2027",
+        "Engineering/Manufacturing Co-op_Summer 2027",
+        "Appliance Service Technician (Kennett Square, DE)",
+        "Senior Controls Engineer",
+        "Test Engineer- Manufacturing Quality (3rd Shift)",
+        "EHS Specialist",
+        "Sr. EHS Specialist",
+        "Appliance Service Technician (Dallas,TX)",
+        "Appliance Service Technician (Hudson Valley, NY) **$1500 Sign On Bonus**",
+        "Associate General Counsel, Sales",
+        "Senior Principal Enterprise Data Architect, AI Data Transformation",
+        "Engineering Co-op_Spring 2027",
+        "Software Engineering Co-op_Spring 2027",
+        "Senior Paralegal- Commercial",
+        "Corporate Counsel- Direct Sourcing",
+        "Applications Chemist",
+        "Engineering/Manufacturing Co-op_Spring 2027",
+        "Engineering/Manufacturing Co-op_Spring 2027",
+        "Tool & Die Maker -All Shifts (1st, 2nd, 3rd) - $2,500 Sign-On Retention Bonus!",
+        "Tool & Die Maker - 2nd Shift - $2,500 Sign-On Retention Bonus!",
+        "Tool & Die Maker - 3rd Shift - $2,500 Sign-On Retention Bonus!",
+        "Test Engineer - Manufacturing Quality",
+        "Appliance Service Technician (North Seattle, WA)",
+        "Appliance Service Technician (Tucson, AZ)",
+        "Engineering/Manufacturing Co-op_Spring 2027",
+        "Senior Anti-Fraud & Anti-Corruption Analyst",
+        "Tooling Engineer - Metals",
+        "Mechanical Engineering Technology Co-op_Spring 2027",
+        "Mechanical Engineering Co-op_Spring 2027",
+        "Senior Manager, Materials",
+        "Electrical Engineering Co-op_Spring 2027",
+        "Senior Business Systems Analyst- EPM Cloud",
+        "Executive Director, Medical and Occupational Health",
+        "Factory Information System Technician",
+        "Monogram General Factory Operator",
+        "Tooling Technician",
+        "Temporary Monogram Sheet Metal Facility Leader",
+        "Software Engineering Co-op_Summer 2027",
+        "Mechanical Engineering Co-op_Summer 2027",
+        "Electrical Engineering Co-op_Summer 2027",
+        "Mechanical Engineering Technology Co-op_Summer 2027",
+        "Senior Manufacturing Engineer",
+        "Foam Room Operator",
+        "Manager, Accounting, (Controllership)",
+        "Manufacturing Engineer",
+        "Senior Advanced Manufacturing Engineer",
+        "Service Representative-Carolina, PR",
+        "Appliance Service Technician (Westchester, NY)",
+        "Appliance Service Technician (Long Island, NY)",
+        "Appliance Service Technician (Brooklyn/Queen, NY)",
+        "Senior Business Systems Analyst \u2013 Docusign & Legal Applications",
+        "Air & Water Commercial Development Program (July 2027 Start)",
+        "Digital Technology Summer 2027 Internship",
+        "Appliance Service Technician (Brooklyn/Queen, NY)",
+        "Sr Site Leader - Digital Technology",
+        "Talent Acquisition Business Partner (IT Recruiter)",
+        "Consumer eCommerce Specialist - Promotions & Inventory",
+        "Principal Material Flow Engineer - Automation",
+        "CMM Operator",
+        "Shipping Inspector",
+        "Appliance Service Technician (Fairfax, VA)",
+        "Senior Advanced Manufacturing Engineer",
+        "Warehouse Associate",
+        "Advanced Quality Engineer- Cooking",
+        "Accounts Receivable Representative",
+        "Manager, Manufacturing Maintenance & Facilities \u2013 3rd shift",
+        "Associate Shared Services Analyst",
+        "Manufacturing Quality Engineer",
+        "Principal Supplier Quality Engineer- EMD",
+        "Accounts Receivable Representative",
+        "Senior Payroll Administrator",
+        "Tax Analyst",
+        "Associate Campus Talent Acquisition",
+        "Senior Capital Equipment \u2013 Metal Stamping"
+      ],
+      "pool_count": 0
+    },
+    "gptzero_us_fulltime": {
+      "A": [
+        "Investigations Engineer - NYC"
+      ],
+      "pool_count": 0
+    },
+    "hesai_us_fulltime": {
+      "A": [
+        "Administrator (Office Manager)",
+        "Key Account Manager Automotive ",
+        "Application Engineer",
+        "Technical Program Manager \u2013 Automotive",
+        "Sales Operation Administrator",
+        "Business Development Manager",
+        "Business Development Representive",
+        "Industrial Field Application Engineer"
+      ],
+      "pool_count": 0
+    },
+    "hisense_us_fulltime": {
+      "A": [
+        "Commercial Cooling Business Development Manager",
+        "Field Service Technician - Home Appliance & TV"
+      ],
+      "pool_count": 20
+    },
+    "horizon_us_fulltime": {
+      "A": [
+        "Research Scientist"
+      ],
+      "pool_count": 3
+    },
+    "hoyoverse_us_fulltime": {
+      "A": [
+        "Global BD - Social Platform Partnerships",
+        "Public Relations Manager ",
+        "Senior Engine Programmer, Generalist",
+        "Senior Audio Designer - Narrative Focus",
+        "RL Infra Engineer - Varsapura"
+      ],
+      "pool_count": 8
+    },
+    "insta360_us_fulltime": {
+      "A": [
+        "Store Manager"
+      ],
+      "pool_count": 1
+    },
+    "jd_us_fulltime": {
+      "A": [
+        "Customer Experience Improvement Specialist",
+        "Warehouse Associate",
+        "Warehouse Supervisor",
+        "JD Young Logistics Operations Internship",
+        "Outbound Team Leader",
+        "Senior Fleet Manager",
+        "Equipment Maintenance",
+        "Middle Mile Operations",
+        "Warehouse Manager",
+        "Business Training Specialist",
+        "HR Business Partner",
+        "HR Business Partner",
+        "Warehouse Operator",
+        "HR SSC",
+        "Warehouse Operator",
+        "International Logistics Product Manager",
+        "Business Support Specialist",
+        "Account Manager",
+        "Warehouse Team Leader",
+        "Warehouse Associate",
+        "Warehouse Operator",
+        "Warehouse Supervisor",
+        "Operations Business Support Specialist",
+        "Warehouse Operator O2-2",
+        "Warehouse Operator",
+        "Warehouse Supervisor",
+        "System Implementation",
+        "Warehouse Supervisor",
+        "Inbound Supervisor",
+        "Warehouse Manager - Bilingual Mandarin",
+        "Logistics Network Planning",
+        "Project manager",
+        "Logistics Process Planning",
+        "Warehouse Operations Internship (Mandarin Speaking) (JD Young Program)",
+        "Warehouse Operator",
+        "Sales Manager",
+        "US Financial Business Partner",
+        "Overseas Warehouse Solution Manager",
+        "Warehouse Lead- Night Shift",
+        "Global Category Manager(America)",
+        "Warehouse Manager - Bilingual Mandarin",
+        "Loss Prevention & Security Manager-US",
+        "Sales Manager",
+        "Procurement Logistics Manager",
+        "Warehouse Operator O2-2",
+        "Internal Audit Manager",
+        "JDL-HRBP-USA",
+        "Talent Acquisition \u2013 New Jersey",
+        "Overseas Warehouse Solution Manager",
+        "Data Analysis - Cost & Optimization Specialist",
+        "Warehouse  supervisor",
+        "Warehouse operator",
+        "Equipment Engineer",
+        "Indirect Procurement Mananger-US",
+        "Warehouse Supervisor",
+        "Night Shift Team Lead",
+        "Night Shift Team Lead"
+      ],
+      "pool_count": 3
+    },
+    "joyson_us_fulltime": {
+      "A": [
+        "Program Manager Electronics / STW",
+        "Program Manager SW",
+        "Sr. Account Manager",
+        "Manager, Compensation &amp; Benefits",
+        "Co-op, Student Engineer",
+        "Sr. Manager, Sales",
+        "Sr Manager, Product Line Cost"
+      ],
+      "pool_count": 7
+    },
+    "liauto_us_fulltime": {
+      "A": [
+        "\u4eba\u4e8b\u884c\u653f\u5c97 \uff08HR& Admin Operations\uff09",
+        "\u4eba\u4e8b\u884c\u653f\u5c97 \uff08HR& Admin Operations\uff09",
+        "Senior CMF Designer",
+        "Senior Interior Designer",
+        "Senior Exterior Designer",
+        "AI Technology and Strategic Planning Researcher",
+        "AI Research Scientist"
+      ],
+      "pool_count": 0
+    },
+    "makeblockus_us_fulltime": {
+      "A": [
+        "Field Service Engineer\uff08US\uff09",
+        "Event Marketing Manager"
+      ],
+      "pool_count": 0
+    },
+    "mammotion_us_fulltime": {
+      "A": [
+        "Logistics Specialist",
+        "Key Account Manager",
+        "field test engineer",
+        "Regional Sales Manager",
+        "Key Account Support Specialist",
+        "Process Quality Engineer"
+      ],
+      "pool_count": 0
+    },
+    "mandarinoriental_us_fulltime": {
+      "A": [
+        "Housekeeping Manager",
+        "Manager, Global Entertainment, Media & Sports",
+        "Assistant Director of Food & Beverage"
+      ],
+      "pool_count": 1
+    },
+    "meitu_us_fulltime": {
+      "A": [
+        "Applied Researcher"
+      ],
+      "pool_count": 0
+    },
+    "meyer_us_fulltime": {
+      "A": [
+        "Regional Sales Manager Residential (Florida Homebase)-HCC",
+        "Content Creator",
+        "Import Compliance Manager",
+        "Hospitality Account Manager",
+        "Sales Operations Coordinator",
+        "Automated Systems & Facilities Manager",
+        "Accounts Receivable Manager",
+        "Head of Finance & Accounting - HCC"
+      ],
+      "pool_count": 0
+    },
+    "mindrayus_us_fulltime": {
+      "A": [
+        "Field Service Rep I or II",
+        "Install Project Manager I",
+        "Critical Care Sales Specialist - Oregon",
+        "Field Service Rep I or II",
+        "Perioperative Sales Specialist - San Fran/Sacramento",
+        "Clinical Technology Spec - Ultrasound Imaging",
+        "System Implementation Specialist",
+        "Critical Care Sales Specialist  (NY + Northern P.A.)",
+        "Perioperative Sales Specialist (CT/RI/Westchester NY/West MA + Long Island)",
+        "LG0115 - Supply Chain Coordinator",
+        "Receptionist (Temp-to-Perm)"
+      ],
+      "pool_count": 2
+    },
+    "minimax_us_fulltime": {
+      "A": [
+        "Research Lead, Large Language Models",
+        "AI Talent Acquisition Lead / Partner",
+        "10x Team \u7814\u7a76\u5458",
+        "Forward Deployed Engineer\uff08\u524d\u6cbf\u90e8\u7f72\u5de5\u7a0b\u5e08\uff09",
+        "Global Marketing Manager",
+        "Regional General Manager",
+        "Global Developer Relations Specialist",
+        "Global Enterprise Account Executive"
+      ],
+      "pool_count": 0
+    },
+    "moonshot_us_fulltime": {
+      "A": [
+        "Staff Backend & Platform Engineer \u2013 FinOps, IAM & Blockchain",
+        "Senior Backend & Platform Engineer \u2013 FinOps, IAM & Blockchain",
+        "Staff Mobile Engineer (Consumer App)",
+        "Senior Mobile Engineer (Consumer App)"
+      ],
+      "pool_count": 0
+    },
+    "neteasegames_us_fulltime": {
+      "A": [
+        "Character Performance Animator",
+        "FPS 1P View Gameplay Animator",
+        "Senior/Lead Gameplay Animator - 3C & FPS"
+      ],
+      "pool_count": 6
+    },
+    "niu_us_fulltime": {
+      "A": [
+        "SALES DIRECTOR DEALERSHIPS (M/F/D) ",
+        "KEY ACCOUNT MANAGER (M/F/D) ",
+        "KEY ACCOUNT MANAGER (M/F/D) ",
+        "KEY ACCOUNT MANAGER (M/F/D) ",
+        "KEY ACCOUNT MANAGER (M/F/D) ",
+        "MARKETING DIRECTOR (M/F/D)",
+        "CHANNEL MARKETING MANAGER (M/F/D)"
+      ],
+      "pool_count": 1
+    },
+    "okx_us_fulltime": {
+      "A": [
+        "Accounting Manager ",
+        "Compliance Analyst, Financial Crime Compliance QA",
+        "Deputy General Counsel, Head of Americas Legal",
+        "Deputy General Counsel, Strategic Partnerships & Institutions",
+        "Director, Lifecycle Marketing",
+        "Head of Finance Operations",
+        "Head of U.S. Derivatives Trading Technology",
+        "Principal AI Engineer, AI Agent Development",
+        "Principal AI Engineer, Chatbot Development",
+        "Principal Product Manager, AI Infrastructure ",
+        "Principal Product Manager, Growth",
+        "Principal/Senior Product Manager, Payment ",
+        "Senior AI Full-Stack / Applications Engineer",
+        "Senior AI Platform & Agentic Infrastructure Engineer",
+        "Senior Fraud Risk Manager",
+        "Senior HR Business Partner",
+        "Senior HR Business Partner, Global Commercial Center",
+        "Senior Manager, Financial Planning & Analysis",
+        "Senior Mobile Engineer (Card & Payment)",
+        "Senior Software Engineer, Payment",
+        "Senior/Staff Software Engineer, Mobile Trading",
+        "Sr Data Scientist, Risk Strategy",
+        "Sr Product Manager, Risk Platform",
+        "Talent Acquisition Specialist",
+        "US Web3 Channels & Community Lead",
+        "Head of Marketing Compliance"
+      ],
+      "pool_count": 4
+    },
+    "opusclip_us_fulltime": {
+      "A": [
+        "Senior Product Designer",
+        "Creative Technologist",
+        "Senior Visual Designer",
+        "Data Science Lead"
+      ],
+      "pool_count": 5
+    },
+    "poizon_us_fulltime": {
+      "A": [
+        "Business Development-US"
+      ],
+      "pool_count": 2
+    },
+    "popmart_us_fulltime": {
+      "A": [
+        "Construction Project Manager",
+        "Senior Real Estate Manager",
+        "Real Estate Manager",
+        "Retail Assistant Manager- Mall of America",
+        "Retail Store Manager- Walt Whitman",
+        "Retail Assistant Store Manager - Desert Hills Premium",
+        "Retail Store Manager - Galleria at Tyler",
+        "Retail Assistant Store Manager - San Francisco Premium",
+        "Retail Sales Lead - Arden Fair",
+        "Retail Store Manager - Desert Hills Premium",
+        "Retail Sales Lead - 200 Powell Street",
+        "Retail Store Manager - Galleria at Roseville",
+        "Retail Store Manager - Jordan Creek",
+        "Sr. HR Compliance Specialist.",
+        "Retail Store Manager - King of Prussia Mall",
+        "Insurance & Risk Coordinator",
+        "District Manager (DMV)",
+        "Retail Assistant Manager- Annapolis Mall",
+        "Retail Store Manager - Annapolis Mall",
+        "Retail Assistant Manager- Sawgrass Mills Mall",
+        "Retail Sales Lead- World Trade Center Mall",
+        "Retail Assistant Store Manager - Brea",
+        "Retail Assistant Manager- Walt Whitman Mall",
+        "Retail District Manager (Boston Metro)",
+        "Retail Assistant Store Manager - Park Meadows",
+        "Store Manager",
+        "Retail Assistant Store Manager - Tysons Corner",
+        "Retail Store Manager - Tysons Corner",
+        "Regional Manager (West)",
+        "Retail Assistant Store Manager - Tacoma",
+        "Retail Assistant Manager- Streets at Southpoint",
+        "Regional Manager (Central)",
+        "Retail Assistant Store Manager - Galleria at Tyler",
+        "Legal Leasing Assistant",
+        "Retail Sales Lead - Fashion Show",
+        "District Manager (Los Angeles)",
+        "Retail Assistant Manager - Orlando Premium",
+        "Retail Assistant Manager - Fifth Avenue",
+        "Retail General Manager - Fifth Avenue",
+        "Retail Store Manager- Twelve Oaks Mall",
+        "Retail Assistant Manager- Maine Mall",
+        "Construction Project Manager",
+        "Retail Sales Associate - Crabtree Valley Mall",
+        "HRBP - Retail Operations",
+        "Retail Sale Lead - Hillsdale",
+        "Retail Sales Lead- Altamonte Mall",
+        "Retail Store Manager",
+        "Retail Assistant Manager - Tangram Mall",
+        "Retail Stock Coordinator - Valley Fair",
+        "District Manager, Retail Operations - New York",
+        "Real Estate Lead - US & Canada",
+        "Entertainment IP Manager",
+        "Retail Store Manager- Altamonte",
+        "Retail Assistant Store Manager - Arden Fair",
+        "Regional Finance Business Partner",
+        "Retail Sales Lead- King of Prussia Mall",
+        "Senior Manager,  Retail Operations",
+        "Operations Coordinator (Admin/Retail)",
+        "Vending Operations Coordinator",
+        "Retail Assistant Store Manager - Washington Square",
+        "Retail Assistant Manager - Brandon Exchange",
+        "Retail Stock Coordinator - Century City",
+        "Retail Assistant Manager - Georgetown",
+        "Retail Sales Lead- Mall of America",
+        "Department Manager- Fifth Avenue",
+        "Retail Store Manager - Smith Haven Mall",
+        "Retail Assistant Manager - Smith Haven Mall",
+        "Social Media Intern",
+        "Retail Store Manager - Maine Mall",
+        "Retail Assistant Store Manager - Galleria at Roseville"
+      ],
+      "pool_count": 6
+    },
+    "tcl_us_fulltime": {
+      "A": [
+        "[MARKETING] Digital Marketing Manager, Brand Experience and Demand Generation",
+        "[ACCOUNTING & FINANCE] Senior Channel Finance Analyst",
+        "[ACCOUNTING & FINANCE] Senior Financial Analyst"
+      ],
+      "pool_count": 2
+    },
+    "tripcom_us_fulltime": {
+      "A": [
+        "Business Development Manager - Car Rental",
+        "Associate Marketing Campaign Manager, US & Canada",
+        "Destination Marketing Sales Manager",
+        "Growth Product Manager, US & Canada",
+        "Key Account Manager, Americas",
+        "Account Executive",
+        "Market Manager, Americas",
+        "Senior Product & Business Analyst, US & Canada"
+      ],
+      "pool_count": 1
+    },
+    "uniuni_us_fulltime": {
+      "A": [
+        "Delivery Service Partner - Pittsburgh, PA",
+        "Delivery Service Partner - Dallas\u2013Fort Worth, TX",
+        "Delivery Service Partner - Hartford, CT",
+        "Delivery Service Partner - Atlanta, GA",
+        "Operations Assistant-Mandarin Preferred",
+        "Warehouse EHS Specialist-Mandarin Required",
+        "OA-SEA-GEG",
+        "Operations Assistant - Medford, Oregon"
+      ],
+      "pool_count": 27
+    },
+    "virtuos_us_fulltime": {
+      "A": [
+        "Management Trainee",
+        "Management Trainee",
+        "Key Account Manager",
+        "Sales Development Representative (SDR)",
+        "Business Development Manager (Westcoast)",
+        "Key Account Manager"
+      ],
+      "pool_count": 2
+    },
+    "webull_us_fulltime": {
+      "A": [
+        "Senior Associate Director, Compliance",
+        "Senior Associate Director, Compliance ",
+        "Asset Servicing, Senior Associate ",
+        "Customer Experience Representative",
+        "Associate Director, Treasury & Cash Management",
+        "Associate Director, Treasury & Cash Management",
+        "Finance, Controller",
+        "Senior Broker-Dealer Accountant",
+        "Director of Futures & Prediction Markets Clearing Operations",
+        "Director of Futures & Prediction Markets Clearing Operations",
+        "Risk Officer, Derivatives ",
+        "General Interest Application",
+        "Product Manager, API Solutions",
+        "Product Manager, Advisor Services",
+        "Product Manager, Market Data ",
+        "Product Manager, Prime Services",
+        "Director of Clearing Risk "
+      ],
+      "pool_count": 18
+    },
+    "weee_us_fulltime": {
+      "A": [
+        "Facility Manager",
+        "IT Specialist",
+        "Logistics Coordinator",
+        "Refrigeration Operator ",
+        "Safety Supervisor",
+        "Senior IT Specialist",
+        "Senior Warehouse Operations Manager",
+        "Warehouse Operations Manager",
+        "Warehouse Supervisor I - Ambient/Cooler or Freezer",
+        "Warehouse Supervisor I- Ambient/Cooler or Freezer"
+      ],
+      "pool_count": 20
+    },
+    "wyze_us_fulltime": {
+      "A": [
+        "Technical Project Manager - Camera Products",
+        "Product Manager lll - Never Wonder",
+        "Business Operations Manager - DTC"
+      ],
+      "pool_count": 13
+    },
+    "xiaohongshu_us_fulltime": {
+      "A": [
+        "\u6d77\u5916TnS\u653f\u7b56\u4e13\u5bb6 / Trust & Safety Policy Specialist",
+        "iOS Software Engineer - rednote",
+        "IT Business Partner",
+        "\u7528\u6237\u4fe1\u4efb\u4e0e\u900f\u660e\u5ea6\u4ea7\u54c1\u7ecf\u7406/Product Manager, User Trust & Transparency",
+        "Trust & Safety\u5e73\u53f0\u4ea7\u54c1\u7ecf\u7406/ Product Manager, Trust & Safety Platform",
+        "\u6d77\u5916\u5b89\u5168\u7b56\u7565\u8fd0\u8425\u4e13\u5bb6\uff08Trust & Safety\uff09/  Safety Strategy Operations Specialist (Trust & Safety)",
+        "Android Software Engineer - rednote",
+        "\u98ce\u63a7\u7814\u53d1\u5de5\u7a0b\u5e08 Risk Engineer, US",
+        "OS \u5de5\u7a0b\u5e08\uff08XR \u7cfb\u7edf\u5e94\u7528\u65b9\u5411\uff09",
+        "Data Privacy Expert"
+      ],
+      "pool_count": 0
+    },
+    "xpeng_us_fulltime": {
+      "A": [
+        "2027 Campus Recruiting General Intelligence Center Full-Time Position",
+        "2027 Campus Recruiting General Intelligence Center Internship Position",
+        "2027 Campus Recruiting Robotics Center Full-Time Position",
+        "2027 Campus Recruiting Robotics Center Internship Position",
+        "AI Infra Onboard Performance Intern",
+        "AI Research Intern \u2013 Predictive World Model",
+        "IT Support Network Engineer - Contractor",
+        "Senior Machine Learning Engineer - AI Foundation",
+        "Senior Machine Learning Engineer - Foundation Model",
+        "Senior Machine Learning Engineer - LLM Quantization & Deployment",
+        "Senior Machine Learning Engineer \u2013 Predictive World Model ",
+        "Senior Reinforcement Learning Engineer - Robotics",
+        "Senior Software Engineer, Agentic Platforms",
+        "Senior Staff Machine Learning Engineer \u2013 Autonomous Driving Foundation Models",
+        "Staff Machine Learning Engineer",
+        "Staff Machine Learning Engineer - Foundation Model",
+        "Staff Machine Learning Engineer - LLM Quantization & Deployment",
+        "Staff Robotics Engineer / Tech Lead \u2013 Whole-Body Control & Robot Learning",
+        "Staff Technical Program Manager",
+        "Talent Acquisition Partner",
+        "Tech Lead \u2014 XPENG Robotics Xplore Lab"
+      ],
+      "pool_count": 0
+    },
+    "zilliz_us_fulltime": {
+      "A": [
+        "Enterprise Account Executive - New York",
+        "Enterprise Account Executive - Seattle",
+        "Enterprise Account Executive - SF Bay Area",
+        "Enterprise Account Executive - Texas",
+        "Lead Recruiter, US & Europe",
+        "Senior HR Manager, North America & Europe",
+        "Senior Software Engineer, Cloud Platform",
+        "Senior Software Engineer, Cloud Reliability",
+        "Senior Software Engineer, Database Systems",
+        "Senior Software Engineer, Vector Index Research"
+      ],
+      "pool_count": 2
+    }
+  },
+  "relaxations": {
+    "R1_subset_swap": 0,
+    "R2_one_token_strong": 0,
+    "R3_role_family": {
+      "companies": {
+        "amersports_us_fulltime": 2,
+        "ankerus_us_fulltime": 15,
+        "antintl_us_fulltime": 5,
+        "bitdeer_us_fulltime": 33,
+        "bosonai_us_fulltime": 4,
+        "foxit_us_fulltime": 1,
+        "hisense_us_fulltime": 1,
+        "joyson_us_fulltime": 1,
+        "webull_us_fulltime": 1,
+        "wyze_us_fulltime": 1
+      },
+      "rows": 64
+    },
+    "R4_near_subset_1": 9,
+    "R5_title_scrub": {
+      "companies": {
+        "bytedance_us_fulltime": 20,
+        "netflix_us_fulltime": 1
+      },
+      "rows": 21
+    }
+  },
+  "totals": {
+    "anomaly_companies": [
+      "agora_us_fulltime",
+      "alluxio_us_fulltime",
+      "amersports_us_fulltime",
+      "ankerus_us_fulltime",
+      "antintl_us_fulltime",
+      "ascentage_us_fulltime",
+      "baidu_us_fulltime",
+      "bambulab_us_fulltime",
+      "bitdeer_us_fulltime",
+      "bosonai_us_fulltime",
+      "cainiao_us_fulltime",
+      "canadiansolar_us_fulltime",
+      "chagee_us_fulltime",
+      "cofco_us_fulltime",
+      "ecoflowus_us_fulltime",
+      "faradayfuture_us_fulltime",
+      "foxit_us_fulltime",
+      "gea_us_fulltime",
+      "gptzero_us_fulltime",
+      "hesai_us_fulltime",
+      "hisense_us_fulltime",
+      "horizon_us_fulltime",
+      "hoyoverse_us_fulltime",
+      "insta360_us_fulltime",
+      "jd_us_fulltime",
+      "joyson_us_fulltime",
+      "liauto_us_fulltime",
+      "makeblockus_us_fulltime",
+      "mammotion_us_fulltime",
+      "mandarinoriental_us_fulltime",
+      "meitu_us_fulltime",
+      "meyer_us_fulltime",
+      "mindrayus_us_fulltime",
+      "minimax_us_fulltime",
+      "moonshot_us_fulltime",
+      "neteasegames_us_fulltime",
+      "niu_us_fulltime",
+      "okx_us_fulltime",
+      "opusclip_us_fulltime",
+      "orionstar_us_fulltime",
+      "poizon_us_fulltime",
+      "popmart_us_fulltime",
+      "shengshu_us_fulltime",
+      "tcl_us_fulltime",
+      "tripcom_us_fulltime",
+      "uniuni_us_fulltime",
+      "virtuos_us_fulltime",
+      "webull_us_fulltime",
+      "weee_us_fulltime",
+      "wyze_us_fulltime",
+      "xiaohongshu_us_fulltime",
+      "xpeng_us_fulltime",
+      "zilliz_us_fulltime"
+    ],
+    "class_counts": {
+      "A_no_candidates": 826,
+      "B_below_gate": 24,
+      "D_posting_generic": 42
+    },
+    "partial": [
+      [
+        "airwallex_us_fulltime",
+        1,
+        119
+      ],
+      [
+        "alibaba_us_fulltime",
+        5,
+        50
+      ],
+      [
+        "anthropic_us_fulltime",
+        57,
+        473
+      ],
+      [
+        "beone_us_fulltime",
+        1,
+        146
+      ],
+      [
+        "byd_us_fulltime",
+        3,
+        20
+      ],
+      [
+        "bytedance_us_fulltime",
+        176,
+        447
+      ],
+      [
+        "celerdata_us_fulltime",
+        2,
+        13
+      ],
+      [
+        "deeproute_us_fulltime",
+        1,
+        4
+      ],
+      [
+        "didi_us_fulltime",
+        5,
+        9
+      ],
+      [
+        "foxconnfii_us_fulltime",
+        6,
+        172
+      ],
+      [
+        "fuyao_us_fulltime",
+        61,
+        176
+      ],
+      [
+        "genscript_us_fulltime",
+        5,
+        31
+      ],
+      [
+        "gotion_us_fulltime",
+        13,
+        145
+      ],
+      [
+        "heygen_us_fulltime",
+        1,
+        9
+      ],
+      [
+        "legendbiotech_us_fulltime",
+        1,
+        65
+      ],
+      [
+        "lenovo_us_fulltime",
+        4,
+        253
+      ],
+      [
+        "mattson_us_fulltime",
+        3,
+        24
+      ],
+      [
+        "netflix_us_fulltime",
+        147,
+        350
+      ],
+      [
+        "nio_us_fulltime",
+        1,
+        9
+      ],
+      [
+        "nvidia_us_fulltime",
+        694,
+        1433
+      ],
+      [
+        "omnivision_us_fulltime",
+        31,
+        61
+      ],
+      [
+        "openai_us_fulltime",
+        189,
+        637
+      ],
+      [
+        "otterai_us_fulltime",
+        13,
+        26
+      ],
+      [
+        "pony_us_fulltime",
+        7,
+        8
+      ],
+      [
+        "riotgames_us_fulltime",
+        29,
+        80
+      ],
+      [
+        "sanhua_us_fulltime",
+        2,
+        11
+      ],
+      [
+        "shein_us_fulltime",
+        2,
+        18
+      ],
+      [
+        "sungrow_us_fulltime",
+        1,
+        9
+      ],
+      [
+        "tencent_us_fulltime",
+        4,
+        42
+      ],
+      [
+        "tplink_us_fulltime",
+        2,
+        80
+      ],
+      [
+        "tti_us_fulltime",
+        17,
+        665
+      ],
+      [
+        "unitedimaging_us_fulltime",
+        2,
+        41
+      ],
+      [
+        "weride_us_fulltime",
+        3,
+        8
+      ],
+      [
+        "wuxiapptec_us_fulltime",
+        1,
+        5
+      ],
+      [
+        "wuxibio_us_fulltime",
+        3,
+        61
+      ]
+    ]
+  }
+}

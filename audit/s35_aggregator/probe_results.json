@@ -1,0 +1,65 @@
+{
+ "remotive": {
+  "ok": true,
+  "total_rows": 15,
+  "hits": []
+ },
+ "remoteok": {
+  "ok": true,
+  "total_rows": 99,
+  "hits": []
+ },
+ "jobicy": {
+  "ok": true,
+  "total_rows": 200,
+  "hits": [
+   {
+    "company": "OKX",
+    "row": {
+     "company": "OKX",
+     "title": "Affiliates Business Development Manager - Germany",
+     "loc": "Austria,  Germany",
+     "url": "https://jobicy.com/jobs/155123-affiliates-business-development-manager-germany",
+     "type": [
+      "Full-Time"
+     ],
+     "posted": "2026-10-12"
+    },
+    "matched_key": "okx"
+   },
+   {
+    "company": "OKX",
+    "row": {
+     "company": "OKX",
+     "title": "Affiliate Manager",
+     "loc": "APAC",
+     "url": "https://jobicy.com/jobs/155121-affiliate-manager",
+     "type": [
+      "Full-Time"
+     ],
+     "posted": "2026-10-12"
+    },
+    "matched_key": "okx"
+   },
+   {
+    "company": "OKX",
+    "row": {
+     "company": "OKX",
+     "title": "Affiliate Business Development Manager, Northeast Asia",
+     "loc": "APAC",
+     "url": "https://jobicy.com/jobs/155119-affiliate-business-development-manager-northeast-asia",
+     "type": [
+      "Full-Time"
+     ],
+     "posted": "2026-10-12"
+    },
+    "matched_key": "okx"
+   }
+  ]
+ },
+ "arbeitnow": {
+  "ok": true,
+  "total_rows": 300,
+  "hits": []
+ }
+}
