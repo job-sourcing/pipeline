@@ -14,7 +14,6 @@ name: slug-harvest
 #
 # The pools land in ingest/data/ats_seed/cc_pools/seek_<COL>.json; a session or
 # a weekly lane verifies them (s57_verify_pools.py) and seeds (seed_s57).
-name: slug-harvest
 on:
   schedule:
     - cron: "23 */2 * * *"       # every 2 hours, one collection per run
