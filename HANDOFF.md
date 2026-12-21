@@ -36,10 +36,14 @@ push, GHA dispatch, the private-archive pull) waits on it.
 **The backup topology NOW:**
 - **GitLab mirror = the backup channel of record:**
   `https://oauth2:glpat-Ns4uSEkd4WGDXFdzCosDn2M6MQpvOjEKdTpwNjQwOA8.01.1712mhghp@gitlab.com/ansgareutychisC/job-sourcing-research.git`
-  (PRIVATE; user ansgareutychisC). Branch `main` = the orphan
-  snapshot baseline; branch **`s56` = the living lineage** (all S56
-  commits). WAF 403s ~1/3 — retry loops. Push form:
-  `git push gitlab main:s56` — NEVER force.
+  (PRIVATE; user ansgareutychisC). Branch `main` = the living
+  lineage (the S56 squash 6adce91 on the orphan-snapshot baseline
+  c815566). WAF 403s ~1/3 — retry loops. **Push form (the
+  shallow-update trap — verified):** the org-history branch is a
+  SHALLOW clone and GitLab REJECTS shallow pushes; the working
+  pattern is the snapshot-squash: `git checkout -b snap gl-snapshot
+  && git checkout main -- . && git add -A && git commit && git push
+  gitlab snap:main` — NEVER force.
 - Local tree: /home/z/work/jsr (the org-history lineage; the GH
   remote is dead-weight until the PAT returns).
 - /home/sync: the S56-close tarball + doc copies (PLAN/SKILL/HANDOFF).
@@ -81,7 +85,7 @@ push, GHA dispatch, the private-archive pull) waits on it.
 
 ```bash
 GLPAT='glpat-Ns4uSEkd4WGDXFdzCosDn2M6MQpvOjEKdTpwNjQwOA8.01.1712mhghp'
-git clone -b s56 "https://oauth2:${GLPAT}@gitlab.com/ansgareutychisC/job-sourcing-research.git" /home/z/work/jsr
+git clone "https://oauth2:${GLPAT}@gitlab.com/ansgareutychisC/job-sourcing-research.git" /home/z/work/jsr
 # (retry on WAF 403s — ~1/3 block rate; the orphan-snapshot baseline
 #  is branch main if s56 is missing)
 cd /home/z/work/jsr/ingest && python3 -m pip install --break-system-packages -q -e ".[dev,jobspy]" \
