@@ -2262,3 +2262,9 @@ GONE Product Safety Engineer (first seen 2026-09-30)
 GONE Gatekeeper Warehouse Byhalia 3pm-11pm (first seen 2026-11-12)
 (2026-12-20T12:57:29)
 
+board-watch tti_us_fulltime FAILED: list fetch crashed (HTTPError: 503 Server Error: Service Unavailable for url: https://www.ttigroup.com/ttigroup/api/v1/workday/jobPostings?region=US&page=1&take=1000&ajax_wrapper=html)
+(2026-12-21T00:43:36)
+
+board-watch tti_us_fulltime FAILED: list fetch crashed (HTTPError: 503 Server Error: Service Unavailable for url: https://www.ttigroup.com/ttigroup/api/v1/workday/jobPostings?region=US&page=1&take=1000&ajax_wrapper=html)
+(2026-12-21T00:46:01)
+
