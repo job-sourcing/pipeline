@@ -5098,3 +5098,55 @@ verified 7808ac10). The /home/sync tarball is jsr-repo-s55close.tar.gz.
   drain telemetry + needs_work mirror; the feeder/reader shape
   unified. Suite 2,765 green (19+7 new pins; the 6 time-bomb tests
   rebased; the nio-usa alias fix).
+
+## S57 — the second pass: the enumeration ceiling measured + the relay outage repaired (2026-12-21)
+
+**Bootstrap:** fresh sandbox; `/home/sync` intact. The new GH PAT was stored
+to `/home/sync/creds/gh_pat.txt` (durable), the S56 final tarball extracted,
+and the org repo fast-forwarded `054fb16 → f6cd93f` (the S56 code reached the
+GHA runtime for the first time this round). The ats-drain was dispatched
+immediately — it classified the S56 pending pool to 40,558 live.
+
+**The relay outage (found first, production-critical):** every per-deploy
+Netlify url answered "site not found" — the whole fleet expired together and
+every relay path returned `wrapper-http404` silently (fail-soft lanes: nothing
+went red). The production site url answered 520KB inline (the S54 32KB cap is
+gone) but to a DIFFERENT bearer. Repair: `_production_sites()` + terminal
+fallbacks + `relay_tokens()` + same-base token retry on 401/403 + the
+wrapper's error string surfaced. 5 pins. This also restored CC-index and
+Wayback reachability through the relay.
+
+**The harvest:** the seek harvester binary-searches the sorted cluster.idx
+(~14 Range reads per platform instead of a 113MB download) — 26 vendor-domain
+namespaces × 16 collections = **75,756 slugs**. The SURT corrections were the
+multiplier: personio `.jobs.personio.de` (128 → 5,348), jazzhr `applytojob`,
+trakstar `hire.trakstar`, rippling/mokahr path forms, breezy `.hr`. The
+**pair form `tenant|wdN`** (2,033/collection) resolves the workday instance.
+
+**The verification (production probe contracts, 150-slug samples then full
+pools):** bamboohr 79% (8,452 live of 10,762), smartrecruiters 97% (2,847),
+teamtailor 88% (2,300), recruitee 93%, greenhouse ~70% (4,002), ashby 52%
+(3,066), personio 45% (2,035), workable 31% live + 69% shell (2,177).
+**Decisive negatives:** iCIMS 0 live of 6,891 (the whole pool is NXDOMAIN),
+workday ~5% at the 429-throttled rate, sapsf/successfactors zero in 16
+collections, breezy/talentadore/trakstar/tribepad ~0 in every crawl.
+
+**Two bugs found:** (1) the re-seed data loss — INSERT OR IGNORE + a
+resurrection UPDATE covering only dead/error silently dropped verified counts
+for rows already pending ("0 new" for every platform); the UPDATE now covers
+pending and empty live counts (2 pins). (2) the RA16 shape hazard — workday
+has a probe but its pool is bare tenants vs the triple probe; held out.
+
+**Shipped:** 5 new probe contracts in PROBES, `seed_s57()`, the shape rule in
+the export, 31 pins in test_s57_discovery.py, 5 in the relay tests. **Suite
+2,801 green.** DB: **74,914 → 108,272 rows / 39,012 → 51,751 live boards /
+1.24M → 1.62M jobs**; 22,176 pending for the drain.
+
+**The honest 10x answer:** the vendor-domain addressable market is
+~150-200k tenants, so the headroom is 2-4x on tenants, not 10-100x; the real
+10x is in jobs and in the pending pools. AUDIT-S57.md §E has the arithmetic.
+
+**Close-out:** PLAN (S57 entry) + this worklog + SKILL §A20 (7 laws) +
+`kb/domain-enumeration-ceiling.md` (the per-platform discovery map) +
+HANDOFF rewritten. Org at `f6cd93f`; GitLab backup pushed via the
+snapshot-squash form (verified `6105146..d301166`).

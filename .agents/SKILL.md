@@ -1136,3 +1136,78 @@ They are all committed; do not let them drift.
    is dead for vendor-hosted board platforms (one wildcard hides all
    tenants; the subdomain queries return the vendor's own infra).
    CT logs only help for individually-certed vanity domains.
+
+## A20. The S57 session laws — the enumeration ceiling + the deploy-mortality class (2026-12-21 — generalized, forward-worthy)
+
+1. **The seek law (the 1000x scan):** a sorted plain-text index on
+   object storage is a searchable database. cluster.idx is sorted by
+   SURT urlkey, so one platform's entries form ONE contiguous byte
+   range — a binary search over `Range: bytes=` requests (read a
+   32KB window at mid, take the first COMPLETE line, compare its
+   urlkey, converge) locates it in ~14 small reads. Per (collection,
+   platform) the cost drops from a 113MB download to ~20 × 32KB. Use
+   it for any sorted remote index (CC idx, Wayback CDX, the WARC
+   indexes). Rule of thumb: **download the whole idx for a BROAD scan
+   (all platforms), seek for a DEEP scan (one platform × many
+   collections)** — and probe `cluster.idx` with a 1-byte Range to
+   learn which collections exist (131 in the CC census; the IDs are
+   sparse — 2025-39/35/17/12 have no cc-index at all).
+2. **The SURT-form audit law:** a discovery platform's yield is a
+   direct function of its SURT prefix being RIGHT, and the failure is
+   silent (a 0 yield reads like "no tenants" when it means "wrong
+   form"). Before trusting any pool, grep the idx for the platform's
+   real key forms and correct them: personio is `{slug}.jobs.personio.de`
+   (128 → 5,348 with the fix, 42x), JazzHR moved to
+   `{slug}.applytojob.com`, trakstar is `{slug}.hire.trakstar.com`,
+   rippling/mokahr are PATH forms (`ats.rippling.com/{org}`,
+   `app.mokahr.com/social-recruitment/{org}`), breezy is `.hr` not
+   `.com`. **A 0-yield platform is a hypothesis to check, not a
+   verdict.**
+3. **The shape-vs-probe law (RA16's second clause):** "a probe
+   exists" is NOT sufficient to seed a pool — the pool must be
+   probe-SHAPED. workday has a probe but needs `tenant|instance|site`;
+   its CC pool is bare tenants, so seeding them dead-classifies live
+   boards (a subtler mass-kill than the probe-less case). Hold
+   shape-mismatched pools out and resolve the missing fields at
+   harvest time (the pair form `tenant|wdN` resolves the instance
+   because the crawl carries it; `site == tenant` works for a subset
+   — live-measured `aalto|wd3` → 38 jobs).
+4. **The INSERT-OR-IGNORE trap (a silent data-loss class):** an
+   idempotent import whose "upgrade" path covers only SOME statuses
+   silently discards the new evidence whenever the row already exists
+   in an uncovered status. The S57 re-seed reported "0 new" for every
+   platform with a full DB — because the resurrection UPDATE covered
+   dead/error but the verified slugs had already landed as PENDING.
+   Every upsert needs the full status set it intends to upgrade, and
+   "0 rows changed on a re-run that should have changed" is a BUG
+   signal, not idempotence working.
+5. **The deploy-mortality law (the silent-outage class):** ephemeral
+   per-deploy hosts (Netlify's `{hash}--{site}.netlify.app`) all expire
+   together, and a dead deploy answers HTTP 404 "site not found" —
+   which a rotation-based transport reads as "this base is dead, try
+   the next" and the WHOLE fleet fails silently under fail-soft lanes
+   (nothing goes red). The durable route is the PRODUCTION site url
+   (the part after `--`), derived from every deploy url and appended
+   as a terminal fallback — and it may answer to a DIFFERENT bearer
+   than the fleet. An unauthorized wrapper (`200 {"error":
+   "unauthorized"}`) is credential-shaped: retry the SAME base with
+   the next token, never rotate away and never surface it as
+   "no-results".
+6. **The enumeration-ceiling doctrine (the honest 10x answer):** the
+   addressable tenant market is bounded per platform (vendor-domain
+   slugs): greenhouse ~8-10k, bamboohr ~15-30k, workday ~10k ×
+   instances, personio ~12k, smartrecruiters ~4k … ~150-200k total,
+   of which the path-based (paylocity/paycom/isolved) and
+   customer-domain (sfsf/ukg/radancy) families are NOT enumerable from
+   the vendor at all. Report the headroom against that ceiling instead
+   of a hoped-for 10x; the real 10x is in JOBS and in the pending
+   pools, not in the slug namespace. **iCIMS is the worked example:
+   6,891 discovered slugs, 0 live — a whole platform that does not
+   survive on vendor subdomains.**
+7. **The measured-live-rate discipline:** never quote a pool as
+   yield. Sample 150 slugs per platform, verify with the PRODUCTION
+   probe (contract parity), and quote the rate with the denominator
+   (bamboohr 79% / smartrecruiters 97% / teamtailor 88% / greenhouse
+   ~70% / ashby 52% / personio 45% / workable 31% live + 69% shell /
+   icims 0%). A pool's size is a hypothesis; the live rate is the
+   finding.

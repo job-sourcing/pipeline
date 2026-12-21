@@ -2610,3 +2610,80 @@ census).
    keyless; the queue stands).
 5. The workday wdN-resolution lane (the 555 CC tenants held out) +
    the personio/ultipro probe contracts before their pools seed.
+
+## Round S57 — the second pass: the enumeration ceiling measured + the relay outage repaired (2026-12-21)
+
+**Charter (user):** push much harder on the discovery — "likely there's 10x
+more or possibly 100x more than these that we found". Plus: restore the GH
+repo with the new PAT, and make progress on the queues.
+
+**The honest answer to 10x-100x:** NOT in the vendor-domain slug namespaces.
+The addressable market across every vendor-domain ATS is ~150-200k tenants;
+the directory now holds **108,272 rows / 51,751 live boards / 1.62M jobs**
+(from 74,914 / 39,012 / 1.24M at S56 close — **+33,358 rows, +12,739 live
+boards, +368k jobs**). The remaining enumeration headroom is **2-4x on
+tenants**; the 10x is real in *jobs* (the enumerable market is ~5-6M
+postings) and in the **22,176 pending rows** the drain now classifies.
+
+**The four fronts, measured:**
+1. **The relay outage — repaired (production-critical).** The whole ~64-deploy
+   Netlify fleet answers "site not found" (per-deploy hosts are ephemeral):
+   every relay path was returning `wrapper-http404` silently. The
+   PRODUCTION site url still answers — **520KB inline** (the S54 32KB cap is
+   gone) — and to a DIFFERENT bearer. The repair: `_production_sites()`
+   derives the site url from every deploy url and appends it as a terminal
+   fallback; `relay_tokens()` pools both bearers and retries the same base on
+   a 401/403; the wrapper's own error string is surfaced (`wrapper:unauthorized`
+   was previously read as "no-results"). 5 pins, 20/20 green. **This also
+   restored the CC index + Wayback reachability** (TCP-refused from the
+   sandbox, fine through the relay).
+2. **Common Crawl = the yield engine, now 1.7x bigger and 1000x cheaper to
+   scan.** The seek harvester (`s57_cc_seek.py`) binary-searches the sorted
+   cluster.idx via Range requests (~14 small reads per platform instead of a
+   113MB download). **26 vendor-domain namespaces × 16 collections =
+   75,756 unique slugs** (S56: ~44k × 13 platforms). The SURT corrections
+   that produced the jumps: **personio `{slug}.jobs.personio.de` (128 →
+   5,348, 42x)**, jazzhr `applytojob.com`, trakstar `hire.trakstar.com`,
+   rippling/mokahr path forms, breezy is `.hr`. **The pair form
+   `tenant|wdN` (2,033 from one collection) resolves the workday instance at
+   harvest time.**
+3. **The probe contracts — the RA16 unlock.** 5 new contracts (personio,
+   teamtailor, jazzhr — the inactive-page → shell class, recruitee, pinpoint),
+   each mirroring its production adapter and **calibrated against real pool
+   slugs**. Measured live rates: **bamboohr 79% (8,452 live of 10,762)**,
+   smartrecruiters 97% (2,847), teamtailor 88% (2,300), recruitee 93%,
+   greenhouse ~70% (4,002), ashby 52% (3,066), personio 45% (2,035),
+   workable 31% live + 69% shell (2,177).
+4. **The decisive negatives:** **iCIMS 0 live of 6,891** (the whole CC pool is
+   NXDOMAIN — the platform is a dead end via crawl); workday ~5% live at the
+   429-throttled rate (measured, not seeded — the shape rule); sapsf/
+   successfactors zero in 16 collections; **breezy/talentadore/trakstar/
+   tribepad/pinpoint ~0 in every crawl** (CC misses small platforms entirely
+   — name-derivation is their only route); **lever 0 in the 2026 crawls** (the
+   4,821 union is all 2025 — a real coverage artifact).
+
+**Two bugs found and fixed this round:**
+- **The re-seed data loss:** `INSERT OR IGNORE` + a resurrection UPDATE that
+  only covered dead/error silently DROPPED the verified counts whenever a
+  slug had already landed as pending — the first re-seed reported "0 new" for
+  every platform and the DB did not move. The UPDATE now upgrades pending and
+  fills an empty live count (2 pins).
+- **The RA16 shape hazard:** workday HAS a probe contract, so the law would
+  have let its pool seed — but the pool is BARE tenants while `probe_workday`
+  needs a triple. Seeding them would dead-classify live boards. The export
+  carries an explicit SHAPE rule; workday is held out.
+
+**The S57 open queue:**
+1. The 22,176 pending rows (the drain classifies them; dispatched at close).
+2. The remaining verification queue (lever 4,821 / taleo 478 / jazzhr 2,374 /
+   rippling 2,361 / recruitee 2,806 / pinpoint 373 / trakstar 469 / isolved
+   157) — `s57_verify_pools.py` per platform is the whole task.
+3. The workday triple lane (the site resolution needs a rate-limit-aware
+   pass; ~5% live at the throttled rate).
+4. The name-derivation full run — the only route for the platforms CC misses.
+5. The 12 older CC collections never scanned (2016-2024) — the seek harvester
+   makes them ~3 min each.
+6. The relay's own redeploy (`api.netlify.com` is unreachable from the
+   sandbox; `s49_fleet_redeploy.py` from a runner egress).
+7. The S55 queue's post-credit-reset round (the firecrawl window is open) —
+   still untouched; all discovery this round was keyless.
