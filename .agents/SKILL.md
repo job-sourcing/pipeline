@@ -1091,3 +1091,48 @@ They are all committed; do not let them drift.
    "bit-identical" pin does NOT protect a live data defect — the
    audit's correctness axis re-opens closed seams, and the fix lands
    with the twin's semantics (never a new invention).
+
+## A19. The S56 session laws — the tenant-discovery doctrine (2026-12-21 — generalized, forward-worthy)
+
+1. **The CC S3-direct law:** index.commoncrawl.org is TCP-refused
+   from the sandbox egress — NEVER conclude "CC unreachable". The
+   route: `data.commoncrawl.org/cc-index/collections/{col}/indexes/
+   cluster.idx` (grep/bisect the SORTED SURT keys — subdomain-tenant
+   platforms grep the label prefix; the SURT form reverses labels,
+   e.g. boards.greenhouse.io → `io,greenhouse,boards)`), then
+   Range-GET the covering cdx slices (`bytes=offset-len`), then
+   gunzip the multi-member slice chain (`zlib.decompressobj(16+MAX_
+   WBITS)` + unused_data chaining). Collections exist at sparse IDs —
+   probe cluster.idx with HEAD to enumerate (2026-51/47/43/39 +
+   2025-51/47/43/33 held ~13 platforms' worth of ranges).
+2. **The crawl-paths-not-hosts law:** for tenant discovery the URL
+   PATH is the enumeration, the bare subdomain is not — Taleo's
+   careersection names (`uiowa|2b`, `chicago|103`) are UNGUESSABLE
+   and only appear as crawl paths. Host-only extraction undercounts;
+   the pair (tenant, section) extraction found 535 pairs where the
+   host-guess probe found redirect shells.
+3. **The census-as-probe pattern + its truncation trap:** a public
+   full-tenant feed (Workable's XML) IS the enumeration and the
+   liveness evidence — but a census is a SNAPSHOT: absence from a
+   truncated census is NEVER 'dead' (classify 'shell' — the
+   re-check class), and the feeder/reader shape must be PINNED (the
+   list-vs-dict mismatch crashed the probe on re-run). Name-keyed
+   slugs need normalization-tolerant lookup (display names vs
+   slug-ized pools) + a hostname-safety guard wherever a board_url
+   template exists.
+4. **The probe-gated seeding law (RA16 extended):** NEVER seed a
+   pending pool for an ATS the PROBES registry can't classify — a
+   probe-less row is dead-on-arrival (the review's mass-kill finding:
+   personio/ultipro/workday-bare/workable-subdomain pools would have
+   died evidence-free). The pool-probe pin
+   (test_s56_pool_probe_pin) enforces it.
+5. **The fixed-date time-bomb fixture class:** any test fixture with
+   a HARDCODED date has a fuse — the 60-day staleness cutoffs cross
+   them as calendar time passes (6 org tests were green Dec-17, red
+   Dec-21 with ZERO code change). Fixtures go relative (`_ago(n)`),
+   and staleness-TESTS keep their own dynamic reference stamp
+   (`_ref_now()`), never a mixed fixed/relative pair.
+6. **The wildcard-cert CT reality:** crt.sh-style CT-log discovery
+   is dead for vendor-hosted board platforms (one wildcard hides all
+   tenants; the subdomain queries return the vendor's own infra).
+   CT logs only help for individually-certed vanity domains.

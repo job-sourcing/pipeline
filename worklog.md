@@ -5060,3 +5060,41 @@ superseded by the per-class matrix in AUDIT-S55.md §B.4.
 "project not found" owner item since S52 was the AUTH FORM, not the
 project — `https://oauth2:GLPAT@gitlab.com/...` pushes clean; HEAD
 verified 7808ac10). The /home/sync tarball is jsr-repo-s55close.tar.gz.
+
+## S56 (2026-12-21) — Scenario 2: the exhaustive tenant-discovery round
+
+- Context restored from /home/sync + the public org clone (the GH PAT
+  died — 401 on /user for both known forms; the private GH repo is
+  unreachable). The repo rebuilt: S55 tarball overlaid on the org
+  runtime HEAD (2b4745b); the new GitLab mirror
+  (ansgareutychisC/job-sourcing-research) created + pushed (orphan
+  snapshot baseline + the s56 living branch; WAF retries needed).
+- The CC front: index.commoncrawl.org TCP-refused → the S3-direct
+  route (cluster.idx + Range-GET cdx slices) — 8 collections × 13
+  platforms; the union yields GH 9,438 / ashby 6,600 / lever 3,997 /
+  jobvite 3,745 / icims 5,923 / bamboohr 9,553 / workday 3,528 /
+  taleo 366 tenants + the taleo (tenant, section) pairs from crawl
+  PATHS (535 pairs — unguessable sections like uiowa|2b).
+- The live-verification gate (s56_verify_discovered.py): GH +1,363
+  live (39,459 jobs), ashby +1,031, lever +61, taleo 380 pairs live
+  (encompasshealth 1,864 jobs top). Jobvite: 1 live / 2,505 dead of
+  3,099 (end-of-life platform).
+- Workable: the public XML feed = the complete tenant census — 4,887
+  companies / 153,040 postings (fetch truncated at 747MB; census
+  covers the complete prefix). The JSON API rate-limits hard (429
+  after ~1,160 pages at limit=20).
+- crt.sh: measured dead for this family (vendor wildcard certs hide
+  tenants; the per-domain queries return infra subdomains). SERP
+  site:: no yield from the sandbox tooling. Name derivation from the
+  LCA backbone: 4.5% live-hit rate at 8 probes/s (1,794+ hits at 41%
+  of the full run).
+- The integration: seed_s56() + probe_jobvite/probe_taleo/
+  probe_workable + the s56 seed files; DB at 74,914 rows (+14,478).
+  The review round (fresh-context subagent) caught: the probe-less
+  pending pools would mass-dead ~1,600 rows (dropped — RA16 law
+  extended); probe_workable census lookup hardened
+  (normalization-tolerant + missing→shell); the workable board_url
+  hostname guard; taleo comma counts; the shell refresh class +
+  drain telemetry + needs_work mirror; the feeder/reader shape
+  unified. Suite 2,765 green (19+7 new pins; the 6 time-bomb tests
+  rebased; the nio-usa alias fix).

@@ -2540,3 +2540,73 @@ Live verification: pm sweep run 67 dispatched on the new code.
    GitLab mirror, the M1 quarantine re-probe, the error-kind taxonomy.
 4. The Saturday 12:20Z fc_relay slot (Dec 19): verify the jooble
    detail-page class drains more with the S54 shrink ladder.
+
+## Round S56 — Scenario 2: the exhaustive ATS tenant-discovery round (2026-12-21)
+
+**Charter (user):** push hard on ATS-maxxing Scenario 2 — "the key is
+discovering the SLUG of a given tenant, and then we can get all the
+jobs (since the adapter for ATS is free lunch)" — across the four
+named fronts (seed datasets, Common Crawl, CT logs, name derivation)
+plus the S50-era gap platforms (jobvite/taleo/SF/UKG).
+
+**The environment shift that shapes the round:** the GH PAT died
+(rotated post-Dec-17; both forms 401 on /user). Restored via the S55
+tarball + the PUBLIC org repo (HEAD 2b4745b — lanes alive); built the
+NEW GitLab mirror (ansgareutychisC/job-sourcing-research — orphan
+snapshot baseline on main + the living s56 branch) as the backup
+channel. **Org push is PAT-gated: the GHA drain sees the new seeds
+only after the user re-mints the PAT.**
+
+**The discovery verdicts (AUDIT-S56.md, audit/s56_discovery_audit/):**
+- **Common Crawl = THE yield engine.** index.commoncrawl.org is
+  TCP-refused from the sandbox; the S3-direct route (cluster.idx +
+  Range-GET cdx slices on data.commoncrawl.org) is the doctrine. 8
+  collections × 13 platforms: **GH +1,363 verified-live new boards
+  (39,459 jobs), Ashby +1,031 (15,727), Lever +61; 535 taleo
+  (tenant, section) PAIRS from the crawl paths → 380 live (the
+  lesson: crawl PATHS, not hosts — careersection sections are
+  unguessable).**
+- **Workable = the complete census.** The public XML feed
+  (workable.com/boards/workable.xml) IS the enumeration: **4,887
+  companies / 153,040 postings** (S51's RB7 promise, delivered via the
+  feed instead of the rate-limited JSON API).
+- **crt.sh = dead-by-wildcard (measured):** the providers' wildcard
+  certs hide tenants; the queries return vendor infra.
+- **Name derivation = live long-tail catcher:** LCA backbone (59,649
+  employers) → candidate slugs → keyless APIs at 8/s: **4.5% live-hit
+  rate** (1,794+ hits at 41% of the full run).
+- **Jobvite = 96% dead (1 live of 3,099). SF/sapsf = zero
+  vendor-domain boards in 8 crawls (the Career-Site-Builder migration
+  moved tenants to customer domains). SERP site: = no yield (the
+  sandbox tooling returns nothing for site: queries).**
+
+**The integration:** seed_s56() + 3 new probe contracts (jobvite
+invalid-redirect marker, taleo pair form, workable feed-census read) +
+the s56 seed files. DB: **74,914 rows (+14,478)** — gh live 6,340 /
+ashby 3,342 / lever 1,833 / workable 4,887 / taleo 380 / + 6,756
+pending + 194 resurrections.
+
+**The review hardening (the subagent audit caught real bugs):** the
+probe-less pending pools (personio/ultipro/workday-bare/workable-sub)
+would have mass-dead ~1,600 rows on the first drain leg — dropped
+(the RA16 law extended); probe_workable normalization-tolerant +
+missing→shell (census absence ≠ departure); the workable board_url
+hostname guard; taleo comma-safe counts; shell joins the refresh:dead
+class + drain telemetry; feeder/reader shape unified. **Suite: 2,765
+green** (incl. the 6 time-bomb org tests rebased to _ago() — fixed
+Oct dates crossed the 60-day staleness cutoff between Dec-17 and
+Dec-21 — and the nio-usa companyKey alias fix for the s38 live
+census).
+
+**The S56 open queue:**
+1. **The org push (PAT-gated)** — user re-mints the GH PAT → push →
+   dispatch ats-drain → the first leg classifies the 6,756 pending.
+2. The derivation full run (rerun if not harvested at close; seed=42
+   deterministic) → a 4th seed file; then the lever/ashby variants.
+3. The workable feed re-fetch (the ~120MB tail; the census covers the
+   747MB prefix) + the JSON-API handle pagination (429-limited).
+4. The S55 queue's post-credit-reset round (Dec 22-30 firecrawl
+   window) — UNTOUCHED this round by design (all discovery was
+   keyless; the queue stands).
+5. The workday wdN-resolution lane (the 555 CC tenants held out) +
+   the personio/ultipro probe contracts before their pools seed.
