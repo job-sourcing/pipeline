@@ -51,6 +51,10 @@ PLATFORMS = [
     ("bamboohr", [("com,bamboohr,", "sub")]),
     ("icims", [("com,icims,", "sub")]),
     ("workday", [("com,myworkdayjobs,", "sub-wd")]),
+    # the PAIR form: 'tenant|wdN' — the instance is IN the crawl, which is
+    # the whole wdN-resolution problem solved at harvest time (the bare
+    # tenant needs 12 guesses; the pair needs one request)
+    ("workday_pair", [("com,myworkdayjobs,", "sub-wd-pair")]),
     ("ultipro", [("com,ultipro,", "sub"), ("com,ukghc,", "sub")]),
     ("taleo", [("net,taleo,", "sub")]),
     ("sapsf", [("com,sapsf,", "sub")]),
@@ -256,6 +260,16 @@ def gunzip_members(blob: bytes) -> list[bytes]:
 def slug_of(urlkey: str, mode: str) -> str | None:
     host, _, path = urlkey.partition(")")
     labels = host.split(",")
+    if mode == "sub-wd-pair":
+        rest = labels[2:]
+        if not rest:
+            return None
+        cand = rest[-1].strip()
+        if re.fullmatch(r"wd\d+", cand) or cand in INFRA:
+            return None
+        # the instance label(s) precede the tenant: com,myworkdayjobs,wd3,tenant)
+        inst = next((x for x in rest[:-1] if re.fullmatch(r"wd\d+", x)), "")
+        return f"{cand}|{inst}" if inst else None
     if mode == "sub-wd":
         rest = labels[2:]
         if not rest:

@@ -38,8 +38,18 @@ def main() -> int:
         if ats not in B.PROBES:
             dropped.append(ats)          # the RA16 law
             continue
-        vpath = os.path.join(VER, f"{ats}.json")
-        v = json.load(open(vpath)) if os.path.exists(vpath) else {}
+        # merge BOTH verification passes: {ats}.json (the 4-collection
+        # calibration pass) and full_{ats}.json (the full-union pass) —
+        # a slug verified live in either is live (idempotent: the union
+        # of the dicts, later values win on count)
+        v = {}
+        for name in (f"{ats}.json", f"full_{ats}.json"):
+            vpath = os.path.join(VER, name)
+            if os.path.exists(vpath):
+                try:
+                    v.update(json.load(open(vpath)) or {})
+                except (OSError, json.JSONDecodeError):
+                    pass
         if v:
             verified[ats] = v
         left = [s for s in slugs if s not in v]
