@@ -1211,3 +1211,51 @@ They are all committed; do not let them drift.
    ~70% / ashby 52% / personio 45% / workable 31% live + 69% shell /
    icims 0%). A pool's size is a hypothesis; the live rate is the
    finding.
+
+## A21. The S58 session laws — the runner doctrine + the discovery-evidence rules (2026-12-21 — generalized, forward-worthy)
+
+1. **Audit the runner before building one:** the question "is something
+   already grinding this queue?" is answered by `git log` on the runtime
+   repo (lane checkpoint commits), not by assumption. In this project GHA
+   was already the continuous runner and had cleared the whole pending
+   queue; what had NO runner was the *expansion* work. A runner audit has
+   three parts: what runs on cron, what its caps are (and whether they are
+   relics of an earlier scarcity), and what work only ever ran in-session.
+2. **The relic-cap law:** a self-imposed budget from a scarcity era
+   (8 legs/day × 80 min, set when the repo was private and minutes were
+   scarce) silently throttles a lane long after the scarcity ends. Public
+   repo = free minutes. Before raising a cap, find the REAL constraint
+   (the drain commits the DB → concurrency must stay 1; the cap was never
+   the bottleneck).
+3. **The Netlify build-as-compute doctrine (measured):** a Netlify BUILD is
+   real free compute (15 min free, unmetered only as a deploy PREVIEW —
+   never build the production branch; set `allowed_branches` to the
+   non-production branch and verify a push to main triggers nothing). To
+   connect a repo headlessly you need a **read-only deploy key** (the GitHub
+   App is not installable without the OAuth flow; the clone otherwise fails
+   on "host key verification"). Two hard walls: **Blobs are not available in
+   the build runtime** and **env vars cannot be set headlessly** (403 on
+   shared vars, 404 on the site endpoint) — so a STATEFUL loop is not
+   achievable. The build's own `dist/status.json` is the log channel (the
+   build-log API is 404 for a PAT). Verdict: Netlify = a stateless probe
+   executor / second egress; GHA = the scheduler and the stateful grinder.
+4. **The discovery-evidence rules (each a real phantom-tenant bug):**
+   (a) **A 200 + `totalFound: 0` is NOT a hit** — SmartRecruiters returns
+   that for ANY slug. A discovery hit needs `jobs >= 1`; tally zero-job
+   answers separately. (b) **Wildcard-DNS providers serve DEMO feeds for
+   unknown slugs** — Personio's answers "General Application" + Lorem ipsum
+   (3 positions, no `<subcompany>`); `amazon` and `google` both "live" on
+   it. Reject known demo bodies. (c) The crawl-discovered pool and the
+   derivation pool need DIFFERENT evidence strength: a crawl-discovered slug
+   is a real URL (the DB pool was clean, 0/40), while derivation probes
+   arbitrary candidates against wildcard DNS.
+5. **The counter-reset law:** any cumulative counter fed from a chunk-local
+   accumulator must reset that accumulator after folding it in, or every
+   checkpoint re-adds it (a state that reported 88 hits for a 13-hit list).
+   Rule: when a state file's totals disagree with its own payload list,
+   suspect the fold.
+6. **The silent-no-op patch hazard:** `str.replace` in a patch script
+   silently does nothing when the target text does not match — a storage
+   refactor "applied" this way never reached the file. For any patch that
+   matters, verify with a grep for the NEW symbol afterwards, or rewrite
+   the whole file.

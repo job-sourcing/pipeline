@@ -14,15 +14,16 @@
 > | The discovery map | **`audit/s57_discovery_audit/AUDIT-S57.md`** + `.agents/kb/domain-enumeration-ceiling.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2026-12-21, S57 close):** the second-pass discovery
-> round — the relay outage repaired (the whole Netlify fleet was dead;
-> the production site url + a second bearer revived it), the CC seek
-> harvester built (binary search over the sorted cluster.idx — 26
-> platforms × 16 collections = 75,756 slugs), 5 new probe contracts
-> (personio/teamtailor/jazzhr/recruitee/pinpoint), **seed_s57() live**:
-> the directory is at **108,272 rows / 51,751 live boards / 1.62M jobs**
-> (from 74,914 / 39,012 / 1.24M). Suite **2,801 green**. AUDIT-S57.md has
-> the measured live rates and the enumeration ceiling.
+> **State one-liner (2026-12-21, S58 close):** the runner audit + the
+> two-pool grinder — the drain had already cleared all 22,176 pending rows
+> (**pending 0, live 57,220, jobs 1,639,218**); the slug-expansion work got
+> the runner it never had (`strbtwc/jsr-grinder` — a GHA cron grinding the
+> LCA derivation queue, 10,383 probes → 13 hits → 8 new live boards on its
+> first chunk; `slug-harvest.yml` — one older CC collection per run, pools
+> committed). The Netlify front was measured: build-as-compute works but is
+> stateless-only (blobs unavailable in the build runtime, env vars not
+> settable headlessly). **e2e validated: 0.0% drift on 45 re-probed live
+> rows**; the export snapshot matches the DB exactly. AUDIT-S58.md.
 
 **⚠️ READ FIRST — the credentials/backup situation:**
 - **The GH PAT is LIVE** (re-minted by the user this session). It lives in
@@ -35,28 +36,31 @@
   cannot be redeployed from here — that needs a runner egress.
 
 **Pending live items (check FIRST):**
-(a) **The drain on the 22,176 pending rows** — dispatched at close; the
-    6,891 icims rows will dead-classify (measured NXDOMAIN), 7,873
-    workable shells, and jazzhr/rippling/mokahr/pinpoint/taleo are
-    unverified. `scripts/gha_drain.py --counts` for the read-only gate.
-(b) **The remaining verification queue** — `python3 scripts/s57_verify_pools.py
-    --ats {lever,taleo,jazzhr,rippling,recruitee,pinpoint,trakstar,isolved}
-    --pools /tmp/s57/seek/UNION.json --out /tmp/s57/verify/full_$p.json`
-    (the UNION.json is ephemeral — re-harvest with
-    `scripts/s57_harvest_bg.sh` if /tmp is gone; ~3 min/collection).
-(c) **The S55 post-credit-reset round** (the firecrawl window is OPEN) —
-    the CareerBuilder adapter + Monster/SimplyHired probes. Untouched two
-    rounds running; the discovery work was keyless by design.
-(d) The state/local job-bank class (CalCareers + NYC as `custom:` board
-    watches) — still standing from S55.
+(a) **The two new lanes run with no session** — `jsr-grinder` (cron every
+    20 min; state+hits on its `grind` branch) and `slug-harvest` (one older
+    CC collection per run; pools in `ingest/data/ats_seed/cc_pools/`).
+    Harvest the grinder's hits with `python3 scripts/s58_harvest_grinder.py`
+    (idempotent: live+counted, resurrects dead/error/pending).
+(b) **Verify + seed the older-collection pools** as they land — the s57
+    verify → `seed_s57` pass over `cc_pools/seek_*.json` (84 collections
+    hold the long tail; the pools need verification before they seed).
+(c) **Raise the drain's leg cap** (8/day, a relic of the private-repo
+    minute era) — the minutes are free on a public repo; the DB-write race
+    is the real constraint, so concurrency stays 1.
+(d) **The workday triple lane** — the pair form `tenant|wdN` resolves the
+    instance (2,033/collection) and `site == tenant` works for a subset
+    (live-measured `aalto|wd3` → 38 jobs); the 429 throttle is the blocker.
+(e) The S55 post-credit-reset round (CareerBuilder + Monster/SimplyHired)
+    and the state/local job-bank class — still standing.
 
 ## 1. State of the world
 
 | Repo | Role | HEAD |
 |------|------|------|
-| **job-sourcing/pipeline** (org, PUBLIC) | THE source-of-truth + the GHA runtime | `f6cd93f` (S57-E) |
+| **job-sourcing/pipeline** (org, PUBLIC) | THE source-of-truth + the GHA runtime | `d927535` (S58) |
 | **GitLab ansgareutychisC/job-sourcing-research** | redundant backup | current at the S57-B snapshot; re-push after the last commit |
 | **strbtwc/job-explorer** (private) | THE UI | auto-shipped by mirror-ship (org-side, alive) |
+| **strbtwc/jsr-grinder** (public) | the long-tail derivation runner (GHA cron + Netlify stateless pool) | its own `grind` branch |
 
 **First files to read in a fresh session:** this file → `PLAN.md` (S57
 entry at the bottom) → `worklog.md` bottom-up → `.agents/SKILL.md` (§A20
@@ -93,7 +97,21 @@ git push gitlab gl-s57:main        # retry on WAF 403 (~1/3 block rate)
 **Never trust a push loop's grep** — "main -> s57" can match a REJECTION
 line. Verify with `git ls-remote gitlab refs/heads/main`.
 
-## 3. The S57 invariants (new pins — respect these)
+## 3. The S58 invariants (the newest — respect these)
+
+1. **The relic-cap law (§A21.2):** a self-imposed budget from a scarcity
+   era throttles long after the scarcity ends — find the REAL constraint
+   before raising it (the drain commits the DB → concurrency stays 1).
+2. **The Netlify doctrine (§A21.3):** build-as-compute = a stateless probe
+   executor only (blobs unavailable in the build runtime, env vars not
+   settable headlessly). GHA is the scheduler and the stateful grinder.
+3. **The discovery-evidence rules (§A21.4):** a 200+`totalFound:0` is NOT
+   a hit; wildcard-DNS demo feeds (Personio's Lorem ipsum) are rejected;
+   crawl-discovered pools and derivation pools need different evidence.
+4. **The counter-reset law (§A21.5):** reset chunk-local accumulators after
+   folding them into a cumulative state, or every checkpoint re-adds them.
+
+## 4. The S57 invariants (unchanged)
 
 1. **The seek law (§A20.1):** a sorted plain-text index on object storage is
    a searchable database — binary-search it with Range reads. Broad scan →
@@ -113,7 +131,7 @@ line. Verify with `git ls-remote gitlab refs/heads/main`.
    law, the crawl-paths-not-hosts law, the census-as-probe pattern, the
    probe-gated seeding law, the fixed-date time-bomb class).
 
-## 4. Next session's first moves
+## 5. Next session's first moves
 
 1. The pending live items (a)-(c); the drain first (it is already running).
 2. The S57 queue in PLAN's tail: the remaining verification queue, the

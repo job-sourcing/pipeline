@@ -5150,3 +5150,41 @@ the export, 31 pins in test_s57_discovery.py, 5 in the relay tests. **Suite
 `kb/domain-enumeration-ceiling.md` (the per-platform discovery map) +
 HANDOFF rewritten. Org at `f6cd93f`; GitLab backup pushed via the
 snapshot-squash form (verified `6105146..d301166`).
+
+## S58 — the runner audit + the two-pool grinder + the e2e validation (2026-12-21)
+
+**Bootstrap:** fresh sandbox; restored from the S57 tarball; PAT live; org
+fast-forwarded 24 commits (the GHA lanes had run: 4 drain legs, 18
+board-watch, jd-refetch, csv-export).
+
+**The runner audit:** GHA was already the continuous runner and had cleared
+all 22,176 pending rows (pending 0, live 57,220). The slug-expansion work
+had NO runner — fixed with two lanes: `strbtwc/jsr-grinder` (a GHA cron
+grinding the LCA derivation queue in 12-min chunks, state+hits committed to
+its grind branch) and `slug-harvest.yml` (one older CC collection per run,
+pools committed). Both ran and delivered on the first dispatch.
+
+**The Netlify attempt:** created the site, connected it through a read-only
+deploy key (the GitHub App is not installed headlessly — the clone failed on
+"host key verification" until the deploy key was added), set the GHA secrets,
+triggered builds. Measured: builds run and the published `dist/status.json`
+is a readable log channel, but **blobs are unavailable in the build
+runtime** and **env vars cannot be set headlessly** (403 shared / 404 site) —
+so a stateful loop is impossible there. The site stays as a stateless probe
+executor; GHA is the scheduler.
+
+**The e2e validation:** `s58_e2e_audit.py` — 45 re-probed live rows, 0.0%
+drift, all still live; count deltas mean −0. The export snapshot matches the
+DB exactly (57,220 boards / 1,639,218 jobs, exported 18:11 from the runner).
+
+**Three evidence bugs found and fixed:** (1) a 200 + `totalFound: 0` is not
+a hit — SmartRecruiters answers that for ANY slug; (2) Personio's wildcard
+DNS serves a DEMO feed (Lorem ipsum, 3 positions, no subcompany) for unknown
+slugs — rejected, and the crawl-discovered DB pool is clean (0/40 sampled);
+(3) the grinder's checkpoint counters double-counted (88 reported for a
+13-hit list).
+
+**Shipped:** the grinder repo + worker, `slug-harvest.yml`,
+`s58_harvest_grinder.py`, `s58_e2e_audit.py`, `s58_older_collections.sh`,
+AUDIT-S58.md. The first grind chunk (10,383 probes) and the first harvest
+(8 new live boards) landed.

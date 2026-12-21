@@ -2687,3 +2687,52 @@ postings) and in the **22,176 pending rows** the drain now classifies.
    sandbox; `s49_fleet_redeploy.py` from a runner egress).
 7. The S55 queue's post-credit-reset round (the firecrawl window is open) —
    still untouched; all discovery this round was keyless.
+
+## Round S58 — the runner audit + the two-pool grinder + the e2e validation (2026-12-21)
+
+**Charter (user):** push the 4x slug headroom (slug is the gate; jobs are a
+separate dimension); check whether a runner is already grinding continuously
+and if not set one up (Netlify build-as-compute offered with a fresh PAT);
+fully audit/validate the pipeline e2e.
+
+**The runner audit (the answer, measured):** GHA **was already** the
+continuous runner — 4 ats-drain legs + 18 board-watch + 2 jd-refetch
+checkpoints in a day, and it **cleared all 22,176 pending rows** (pending 0,
+live 57,220, jobs 1,639,218). Its 8-leg/day cap is a relic of the
+private-repo minute era and is raisable (public repo = free minutes; the
+DB-write race is the real constraint, so concurrency stays 1).
+
+**What had NO runner: the slug-expansion work.** Two lanes added:
+1. **`strbtwc/jsr-grinder`** — a GHA cron (every 20 min) grinding the LCA
+   derivation queue in 12-min chunks; state+hits committed to its `grind`
+   branch; `scripts/s58_harvest_grinder.py` pulls hits into the org
+   directory. First chunk: 10,383 probes → 13 real hits → 8 new live boards.
+2. **`slug-harvest.yml`** (org) — the older-collection front as a lane: one
+   CC collection per run, resumable, pools to
+   `ingest/data/ats_seed/cc_pools/`. First run committed a pool
+   (`seek_CC-MAIN-2024-10.json`); **84 live 2016-2024 collections** hold the
+   long-tail slugs the 2026 crawls never saw.
+
+**The Netlify front, honestly:** build-as-compute works (site connected via
+a **read-only deploy key** — no GitHub credential in Netlify; builds run;
+`dist/status.json` is a readable log channel) but **blobs are unavailable in
+the build runtime** and **env vars cannot be set headlessly** (403 shared /
+404 site), so a stateful loop is impossible there. The site stays wired as a
+**stateless probe executor** (a second egress). GHA is the scheduler.
+
+**The e2e validation:** 45 re-probed live rows → **0.0% drift** (all still
+live; count deltas mean −0). The export snapshot matches the DB exactly
+(57,220 boards / 1,639,218 jobs). Three evidence bugs found: a 200+
+`totalFound:0` is not a hit (SmartRecruiters answers that for ANY slug);
+Personio's wildcard DNS serves a DEMO feed (Lorem ipsum) for unknown slugs
+(the crawl-discovered DB pool is clean — 0/40); the grinder's checkpoint
+counters double-counted.
+
+**The S58 open queue:**
+1. Raise the drain's leg cap (measure the DB-write race first).
+2. The workday triple lane (the pair form resolves the instance; the 429
+   throttle is the blocker — the drain's cadence is the right place).
+3. Verify + seed the older-collection pools now landing in `cc_pools/`.
+4. A harvest lane (cron) following the grind so hits land with no session.
+5. The relay's own redeploy (api.netlify.com is reachable from the sandbox
+   again; the live route is the production site url + a second bearer).
