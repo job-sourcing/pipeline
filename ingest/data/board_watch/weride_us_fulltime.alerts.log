@@ -79,3 +79,6 @@ board-watch weride_us_fulltime UNREACHABLE: list fetch network-failed (undeclare
 board-watch weride_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
 (2026-12-14T02:11:29)
 
+board-watch weride_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-21T20:00:27)
+
