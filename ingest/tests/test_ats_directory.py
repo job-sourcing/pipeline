@@ -551,12 +551,38 @@ class TestS56DiscoveryProbes:
         assert batd.probe_workable("Tech Firefly") == \
             ("live", 3, "Tech Firefly")
 
-    def test_workable_missing_company_is_dead(self, monkeypatch, tmp_path):
+    def test_workable_missing_company_is_shell_not_dead(self, monkeypatch,
+                                                       tmp_path):
+        # [S56r] absence-from-census is NOT departure evidence (the
+        # census re-runs; the feed fetch can truncate) — re-check class
         s56 = tmp_path / "s56"
         s56.mkdir()
         (s56 / "workable_feed.json").write_text('{"A": 1}')
         monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
-        assert batd.probe_workable("Departed Co")[0] == "dead"
+        assert batd.probe_workable("Departed Co")[0] == "shell"
+
+    def test_workable_lookup_is_normalization_tolerant(self, monkeypatch,
+                                                        tmp_path):
+        # [S56r] 'blueground' must find 'Blueground' (the census keys
+        # are display names; the pending pools arrive slug-ized)
+        s56 = tmp_path / "s56"
+        s56.mkdir()
+        (s56 / "workable_feed.json").write_text('{"Blueground": 7}')
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        assert batd.probe_workable("blueground") == ("live", 7, "Blueground")
+
+    def test_workable_wrong_shape_file_is_error(self, monkeypatch, tmp_path):
+        s56 = tmp_path / "s56"
+        s56.mkdir()
+        (s56 / "workable_feed.json").write_text('[{"company": "A"}]')
+        monkeypatch.setattr(batd, "SEED_DIR", tmp_path)
+        assert batd.probe_workable("A")[0] == "error"
+
+    def test_taleo_count_is_comma_safe(self, monkeypatch):
+        body = "z" * 25000 + "Showing 1,864 jobs"
+        _patch_requests(monkeypatch, [_S56Resp(text=body)])
+        assert batd.probe_taleo("encompasshealth|ext_all") == \
+            ("live", 1864, "")
 
     def test_workable_missing_census_file_is_error(self, monkeypatch,
                                                    tmp_path):
@@ -659,3 +685,32 @@ class TestSeedS56:
                          "WHERE ats='greenhouse' AND slug='newboard'"
                          ).fetchone()
         assert row[0] == "live"
+
+
+class TestS56PoolProbePin:
+    """[S56r] the RA16 law for the s56 pools: NEVER seed an ATS the
+    PROBES registry can't classify — a probe-less pending row is a
+    dead-on-arrival row (the review's mass-kill finding)."""
+
+    def test_pending_pools_covered_by_probes(self, tmp_path):
+        import json as _json
+        pc = (_INGEST / "data" / "ats_seed" / "s56" /
+              "pending_cc.json")
+        if not pc.exists():
+            pytest.skip("pending pool file not shipped")
+        pools = _json.loads(pc.read_text())
+        missing = [a for a in pools if a not in batd.PROBES]
+        assert not missing, f"probe-less pools seeded: {missing}"
+
+    def test_verified_seed_platforms_covered_by_probes(self, tmp_path):
+        import json as _json
+        s56 = _INGEST / "data" / "ats_seed" / "s56"
+        for fname, ats in (("gh_cc_verified.json", "greenhouse"),
+                           ("lever_cc_verified.json", "lever"),
+                           ("ashby_cc_verified.json", "ashby"),
+                           ("taleo_verified.json", "taleo"),
+                           ("workable_feed.json", "workable")):
+            p = s56 / fname
+            if not p.exists():
+                continue
+            assert ats in batd.PROBES, f"{fname} seeds unprobed {ats}"

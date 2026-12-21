@@ -34,9 +34,16 @@ def main():
         'truncated': truncated,
     }
     print(json.dumps(out))
-    rows = [{'company': c, 'jobs': n} for c, n in companies.most_common()]
+    # [S56r] the READER contract (probe_workable/seed_s56) wants a
+    # DICT {company: jobs} — the list form crashed the probe on re-run
+    # (the feeder/reader shape mismatch the review caught). Keep the
+    # ranked list as the sibling artifact for eyeballing.
+    out_d = {c: n for c, n in companies.most_common()}
     with open(sys.argv[2], 'w') as f:
-        json.dump(rows, f, indent=1)
+        json.dump(out_d, f, indent=0)
+    with open(sys.argv[2] + '.list.json', 'w') as f:
+        json.dump([{'company': c, 'jobs': n}
+                   for c, n in companies.most_common()], f, indent=1)
 
 if __name__ == '__main__':
     main()

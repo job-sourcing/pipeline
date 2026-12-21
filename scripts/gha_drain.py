@@ -223,7 +223,7 @@ def needs_work_parts() -> dict[str, int]:
                 ).fetchone()[0],
                 "dead_stale": db.execute(
                     "SELECT COUNT(*) FROM directory"
-                    " WHERE status='dead'"
+                    " WHERE status IN ('dead','shell')"
                     " AND (last_probed_at IS NULL"
                     "      OR last_probed_at < ?)",
                     (_iso_cutoff(DEAD_REFRESH_DAYS),)
@@ -294,8 +294,11 @@ def stats_line() -> str:
         live_jobs = db.execute(
             "SELECT COALESCE(SUM(job_count),0) FROM directory"
             " WHERE status='live'").fetchone()[0]
+        # [S56] shell joins the vocabulary (boards that exist but
+        # render no countable jobs — the 95-day re-check class)
         return (f"live={rows.get('live', 0)} dead={rows.get('dead', 0)} "
                 f"error={rows.get('error', 0)} pending={rows.get('pending', 0)} "
+                f"shell={rows.get('shell', 0)} "
                 f"jobs_on_live_boards={live_jobs}")
     finally:
         db.close()

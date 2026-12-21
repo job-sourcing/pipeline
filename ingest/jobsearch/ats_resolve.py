@@ -143,6 +143,14 @@ def board_url(platform: str, slug: str) -> Optional[str]:
     if platform == "workday" and slug.count("|") >= 2:
         tenant, inst, site = slug.split("|", 2)
         return f"https://{tenant}.{inst}.myworkdayjobs.com/{site}"
+    # [S56r] workable slugs are company NAMES (the feed-census key) —
+    # 3,38x of them contain spaces/commas/'&' and are INVALID as the
+    # {slug}.workable.com host the template wants. Never emit garbage
+    # URLs into the snapshot: no hostname-safe slug -> no board_url.
+    if platform == "workable":
+        safe = re.fullmatch(r"[a-z0-9][a-z0-9-]*", (slug or "").lower())
+        if not safe:
+            return None
     template = _BOARD_URL.get(platform)
     return template.format(slug=slug) if template else None
 

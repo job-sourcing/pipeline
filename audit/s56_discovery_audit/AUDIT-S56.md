@@ -115,8 +115,15 @@ census covers the complete prefix; re-fetch for the tail is a rerun.
   live+counted+stamped (saving the drain the re-probe); dead rows
   resurrect (the S54 craigslist-refresh class); pending pools land
   pending (the drain classifies on cadence). The DB is at
-  **76,541 rows (+7,722 from 60,436)**: gh live 6,340 / ashby 3,342 /
-  lever 1,833 / workable 4,887+814 / taleo 380 / jobvite shells.
+  **74,914 rows (+14,478 from 60,436: 7,722 verified-live inserts +
+  194 dead→live resurrections + 6,756 pending)**: gh live 6,340 / ashby 3,342 / lever 1,833 /
+  workable 4,887 live / taleo 380 live. (Jobvite's 566 shells did NOT
+  ship as seed rows this round — the platform is 96% dead; the
+  contract + pins exist for a future census round. The workday/
+  personio/ultipro/workable-subdomain CC pools were DROPPED from the
+  pending file by the review's mass-kill finding — probe-less or
+  dialect-mismatched rows would have died evidence-free on the first
+  drain leg.)
 - **3 new probe contracts**: probe_jobvite (the invalid-redirect
   marker), probe_taleo (the pair form), probe_workable (the
   feed-census read). All pinned in test_ats_directory.py
@@ -142,7 +149,17 @@ census covers the complete prefix; re-fetch for the tail is a rerun.
 4. **The Workday 4,912 stale-error pool** re-probe (pre-existing; the
    drain's retry-errors pass).
 5. The ukghc/jobvite-era UKG modern forms + the Personio census —
-   low priority (personio: 117 CC candidates pending).
+   low priority (their CC pools are HELD OUT of the pending file
+   until probe contracts exist — the RA16 law).
+6. **The taleo alias-pair class** (healthsouth|encompasshealth both
+   host the same 1,864-job board post-rename) — the directory models
+   hostnames so both rows are legitimate; job-count SUMS across
+   aliases double-count (a stats-interpretation caveat, not a data
+   bug; the export dedup can collapse them later if needed).
+7. **The workable feed tail** — the census file re-fetch re-run (the
+   747MB prefix covered 4,887 companies; the ~120MB tail re-fetch is
+   a rerun of s56_workable_census.py — now writes the DICT form the
+   probe reads).
 
 ## E. The env/hygiene ledger
 
