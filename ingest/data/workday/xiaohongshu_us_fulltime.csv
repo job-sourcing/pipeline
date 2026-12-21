@@ -237,21 +237,6 @@ Nice to Have:
 3.有 Flutter/React Native 跨端经验，或参与过动态化框架建设
 4.有音视频、图像处理、端智能（On-device ML）方向的积累
 5.活跃的开源贡献或技术博客",3125,https://job.xiaohongshu.com/social/position/21358,,,,,,,no_match,,2026-09-24,,2026-12-21,,104,startDate,true,0,2026-12-15,,,,前端开发,2026-09-08,,false,,,,,,
-19223,应用开发工程师（交互原型与工程化验证）,Xiaohongshu,Xiaohongshu,,Posted 47 Days Ago,2026-08-08,135,北京市,5,北京市; 上海市; 深圳市; 美国; 杭州市,false,,United States,,0,"1. 将交互设想转成可运行原型 / 高保真 Demo（动效、手势、反馈、边界条件完整），必要时支持小流量验证甚至发布到应用市场中
-2. 端到端负责探索闭环：问题定义、假设拆解、原型实现、数据采集、评估设计与实验验证，输出清晰结论（继续/停止/转向）
-3. 与后端/算法等多角色协作，把探索方案在工程约束下落稳、落准，并完成可观测与回滚设计
-4. 参与并推动实验室工程路线图与关键架构决策：低成本验证、快速回滚、可观测、可复用
-
-1. 本科及以上（计算机/交互/设计技术相关优先），3 年以上交互工程 / 前端 / 客户端 / 后端 / 原型工程相关经验
-2. 语言不限（ Swift / Kotlin /Javascript 等）：至少一个方向有深度，并有大型项目的工程经验
-3. 扎实工程能力：能写出高性能、可维护代码，具备良好的抽象、架构与工程质量意识
-4. 跨技术栈学习迁移能力：能快速进入新栈/新领域，把方法论迁移到新问题上
-5. 有“从 0 到可验证”的完整交付经验：能把探索做成可运行的东西，并用数据/实验输出结论
-加分项：
-- 丰富的多团队协作经验：能推动跨角色对齐目标、推进落地，并清晰表达技术权衡
-- 智能体验方向经验（匹配任一即可）：多模态理解驱动 UI、对话式交互、创作辅助、推荐解释/可控性、内容结构化与可编辑体验
-- 3D / 空间交互相关经验：做过 3D UI、空间布局、手势/空间操作、3D 动效与渲染；熟悉 WebGL/Three.js、Unity/Unreal、SceneKit/RealityKit 等任一技术栈；或有 3D 资产管线/性能优化经验
-- 在 HCI/交互/AI 体验相关方向有公开影响力：论文、专利、开源项目或行业分享",735,https://job.xiaohongshu.com/social/position/19223,,,,,,,no_match,,2026-09-24,,2026-12-21,,135,startDate,true,0,,,,,客户端开发,2026-08-08,,false,,,,,,
 21500,Data Privacy Expert,Xiaohongshu,Xiaohongshu,,Posted 57 Days Ago,2026-07-29,145,美国,1,美国,false,,United States,,0,"1. Develop a comprehensive and iterative data privacy governance framework by gaining in-depth understanding of the Company's business operations and data lifecycle, and by incorporating external signals including applicable laws and regulations, regulatory requirements, and industry best practices.
 2. Collaborate closely with cross-functional teams across the organization to translate data privacy requirements into necessary policies, processes, solutions, technical infrastructure, and employee awareness initiatives, while proactively identifying compliance risks from a business perspective.
 3. Drive the implementation of the data privacy governance framework through dedicated initiatives and mechanisms, continuously elevating and sustaining the Company's overall data privacy posture.

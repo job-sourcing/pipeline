@@ -1,9 +1,9 @@
 {
  "label": "anthropic_us_fulltime",
  "rows": 553,
- "kept": 521,
- "new": 32,
- "ghosts_dropped": 15,
+ "kept": 550,
+ "new": 3,
+ "ghosts_dropped": 3,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,

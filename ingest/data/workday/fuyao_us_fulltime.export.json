@@ -1,9 +1,9 @@
 {
  "label": "fuyao_us_fulltime",
- "rows": 168,
- "kept": 162,
- "new": 6,
- "ghosts_dropped": 17,
+ "rows": 174,
+ "kept": 167,
+ "new": 7,
+ "ghosts_dropped": 1,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 1,
  "feed_excluded_state": 0,
- "state_rows": 169,
- "banded": 69,
+ "state_rows": 175,
+ "banded": 70,
  "lca_pools": 109,
  "snapshot": "2026-12-21"
 }

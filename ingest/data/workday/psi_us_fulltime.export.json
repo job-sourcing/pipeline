@@ -1,9 +1,9 @@
 {
  "label": "psi_us_fulltime",
  "rows": 42,
- "kept": 36,
- "new": 6,
- "ghosts_dropped": 5,
+ "kept": 42,
+ "new": 0,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,

@@ -2097,28 +2097,6 @@ Preferred Qualifications:
 - Experience with evaluation methodology: metric design, model-based judging, or annotation and statistical analysis, etc.
 - Familiarity with LLM post-training, reasoning and planning methods, or continual learning.
 - Experience with feedback-driven optimization loops, or with large-scale log and trace analysis.",3132,https://joinbytedance.com/search/7672391176102676741,,https://www.linkedin.com/jobs/view/4452443671,2026-09-09,25,among first 25,,matched,title,2026-09-19,2026-09-19T07:03:29,2026-12-21,,103,startDate+linkedin,true,0,,,,,R&D,2026-09-09,,true,,,,,,
-A180075,Software Engineer (AI Agent Security),bytedance,ByteDance,Full time,,,,San Jose,1,San Jose,false,,United States,,0,"About the Team
-The Security Engineering team at ByteDance builds and operates the core systems that protect one of the world's largest internet platforms and its global user community. We tackle challenges that span threat detection and response (TDR), infrastructure protection, and the emerging frontier of AI and LLM system security — all at the scale of TikTok and ByteDance. Our engineers combine deep systems-building expertise with strong security fundamentals to deliver high-impact, production-grade solutions in a fast-paced, globally distributed environment. If you thrive on ownership, love solving ambiguous problems, and want your work to safeguard products used by billions, this is the team.
-
-Responsibilities
-- Design and build innovative threat detection, prevention, and response (TDR) systems that protect large-scale platforms, critical infrastructure, and globally distributed endpoints.
-- Drive the security of LLM-based systems and AI agent architectures — identifying novel attack surfaces, developing defensive frameworks, and ensuring the safe deployment of AI-powered products at scale.
-- Own the end-to-end lifecycle of distributed security systems operating across global regions — from deployment and capacity planning through production reliability, observability, and continuous iteration at scale.
-- Partner closely with cross-functional global teams to turn vague problem statements and emerging threat patterns into clear product requirements, and ship high-impact security capabilities on aggressive timelines.
-
-Minimum Qualification(s)
-- Bachelor's degree or above in Computer Science, Computer Engineering, or related fields, with at least 3 years of hands-on software development experience.
-- Strong fundamentals in algorithms and data structures; proficiency in Go, Java, or Rust, with the ability to write clean, reliable, and production-ready code.
-- Strong back-end development skills, including experience with cloud-native infrastructure, networking, and building services that run reliably at scale.
-- Hands-on experience using AI-assisted and agentic development workflows to accelerate engineering velocity and quality, paired with a strong personal standard for building software quickly and well.
-- Proven ability to think critically, break down complex or ambiguous problems, and formulate clear, practical solutions in a timely manner.
-
-Preferred Qualification(s)
-- Experience designing and implementing threat detection and response (TDR) systems, including detection engineering, automated response pipelines, and integration with modern security architectures.
-- Familiarity with security challenges in LLM-based systems or AI agent architectures — such as prompt injection, model abuse, tool-use exploitation, or securing agentic workflows.
-- Hands-on experience with cloud-native infrastructure (e.g., Kubernetes, observability stacks), large-scale streaming/batch data pipelines, and building distributed systems that power real-time detection and prevention at scale.
-- Experience working in globally distributed teams and driving cross-functional projects end-to-end, from ambiguous problem definition through rollout and iteration.
-- Demonstrated ability to lead technical initiatives, mentor engineers, and influence security direction beyond your immediate team.",3327,https://joinbytedance.com/search/7631125736091535621,,https://www.linkedin.com/jobs/view/4449747479,2026-08-25,25,among first 25,,matched,title,2026-09-19,2026-09-19T06:48:21,2026-12-21,,118,startDate+linkedin,true,0,,,,,R&D,2026-08-25,,true,4,249300,252144,274741,subset,Security Software Engineer
 A30778C,Card Growth Strategy Product Manager - Global Payment,bytedance,ByteDance,Full time,,,,San Jose,1,San Jose,false,,United States,,0,"Team Introduction
 The Global Payment team of ByteDance provides payment solutions - including payment acquisitions, disbursements, transaction monitoring, payment method management, foreign exchange conversion, accounting, reconciliations, and so on to ensure that our users have a smooth and secure payment experience on ByteDance platforms including TikTok.
 We are seeking a results-driven marketing manager to own end-to-end growth, promotions, and loyalty strategy for our consumer digital card business. You will lead the design and execution of innovative online rewards, cashback, and incentive programs to drive card adoption, usage, and retention, drawing on best practices from leading banks and fintech players. You will own core KPIs including monthly active cards (MAC), total payment volume (TPV), and customer lifetime value.

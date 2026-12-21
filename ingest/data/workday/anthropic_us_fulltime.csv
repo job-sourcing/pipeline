@@ -3982,131 +3982,6 @@ PIP-266368,"IT Support Engineer, Executive Support",anthropic,Anthropic,,Posted 
 <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
 <h2><strong>Come work with us!</strong></h2>
 <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",10873,https://job-boards.greenhouse.io/anthropic/jobs/5391004008,,,,,,,no_match,,2026-09-19,,2026-12-21,,,,true,0,,,,,Applied AI,,,false,,,,,,
-267036,"Manufacturing Quality Engineer, Data Center Power & Cooling",anthropic,Anthropic,,Posted 36 Days Ago,,,"San Francisco, CA | New York City, NY",1,"San Francisco, CA | New York City, NY",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
-<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p> </p>
-<h2><strong>About the Role</strong></h2>
-<p>Anthropic is building and securing data center capacity at an unprecedented pace, and the power and cooling equipment that goes into those sites — switchgear, UPS, generators, transformers, busway, chillers, CDUs, air handlers, pumps and piping skids — is long-lead, high-value, and unforgiving of defects. A single nonconformance discovered at site can cost weeks of schedule.</p>
-<p>We're hiring a Manufacturing Quality Engineer to own quality at the source: inside our OEMs' and integrators' factories. You will qualify suppliers, define acceptance criteria, witness factory acceptance tests, drive corrective action to closure, and make sure equipment leaves the factory complete, conforming, documented, and ready to install. You are the person who catches the problem in Ohio before it becomes a problem in Texas.</p>
-<p>This is a hands-on individual-contributor role on the Compute DC Infrastructure team, partnering daily with Electrical and Mechanical Engineering, Strategic Sourcing, Construction, and Commissioning. It is not a supplier-relationship-management role and not a people-management role — the emphasis is technical quality engineering at manufacturing facilities.</p>
-<h2><strong>What You'll Do</strong></h2>
-<h3><strong>Supplier qualification and readiness</strong></h3>
-<ul>
-<li>
-<p>Lead quality qualification of new and existing suppliers of power and cooling equipment, including on-site process audits, capability assessments, and manufacturing readiness reviews (MRRs) ahead of production release.</p>
-</li>
-<li>
-<p>Translate Anthropic engineering specifications into supplier-facing quality requirements: inspection and test plans (ITPs), acceptance criteria, witness/hold points, and documentation deliverables.</p>
-</li>
-<li>
-<p>Partner with Strategic Sourcing to embed quality requirements, Supplier Quality Agreements, and FAT/documentation expectations into RFPs and contracts.</p>
-</li>
-</ul>
-<h3><strong>Factory acceptance and in-process quality</strong></h3>
-<ul>
-<li>
-<p>Plan, witness, and sign off factory acceptance tests (FATs) for electrical gear (switchgear, UPS, transformers, gensets, busway, PDUs) and mechanical systems (chillers, CDUs, CRAH/fan walls, dry coolers, pumps, piping skids), including functional, performance, and integrated-system testing.</p>
-</li>
-<li>
-<p>Conduct in-process and pre-shipment inspections at supplier facilities; verify build-to-print conformance, workmanship, labeling, and traceability.</p>
-</li>
-<li>
-<p>Review and approve supplier test reports, quality data packages, and turnover documentation; ensure equipment ships complete and installation-ready.</p>
-</li>
-</ul>
-<h3><strong>Nonconformance and corrective action</strong></h3>
-<ul>
-<li>
-<p>Own the nonconformance (NCR) and deviation process for factory-found issues; lead containment, disposition, and root-cause analysis using 8D, 5-Why, FMEA, and fault-tree methods.</p>
-</li>
-<li>
-<p>Drive supplier corrective and preventive actions (CAPA) to verified closure with measurable, sustained improvement.</p>
-</li>
-<li>
-<p>Investigate field-reported defects that trace back to manufacturing, and feed lessons learned into supplier requirements, ITPs, and future RFPs.</p>
-</li>
-</ul>
-<h3><strong>Metrics and continuous improvement</strong></h3>
-<ul>
-<li>
-<p>Define and track supplier quality KPIs — first-pass FAT yield, defect rate, NCR aging, on-time documentation, supplier scorecards — and report them in quarterly supplier business reviews.</p>
-</li>
-<li>
-<p>Apply SPC and statistical analysis to supplier process data to identify systemic risk before it reaches a FAT.</p>
-</li>
-<li>
-<p>Help build the quality framework for a rapidly scaling, multi-supplier, multi-region equipment pipeline — templates, checklists, audit standards, and the operating rhythm around them.</p>
-</li>
-</ul>
-<h2><strong>Who You Are</strong></h2>
-<ul>
-<li>
-<p>6–10+ years of quality engineering, manufacturing quality, or supplier quality experience in electrical or mechanical equipment manufacturing, mission-critical infrastructure, or a comparable regulated/high-consequence industry.</p>
-</li>
-<li>
-<p>Hands-on experience with at least one side of the data center equipment stack — medium/low-voltage switchgear, UPS, generators, transformers, busway, or chillers, CDUs, air handlers, pumps — and the curiosity to come up to speed fast on the other.</p>
-</li>
-<li>
-<p>Proven record planning and witnessing FATs and conducting supplier audits, with the judgment to know when to hold a shipment and when to accept with deviation.</p>
-</li>
-<li>
-<p>Deep fluency in structured problem-solving and quality tools: 8D, RCA, FMEA, SPC, control plans, PPAP or equivalent.</p>
-</li>
-<li>
-<p>Able to read electrical one-lines, P&IDs, and mechanical drawings and check a build against them.</p>
-</li>
-<li>
-<p>Strong technical writing — you produce ITPs, audit reports, and NCR packages that stand on their own.</p>
-</li>
-<li>
-<p>Comfortable operating with high autonomy and ambiguity, and communicating clearly to engineers, suppliers, and leadership.</p>
-</li>
-<li>
-<p>Bachelor's degree in Electrical, Mechanical, Manufacturing, or Industrial Engineering, or equivalent experience.</p>
-</li>
-</ul>
-<h2><strong>Nice to Have</strong></h2>
-<ul>
-<li>
-<p>Experience with hyperscale or AI data center equipment supply chains, or with OFCI (owner-furnished, contractor-installed) delivery models.</p>
-</li>
-<li>
-<p>Familiarity with liquid-cooling systems (CDUs, manifolds, quick disconnects) and the cleanliness, pressure, and leak-test regimes they require.</p>
-</li>
-<li>
-<p>Working knowledge of relevant standards: UL 891/1558/1778, IEEE C37, NEMA, AHRI 550/590, ASHRAE 90.4, ASME B31.x, ISO 9001 auditing.</p>
-</li>
-<li>
-<p>ASQ CQE/CQA, Six Sigma Green/Black Belt, or lead-auditor certification.</p>
-</li>
-<li>
-<p>Experience standing up a supplier quality function or QMS from a small base.</p>
-</li>
-<li>
-<p>Proficiency with QMS/ERP platforms and data tools (SQL, Power BI, or similar).</p>
-</li>
-</ul>
-<h2><strong>Logistics</strong></h2>
-<ul>
-<li>
-<p>Location: [San Francisco / hybrid — or remote US with hub access?]</p>
-</li>
-<li>
-<p>Travel: [40–60%] to supplier and integrator factories across the US and [internationally], with occasional visits to active construction sites.</p>
-</li>
-</ul>
-<p><br><br></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
-<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$320,000</span><span class=""divider"">—</span><span>$405,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
-<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
-<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
-<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
-<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
-<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
-<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
-<h2><strong>How we're different</strong></h2>
-<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
-<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
-<h2><strong>Come work with us!</strong></h2>
-<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",11605,https://job-boards.greenhouse.io/anthropic/jobs/5397596008,,https://www.linkedin.com/jobs/view/4456278131,2026-09-12,89,89 applicants,,matched,title,2026-09-19,2026-09-19T03:44:57,2026-12-21,,100,startDate+linkedin,true,0,,,,,Compute,2026-09-12,,false,,,,,,
 267746,"Marketing Analytics Lead, Enterprise Marketing",anthropic,Anthropic,,Posted 1 Days Ago,,,"San Francisco, CA | New York City, NY",1,"San Francisco, CA | New York City, NY",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
 <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
 <p>As a Marketing Analytics Lead at Anthropic, you will own how we measure marketing. You'll build and run a single measurement framework that shows how marketing activity turns into pipeline, revenue, and product usage, and you'll make that framework something marketers and executives actually use to make decisions. As our marketing programs grow across enterprise and product-led motions, your work will determine whether we invest in what works.</p>
@@ -19510,38 +19385,6 @@ REQ-26-L267347-02,"Security Risk & Compliance, SOX IT ",Anthropic,Anthropic,,Pos
 <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
 <h2><strong>Come work with us!</strong></h2>
 <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",12732,https://job-boards.greenhouse.io/anthropic/jobs/5477464008,,,,,,,not_checked,,2026-11-10,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
-REQ-26-1754-01,"Product Manager, Seller Experience ",Anthropic,Anthropic,,Posted 1 Days Ago,,,"San Francisco, CA | New York City, NY",1,"San Francisco, CA | New York City, NY",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
-<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
-<p>As a Product Manager in the Internal Products and Technologies organization, you'll own the experiences our sales teams use to configure, price, quote, approve, and close deals. You’ll partner with Engineering, Sales, Deal Operations, Finance, and Legal to shape how customers buy from Anthropic. You’ll balance a fast, simple seller experience with rigorous governance.</p>
-<h2>Responsibilities</h2>
-<ul>
-<li>Deeply understand sellers, Deal Desk, Legal, and Order Management workflows and how tooling can improve their impact.</li>
-<li>Own product strategy and roadmap for quoting, approvals, and deal execution, using AI wherever it makes the experience meaningfully better.</li>
-<li>Partner with engineering to design and ship the systems behind quoting, pricing, and approvals, and own adoption as well as launch.</li>
-<li>Make prioritization calls across competing stakeholder needs.</li>
-</ul>
-<h2>You might be a good fit if you have</h2>
-<ul>
-<li>8+ years in product management, including ownership of complex internal or enterprise products.</li>
-<li>Experience building or scaling CPQ (configure, price, quote), pricing, or approval systems for complex enterprise deals.</li>
-<li>Experience shipping AI-powered workflows that people relied on in production.</li>
-<li>Experience with products where financial controls and auditability matter.</li>
-<li>A record of resolving conflicting priorities across functions without direct authority.</li>
-</ul>
-<p> </p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
-<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$305,000</span><span class=""divider"">—</span><span>$385,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
-<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
-<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
-<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
-<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
-<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
-<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
-<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
-<h2><strong>How we're different</strong></h2>
-<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
-<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
-<h2><strong>Come work with us!</strong></h2>
-<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",7217,https://job-boards.greenhouse.io/anthropic/jobs/5477601008,,,,,,,not_checked,,2026-11-11,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
 REQ-26-L263009-02,"Security Engineer, RF and Technical Surveillance Countermeasures",Anthropic,Anthropic,,Posted 1 Days Ago,,,"San Francisco, CA | New York City, NY",1,"San Francisco, CA | New York City, NY",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
 <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
 <p>Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving through them, and the people and vendors who touch it. Part of that footprint is the radio spectrum around and inside each site: what transmits there, what listens there, and what the equipment itself gives off. You'll be the engineer who owns that domain end to end: on-site RF monitoring and detection, technical surveillance countermeasures (TSCM) and emanations security, from the threat basis through the systems that make the spectrum observable, to sign-off before a site opens.</p>
@@ -36059,52 +35902,6 @@ REQ-26-1149-02,"Program Manager, Security GRC",Anthropic,Anthropic,,Posted 1 Day
 <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
 <h2><strong>Come work with us!</strong></h2>
 <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",11465,https://job-boards.greenhouse.io/anthropic/jobs/5513317008,,,,,,,not_checked,,2026-12-18,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
-REQ-26-1578-01,Accounting Analytics & BI Engineer,Anthropic,Anthropic,,Posted 44 Days Ago,,,"San Francisco, CA | New York City, NY",1,"San Francisco, CA | New York City, NY",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
-<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
-<p>As a member of our Finance Analytics and Business Intelligence team, you'll play an instrumental role in our company's mission of building safe and beneficial AI by establishing the analytics engineering and business intelligence capabilities our Accounting organization runs on. In this unique company, technology, and moment in history, your work will be critical to ensuring accurate financial reporting, streamlining accounting processes, and supporting financial operations as we deploy safe, frontier AI at scale to the world.</p>
-<p>You'll partner closely with the Accounting organization to build the data foundation that turns financial and operational data into reliable, self-serve insight and automated processes. That means owning the data models and orchestration beneath accounting analytics, designing the dashboards and data applications stakeholders rely on day to day, and partnering across Data Engineering, Data Science, and the broader Finance organization to make sure every number is one the team can trust. Increasingly, it also means defining the future of AI-powered accounting automation; finding where AI can take on work that is manual today and reshape how the function operates.</p>
-<p>This is a foundational, hands-on role at the intersection of accounting, analytics, and business intelligence. You'll establish the durable, scalable systems the fast-growing function depends on, bringing the rigor of a culture of excellence to a function still being built from the ground up, and taking projects end to end, from an ambiguous question to a trusted, scalable system.</p>
-<h2><strong>Key responsibilities</strong></h2>
-<ul>
-<li>Design, build, and maintain data models and orchestration pipelines (dbt, Airflow) that power analytics, reporting, and downstream financial workflows</li>
-<li>Develop dashboards, visualizations, and data applications that give stakeholders self-serve access to their data</li>
-<li>Translate stakeholders' business questions into well-defined metrics and tools, and turn the resulting analysis into clear recommendations</li>
-<li>Build analytics that support financial reporting, the close process, reconciliations, and scenario analysis</li>
-<li>Define the future of AI-powered accounting automation in partnership with stakeholders, streamlining workflows and reducing manual effort</li>
-<li>Champion data quality, testing, and documentation across the data stack</li>
-</ul>
-<h2><strong>Minimum qualifications</strong></h2>
-<ul>
-<li>Proficiency in SQL and Python (or another object-oriented programming language)</li>
-<li>Experience with data modeling and orchestration tools (e.g., dbt and Airflow)</li>
-<li>Experience with data visualization and business intelligence tools (e.g., Looker, Tableau, Hex, Streamlit)</li>
-<li>Experience designing self-serve analytics experiences for non-technical stakeholders</li>
-<li>A track record of partnering closely with Finance or Accounting teams to drive business and financial outcomes, turning open questions and data into clear, insightful analysis</li>
-</ul>
-<h2><strong>Preferred qualifications</strong></h2>
-<ul>
-<li>Experience using AI to improve or automate analytical processes</li>
-<li>Experience building data applications</li>
-<li>Experience with cloud computing platforms (e.g., AWS, GCP) and their cost structures</li>
-<li>Experience modeling financial impact, including forecasting and scenario analysis</li>
-<li>A bias for action and urgency, not letting perfect be the enemy of effective</li>
-<li>A strong disposition to thrive in ambiguity, taking initiative to create clarity and forward progress</li>
-<li>A deep curiosity and energy for pulling the thread on hard questions</li>
-<li>A passion for Anthropic's mission of building safe, beneficial AI</li>
-</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
-<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$235,000</span><span class=""divider"">—</span><span>$290,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
-<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
-<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
-<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
-<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
-<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
-<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
-<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
-<h2><strong>How we're different</strong></h2>
-<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
-<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
-<h2><strong>Come work with us!</strong></h2>
-<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",9553,https://job-boards.greenhouse.io/anthropic/jobs/5471539008,,https://www.linkedin.com/jobs/view/4486529535,2026-11-26,200,Over 200 applicants,,matched,titleSearchFallback,2026-11-04,2026-12-18T13:28:10,2026-12-21,,25,startDate+linkedin,true,0,,,,,,2026-11-26,,true,,,,,,
 REQ-26-1610-01,"Research Scientist, Life Sciences (Infectious Disease)",Anthropic,Anthropic,,Posted 1 Days Ago,,,"San Francisco, CA | New York City, NY",2,"San Francisco, CA | New York City, NY; San Francisco, CA",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
 <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
 <p>We're seeking an exceptional Research Scientist to join our Life Science team at Anthropic. Our team is organized around the north star goal of accelerating progress in the life sciences, from early discovery through translation, by an order of magnitude. As part of that work, we want Claude to help prevent and treat infectious disease, from common viruses to the next outbreak.</p>
@@ -37569,3 +37366,268 @@ REQ-26-L260805-02,"Engineering Manager, Access Programs",Anthropic,Anthropic,,Po
 <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
 <h2><strong>Come work with us!</strong></h2>
 <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",8787,https://job-boards.greenhouse.io/anthropic/jobs/5480866008,,,,,,,not_checked,,2026-12-19,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+PIP-268120,"Applied AI Architect, Public Sector (National Laboratories)",Anthropic,Anthropic,,Posted Today,,,"New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",4,"New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC; San Francisco, CA; Seattle, WA; Washington, D.C.",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>Scientists and engineers at the US Department of Energy (DOE) and its national laboratories work on some of the hardest problems in the world, from fusion energy and advanced reactors to new materials and quantum computing. As an Applied AI Architect on our Public Sector team, you will help them use Claude to push the scientific frontier.</p>
+<p>We're looking for an architect who loves working side by side with scientists and engineers. You might come from research yourself, or have spent your career building technology with the people who do it. Either way, you can get to the heart of a research team's problem, recognize where Claude can augment or revolutionize their work, build with them, guide them towards a working solution, and help them judge whether the results hold up.</p>
+<p>You'll join a growing Applied AI team that brings AI expertise directly to national lab scientists to speed up discovery. We explore what's possible with Claude, scale what works, and keep our Product and Research teams up to date on what customers need. Working closely with our Sales, Product, and Engineering teams, you'll be a trusted technical advisor to the labs from initial discovery through successful deployment, while maintaining our high standards for safety and reliability.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>
+<p>Work alongside lab scientists and engineers to understand their research and identify where Claude can make the biggest difference</p>
+</li>
+<li>
+<p>Prototype research workflows with Claude Code and the Claude API, help lab teams take ownership of them, and develop evaluations that measure whether Claude's results are accurate and reproducible</p>
+</li>
+<li>
+<p>Guide architecture decisions as labs connect Claude to their data, simulation codes, instruments, cloud environments, and high-performance computing (HPC) systems, and work with lab IT and cybersecurity teams to meet security and data handling requirements</p>
+</li>
+<li>
+<p>Build relationships across the labs through hands-on workshops, hackathons, and technical deep dives for researchers, and briefings for lab leadership</p>
+</li>
+<li>
+<p>Turn what works at one lab into patterns that others can reuse, and bring what you learn back to our Product and Engineering teams</p>
+</li>
+<li>
+<p>Maintain strong knowledge of the latest developments at Anthropic and across AI, including its use in science and engineering</p>
+</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>
+<p>Experience as a technical partner or advisor, helping others adopt or build technology, with customers or inside a research organization</p>
+</li>
+<li>
+<p>Experience working closely with scientists, researchers, or engineers on technical problems, or as one yourself</p>
+</li>
+<li>
+<p>Familiarity with data analysis, modeling, or prototyping techniques, such as writing or adapting code in Python</p>
+</li>
+<li>
+<p>Experience using AI in technical work, such as building with LLMs, or a background in machine learning or data science</p>
+</li>
+<li>
+<p>Experience explaining complex technical work to both specialists and non-specialists</p>
+</li>
+<li>
+<p>Ability to travel frequently to customer sites (about 25 percent of the time)</p>
+</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>
+<p>Hands-on research or engineering experience, especially in a field central to the labs' work, such as fusion, accelerator or particle physics, nuclear energy, the power grid, materials science, chemistry, biology, quantum information science, or scientific computing</p>
+</li>
+<li>
+<p>Experience teaching or training researchers, including at hackathons or large workshops</p>
+</li>
+<li>
+<p>Experience at or with a national lab, DOE contractor, university, or research facility</p>
+</li>
+<li>
+<p>Experience with HPC, large-scale simulation, or laboratory automation</p>
+</li>
+<li>
+<p>Experience building agents, such as with Claude Code or the Claude Agent SDK</p>
+</li>
+<li>
+<p>Experience navigating a federal or national lab security review, such as an Authority to Operate (ATO)</p>
+</li>
+<li>
+<p>An advanced degree in science or engineering, or equivalent experience designing, building, and testing complex systems</p>
+</li>
+<li>
+<p>Passion for thinking creatively about how to use technology in a way that is safe and beneficial, and ultimately furthers the goal of advancing safe AI systems</p>
+</li>
+<li>
+<p>An active Q or Top Secret security clearance</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$240,000</span><span class=""divider"">—</span><span>$305,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",10197,https://job-boards.greenhouse.io/anthropic/jobs/5515594008,,,,,,,not_checked,,2026-12-21,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+REQ-26-2799-01,Sanctions Operations Analyst,Anthropic,Anthropic,,Posted Today,,,"San Francisco, CA | New York City, NY",3,"San Francisco, CA | New York City, NY; San Francisco, CA; Washington, D.C.",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
+<p>Anthropic's Integrity & Compliance team helps the company meet its legal and regulatory obligations as our products, customers, and global footprint grow. We're looking for a Sanctions Operations Analyst to review and investigate potential sanctions matches and support the day-to-day screening operations behind our sanctions compliance program.</p>
+<p>You'll review and investigate alerts escalated by our first-level review teams, along with requests from other teams across the company. You'll gather the evidence, close the cases you can rule out, and escalate the rest, with a written summary and recommendation, to our sanctions compliance team, who make the final decision with Legal.</p>
+<p>The work is detailed, time-sensitive, and confidential. You'll also support the wider operation as it grows, including quality checks, vendor coordination, process and tooling improvements, and ops metrics and reporting. That includes helping work out where Claude can take on routine steps and where a person needs to decide.</p>
+<h2><strong>Key responsibilities</strong></h2>
+<ul>
+<li>
+<p>Review and investigate escalated sanctions and export control alerts on customers, vendors, and partners, and close or escalate each one within our service levels</p>
+</li>
+<li>
+<p>Gather and weigh evidence from screening tools, government lists, company registries, and internal account and payment records, including ownership and other links to sanctioned parties</p>
+</li>
+<li>
+<p>Write clear investigation summaries that set out the facts, the analysis, what isn't known, and a recommended outcome, and that would hold up in an audit</p>
+</li>
+<li>
+<p>Respond to screening requests from teams such as Safeguards, Threat Intelligence, Legal, Procurement, and Partnerships, and ask for missing information quickly</p>
+</li>
+<li>
+<p>Help manage volumes across several workstreams, prioritize by risk and deadline, and raise the alarm early when a deadline is at risk</p>
+</li>
+<li>
+<p>Keep trackers and records accurate, and support ops metrics and reporting, including volume, timeliness, and quality</p>
+</li>
+<li>
+<p>Support quality checks on first-level reviews, share feedback with the outsourced teams who handle them, and spot patterns in what they escalate</p>
+</li>
+<li>
+<p>Support day-to-day coordination with our screening and review vendors</p>
+</li>
+<li>
+<p>Help keep procedures up to date, and suggest improvements to screening and tooling that reduce false matches and repeated work</p>
+</li>
+<li>
+<p>Support new initiatives and control updates by helping gather ops requirements and test changes with technical teams</p>
+</li>
+<li>
+<p>Use Claude to speed up research and routine steps, and check the quality of the results</p>
+</li>
+</ul>
+<h2><strong>Minimum qualifications</strong></h2>
+<ul>
+<li>
+<p>Hands-on experience reviewing sanctions, anti-money laundering, fraud, or similar compliance alerts</p>
+</li>
+<li>
+<p>Working knowledge of sanctions basics, including how to tell a true match from a false one</p>
+</li>
+<li>
+<p>Strong research skills, and the judgment to reach a conclusion when information is incomplete</p>
+</li>
+<li>
+<p>Clear, concise writing, especially in case notes and escalations</p>
+</li>
+<li>
+<p>Careful attention to detail while managing a steady queue with deadlines</p>
+</li>
+<li>
+<p>Good judgment about which decisions are yours and which belong to Compliance or Legal</p>
+</li>
+<li>
+<p>Discretion with confidential and personal information</p>
+</li>
+<li>
+<p>Interest in AI and a commitment to Anthropic's mission of building safe, beneficial AI systems</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$170,000</span><span class=""divider"">—</span><span>$240,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",9376,https://job-boards.greenhouse.io/anthropic/jobs/5515221008,,,,,,,not_checked,,2026-12-21,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
+REQ-26-2800-01,Corporate Compliance Officer,Anthropic,Anthropic,,Posted Today,,,"New York City, NY; San Francisco, CA; Washington, DC",3,"New York City, NY; San Francisco, CA; Washington, DC; San Francisco, CA; Washington, D.C.",false,,United States,,0,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>Anthropic's Integrity & Compliance function is building the systems that let us scale responsibly as our products reach more people, more enterprises, and more governments. Corporate Compliance is a key pillar of that function, covering anti-bribery and anti-corruption, conflicts of interest and outside activities, gifts and hospitality, and the Code of Conduct. The team also manages our reporting hotline and leads internal investigations into potential misconduct.</p>
+<p>As a Corporate Compliance Officer, you will be a generalist working across that program. You will handle internal investigations, conflicts of interest and outside activities, and may also work on gifts and hospitality, anti-corruption, third-party risk and other matters. You do not need experience in every area to apply, and we welcome candidates with or without a JD.</p>
+<p>This is a hands-on compliance role. In a given week you might review conflicts disclosures and gift requests, interview witnesses, advise a deal team on third party risk, and improve the Claude-assisted workflows behind the program. We're looking for someone who exercises sound judgment in gray areas and treats everyone involved with care. Your work will include some combination of the responsibilities below.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>
+<p>Lead investigations into potential violations of law, our Code of Conduct and company policy, including scoping the review, interviewing witnesses, analyzing evidence, and recommending remediation</p>
+</li>
+<li>
+<p>Assess and triage concerns raised through our hotline and other channels</p>
+</li>
+<li>
+<p>Review conflict of interest disclosures and outside activity requests, advise on risks and practical mitigations, and escalate novel or sensitive matters</p>
+</li>
+<li>
+<p>Advise business teams on anti-corruption risk in government interactions, partnerships, infrastructure projects, and gifts and hospitality</p>
+</li>
+<li>
+<p>Conduct risk-based due diligence on third parties and design practical mitigations</p>
+</li>
+<li>
+<p>Provide clear, practical guidance on how our Code of Conduct and compliance policies apply to day-to-day decisions, often on short timelines</p>
+</li>
+<li>
+<p>Design, enhance, and oversee AI-assisted compliance workflows, including determining where human judgment is required</p>
+</li>
+<li>
+<p>Analyze patterns across investigations, disclosures and other compliance metrics to identify root causes and emerging risks, and use those insights to strengthen policies, training and controls</p>
+</li>
+<li>
+<p>Coordinate with Employee Relations, Legal, Security and outside counsel on shared matters</p>
+</li>
+<li>
+<p>Serve as compliance partner to a business area or region, which may involve travel</p>
+</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>
+<p>Experience in corporate compliance, investigations or anti-corruption, gained in-house, at a firm or in government</p>
+</li>
+<li>
+<p>Working knowledge of privilege, evidence preservation, and whistleblower and anti-retaliation protections</p>
+</li>
+<li>
+<p>Ability to keep a high volume of requests moving alongside complex longer-term matters</p>
+</li>
+<li>
+<p>Clear, brief writing that a business reader can act on</p>
+</li>
+<li>
+<p>Independent judgment and discretion, including in matters involving senior people</p>
+</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>
+<p>7+ years of relevant experience</p>
+</li>
+<li>
+<p>Experience interviewing investigation subjects and presenting findings to senior leaders</p>
+</li>
+<li>
+<p>In-house experience at a high-growth, technology or public company</p>
+</li>
+<li>
+<p>Experience across several compliance areas, such as anti-corruption, gifts and hospitality, conflicts of interest and third-party risk</p>
+</li>
+<li>
+<p>Anti-corruption experience in infrastructure, energy, construction or real estate</p>
+</li>
+<li>
+<p>Cross-border advisory or investigations experience, in any region</p>
+</li>
+<li>
+<p>Hands-on use of AI tools in compliance or investigative work</p>
+</li>
+</ul>
+<p><strong>Role-specific policy:</strong> For this role, we expect staff to be able to work from our Washington, DC, San Francisco, or New York City office at least 3 days a week, though we encourage you to apply even if you might need some flexibility for an interim period.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below. </p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$255,000</span><span class=""divider"">—</span><span>$270,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study: </strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong> We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.  Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit <u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u> directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong> Learn about <a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",10076,https://job-boards.greenhouse.io/anthropic/jobs/5515236008,,,,,,,not_checked,,2026-12-21,,2026-12-21,,,,true,0,,,,,,,,,,,,,,
