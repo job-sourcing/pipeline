@@ -497,3 +497,27 @@ REPOSTED (1)
 REPOSTED Video Editor(Entry-Level / Fresh Graduates) (label reset 209d→115d)
 (2026-12-21T16:21:15)
 
+board-watch reolink_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Reolink&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-22T14:45:38)
+
+Reolink board-watch 2026-12-22: +8 new, -8 gone (89 active [reolink_us_fulltime])
+NEW Audio Algorithm Specialist | ASR / Voice / Speech | Singapore  | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563390009
+NEW Chief Accountant (Regional Accounting) | Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563372009
+NEW DevOps & Infrastructure Engineer (SRE) | Tai Seng Exchange | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563380009
+NEW Digital Marketing Executive/Specialist (Consumer Tech) | Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563409009
+NEW Financial Controller (Head of Finance) | Tai Seng MRT, Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563373009
+NEW Group Internal Audit & Governance Manager | Tai Seng MRT, Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563374009
+NEW Internal Auditor / Manager | Asia-Pacific, Europe & North America | Tai Seng MRT, Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563377009
+NEW Performance Marketing Specialist (In-house Advertising) | Tai Seng Exchange, Singapore | Posted Today | https://job-boards.greenhouse.io/reolink/jobs/4563381009
+GONE Audio Algorithm Engineer / Specialist | ASR / Audio / Sound (first seen 2026-11-24)
+GONE Chief Accountant (first seen 2026-11-19)
+GONE CICD & System Engineer | EKS / GKE / Docker (first seen 2026-12-03)
+GONE Corporate Internal Auditor (Group Entities) (first seen 2026-11-19)
+GONE Financial Controller  (first seen 2026-11-13)
+GONE Global eCommerce Ops Executive (CRO & CPC) (first seen 2026-10-12)
+GONE Head of Finance (first seen 2026-11-27)
+GONE Manager, Group Internal Audit (first seen 2026-11-13)
+REPOSTED (1)
+REPOSTED Java Backend Engineer (Executive / Senior / Lead) (label reset 39d→0d)
+(2026-12-22T14:45:38)
+
