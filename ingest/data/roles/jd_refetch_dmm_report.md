@@ -1,7 +1,7 @@
 # JD-refetch ledger (family: dmm)
 
-- last leg: **2026-12-21T23:46:35Z** (transport: direct)
-- fetched this leg: 150 | remaining: 798 | targets seen: 4231
+- last leg: **2026-12-22T00:08:39Z** (transport: direct)
+- fetched this leg: 150 | remaining: 799 | targets seen: 4231
 - pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
 
 ## per-source status counters
