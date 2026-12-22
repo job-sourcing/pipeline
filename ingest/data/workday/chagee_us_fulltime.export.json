@@ -1,8 +1,8 @@
 {
  "label": "chagee_us_fulltime",
- "rows": 4,
+ "rows": 5,
  "kept": 4,
- "new": 0,
+ "new": 1,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -11,7 +11,7 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 53,
  "feed_excluded_state": 0,
- "state_rows": 57,
+ "state_rows": 58,
  "banded": 0,
  "lca_pools": 4,
  "snapshot": "2026-12-22"

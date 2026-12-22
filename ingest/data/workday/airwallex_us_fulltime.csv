@@ -12872,3 +12872,123 @@ Airwallex does not accept unsolicited resumes from search firms/recruiters. Airw
 Equal opportunity
 
 Airwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.",5855,https://jobs.ashbyhq.com/airwallex/1ba30b91-9107-49c4-88d9-ea83b6e16520,,,,,,,not_checked,,2026-12-21,,2026-12-22,,,,true,0,,,,,,,,,,,,,,
+6f609734-5bc9-4483-bc99-475e04a2656a,Senior Data Engineer T:0,Airwallex,airwallex,Full time,Posted 1 Days Ago,,,US - San Francisco,1,US - San Francisco,false,,United States,,0,"About Airwallex
+
+Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.
+
+We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific.
+
+We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full.
+
+About the role
+
+Our team builds the data foundations that support business intelligence, machine learning, AI, and operational decision-making. As a Senior Data Engineer within T:0, you’ll help create reliable, scalable data models and pipelines, and improve how teams and AI systems use data across the business. You’ll be a core member of a small, senior team and work side by side with AI engineers, with broad scope and real ownership.
+
+This role is based in San Francisco or Seattle, and you’ll be expected to work from the office three days a week.
+
+How you’ll make impact
+
+•
+Design and implement robust, scalable data models that support business intelligence, machine learning, AI, and operational needs.
+
+•
+Choose the right schema design for each use case, whether dimensional, normalized, or denormalized.
+
+•
+Partner with business teams to translate data needs into clean, structured, well-documented models, and promote a single source of truth, including shared definitions (a semantic layer) across data layers and pipelines.
+
+•
+Build and maintain batch and streaming ETL pipelines across the full data workflow, from ingestion and transformation through delivery to applications, analysts, and AI workloads.
+
+•
+Maintain data consistency, traceability, and quality across multiple data sources and domains, including distributed or multi-datacenter environments where relevant, with clear SLAs, lineage, and quality checks.
+
+•
+Contribute to data governance strategies, policies, and standards across data quality, stewardship, metadata, master data, privacy, security, and lifecycle management.
+
+•
+Work with Data Platform Engineers, AI Engineers, and Product Managers to identify root causes of data issues and deliver efficient, scalable solutions.
+
+•
+Explore practical ways for data engineering and AI to work together across our products and operations.
+
+What we’re looking for
+
+Essentials
+
+•
+Bachelor’s degree or higher in Computer Science, Information Systems, Finance, Mathematics, or a related field.
+
+•
+Five or more years of experience designing and implementing ETL pipelines.
+
+•
+Strong experience with data modeling, data schemas, ETL, and end-to-end data workflows.
+
+•
+Proficiency in SQL, database management systems such as MySQL, PostgreSQL, or Oracle, and data warehousing solutions.
+
+•
+Familiarity with Databricks and ClickHouse.
+
+•
+Excellent problem-solving skills, attention to detail, and a commitment to high-quality work.
+
+•
+Strong communication and collaboration skills, including the ability to work effectively with globally distributed teams.
+
+•
+Strength in at least one core area of data engineering, particularly data modeling or ETL, with the ability to contribute across the broader discipline.
+
+Preferred
+
+•
+Experience in financial services, payments, or fintech.
+
+•
+Knowledge of data governance practices and regulatory requirements in the financial industry.
+
+•
+Experience with scripting languages such as Python or R for data analysis and automation.
+
+•
+Experience with a semantic or metrics layer (for example dbt, Cube, or LookML) or with ontologies and knowledge graphs.
+
+•
+Experience supporting AI or ML workloads, such as retrieval, feature pipelines, or grounding LLMs in structured data.
+
+•
+Experience with workflow orchestration (for example Airflow or Dagster) and streaming systems (for example Kafka or Flink).
+
+•
+Experience working with distributed or multi-datacenter data systems, including data migration, duplication, and consistency challenges.
+
+•
+Certification in data management or related technologies.
+
+You’ll thrive here if
+
+•
+You’re comfortable owning the roadmap yourself.
+
+•
+You own the outcome and you don’t wait for permission to fix what’s broken.
+
+•
+You’re comfortable with ambiguity. Give you a problem, not a prescription, and you’ll run with it.
+
+•
+You connect dots across functions and hold the big picture without losing grip on the details.
+
+•
+You simplify complexity rather than hiding behind it.
+
+Applicant Safety Policy: Fraud and Third-Party Recruiters
+
+To protect you from recruitment scams, please be aware that Airwallex will not ask for bank details, sensitive ID numbers (i.e. passport), or any form of payment during the application or interview process. All official communication will come from an @airwallex.com email address. Please apply only through careers.airwallex.com or our official LinkedIn page.
+
+Airwallex does not accept unsolicited resumes from search firms/recruiters. Airwallex will not pay any fees to search firms/recruiters if a candidate is submitted by a search firm/recruiter unless an agreement has been entered into with respect to specific open position(s). Search firms/recruiters submitting resumes to Airwallex on an unsolicited basis shall be deemed to accept this condition, regardless of any other provision to the contrary.
+
+Equal opportunity
+
+Airwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.",6342,https://jobs.ashbyhq.com/airwallex/6f609734-5bc9-4483-bc99-475e04a2656a,,,,,,,not_checked,,2026-12-22,,2026-12-22,,,,true,0,,,,,,,,,,,,,,
