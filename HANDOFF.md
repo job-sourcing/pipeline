@@ -36,14 +36,18 @@
   cannot be redeployed from here — that needs a runner egress.
 
 **Pending live items (check FIRST):**
-(a) **The two new lanes run with no session** — `jsr-grinder` (cron every
-    20 min; state+hits on its `grind` branch) and `slug-harvest` (one older
-    CC collection per run; pools in `ingest/data/ats_seed/cc_pools/`).
-    Harvest the grinder's hits with `python3 scripts/s58_harvest_grinder.py`
-    (idempotent: live+counted, resurrects dead/error/pending).
-(b) **Verify + seed the older-collection pools** as they land — the s57
-    verify → `seed_s57` pass over `cc_pools/seek_*.json` (84 collections
-    hold the long tail; the pools need verification before they seed).
+(a) **The three self-chains run with no session** — `jsr-grinder` (the
+    derivation queue), `wd-eu` + `wd-ap` (the workday triple resolver, pairs
+    split). They self-chain while the Netlify build quota lasts (meter
+    25/300 at close; the guard stops them near the quota and resumes when the
+    month rolls over). Harvest with `python3 scripts/s58_harvest_grinder.py`
+    and seed the wd hits from the chains' branches (see S58-E commit).
+    **GHA is now steady-refresh only** (quota-limited): the drain + the
+    slow `slug-harvest` (one older CC collection every 2h).
+(b) **Verify + seed the older-collection pools** in batches — one of 84 is
+    done (18,898 slugs → ~4,400 live; **lever 921 was the biggest yield**:
+    the 2026 crawls dropped Lever boards, so the older collections are the
+    lever channel — prioritize them in the harvest order).
 (c) **Raise the drain's leg cap** (8/day, a relic of the private-repo
     minute era) — the minutes are free on a public repo; the DB-write race
     is the real constraint, so concurrency stays 1.

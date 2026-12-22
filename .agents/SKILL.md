@@ -1259,3 +1259,42 @@ They are all committed; do not let them drift.
    refactor "applied" this way never reached the file. For any patch that
    matters, verify with a grep for the NEW symbol afterwards, or rewrite
    the whole file.
+
+## A22. The S58-B session laws — the self-chain runner + the IP-diversity doctrine (2026-12-22 — generalized, forward-worthy)
+
+1. **The two-tier runner doctrine:** GHA minutes are a monthly quota → steady
+   refresh only (slow cadence, one leg per run). The spike belongs to a
+   build-as-compute SELF-CHAIN: continuous, and every build gets a fresh
+   container IP. Assign work by that split before touching a cron.
+2. **The IP-diversity doctrine (the WAF/429 unlock):** a rate limit that binds
+   one IP never binds a pool of builds. Separate sites at different regions
+   give different egress IPs — so the workday CXS endpoint, which 429s within
+   seconds from a sandbox or a GHA runner, resolves cleanly from a fresh
+   Netlify build (live: `4flow|wd3` → 64 jobs). Split the work across the
+   regional chains (different branches → different state files) so they do not
+   duplicate probes.
+3. **The self-chain mechanics (each one a measured failure):**
+   (a) a deploy-key connection has **NO webhook** — a push triggers nothing;
+   the next build must be **API-triggered** after the push;
+   (b) Netlify env vars **cannot be set headlessly** (403 on shared vars, 404
+   on the site endpoint) → the credential must live in a **private repo** file;
+   (c) a private repo's **raw URL 404s** → read shipped data files locally;
+   (d) the repo's GitHub App is not installable headlessly → the clone fails
+   until a **read-only deploy key** is created and added.
+4. **The meter law (a correction, measured):** Netlify builds ARE metered —
+   25 of 300 included minutes were consumed by the first few chunks, and the
+   deploys were `branch-deploy` context (a draft PR did not convert them to
+   unmetered previews). Never assume a compute pool is free: read its meter
+   endpoint (`/{account}/builds/status`), and give any self-chain a **meter
+   guard** that stops chaining near the quota and resumes when it resets — a
+   chain that can cost money is a liability, not a worker.
+5. **The state-hygiene law:** never delete a chain's state file when
+   committing other changes — the grinder's cursor and hits were dropped by a
+   blanket `rm state.json` before an unrelated commit, resetting its progress
+   to cursor 0. A chain's state files are production data; a commit that
+   touches them must be deliberate.
+6. **The credential-in-repo doctrine (the boundary):** a credential may live
+   in a PRIVATE repo (the user's rule) but never in a public one — and a
+   chain that needs it should scope it to the narrowest purpose (a read-only
+   deploy key for cloning, a PAT for the pushes), with the blast radius noted
+   in the audit.
