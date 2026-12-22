@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-22T01:28:16Z",
+ "last_leg": "2026-12-22T01:49:16Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 557,
+ "remaining": 405,
  "targets_seen": 3912,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5937647328?utm_medium=api&utm_source=46fd1e82",
