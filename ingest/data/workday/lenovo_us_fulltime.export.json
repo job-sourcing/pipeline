@@ -1,9 +1,9 @@
 {
  "label": "lenovo_us_fulltime",
  "rows": 260,
- "kept": 260,
- "new": 0,
- "ghosts_dropped": 2,
+ "kept": 259,
+ "new": 1,
+ "ghosts_dropped": 1,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
@@ -14,5 +14,5 @@
  "state_rows": 260,
  "banded": 5,
  "lca_pools": 156,
- "snapshot": "2026-12-21"
+ "snapshot": "2026-12-22"
 }
