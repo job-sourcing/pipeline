@@ -37,3 +37,12 @@ scripts/probe_tmp/*.pdf
 # [W2c-11/A3-F12] board-probe runner scratch (board-probe.yml:47-49
 # `tee`s into the repo root on the GHA runner — untracked+unignored)
 probe_result.json
+
+# --- public-mirror guards (never commit these here) ---
+ingest/.env
+research_data/
+validation_results/
+audit/
+.agents/
+*.har
+tool-results/

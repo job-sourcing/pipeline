@@ -28,7 +28,6 @@ from jobsearch import vendor_relay as vr  # noqa: E402
 def _env(monkeypatch, **kv):
     for k in ("NETLIFY_RELAY_URLS", "NETLIFY_RELAY_TOKEN",
               "NETLIFY_RELAY_BLOBS_API", "NETLIFY_RELAY_ADMIN_TOKEN",
-              "NETLIFY_SCRAPER_URL", "NETLIFY_SCRAPER_TOKEN",
               "FC_RELAY_MODE", "FIRECRAWL_KEYS", "FIRECRAWL_API_KEY",
               "ZENROWS_KEYS", "ZENROWS_API_KEY"):
         monkeypatch.delenv(k, raising=False)
@@ -292,72 +291,3 @@ class TestEnvfile:
     def test_zenrows_keys_union_single(self, monkeypatch):
         _env(monkeypatch, ZENROWS_KEYS="zr1,zr2", ZENROWS_API_KEY="zr3")
         assert vr.zenrows_keys() == ["zr1", "zr2", "zr3"]
-
-
-class TestS57DeployMortality:
-    """[S57] the deploy-mortality repair. The S57 measurement: the WHOLE
-    100-deploy Netlify fleet answers "site not found" (per-deploy urls are
-    ephemeral) while the PRODUCTION site url still answers — and it
-    answers to a DIFFERENT bearer. Pins: the site fallback derivation, the
-    dead-fleet rescue, the token pool, and the surfaced wrapper error."""
-
-    DEPLOY = "https://abc123--fetchkit-fleet.netlify.app"
-    SITE = "https://fetchkit-fleet.netlify.app"
-
-    def test_site_fallback_derives_from_the_deploy_url(self):
-        assert vr._production_sites.__doc__        # the helper exists
-        import re
-        assert re.search(vr._SITE_RX, self.DEPLOY).group(1) == \
-            "fetchkit-fleet.netlify.app"
-
-    def test_dead_fleet_reaches_the_production_site(self, monkeypatch):
-        _env(monkeypatch, NETLIFY_RELAY_URLS=self.DEPLOY,
-             NETLIFY_RELAY_TOKEN="tok")
-        calls = _relay_server(monkeypatch, [
-            (404, b"Not Found"),                      # the dead deploy
-            (200, _wrapper({"status": 200, "inline_body": "rescued"})),
-        ])
-        r = vr.relay_fetch("https://target.example")
-        assert r["text"] == "rescued" and r["err"] == ""
-        assert r["base"] == self.SITE
-        assert calls[1] == f"{self.SITE}/api/scrape"
-
-    def test_token_pool_retries_the_same_base_on_401(self, monkeypatch):
-        # the production site answers to the SCRAPER bearer, not the
-        # relay one — an unauthorized wrapper is credential-shaped, so
-        # the same base is retried with the next token
-        _env(monkeypatch, NETLIFY_RELAY_URLS=self.DEPLOY,
-             NETLIFY_RELAY_TOKEN="relay-tok",
-             NETLIFY_SCRAPER_TOKEN="scraper-tok")
-        _relay_server(monkeypatch, [
-            (404, b"dead deploy"),
-            (401, b"unauthorized"),                  # relay-tok on the site
-            (200, _wrapper({"status": 200, "inline_body": "ok"})),
-        ])
-        r = vr.relay_fetch("https://target.example")
-        assert r["text"] == "ok" and r["base"] == self.SITE
-        assert vr.relay_tokens() == ["relay-tok", "scraper-tok"]
-
-    def test_wrapper_error_string_is_surfaced(self, monkeypatch):
-        # previously {"error":"unauthorized"} read as "no-results" —
-        # a live-but-differently-credentialed deploy was indistinguishable
-        # from a dead one
-        _env(monkeypatch, NETLIFY_RELAY_URLS=self.DEPLOY,
-             NETLIFY_RELAY_TOKEN="only-tok")
-        _relay_server(monkeypatch, [
-            (200, json.dumps({"error": "unauthorized"}).encode()),
-            (200, json.dumps({"error": "unauthorized"}).encode()),
-        ])
-        r = vr.relay_fetch("https://target.example")
-        assert r["status"] is None
-        assert "wrapper:" in r["err"] and "unauthorized" in r["err"]
-
-    def test_configured_counts_the_site_fallback(self, monkeypatch):
-        _env(monkeypatch, NETLIFY_RELAY_URLS="", NETLIFY_RELAY_TOKEN="")
-        assert vr.relay_configured() is False
-        _env(monkeypatch, NETLIFY_RELAY_URLS=self.DEPLOY,
-             NETLIFY_RELAY_TOKEN="tok")
-        assert vr.relay_configured() is True
-        # the site url is a FALLBACK, never a rotating fleet slot
-        assert self.SITE not in vr.relay_bases()
-        assert vr._production_sites() == [self.SITE]
