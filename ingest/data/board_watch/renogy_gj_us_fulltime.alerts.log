@@ -69,3 +69,9 @@ GONE Channel Marketing Pro: Partner Growth & Campaigns (first seen 2026-10-13)
 GONE Channel Marketing Specialist: Partner Growth (first seen 2026-10-13)
 (2026-12-16T11:09:07)
 
+board-watch renogy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:renogy: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2026-12-23T17:28:49)
+
+board-watch renogy_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:renogy: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2026-12-23T17:30:58)
+

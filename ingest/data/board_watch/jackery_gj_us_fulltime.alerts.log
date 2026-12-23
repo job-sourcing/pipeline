@@ -69,3 +69,9 @@ NEW After-Sales Repair & Warehouse Lead | California |  | https://www.google.com
 GONE Inbound Website Sales Specialist DTC (first seen 2026-11-25)
 (2026-12-16T11:26:17)
 
+board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2026-12-23T17:28:56)
+
+board-watch jackery_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:jackery: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2026-12-23T17:31:04)
+
