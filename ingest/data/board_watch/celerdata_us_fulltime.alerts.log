@@ -128,3 +128,9 @@ board-watch celerdata_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Cli
 board-watch celerdata_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/celerdataopenroles/jobs?page=0)
 (2026-12-23T01:48:48)
 
+board-watch celerdata_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/celerdataopenroles/jobs?page=0)
+(2026-12-23T14:24:44)
+
+board-watch celerdata_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/celerdataopenroles/jobs?page=0)
+(2026-12-23T14:29:51)
+
