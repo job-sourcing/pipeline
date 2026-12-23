@@ -21,23 +21,10 @@ name: chain-grind
 # The Netlify BUILD chain stays wired (trigger.py) and self-resumes when the
 # build-minute quota rolls over (Jan 1) — a second compute pool with fresh
 # container IPs per build (the WAF/429 rotation benefit).
-#
-# [S60] THE CRON-STARVATION LAW (2026-12-23, measured): a */20 cron on a
-# repo that also runs ~30 other scheduled workflows is THROTTLED to ~3
-# runs/day (observed: slots fired 15:19 and 20:46, nothing between or
-# since — GitHub deprioritizes high-frequency crons under load; the other
-# lanes' hourly crons all fire). So the cron is DEMOTED to a dead-man
-# switch and the ENGINE is the drain pattern: each run dispatches the
-# next leg itself (workflow_dispatch via GITHUB_TOKEN, bounded by a
-# daily cap). One leg ≈ 25 min → the wall clock self-limits at ~55
-# legs/day; the cap is only fast-fail-loop insurance.
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "*/20 * * * *"     # the dead-man switch (throttled by GitHub — not the engine)
-
-permissions:
-  actions: write    # the self-dispatch (the drain pattern)
+    - cron: "*/20 * * * *"     # continuous: one chunk every 20 min
 
 concurrency:
   group: chain-grind
@@ -46,7 +33,7 @@ concurrency:
 jobs:
   grind:
     runs-on: ubuntu-latest
-    timeout-minutes: 32
+    timeout-minutes: 25
     steps:
       - name: Checkout the private grinder repo (the chain's code + state)
         env:
@@ -59,11 +46,6 @@ jobs:
         env:
           NETLIFY_PAT: ${{ secrets.NETLIFY_PAT }}
           NETLIFY_SITE: ${{ secrets.NETLIFY_SITE }}
-          # [S60] one BIG chunk per leg (the chunk checkpoints every 60s,
-          # so the timeout guard only ever forfeits <60s of work):
-          # 19 min grind + 4 min wd ≈ 23 min of work in a 32-min timeout.
-          GRIND_SECONDS: "1140"
-          WD_SECONDS: "240"
         run: |
           cd /tmp/grinder
           python3 chain_runner.py
@@ -81,32 +63,4 @@ jobs:
           else
             git commit -m "chain-grind: GHA chunk $(date -u +%H:%M) [skip ci]"
             git push "https://x-access-token:${GH_SHIP_PAT}@github.com/strbtwc/jsr-grinder.git" HEAD:grind
-          fi
-      - name: Dispatch the next chain leg (THE ENGINE — the cron is throttled)
-        # always(): a failed chunk still committed its checkpointed state
-        # (the workers save every 60s) — the chain continues from wherever
-        # it got to; only the daily cap stops it.
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          TODAY=$(date -u +%F)
-          # [S60] the count query is >= midnight UTC (a plain > excludes the
-          # whole of TODAY — measured: >23rd returned 0 while >=23rd returned 3)
-          COUNT=$(curl -s -H "Authorization: token $GH_TOKEN" \
-            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/chain-grind.yml/runs?per_page=1&created=%3E%3D$TODAY" \
-            | python3 -c "import json,sys; print(json.load(sys.stdin).get('total_count', 0))")
-          echo "chain-grind legs today: $COUNT"
-          if [ "$COUNT" -ge 90 ]; then
-            echo "::warning::daily cap reached ($COUNT) — the self-chain rests; the */20 cron re-kicks after the UTC midnight rollover"
-            exit 0
-          fi
-          if curl -sf -X POST \
-              -H "Authorization: token $GH_TOKEN" \
-              -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/chain-grind.yml/dispatches" \
-              -d '{"ref":"main"}'; then
-            echo "next chain leg dispatched"
-          else
-            echo "::warning::failed to dispatch the next leg — the */20 cron is the dead-man switch"
           fi

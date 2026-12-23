@@ -44,19 +44,6 @@ if [ ! -d .git ]; then
   git init -b main
   git remote add origin "$REMOTE"
 fi
-# [S60] THE GITHUB-APP-EXTRAHEADER LAW: actions/checkout@v4 embeds the
-# workflow's GITHUB_TOKEN as http.<url>.extraheader in THIS repo's local
-# config, and that credential WINS over GIT_ASKPASS for github.com — so
-# every org push from this checkout silently rides the Actions GitHub App
-# token (contents:write only). That token CANNOT push workflow files
-# ("refusing to allow a GitHub App to create or update workflow ... without
-# workflows permission"), which only bites once the archive's workflows
-# differ from the org's (the S59 residence repair made them differ). Unset
-# the embedded header so the askpass PAT (workflow-scoped classic PAT)
-# serves every fetch AND push from this mirror.
-for _ in 1 2 3; do
-  git config --local --unset http.https://github.com/.extraheader 2>/dev/null || break
-done
 git config user.name "mirror-sync-bot"
 git config user.email "mirror-sync@users.noreply.github.com"
 # S52-C (review R1 #4): the fetch is HARD-FAIL — a silently-swallowed
@@ -687,7 +674,7 @@ fi
 # next cron re-runs the whole script idempotently); never force, never
 # rebase a tree-snapshot commit.
 if ! git push origin main; then
-  echo "FAIL: org push REJECTED — read the git rejection line ABOVE this message (non-FF mid-round race OR a permission class: a token without workflow-file rights says 'refusing to allow ... to create or update workflow without workflows permission' — that class NEVER heals by retry; re-set GH_SHIP_PAT with a workflow-scoped classic PAT)" >&2
+  echo "FAIL: org push non-fast-forward (a lane committed mid-round) — next cron heals; NO force, NO rebase of a tree-snapshot commit" >&2
   exit 1
 fi
 echo "== DONE: public mirror at $(git rev-parse --short HEAD) =="

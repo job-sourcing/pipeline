@@ -1,14 +1,1 @@
-{
- "4flow|wd3|4flow": {
-  "jobs": 64,
-  "company": "4flow"
- },
- "aaamidatlantic|wd5|aaamidatlantic": {
-  "jobs": 240,
-  "company": "aaamidatlantic"
- },
- "acrisure|wd1|acrisure": {
-  "jobs": 201,
-  "company": "acrisure"
- }
-}
+{"4flow|wd3|4flow": {"jobs": 64, "company": "4flow"}, "aaamidatlantic|wd5|aaamidatlantic": {"jobs": 240, "company": "aaamidatlantic"}}

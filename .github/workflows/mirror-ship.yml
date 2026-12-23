@@ -96,20 +96,7 @@ jobs:
           MIRROR_DEST: ${{ github.workspace }}
           GIT_ASKPASS: /tmp/askpass.sh
           GIT_TERMINAL_PROMPT: '0'
-        # [S58] the org got BUSY (chain-grind commits every 20 min) so the
-        # mid-round FF race is now chronic — retry the idempotent mirror
-        # (a clean resync to origin/main between attempts, never a force
-        # push) instead of failing the whole run on one race
-        run: |
-          for i in 1 2 3; do
-            if bash scripts/build_public_mirror.sh; then exit 0; fi
-            echo "attempt $i hit the mid-round race — resync + retry in 100s"
-            git fetch -q origin main
-            git reset --hard origin/main >/dev/null 2>&1 || true
-            sleep 100
-          done
-          echo "::error::three attempts raced — the next cron heals"
-          exit 1
+        run: bash scripts/build_public_mirror.sh
 
       - name: Ship the UI bundles (explorer data)
         env:
@@ -165,8 +152,6 @@ jobs:
           else
             git commit -q -m "mirror-ship heartbeat [skip ci]"
             git fetch -q origin main
-            # --autostash: the mirror's own steps leave unstaged runtime
-            # state in the checkout; the heartbeat rebase must not die on it
-            git rebase --autostash origin/main || { echo "::error::heartbeat rebase conflict — check manually"; exit 1; }
+            git rebase origin/main || { echo "::error::heartbeat rebase conflict — check manually"; exit 1; }
             git push origin main
           fi

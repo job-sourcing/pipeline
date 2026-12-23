@@ -96,11 +96,7 @@ _REQUEST_S = 15.0 + float(SLEEP)
 REFRESH_DAYS = _int_env("DRAIN_REFRESH_DAYS", 30)
 DEAD_REFRESH_DAYS = _int_env("DRAIN_DEAD_REFRESH_DAYS", 95)
 MAX_CONSECUTIVE_FAILURES = 5
-# [S60] the relic-cap raise (8 → 16): the cap was set in the private-repo
-# minute-scarcity era; the org repo is PUBLIC (free, unlimited minutes).
-# The REAL constraint is the DB-write race — concurrency stays 1, and the
-# leg wall-clock (~80 min + overhead) self-limits at ~16 legs/day.
-LEGS_MAX_PER_DAY = _int_env("DRAIN_LEGS_MAX_PER_DAY", 16)
+LEGS_MAX_PER_DAY = _int_env("DRAIN_LEGS_MAX_PER_DAY", 8)
 
 
 def _subproc_timeout(size: int) -> int:
@@ -172,30 +168,6 @@ def _iso_cutoff(days: int) -> str:
     return (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%S")
 
 
-def _probed_ats() -> list[str]:
-    """[S60] the probe-supported set — read from the builder's LIVE
-    registry (the s57 contracts merged at import), so this predicate and
-    the builder's claim SQL can never drift apart. The literal fallback
-    is a SUBSET (never overcounts: an overcounting predicate is the
-    infinite-pending illusion — work the claims can never take)."""
-    try:
-        sys.path.insert(0, str(INGEST / "scripts"))
-        import build_ats_directory as batd  # noqa: PLC0415
-        return sorted(batd.PROBES)
-    except Exception:                                            # noqa: BLE001
-        return ["ashby", "bamboohr", "greenhouse", "icims", "lever",
-                "paylocity", "personio", "pinpoint", "recruitee",
-                "rippling", "isolved", "jazzhr", "smartrecruiters",
-                "teamtailor", "trakstar", "tribepad", "talentadore",
-                "workstream", "mokahr", "breezy", "workday", "ultipro"]
-
-
-def _in_marks() -> str:
-    """[S60] the SQL placeholder string for the probe-support IN list."""
-    names = _probed_ats()
-    return ",".join("?" * len(names))
-
-
 def needs_work_parts() -> dict[str, int]:
     """[S50-T1 / RA6] the FIVE-term needs-work predicate — the single
     source for the --counts gate AND the driver's every predicate site
@@ -219,14 +191,9 @@ def needs_work_parts() -> dict[str, int]:
             if not row:
                 raise sqlite3.DatabaseError("directory table empty/missing")
             parts = {
-                # [S60] every term is probe-support-filtered — the exact
-                # set the builder's claim SQL accepts (no evidence, no
-                # claim, no count)
                 "pending": db.execute(
                     "SELECT COUNT(*) FROM directory"
                     " WHERE status='pending' AND attempts < 2"
-                    f" AND ats IN ({_in_marks()})",
-                    _probed_ats(),
                 ).fetchone()[0],
                 # reclaimable THIS cycle: attempts left + aged ≥1h (the
                 # NULL case = never actually probed → claimable)
@@ -234,9 +201,8 @@ def needs_work_parts() -> dict[str, int]:
                     "SELECT COUNT(*) FROM directory"
                     " WHERE status='error' AND attempts < 2"
                     " AND (last_probed_at IS NULL"
-                    "      OR last_probed_at < ?)"
-                    f" AND ats IN ({_in_marks()})",
-                    (_iso_cutoff_hours(1), *_probed_ats()),
+                    "      OR last_probed_at < ?)",
+                    (_iso_cutoff_hours(1),)
                 ).fetchone()[0],
                 # cycle-rollover: attempts-CAPPED error rows aged past the
                 # dead-refresh window — disjoint from err_reclaim (the
@@ -245,25 +211,22 @@ def needs_work_parts() -> dict[str, int]:
                     "SELECT COUNT(*) FROM directory"
                     " WHERE status='error' AND attempts >= 2"
                     " AND (last_probed_at IS NULL"
-                    "      OR last_probed_at < ?)"
-                    f" AND ats IN ({_in_marks()})",
-                    (_iso_cutoff(DEAD_REFRESH_DAYS), *_probed_ats()),
+                    "      OR last_probed_at < ?)",
+                    (_iso_cutoff(DEAD_REFRESH_DAYS),)
                 ).fetchone()[0],
                 "live_stale": db.execute(
                     "SELECT COUNT(*) FROM directory"
                     " WHERE status='live'"
                     " AND (last_probed_at IS NULL"
-                    "      OR last_probed_at < ?)"
-                    f" AND ats IN ({_in_marks()})",
-                    (_iso_cutoff(REFRESH_DAYS), *_probed_ats()),
+                    "      OR last_probed_at < ?)",
+                    (_iso_cutoff(REFRESH_DAYS),)
                 ).fetchone()[0],
                 "dead_stale": db.execute(
                     "SELECT COUNT(*) FROM directory"
                     " WHERE status='dead'"
                     " AND (last_probed_at IS NULL"
-                    "      OR last_probed_at < ?)"
-                    f" AND ats IN ({_in_marks()})",
-                    (_iso_cutoff(DEAD_REFRESH_DAYS), *_probed_ats()),
+                    "      OR last_probed_at < ?)",
+                    (_iso_cutoff(DEAD_REFRESH_DAYS),)
                 ).fetchone()[0],
             }
         finally:

@@ -48,17 +48,13 @@ class TestAttemptsCounter:
         batd.run_batch(db, None, batch=5, sleep_s=0)
         assert _row(db, "lever", "acme") == ("live", 1)
 
-    def test_unknown_ats_row_is_never_claimed_never_dead(self, db):
-        # [S60] the claim guard excludes no-contract ATS entirely — a row
-        # that CANNOT be probed is never claimed, never flipped, never
-        # burns an attempt (the Dec-21-23 no-probe-dead damage class)
+    def test_unknown_ats_row_also_counts_and_goes_dead(self, db):
+        # no probe fn for this ATS name → dead + attempts incremented
         db.execute("INSERT INTO directory (ats, slug) "
                    "VALUES ('notarealats', 'acme')")
         db.commit()
         batd.run_batch(db, None, batch=5, sleep_s=0)
-        assert _row(db, "notarealats", "acme") == ("pending", 0)
-
-
+        assert _row(db, "notarealats", "acme") == ("dead", 1)
 
     def test_error_rows_stop_being_retried_after_cap(self, db, monkeypatch):
         db.execute("INSERT INTO directory (ats, slug) VALUES ('lever', 'acme')")

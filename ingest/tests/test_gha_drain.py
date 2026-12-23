@@ -313,19 +313,17 @@ class TestCountsGate:
                         "%Y-%m-%dT%H:%M:%S")
         conn = sqlite3.connect(db)
         rows = [
-            # [S60] 'lever' — a probe-supported ATS: every term is
-            # probe-support-filtered now (no contract, no count)
             # (ats, slug, status, attempts, last_probed_at, expected-part)
-            ("lever", "p1", "pending", 0, None, "pending"),
-            ("lever", "p2", "pending", 2, None, "pending"),
-            ("lever", "e1", "error", 0, iso(0.1), "err_reclaim"),
-            ("lever", "e2", "error", 1, iso(2), "err_reclaim"),
-            ("lever", "e3", "error", 2, iso(100), "err_rollover"),
-            ("lever", "e4", "error", 5, iso(0.1), None),   # capped + fresh
-            ("lever", "l1", "live", 1, iso(40), "live_stale"),
-            ("lever", "l2", "live", 1, iso(1), None),
-            ("lever", "d1", "dead", 1, iso(100), "dead_stale"),
-            ("lever", "d2", "dead", 1, iso(10), None),
+            ("gh", "p1", "pending", 0, None, "pending"),
+            ("gh", "p2", "pending", 2, None, "pending"),
+            ("gh", "e1", "error", 0, iso(0.1), "err_reclaim"),
+            ("gh", "e2", "error", 1, iso(2), "err_reclaim"),
+            ("gh", "e3", "error", 2, iso(100), "err_rollover"),
+            ("gh", "e4", "error", 5, iso(0.1), None),   # capped + fresh
+            ("gh", "l1", "live", 1, iso(40), "live_stale"),
+            ("gh", "l2", "live", 1, iso(1), None),
+            ("gh", "d1", "dead", 1, iso(100), "dead_stale"),
+            ("gh", "d2", "dead", 1, iso(10), None),
         ]
         conn.executemany(
             "INSERT INTO directory (ats, slug, status, attempts, "
