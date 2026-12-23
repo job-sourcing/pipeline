@@ -130,3 +130,8 @@ NEW Senior Manager, Super Retail Channel | El Segundo, California, United States
 board-watch faradayfuture_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Faraday+Future&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-02T08:15:55)
 
+Faraday Future board-watch 2026-12-23: +2 new, -0 gone (70 active [faradayfuture_us_fulltime])
+NEW AI Agent Engineer | El Segundo, California, United States; Fremont, California, United States; Silicon Valley | Posted Today | https://job-boards.greenhouse.io/faradayfuture/jobs/8242560003
+NEW Forward Deployed Engineer (FDE) | El Segundo, California, United States; Fremont, California, United States; Silicon Valley | Posted Today | https://job-boards.greenhouse.io/faradayfuture/jobs/8242561003
+(2026-12-23T17:35:04)
+
