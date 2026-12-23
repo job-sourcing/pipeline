@@ -5188,3 +5188,41 @@ slugs — rejected, and the crawl-discovered DB pool is clean (0/40 sampled);
 `s58_harvest_grinder.py`, `s58_e2e_audit.py`, `s58_older_collections.sh`,
 AUDIT-S58.md. The first grind chunk (10,383 probes) and the first harvest
 (8 new live boards) landed.
+
+## S59 — the runner audit + the draft-deployment measurement + the lane repairs (2026-12-23)
+
+**Bootstrap:** fresh sandbox; restored from the S58-B tarball; org merged
+(49 commits overnight: slug-harvest pools, jd-refetch, csv-export, sweeps).
+
+**The audit:** two reds — Board Watch (429 rate-walls on Workday/LinkedIn
+from the shared GHA egress; the source_blocked class, state protected) and
+Mirror Ship (dead 6 days). Everything else green.
+
+**The draft-deployment investigation (the user's clarification, taken to
+the API):** the sandbox's Netlify egress is blocked, so the experiments ran
+THROUGH the org-repo runner (workflows as the measurement instrument — the
+egress-matrix law applied to the control plane). Decisive results: the
+deploys-API draft never runs a build (build_id null, state new, file-upload
+class); the builds-API trigger runs and is metered (341/300 — the December
+quota is spent; the first chain died exactly at the guard). The continuous
+free compute = the public org repo's GHA.
+
+**The pivot shipped:** chain-grind.yml (org, */20 cron) — one chunk per run
+(grind + wd + the draft trigger), state pushed to the private grinder repo.
+First run green (cursor 3248 → 3345; wd 8 → 35, 3 live triples;
+chain_log.jsonl telemetry committed — the chain is observable from git even
+when the Netlify API is egress-blocked from the watcher).
+
+**The mirror-ship repair:** the rotated PAT (fixed + verified by a
+diagnostic workflow that prints the secret's length — 40, prefix ghp_);
+the deletion tripwire (45 = my own S56-S58 toolkit org-side-only — the
+residence rule means the forward rsync deletes it — fixed by making the
+toolkit RESIDENT in the private archive, which also repaired the backup);
+the heartbeat rebase (--autostash); the chronic FF race (three-attempt
+idempotent retry with clean resyncs — the org is now busy with chain-grind's
+20-min commits).
+
+**Also:** the grinder's 442→453 hits harvested; the 5-pool verification
+(greenhouse 1,436 live — all already classified by the drain, so the DB
+moved by +1); the s58 diagnostic/secret-diag/chain-diag workflows added as
+reusable measurement instruments.

@@ -14,16 +14,18 @@
 > | The discovery map | **`audit/s57_discovery_audit/AUDIT-S57.md`** + `.agents/kb/domain-enumeration-ceiling.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2026-12-21, S58 close):** the runner audit + the
-> two-pool grinder — the drain had already cleared all 22,176 pending rows
-> (**pending 0, live 57,220, jobs 1,639,218**); the slug-expansion work got
-> the runner it never had (`strbtwc/jsr-grinder` — a GHA cron grinding the
-> LCA derivation queue, 10,383 probes → 13 hits → 8 new live boards on its
-> first chunk; `slug-harvest.yml` — one older CC collection per run, pools
-> committed). The Netlify front was measured: build-as-compute works but is
-> stateless-only (blobs unavailable in the build runtime, env vars not
-> settable headlessly). **e2e validated: 0.0% drift on 45 re-probed live
-> rows**; the export snapshot matches the DB exactly. AUDIT-S58.md.
+> **State one-liner (2026-12-23, S59 close):** the draft-deployment
+> measurement is DECISIVE — the deploys-API draft NEVER runs a build
+> (build_id null, state "new"; the file-upload class), while the build
+> trigger runs and IS metered (**341/300 burned — the December quota is
+> spent; the first chain died exactly at the guard**). The continuous free
+> compute = the PUBLIC org repo's GHA → **`chain-grind.yml` runs the chain
+> on a */20 cron** (first run green: cursor 3248→3345, hits 442→453, the wd
+> resolver 8→35). The Netlify build chain self-resumes at the January
+> rollover as the second pool. Mirror-ship REPAIRED (the rotated PAT; the
+> 45-file deletion wave = the S56-S58 toolkit, now RESIDENT in the private
+> archive; the heartbeat --autostash; the FF-race retry). **Directory
+> 108,868 rows / 57,819 live / 1,645,585 jobs.**
 
 **⚠️ READ FIRST — the credentials/backup situation:**
 - **The GH PAT is LIVE** (re-minted by the user this session). It lives in

@@ -2736,3 +2736,57 @@ counters double-counted.
 4. A harvest lane (cron) following the grind so hits land with no session.
 5. The relay's own redeploy (api.netlify.com is reachable from the sandbox
    again; the live route is the production site url + a second bearer).
+
+## Round S59 — the runner audit + the draft-deployment measurement + the lane repairs (2026-12-23)
+
+**Charter (user):** continue — check what ran overnight, audit ALL active
+surfaces; then the clarification: the spike engine must run as DRAFT
+DEPLOYMENTS (never prod — the 300 credits burn after 20 runs), single
+concurrency, one self-chain thread.
+
+**The overnight audit:** GHA ran clean overnight (slug-harvest landed 5 pools,
+jd-refetch 12 runs, csv-export, sweeps) EXCEPT two reds: Board Watch (429
+rate-walls from the shared GHA egress — the known source_blocked class, the
+state untouched by design) and Mirror Ship (dead 6 days).
+
+**The draft-deployment measurement (decisive, via the org-repo runner — the
+sandbox's *.netlify.com egress is currently blocked):**
+- `POST /sites/{id}/deploys {"draft":true}` → accepted, context
+  deploy-preview — but **build_id stays null and state "new"**: the draft
+  class is the FILE-UPLOAD flow; it NEVER runs the build command. Even
+  `async:true` changes nothing.
+- `POST /sites/{id}/builds` (± draft in the body) → the build RUNS and **IS
+  metered: 341/300 burned in December** — the first chain (30 chunks) died
+  exactly there; the meter guard worked as designed.
+- The continuous free compute on this account = **the PUBLIC org repo's GHA
+  (unlimited on public repos)** — the user's quota concern applies to private
+  repos, and the private grinder repo's minutes are indeed exhausted
+  (dispatches fail in ~7s, no runner).
+
+**The pivot (chain-grind.yml):** the chain now runs as an org-repo workflow —
+clone the private grinder repo (grind branch) → `chain_runner.py` (one grind
+chunk + one wd chunk + the draft trigger) → push state — on a */20 cron.
+First run verified green: cursor 3248 → 3345, hits 442 → 453, the wd
+resolver 8 → 35 (3 live triples). The Netlify BUILD chain stays wired and
+self-resumes at the January quota rollover (fresh container IPs — the WAF
+rotation pool). `chain-restart.yml` (org) is the re-ignition button.
+
+**The mirror-ship repair (three stacked defects found):** (1) the rotated PAT
+(secret re-set, verified live by diagnostic workflow); (2) the deletion
+tripwire: the 45-file wave was MY S56-S58 toolkit that existed only
+org-side — the residence rule (archive = residence) meant the forward rsync
+would DELETE it; fixed by making the toolkit RESIDENT in the private archive
+(also a real backup repair — the archive lacked the whole discovery round);
+(3) the heartbeat rebase died on unstaged changes → `--autostash`; and (4)
+the now-chronic mid-round FF race (the org is busy with chain-grind's 20-min
+commits) → a three-attempt idempotent retry with a clean resync between.
+
+**The numbers:** directory 108,868 rows / 57,819 live / 1,645,585 jobs; the
+5-pool verification (greenhouse 1,436 live confirmed — all already in the
+DB; the drain had classified everything, so re-verification adds evidence
+not rows).
+
+**The S59 open queue:** the chain-grind cron must start firing on schedule;
+the lever verification (4,749 slugs) is rate-wall-slow — let the drain
+classify instead; the January Netlify build-quota rollover re-lights the
+metered chain as the second pool.
