@@ -241,7 +241,7 @@ priority. Re-verify from GHA if ever needed.
 - Direct from HK: `GET https://data.usajobs.gov/api/search?Keyword=
   Product+Manager&LocationName=United+States&ResultsPerPage=50` with
   `Authorization-Key: <key>` (`HN6C…618=`) + `User-Agent:
-  admin@priv.email` → **403 Akamai "Access Denied"** (both
+  redacted@priv.email` → **403 Akamai "Access Denied"** (both
   `data.usajobs.gov` and `api.usajobs.gov` — re-confirmed, no
   browser-header bypass).
 - Via Netlify US-egress transport (headers forwarded verbatim):

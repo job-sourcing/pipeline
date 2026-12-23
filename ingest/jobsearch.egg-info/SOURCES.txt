@@ -117,7 +117,6 @@ tests/test_s51_vendor_relay.py
 tests/test_s52_runner_rot.py
 tests/test_s53_data_layer.py
 tests/test_s54_relay_truncation.py
-tests/test_s55_source_health.py
 tests/test_s9_titlesearch.py
 tests/test_scoring.py
 tests/test_site_boards.py

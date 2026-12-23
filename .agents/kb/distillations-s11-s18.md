@@ -9,7 +9,7 @@ each cost real debugging time. Verify against current code before relying.*
 - Issues **base64 keys** (43 chars + `=`); old 32-hex regexes never match.
   NEVER `.upper()` a base64 key. One v3-mail alias burns per key request
   ("already been requested" on repeats) — six aliases exist
-  (admin/billing/security/support/shop/noreply@priv.email), track burns.
+  (admin/billing/security/support/shop/redacted@priv.email), track burns.
 - The api-request form is htmx: the real endpoint
   `{DataHome}api/developer/InsertAPIRequest` is injected at DOM load by
   `apirequest.min.js` — a plain form-encoded POST with `HX-Request: true`

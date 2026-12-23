@@ -22,20 +22,6 @@ sys.path.insert(0, str(_REPO / "scripts"))
 sys.path.insert(0, str(_REPO / "ingest"))
 
 import pytest
-def _ago(days: int) -> str:
-    """[S56] fixture dates RELATIVE to today — the fixed Oct-2026 dates
-    crossed the role_sweep 60-day staleness cutoff between Dec-17 and
-    Dec-21 (the suite was green at S55 close; the time-bomb class)."""
-    from datetime import date, timedelta
-    return (date.today() - timedelta(days=days)).isoformat()
-
-
-def _ref_now() -> str:
-    """[S56] the staleness test's reference stamp — dynamic (it was
-    fixed at 2026-10-22; the fixtures went relative, so must the ref)."""
-    from datetime import datetime, timezone
-    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
 
 from jobsearch.geo_levels import us_region_tag
 import industry_sweep as isw
@@ -158,16 +144,17 @@ class TestSeedUnion:
         isw.OUT_DIR = tmp_path          # not a fixture — deliberate
         try:
             fresh = {"title": "Estimator", "company": "Acme",
-                     "loc": "Denver, CO", "posted": _ago(10),
+                     "loc": "Denver, CO", "posted": "2026-10-20",
                      "desc": "", "source": "careerjet", "url": "u1",
                      "srcMode": "geo", "seedGen": 0}
-            stale = {**fresh, "url": "u2", "posted": _ago(140)}
+            stale = {**fresh, "url": "u2", "posted": "2026-07-01"}
             dateless_gen0 = {**fresh, "url": "u3", "posted": ""}
             dateless_gen2 = {**fresh, "url": "u4", "posted": "",
                              "seedGen": 2}
             self._prior(tmp_path, [fresh, stale, dateless_gen0,
                                    dateless_gen2])
-            got = isw._seed_prior("home_services_us", _ref_now())
+            got = isw._seed_prior("home_services_us",
+                                  "2026-10-22T00:00:00Z")
             urls = {r["url"] for r in got}
             assert "u1" in urls                       # 60d carry
             assert "u2" not in urls                   # >60d museum
@@ -182,7 +169,7 @@ class TestSeedUnion:
         # re-classify as 'wide' (its remote rows would drop — F8)
         monkeypatch.setattr(isw, "OUT_DIR", tmp_path)
         row = {"title": "Remote Estimator", "company": "Acme",
-               "loc": "Remote", "posted": _ago(10),
+               "loc": "Remote", "posted": "2026-10-20",
                "desc": "construction", "source": "careerjet",
                "url": "u1", "srcMode": "geo", "seedGen": 1,
                "region": "remote", "affirmTier": "title",
@@ -208,24 +195,24 @@ class TestRollup:
              "Atlas Trillo Heating&Air", "loc": "Sunnyvale",
              "region": "bay_area", "level": "corp_office",
              "affirmTier": "company", "source": "adzuna",
-             "posted": _ago(40), "staffingBrand": False,
+             "posted": "2026-10-08", "staffingBrand": False,
              "desc": "", "url": "a"},
             {"title": "HVAC Inside Sales", "company":
              "Atlas Trillo Heating&Air", "loc": "Menlo Park",
              "region": "bay_area", "level": "corp_office",
              "affirmTier": "company", "source": "adzuna",
-             "posted": _ago(40), "staffingBrand": False,
+             "posted": "2026-10-08", "staffingBrand": False,
              "desc": "", "url": "b"},
             {"title": "Plumbing Estimator", "company":
              "Able General Engineering Inc. dba Able Plumbing",
              "loc": "San Jose", "region": "bay_area",
              "level": "corp_office", "affirmTier": "title",
-             "source": "indeed", "posted": _ago(9),
+             "source": "indeed", "posted": "2026-10-21",
              "staffingBrand": False, "desc": "", "url": "c"},
             {"title": "Construction PM", "company": "Jobot",
              "loc": "Atlanta, GA", "region": "bay_area",
              "level": "corp_office", "affirmTier": "title",
-             "source": "adzuna", "posted": _ago(9),
+             "source": "adzuna", "posted": "2026-10-21",
              "staffingBrand": True, "desc": "", "url": "d"},
         ]
         rolled = isw._rollup(head)
@@ -549,7 +536,7 @@ def _run_one(tmp_path, monkeypatch, roster, fetcher_name, fetcher):
 def _row(i, **kw):
     base = {"title": "Construction Estimator", "company": f"Acme {i}",
             "loc": "Denver, CO", "url": f"https://x/{i}",
-            "posted": _ago(10), "desc": "construction company",
+            "posted": "2026-10-20", "desc": "construction company",
             "source": "adzuna", "query": "construction estimator"}
     base.update(kw)
     return base
@@ -741,7 +728,7 @@ class TestPerQueryYield:
         # budget 0: every roster fetcher skips at the budget guard —
         # the ONLY rows are the seed carries (hermetic, no fetches)
         row = {"title": "Remote Estimator", "company": "Acme",
-               "loc": "Remote", "posted": _ago(10),
+               "loc": "Remote", "posted": "2026-10-20",
                "desc": "construction", "source": "careerjet",
                "url": "u1", "srcMode": "geo", "seedGen": 1,
                "region": "remote", "affirmTier": "title",
