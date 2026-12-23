@@ -36,3 +36,8 @@ GONE Senior Software Engineer, Bot Detection (Client-Side & Signals) - US Remote
 board-watch genai_huggingface CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Hugging+Face&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-18T16:33:31)
 
+Hugging Face board-watch 2026-12-23: +2 new, -0 gone (7 active [genai_huggingface])
+NEW Trust & Safety Legal Operations Specialist - EMEA Remote | Paris, Île-de-France (Remote); Paris | Posted Today — 25 applicants | https://apply.workable.com/j/8BAF068A58
+NEW Trust & Safety Legal Operations Specialist - US Remote | New York, New York (Remote); New York | Posted Today — 25 applicants | https://apply.workable.com/j/B702FCB6B1
+(2026-12-23T17:36:17)
+
