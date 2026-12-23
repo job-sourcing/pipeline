@@ -8,3 +8,4 @@
 {"ts": "2026-12-10T03:53:56Z", "family": "dmm", "verdict": "complete", "rows": 14638, "sources_dead": ["builtin"]}
 {"ts": "2026-12-16T06:06:27Z", "family": "dmm", "verdict": "complete", "rows": 12855, "sources_dead": ["usajobs", "builtin"]}
 {"ts": "2026-12-16T21:30:08Z", "family": "dmm", "verdict": "complete", "rows": 14226, "sources_dead": ["usajobs", "builtin"]}
+{"ts": "2026-12-23T19:27:39Z", "family": "dmm", "verdict": "complete", "rows": 15154, "sources_dead": ["careerjet", "usajobs", "builtin", "gj_role"]}
