@@ -140,6 +140,13 @@ jobs:
           git push origin HEAD:main
 
       - name: Heartbeat ok line (own FF commit)
+        # [S60] the extraheader unset (the mirror script's credential fix)
+        # leaves this workspace push with NO embedded GITHUB_TOKEN — the
+        # askpass PAT must serve it explicitly (it can push to the org:
+        # workflow-scoped classic PAT).
+        env:
+          GIT_ASKPASS: /tmp/askpass.sh
+          GIT_TERMINAL_PROMPT: '0'
         run: |
           printf '{"ts":"%s","run":%s,"verdict":"ok"}\n' \
             "$(date -u +%FT%TZ)" "${{ github.run_number }}" \
