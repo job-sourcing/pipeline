@@ -16,10 +16,11 @@ name: slug-harvest
 # a weekly lane verifies them (s57_verify_pools.py) and seeds (seed_s57).
 on:
   schedule:
-    - cron: "23 */2 * * *"       # every 2 hours, one collection per run
+    - cron: "23 */2 * * *"       # the dead-man switch (GitHub throttles it)
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write    # [S60] the self-dispatch (the cron is starved: 3 runs/17h observed)
 concurrency:
   group: slug-harvest
   cancel-in-progress: false
@@ -55,19 +56,67 @@ jobs:
           while read -r col; do
             [ -f "seek_$col.json" ] || { NEXT="$col"; break; }
           done < older_collections.txt
-          if [ -z "$NEXT" ]; then echo "every older collection is harvested"; exit 0; fi
+          if [ -z "$NEXT" ]; then
+            echo "every older collection is harvested"
+            echo "HARVEST_DONE=1" >> "$GITHUB_ENV"
+            exit 0
+          fi
           echo "=== harvesting $NEXT"
           cd /home/runner/work/pipeline/pipeline
           python3 scripts/s57_cc_seek.py --col "$NEXT" \
             --out ingest/data/ats_seed/cc_pools --download 2>&1 | tail -25
-      - name: Commit the pool
+      - name: Commit the pool (race-proof — the org moves every few minutes now)
         run: |
           git config user.email "harvest@local" || true
           git config user.name "slug-harvest" || true
-          git add ingest/data/ats_seed/cc_pools 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "nothing new — no commit"
+          # [S60] the race-proof checkpoint form (the drain's): keep the new
+          # state OUTSIDE the worktree, then re-commit on the LATEST main up
+          # to 3 attempts (a plain push gets FF-rejected whenever board-watch
+          # or the chain lands a commit mid-harvest)
+          POOLS=ingest/data/ats_seed/cc_pools
+          mkdir -p /tmp/hold && cp $POOLS/seek_*.json /tmp/hold/ 2>/dev/null || true
+          cp $POOLS/older_collections.txt /tmp/hold/ 2>/dev/null || true
+          push_ok=0
+          for i in 1 2 3; do
+            git fetch origin -q || true
+            git reset --hard origin/main -q
+            cp /tmp/hold/*.json $POOLS/ 2>/dev/null || true
+            cp /tmp/hold/older_collections.txt $POOLS/ 2>/dev/null || true
+            git add $POOLS
+            if git diff --cached --quiet; then
+              echo "nothing new — already committed (attempt $i)"
+              push_ok=1; break
+            fi
+            git commit -q -m "slug-harvest: +1 older CC collection [skip ci]"
+            if git push -q origin HEAD:main; then push_ok=1; break; fi
+            echo "push raced (attempt $i) — refetching"
+            sleep 5
+          done
+          [ "$push_ok" = "1" ] || { echo "::error::pool push failed after 3 attempts"; exit 1; }
+      - name: Dispatch the next harvest (THE ENGINE — the cron is throttled)
+        # [S60] same law as chain-grind: GitHub's cron queue starves
+        # */2h schedules to ~3/day; the lane dispatches itself instead.
+        # Stops when every collection is harvested (HARVEST_DONE) or the
+        # daily cap trips (~6 min/run → the wall clock self-limits).
+        if: always() && env.HARVEST_DONE != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(date -u +%F)
+          COUNT=$(curl -s -H "Authorization: token $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/slug-harvest.yml/runs?per_page=1&created=%3E%3D$TODAY" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('total_count', 0))")
+          echo "slug-harvest runs today: $COUNT"
+          if [ "$COUNT" -ge 100 ]; then
+            echo "::warning::daily cap — the self-chain rests until the UTC rollover"
+            exit 0
+          fi
+          if curl -sf -X POST \
+              -H "Authorization: token $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/slug-harvest.yml/dispatches" \
+              -d '{"ref":"main"}'; then
+            echo "next harvest dispatched"
           else
-            git commit -m "slug-harvest: +1 older CC collection [skip ci]"
-            git push origin HEAD:main
+            echo "::warning::dispatch failed — the */2h cron is the dead-man switch"
           fi

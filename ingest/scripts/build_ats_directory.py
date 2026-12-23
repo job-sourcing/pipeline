@@ -457,6 +457,46 @@ PROBES = {
 }
 
 
+def _extend_probes() -> None:
+    """[S60] merge the s57 probe contracts into the runtime registry.
+
+    THE DAMAGE CLASS THIS CLOSES: run_batch's no-probe branch used to mark
+    ANY claimed row of an unregistered ATS 'dead' — and the claim SQL
+    never filtered by probe support. The Dec 21-23 drain legs therefore
+    dead-classified ~2,687 personio/teamtailor/recruitee/jazzhr/pinpoint
+    boards WITHOUT ANY EVIDENCE (the RA16 law's exact nightmare: no
+    contract, no classification). With the contracts merged, the drain
+    probes 22 platforms genuinely; workable (the feed-census class) and
+    taleo/jobvite/sapsf (no contract anywhere) are excluded at CLAIM
+    time and can never be evidence-free classified again.
+    """
+    try:
+        import importlib.util
+        p = (Path(__file__).resolve().parents[2] / "scripts"
+             / "s57_new_probes.py")
+        if not p.exists():
+            return
+        spec = importlib.util.spec_from_file_location("s57_new_probes", p)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for name, fn in mod.PROBES.items():
+            PROBES.setdefault(name, fn)
+    except Exception:                                          # noqa: BLE001
+        pass                    # the base registry still works without them
+
+
+_extend_probes()
+
+
+def _probed_ats_clause() -> str:
+    """[S60] the claim-SQL guard: only rows of probe-supported ATS are
+    ever claimed (a row that cannot be probed must never be flipped —
+    'no evidence' is the one state the drain must never fake)."""
+    names = sorted(PROBES)
+    marks = ",".join("?" * len(names))
+    return f"ats IN ({marks})", names
+
+
 # ── batch probing ────────────────────────────────────────────────────────────
 
 def _daemon_is_draining() -> bool:
@@ -528,9 +568,12 @@ def run_batch(conn: sqlite3.Connection, ats: str | None, batch: int,
 
     # (a) true pending — RANDOM keeps resumable batches spread across
     # ATSes (the per-host politeness spread)
+    # [S60] the claim guard: probe-supported ATS only (no evidence, no
+    # flip — the no-probe row classes can never be claimed)
+    probe_sql, probe_names = _probed_ats_clause()
     query = ("SELECT ats, slug FROM directory WHERE status = 'pending' "
-             "AND attempts < ?")
-    args: list = [_MAX_ATTEMPTS]
+             f"AND attempts < ? AND {probe_sql}")
+    args: list = [_MAX_ATTEMPTS, *probe_names]
     if ats:
         query += " AND ats = ?"
         args.append(ats)
@@ -544,18 +587,21 @@ def run_batch(conn: sqlite3.Connection, ats: str | None, batch: int,
     if not rows and refresh_days and dead_refresh_days:
         for cls, sql, cargs in (
             ("refresh:live",
-             "SELECT ats, slug FROM directory WHERE status = 'live'"
-             " AND (last_probed_at IS NULL OR last_probed_at < ?)",
-             [live_cutoff]),
+             f"SELECT ats, slug FROM directory WHERE status = 'live'"
+             f" AND (last_probed_at IS NULL OR last_probed_at < ?)"
+             f" AND {probe_sql}",
+             [live_cutoff, *probe_names]),
             ("refresh:dead",
-             "SELECT ats, slug FROM directory WHERE status = 'dead'"
-             " AND (last_probed_at IS NULL OR last_probed_at < ?)",
-             [dead_cutoff]),
+             f"SELECT ats, slug FROM directory WHERE status = 'dead'"
+             f" AND (last_probed_at IS NULL OR last_probed_at < ?)"
+             f" AND {probe_sql}",
+             [dead_cutoff, *probe_names]),
             ("refresh:error-rollover",
-             "SELECT ats, slug FROM directory WHERE status = 'error'"
-             " AND attempts >= 2"
-             " AND (last_probed_at IS NULL OR last_probed_at < ?)",
-             [dead_cutoff]),
+             f"SELECT ats, slug FROM directory WHERE status = 'error'"
+             f" AND attempts >= 2"
+             f" AND (last_probed_at IS NULL OR last_probed_at < ?)"
+             f" AND {probe_sql}",
+             [dead_cutoff, *probe_names]),
         ):
             if ats:
                 sql += " AND ats = ?"
@@ -571,8 +617,9 @@ def run_batch(conn: sqlite3.Connection, ats: str | None, batch: int,
     if not rows and retry_errors:
         rq = ("SELECT ats, slug FROM directory WHERE status = 'error' "
               "AND attempts < ? "
-              "AND (last_probed_at IS NULL OR last_probed_at < ?)")
-        rargs: list = [_MAX_ATTEMPTS, _now_minus_hours(1)]
+              "AND (last_probed_at IS NULL OR last_probed_at < ?) "
+              f"AND {probe_sql}")
+        rargs: list = [_MAX_ATTEMPTS, _now_minus_hours(1), *probe_names]
         if ats:
             rq += " AND ats = ?"
             rargs.append(ats)
@@ -601,9 +648,12 @@ def run_batch(conn: sqlite3.Connection, ats: str | None, batch: int,
     for ats_name, slug in rows:
         probe = PROBES.get(ats_name)
         if probe is None:
+            # [S60] unreachable via the claim guard — belt-and-braces: a
+            # no-contract row must NEVER be dead-classified (no evidence,
+            # no flip). 'noprobe' sits outside every claim predicate.
             conn.execute(
-                "UPDATE directory SET status = 'dead', "
-                "attempts = attempts + 1, last_probed_at = ? "
+                "UPDATE directory SET status = 'noprobe', "
+                "last_probed_at = ? "
                 "WHERE ats = ? AND slug = ?",
                 (_now(), ats_name, slug))
             continue

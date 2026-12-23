@@ -44,6 +44,19 @@ if [ ! -d .git ]; then
   git init -b main
   git remote add origin "$REMOTE"
 fi
+# [S60] THE GITHUB-APP-EXTRAHEADER LAW: actions/checkout@v4 embeds the
+# workflow's GITHUB_TOKEN as http.<url>.extraheader in THIS repo's local
+# config, and that credential WINS over GIT_ASKPASS for github.com — so
+# every org push from this checkout silently rides the Actions GitHub App
+# token (contents:write only). That token CANNOT push workflow files
+# ("refusing to allow a GitHub App to create or update workflow ... without
+# workflows permission"), which only bites once the archive's workflows
+# differ from the org's (the S59 residence repair made them differ). Unset
+# the embedded header so the askpass PAT (workflow-scoped classic PAT)
+# serves every fetch AND push from this mirror.
+for _ in 1 2 3; do
+  git config --local --unset http.https://github.com/.extraheader 2>/dev/null || break
+done
 git config user.name "mirror-sync-bot"
 git config user.email "mirror-sync@users.noreply.github.com"
 # S52-C (review R1 #4): the fetch is HARD-FAIL — a silently-swallowed
@@ -559,6 +572,31 @@ fi
 echo "== pre-rsync cleanup (leaked untracked files; rsync --delete cannot remove excluded dest paths) =="
 rm -f "$DEST/ingest/.coverage"
 
+echo "== the code-residence tripwire (S60: org-side code drift — the mirror would SILENTLY revert it) =="
+# [S60] THE 4TH RECURRENCE of the residence rule eating live code: this
+# round reverted 8 code files org-side (chain-grind v2, slug-harvest v2,
+# the S60 drain/builder repairs, the s60 scripts) because the archive is
+# the residence and code flows archive->org only. A session that edits
+# code org-side MUST make it archive-resident; if it did not, the forward
+# rsync silently reverted hours of work mid-round. This tripwire FAILS
+# LOUDLY instead: every org-side code file that differs from the archive
+# copy is named, with the remediation (push the archive, or re-apply).
+DRIFT=""
+while IFS= read -r f; do
+  if [ -f "$SRC/$f" ]; then
+    cmp -s "$DEST/$f" "$SRC/$f" || DRIFT="$DRIFT $f"
+  else
+    DRIFT="$DRIFT $f(org-only)"
+  fi
+done < <(cd "$DEST" && find scripts ingest/scripts ingest/jobsearch \
+          ingest/tests .github/workflows -name "*.py" -o -name "*.sh" \
+          -o -name "*.yml" 2>/dev/null | grep -v "^scripts/tmp" | sort)
+if [ -n "$DRIFT" ]; then
+  echo "FAIL: org-side code drift — the forward rsync would REVERT these files to the archive copies (they were never made resident):$DRIFT" >&2
+  echo "      remediation: push the same changes to the private archive (strbtwc/job-sourcing-research), then re-run — the mirror keeps org==archive" >&2
+  exit 1
+fi
+
 echo "== rsync tree (with exclusions) =="
 rsync -a --delete \
   --exclude='.git/' \
@@ -674,7 +712,7 @@ fi
 # next cron re-runs the whole script idempotently); never force, never
 # rebase a tree-snapshot commit.
 if ! git push origin main; then
-  echo "FAIL: org push non-fast-forward (a lane committed mid-round) — next cron heals; NO force, NO rebase of a tree-snapshot commit" >&2
+  echo "FAIL: org push REJECTED — read the git rejection line ABOVE this message (non-FF mid-round race OR a permission class: a token without workflow-file rights says 'refusing to allow ... to create or update workflow without workflows permission' — that class NEVER heals by retry; re-set GH_SHIP_PAT with a workflow-scoped classic PAT)" >&2
   exit 1
 fi
 echo "== DONE: public mirror at $(git rev-parse --short HEAD) =="
