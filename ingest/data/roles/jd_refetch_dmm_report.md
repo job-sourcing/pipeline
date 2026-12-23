@@ -1,14 +1,12 @@
 # JD-refetch ledger (family: dmm)
 
-- last leg: **2026-12-22T20:35:18Z** (transport: direct)
-- fetched this leg: 150 | remaining: 199 | targets seen: 4231
-- pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
+- last leg: **2026-12-23T20:08:24Z** (transport: direct)
+- fetched this leg: 150 | remaining: 1515 | targets seen: 4194
+- pending attrition since last leg: 1874 (vanished without a verdict — F1 ledger)
 
 ## per-source status counters
 
-- adzuna:http-error:403: 29
-- adzuna:http-error:404: 8
-- adzuna:http-error:410: 18
-- adzuna:ok: 92
+- adzuna:http-error:403: 35
+- adzuna:ok: 45
 - dice:ok: 1
-- dice:q:too_short: 2
+- jooble:http-error:403: 69
