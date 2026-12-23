@@ -674,7 +674,7 @@ fi
 # next cron re-runs the whole script idempotently); never force, never
 # rebase a tree-snapshot commit.
 if ! git push origin main; then
-  echo "FAIL: org push non-fast-forward (a lane committed mid-round) — next cron heals; NO force, NO rebase of a tree-snapshot commit" >&2
+  echo "FAIL: org push REJECTED — read the git rejection line ABOVE this message (non-FF mid-round race OR a permission class: a token without workflow-file rights says 'refusing to allow ... to create or update workflow without workflows permission' — that class NEVER heals by retry; re-set GH_SHIP_PAT with a workflow-scoped classic PAT)" >&2
   exit 1
 fi
 echo "== DONE: public mirror at $(git rev-parse --short HEAD) =="
