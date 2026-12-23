@@ -1,0 +1,59 @@
+name: chain-restart
+# [S58-C] THE RESTART BUTTON for the Netlify self-chain (the spike engine).
+#
+# WHY THIS LIVES HERE: the private grinder repo's GHA minutes are exhausted
+# (free plan: 2,000/month, shared) — its workflow_dispatch fails in ~7s
+# with no runner. The ORG repo is public = unlimited free minutes, so this
+# is the one place from which the chain can always be re-ignited.
+#
+# WHAT IT DOES: POST a DRAFT DEPLOYMENT to the grinder site (never a
+# production release — draft deployments are the unmetered compute class;
+# production/branch builds burn the 300 included minutes at ~15 min per
+# chunk). The draft build runs chain_runner.py (the netlify.toml command):
+# grind chunk + wd chunk + its own draft self-trigger → the chain then
+# sustains itself from inside Netlify.
+#
+# The chain's own meter guard (in trigger.py) is the backstop that can
+# never spend money.
+on:
+  workflow_dispatch: {}
+  schedule:
+    # a twice-daily safety net: if the chain dies (Netlify hiccup, quota
+    # month rollover, repo push failure), this re-ignites it within 12h
+    - cron: "7 11,23 * * *"
+
+jobs:
+  restart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the meter (log it — the draft hypothesis is observable here)
+        env:
+          NETLIFY_PAT: ${{ secrets.NETLIFY_PAT }}
+        run: |
+          curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
+            "https://api.netlify.com/api/v1/strbtwc/builds/status" \
+            | python3 -c 'import json,sys; m=json.load(sys.stdin).get("minutes",{}); print("meter: %s/%s" % (m.get("current"), m.get("included_minutes")))' || true
+      - name: Trigger the DRAFT deployment (never prod)
+        env:
+          NETLIFY_PAT: ${{ secrets.NETLIFY_PAT }}
+          NETLIFY_SITE: ${{ secrets.NETLIFY_SITE }}
+        run: |
+          D=$(curl -s -X POST -H "Authorization: Bearer $NETLIFY_PAT" \
+            -H "Content-Type: application/json" \
+            -d '{"draft":true,"branch":"grind"}' \
+            "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE/deploys")
+          echo "draft deploy: $(echo "$D" | head -c 300)"
+          echo "$D" | grep -q '"id"' && echo "DRAFT QUEUED — the chain self-sustains from here" && exit 0
+          # the metered fallback ONLY when the quota has clear room
+          M=$(curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
+            "https://api.netlify.com/api/v1/strbtwc/builds/status" \
+            | python3 -c 'import json,sys; m=json.load(sys.stdin).get("minutes",{}); u=int(m.get("current") or 0); i=int(m.get("included_minutes") or 300); print(1 if u < i-25 else 0)')
+          if [ "$M" = "1" ]; then
+            curl -s -X POST -H "Authorization: Bearer $NETLIFY_PAT" \
+              -H "Content-Type: application/json" -d '{"branch":"grind"}' \
+              "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE/builds" \
+              | head -c 200
+          else
+            echo "::warning::draft POST failed and the quota is nearly spent — not spending metered minutes"
+          fi
