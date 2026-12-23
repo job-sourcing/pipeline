@@ -670,6 +670,10 @@ else
   echo "[tripwire] staged deletions: ${DELS} raw, ${KNOWN} known-class, ${DANGER} protected-class"
   if [ "${DELS}" -gt 20 ] || [ "${DANGER}" -gt 0 ]; then
     echo "FAIL: mirror round wants to delete ${DELS} file(s) (${DANGER} protected-class) — aborting BEFORE push (see the S35 class: an unhandled org-side artifact class). Inspect with: git -C $DEST diff --cached" >&2
+    # [S58] the failure now NAMES the deletions (the 45-file wave had to be
+    # reconstructed from here before this — the classes were not what we
+    # guessed; the list is the diagnosis)
+    git diff --cached --name-status | awk '$1 ~ /^D/ {print "  DEL:", $2}' >&2
     exit 1
   fi
   # S52-C (review R1 #12): freshness — the push below is FF-ONLY; if a
