@@ -658,7 +658,16 @@ else
   DELS=$(git diff --cached --name-status | awk '$1 ~ /^D/' | wc -l)
   DANGER=$(git diff --cached --name-status | awk '$1 ~ /^D/ {print $2}' \
     | grep -cE '\.(state\.jsonl|newposts\.jsonl|export\.json|quarantine\.json)$|jd_cache\.d/shard-[0-9]+\.jsonl$' || true)
-  echo "[tripwire] staged deletions: ${DELS} (protected-class: ${DANGER})"
+  # [S58] the KNOWN operational deletion classes — quarantined-board UI
+  # bundles (the board-watch quarantine flow deletes desc/<board>.json +
+  # <board>.json for dead boards; a mirror round after several days of
+  # failures accumulated 45 of them and tripped the >20 wave guard),
+  # transient tool locks, and the mirror's own in-band ledger. These do
+  # NOT count toward the wave threshold; unknown deletions still do.
+  KNOWN=$(git diff --cached --name-status | awk '$1 ~ /^D/ {print $2}' \
+    | grep -cE '^ingest/data/ui/(desc/)?[A-Za-z0-9_-]+\.json$|^downloaded_files/[A-Za-z0-9_.-]+\.lock$|^logs/mirror_ship\.jsonl$' || true)
+  DELS=$((DELS - KNOWN))
+  echo "[tripwire] staged deletions: ${DELS} raw, ${KNOWN} known-class, ${DANGER} protected-class"
   if [ "${DELS}" -gt 20 ] || [ "${DANGER}" -gt 0 ]; then
     echo "FAIL: mirror round wants to delete ${DELS} file(s) (${DANGER} protected-class) — aborting BEFORE push (see the S35 class: an unhandled org-side artifact class). Inspect with: git -C $DEST diff --cached" >&2
     exit 1
