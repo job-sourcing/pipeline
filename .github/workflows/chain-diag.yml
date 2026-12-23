@@ -11,14 +11,25 @@ jobs:
           NETLIFY_PAT: ${{ secrets.NETLIFY_PAT }}
           NETLIFY_SITE: ${{ secrets.NETLIFY_SITE }}
         run: |
-          curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
-            "https://api.netlify.com/api/v1/deploys/6b2b78aef0af5b2fd5fadf1c" \
-            > /tmp/d.json
-          python3 -c 'import json; d=json.load(open("/tmp/d.json")); print("deploy:", (d.get("id") or "")[:8], "state:", d.get("state"), "build_id:", d.get("build_id"), "context:", d.get("context"), "draft:", d.get("draft"))' || true
-          echo "--- recent deploys ---"
-          curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
-            "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE/deploys?per_page=6" \
-            > /tmp/ds.json
-          python3 -c 'import json
-for d in json.load(open("/tmp/ds.json")):
-    print(" ", (d.get("id") or "")[:8], (d.get("state") or "")[:9], "build:", str(d.get("build_id"))[:8], (d.get("context") or "")[:14], (d.get("created_at") or "")[:19], "draft" if d.get("draft") else "", "err:" + (d.get("error_message") or "")[:30])' || true
+          cat > /tmp/diag.py <<'PYEOF'
+          import json, urllib.request, os
+          tok = os.environ["NETLIFY_PAT"]
+          site = os.environ["NETLIFY_SITE"]
+          def get(p):
+              r = urllib.request.Request("https://api.netlify.com/api/v1" + p,
+                  headers={"Authorization": "Bearer " + tok})
+              return json.loads(urllib.request.urlopen(r, timeout=60).read())
+          d = get("/deploys/6b2b78aef0af5b2fd5fadf1c")
+          print("deploy:", (d.get("id") or "")[:8], "state:", d.get("state"),
+                "build_id:", d.get("build_id"), "context:", d.get("context"),
+                "draft:", d.get("draft"))
+          print("--- recent deploys ---")
+          for x in get("/sites/%s/deploys?per_page=6" % site):
+              print(" ", (x.get("id") or "")[:8], (x.get("state") or "")[:9],
+                    "build:", str(x.get("build_id"))[:8],
+                    (x.get("context") or "")[:14],
+                    (x.get("created_at") or "")[:19],
+                    "draft" if x.get("draft") else "",
+                    "err:" + (x.get("error_message") or "")[:30])
+          PYEOF
+          python3 /tmp/diag.py
