@@ -152,6 +152,8 @@ jobs:
           else
             git commit -q -m "mirror-ship heartbeat [skip ci]"
             git fetch -q origin main
-            git rebase origin/main || { echo "::error::heartbeat rebase conflict — check manually"; exit 1; }
+            # --autostash: the mirror's own steps leave unstaged runtime
+            # state in the checkout; the heartbeat rebase must not die on it
+            git rebase --autostash origin/main || { echo "::error::heartbeat rebase conflict — check manually"; exit 1; }
             git push origin main
           fi
