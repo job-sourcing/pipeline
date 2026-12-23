@@ -1,6 +1,6 @@
 # JD-refetch ledger (family: pm)
 
-- last leg: **2026-12-23T21:24:13Z** (transport: direct)
+- last leg: **2026-12-23T21:45:05Z** (transport: direct)
 - fetched this leg: 150 | remaining: 373 | targets seen: 3932
 - pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
 
@@ -13,5 +13,5 @@
 - dice:ok: 18
 - dice:q:too_short: 3
 - jooble:http-error:403: 29
-- talent:http-error:404: 10
-- talent:ok: 6
+- talent:http-error:404: 8
+- talent:ok: 8
