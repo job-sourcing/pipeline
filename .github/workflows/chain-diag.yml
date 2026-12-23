@@ -6,30 +6,43 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: The draft deploy's state (did the build run?)
+      - name: Can a BUILD deploy as a draft?
         env:
           NETLIFY_PAT: ${{ secrets.NETLIFY_PAT }}
           NETLIFY_SITE: ${{ secrets.NETLIFY_SITE }}
         run: |
-          cat > /tmp/diag.py <<'PYEOF'
-          import json, urllib.request, os
+          cat > /tmp/diag2.py <<'PYEOF'
+          import json, urllib.request, urllib.error, os, time
           tok = os.environ["NETLIFY_PAT"]
           site = os.environ["NETLIFY_SITE"]
-          def get(p):
-              r = urllib.request.Request("https://api.netlify.com/api/v1" + p,
-                  headers={"Authorization": "Bearer " + tok})
-              return json.loads(urllib.request.urlopen(r, timeout=60).read())
-          d = get("/deploys/6b2b78aef0af5b2fd5fadf1c")
-          print("deploy:", (d.get("id") or "")[:8], "state:", d.get("state"),
-                "build_id:", d.get("build_id"), "context:", d.get("context"),
-                "draft:", d.get("draft"))
-          print("--- recent deploys ---")
-          for x in get("/sites/%s/deploys?per_page=6" % site):
-              print(" ", (x.get("id") or "")[:8], (x.get("state") or "")[:9],
-                    "build:", str(x.get("build_id"))[:8],
-                    (x.get("context") or "")[:14],
-                    (x.get("created_at") or "")[:19],
-                    "draft" if x.get("draft") else "",
-                    "err:" + (x.get("error_message") or "")[:30])
+          def api(method, path, body):
+              req = urllib.request.Request(
+                  "https://api.netlify.com/api/v1" + path,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  method=method,
+                  headers={"Authorization": "Bearer " + tok,
+                           "Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return r.status, json.loads(r.read().decode() or "{}")
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode()[:200]
+          # experiment 1: POST /builds with draft in the body
+          st, b = api("POST", "/sites/%s/builds" % site,
+                     {"branch": "grind", "draft": True})
+          bid = (b.get("id") or "")[:8] if isinstance(b, dict) else ""
+          print("builds+draft:", st, "build:", bid,
+                str(b)[:120] if not isinstance(b, dict) else "")
+          # experiment 2: the meter before/after
+          st, m = api("GET", "/strbtwc/builds/status", None)
+          mm = (m or {}).get("minutes") or {}
+          print("meter now:", mm.get("current"), "/", mm.get("included_minutes"))
+          # experiment 3: deploys POST with async+draft
+          st, d = api("POST", "/sites/%s/deploys" % site,
+                      {"draft": True, "async": True, "branch": "grind"})
+          print("deploys+async+draft:", st,
+                "build:", str((d or {}).get("build_id"))[:8] if isinstance(d, dict) else "",
+                "state:", (d or {}).get("state") if isinstance(d, dict) else "",
+                str(d)[:100] if not isinstance(d, dict) else "")
           PYEOF
-          python3 /tmp/diag.py
+          python3 /tmp/diag2.py
