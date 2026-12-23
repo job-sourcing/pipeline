@@ -13,10 +13,12 @@ jobs:
         run: |
           curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
             "https://api.netlify.com/api/v1/deploys/6b2b78aef0af5b2fd5fadf1c" \
-            | python3 -c 'import json,sys; d=json.load(sys.stdin); print("deploy:", d.get("id","")[:8], "state:", d.get("state"), "build_id:", d.get("build_id"), "context:", d.get("context"), "draft:", d.get("draft"))' || true
+            > /tmp/d.json
+          python3 -c 'import json; d=json.load(open("/tmp/d.json")); print("deploy:", (d.get("id") or "")[:8], "state:", d.get("state"), "build_id:", d.get("build_id"), "context:", d.get("context"), "draft:", d.get("draft"))' || true
           echo "--- recent deploys ---"
           curl -s -H "Authorization: Bearer $NETLIFY_PAT" \
             "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE/deploys?per_page=6" \
-            | python3 -c 'import json,sys
-for d in json.load(sys.stdin):
-    print(" ", (d.get("id") or "")[:8], (d.get("state") or "")[:9], "build:", str(d.get("build_id"))[:8], (d.get("context") or "")[:14], (d.get("created_at") or "")[:19], "draft:" if d.get("draft") else "", "err:" + (d.get("error_message") or "")[:30])' || true
+            > /tmp/ds.json
+          python3 -c 'import json
+for d in json.load(open("/tmp/ds.json")):
+    print(" ", (d.get("id") or "")[:8], (d.get("state") or "")[:9], "build:", str(d.get("build_id"))[:8], (d.get("context") or "")[:14], (d.get("created_at") or "")[:19], "draft" if d.get("draft") else "", "err:" + (d.get("error_message") or "")[:30])' || true
