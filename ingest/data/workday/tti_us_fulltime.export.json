@@ -1,9 +1,9 @@
 {
  "label": "tti_us_fulltime",
  "rows": 928,
- "kept": 907,
- "new": 21,
- "ghosts_dropped": 29,
+ "kept": 928,
+ "new": 0,
+ "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
