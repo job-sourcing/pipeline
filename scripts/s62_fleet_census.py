@@ -32,13 +32,35 @@ OUT = Path("/home/sync/netlify_fleet2_census.json")
 API = "https://api.netlify.com/api/v1"
 
 
+_PROXY = [""]     # module flag: route every call through an edge proxy
+
+
+def _proxy_url(path: str) -> str:
+    """[S62] THE OPSEC LAW: api.netlify.com calls ride the edge proxy
+    (a Netlify CDN egress) when one is deployed — never one fixed IP
+    talking to many accounts. The token rides the ?t= query param (the
+    x-nf-token header does not survive the edge)."""
+    if _PROXY[0]:
+        import urllib.parse as up                              # noqa: PLC0415
+        tok_q = ""
+        return _PROXY[0] + "?u=" + up.quote(API + path, safe="") + tok_q
+    return API + path
+
+
 def api(tok: str, path: str, method="GET", body=None, timeout=30):
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(
-        API + path, data=data, method=method,
-        headers={"Authorization": f"Bearer {tok}",
-                 "Accept": "application/json",
-                 "Content-Type": "application/json"})
+    if _PROXY[0]:
+        import urllib.parse as up                              # noqa: PLC0415
+        url = (_PROXY[0] + "?u=" + up.quote(API + path, safe="")
+               + "&t=" + up.quote(tok, safe=""))
+        headers = {"Content-Type": "application/json"}
+    else:
+        url = API + path
+        headers = {"Authorization": f"Bearer {tok}",
+                   "Accept": "application/json",
+                   "Content-Type": "application/json"}
+    req = urllib.request.Request(url, data=data, method=method,
+                                 headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             raw = r.read().decode("utf-8", "replace")
@@ -87,6 +109,8 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--proxy", default="",
+                    help="an edge-proxy /proxy URL — every API call rides it")
     a = ap.parse_args()
 
     census = {}
@@ -95,6 +119,9 @@ def main() -> int:
             census = json.loads(OUT.read_text())
         except ValueError:
             census = {}
+    if a.proxy:
+        _PROXY[0] = a.proxy if a.proxy.endswith("/proxy") else a.proxy + "/proxy"
+        print(f"[census] via edge proxy {_PROXY[0]}")
     if a.summary:
         rows = sorted(census.values(),
                       key=lambda r: -(r.get("minutes", {}).get("current") or 0))
