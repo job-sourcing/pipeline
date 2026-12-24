@@ -5287,3 +5287,93 @@ chewing with real contracts); grinder cursor 3690, hits 502, wd resolver
 the mirror heartbeat commit; the engines: chain-grind self-chaining,
 slug-harvest self-chaining, mirror green, drain mid-leg on the pending
 queue.
+
+## Round S61 — the discovery push (vendor customers + Wayback CDX) + the tech-company directory track (2026-12-24)
+
+**Charter (user):** keep pushing slug discovery as hard as possible with NEW
+strategies (e.g. public client lists); separately bootstrap a NEW strategy
+track — a tech-company directory of the best-known employers (ATS = free
+adapter, custom sites = custom adapters), running locally until IP issues;
+ensure everything ongoing runs smoothly; factor additional VMs into the plan.
+
+**The runner check (todo #1, measured):** all four engines self-chaining and
+green — chain-grind #12 mid-leg (cursor 4700/59,649, hits 635, probes 58,398),
+slug-harvest #66 (an older CC collection every ~2.5 min), ats-drain #31
+(80-min budget mid-leg on the 42k pending queue), cdx-harvest #6 (the new
+lane, see below). The only reds are the known classes (Board Watch 429s,
+GJ lanes).
+
+**NEW STRATEGY #1 — the vendor customer-list front (the user's own idea,
+measured):** every ATS vendor publishes a customer page naming real
+companies; a company named there is a high-prior slug for THAT platform.
+`s61_vendor_customers.py` scrapes 10 vendors' pages (ashby 462 alts,
+teamtailor 167, recruitee 62, smartrecruiters 31, bamboohr 7+18 links,
+lever 14, greenhouse 6, jazzhr, pinpoint, workable) → 900+ normalized
+candidates → **154 live boards, 118 NEW live** (teamtailor 42,
+smartrecruiters 26, jazzhr 4, ashby 3, ...) in ~2 minutes of probing.
+
+**NEW STRATEGY #2 — the Wayback CDX archive-union lane (the scale play):**
+the Wayback urlkey index is a passive-DNS + crawl-union source no CC
+collection samples. Measured from the sandbox: tenant hosts under
+greenhouse.io ARE live boards (tripadvisor 25, agoda 301, d2l 27, axiom 18
+jobs) — the host IS the slug for the tenant-host platforms; the first path
+segment is the slug for the path platforms; an archived
+`/wday/cxs/<tenant>/<site>/` URL is a RESOLVED workday triple (the site in
+the path — bypassing the 429-throttled resolver). web.archive.org is
+sandbox-refused, so it runs as a GHA lane (`cdx-harvest.yml`, self-
+retriggering, 40/day cap). THREE measured CDX lessons bought this lane:
+(1) `showNumPages` answers a JSON array `[["numpages"],["419"]]`, not an
+int; (2) `collapse=urlkey` is applied AFTER pagination — a 150k-row page
+yielded 2 slugs; the **resumeKey walk** (collapse as it scans) is the
+correct unique-URL enumeration; (3) the json form carries the `fl` column
+name as a header row (`"original"` landed as a slug); (4) a 503 is the CDX
+server's transient class, NOT an egress death — the check now rests and
+retries instead of stopping the chain. First pools landed (lever,
+greenhouse boards/hosts); the lane is grinding the page cursors.
+- **The wdx lane (`s61_wdx_probe.py`):** CDX-resolved triples get a
+  budgeted, polite CXS probe loop (errors never dead-flip; the 429 wall is
+  the design constraint); hits land in the wd_hits.jsonl shape and ride
+  `s60_seed_wd_hits.py` (which also had a never-worked default path —
+  `Request(timeout=)` is not a kwarg; fixed).
+
+**NEW STRATEGY #3 — the tech-company directory track (bootstrapped,
+running locally):** `ingest/data/tech_directory/companies.json` = 210
+curated best-known tech employers (tier 1/2/3, name+homepage only).
+`s61_tech_directory.py` resolves each company: homepage → careers link
+(plus domain-derived fallbacks for 503/JS homepages) → ATS detection from
+the platform host patterns → **the probe is the evidence** → seeds the
+directory DB (RA16) → job feeds. Measured v1: **70 ats_live** (22 tier-1,
+19 tier-2, 29 tier-3), **34 job feeds / 2,701 real listings**
+(Cloudflare 543, Palantir 315, Ramp 178, Notion 174, Figma 152, Planet
+Labs 124, Plaid 100, Grafana 97, Nubank 92, Vercel 81, Linear 30,
+Supabase 78, TSMC 43, ...), **74 custom** (the adapter queue: Apple,
+Netflix, Adobe, Google, Amazon, Meta — the marquee custom sites), **36
+homepage_error** (the blocked-from-sandbox class — Amazon/Meta refuse the
+sandbox IP; the "IP issues" the user named; the GHA runner's egress
+differs), 17 custom_unknown. Adapters: greenhouse/lever/ashby/
+smartrecruiters/workday/bamboohr/teamtailor/personio/rippling APIs + the
+generic custom-site HTML job-link adapter (tightened to JOB PATH SEGMENTS —
+the loose form matched `//jobs.apple.com` and app-store links). Fixed the
+ashby posting-api shape (measured `{jobs:[...]}`, not jobBoard).
+`ingest/data/tech_directory/` is now gitignore-whitelisted and
+archive-resident.
+
+**The round's numbers:** DB 155,073 rows / 59,511 live / 42,092 pending
+(+28,147 pool slugs seeded this round; the grinder's 635 hits → +9 live
+this pass, cumulative hits 635; wd lane 11 live triples). The pending
+queue now grows faster than the 16-leg/day drain converts — the drain's
+cap is the next throttle to revisit (public repo = free minutes; the
+DB-write race keeps concurrency at 1).
+
+**The S61 open queue:**
+1. The CDX lane's page cursors (lever 419 pages, then the rest) — watch the
+   pools land; the wdx triples queue follows.
+2. The tech directory's custom adapters: the 74-company queue (Apple,
+   Netflix, Adobe, Google, Amazon, Meta first — their career-site APIs);
+   the GHA-side resolve pass for the 36 homepage_error companies (the
+   blocked-from-sandbox class resolves from a runner's egress).
+3. The drain's leg cap (16→24?) now that pending grows faster than the
+   conversion; measure the live-count trajectory first.
+4. The wd pairs file (cdx_wd_pairs.txt) still needs wiring into the
+   grinder's wd lane (the pairs are collected; the triples already ride
+   the wdx lane).
