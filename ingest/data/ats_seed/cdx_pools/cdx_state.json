@@ -7,9 +7,9 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-24T05:23:18Z",
-   "resume": "eJw1y8EKwjAMANBf8TSQVOxqpngofkuWBp2kzaiZ-Pl68d0fW1B5Sw9Pm1_742wf3Ro_bkVW6l6lecYRBzUmX6xllyq8KQVgGlyo5n8BnM4XOEBfyl0KqQD_tvRdimkaYzyliFfELxlOJkQ",
-   "batches": 19
+   "updated": "2026-12-24T05:32:30Z",
+   "resume": "eJwNx9sOwiAMANBf8WmJKcYO0D0Rv6WwJsMUurB6-Xw9b6eoE37zcE_Nx_ma9SuvXrbHyjsNa9wtxTCJFrKqPWUSq00HO2jrZEwtbWpgutcCOIc7XP75dGA6DBqJnDz624wYPMYlLj_51CXZ",
+   "batches": 21
   },
   "ashby": {
    "done": true,
@@ -40,7 +40,7 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-24T05:23:24Z",
+   "updated": "2026-12-24T05:34:50Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT84vLUjMS9fPyk8q1jc2NzA0N7BQMDIwMjIwNDIyNDc0NjYHAETgEX0",
    "batches": 10
   },
@@ -50,7 +50,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T05:24:24Z",
+   "updated": "2026-12-24T05:34:55Z",
    "resume": "eJwNyEkKgDAMAMCveBKEStO49iA-RWoN1oIGEvt_neNcbE4hehIXJZN5b3cOcmhjI8shrPY_tYMfpwEBoFvPtKnEJQQ3936irmhd3ntTLhJpSU-uELAHDx4dALoPkkMfuA",
    "batches": 8
   },
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-24T05:25:58Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT04sKknUz8pPKtY3MTOxMDc3MTAwVjAyMDI0sDAwNzAzNjMyBgBKdhFD",
-   "batches": 10
+   "updated": "2026-12-24T05:37:37Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT84sSs5J1c_KTyrWNzc1MDA0sTQwMFIwMjAyMTAzMjcAcoyNAWBKEZI",
+   "batches": 11
   },
   "personio": {
    "done": true,
@@ -129,9 +129,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T05:27:10Z",
-   "resume": "eJxFy0sOgyAQANCrdNtEyjCo0dOQAUYzjQjh0_N30UXXLy_kNHWm1EmuXKcQ7ylxFHpqSXRy083qv6tScxyhS771aFxdkdBHZbcBqM_6O26UK1NselmPCGAXhRG8mjcmte18qNmsx-6t935GnaucctP1ehc-HwiIYNAaswCaL1mONEQ",
-   "batches": 15
+   "updated": "2026-12-24T05:38:19Z",
+   "resume": "eJxFyzkOwjAQAMCv0CLF-AScAvGUaL3eREZx1vIB36egoB4Ncp46Qe6Qdq4TxmPKFBOcZcqwUZPNyr-LUjkO7IkPORrVpSTso9LilRJv_zvLKDtDbBKNVc6FVWAAK9wV72KG-0346JQN0UeYSXJNWzpgv7zK9uTRy-gr1wz98aFQTkYZo7Xyelba2i9YcjuB",
+   "batches": 16
   },
   "recruitee": {
    "done": false,
@@ -220,6 +220,6 @@
    "updated": "2026-12-24T04:58:19Z"
   }
  },
- "updated": "2026-12-24T05:28:33Z",
- "rounds": 21
+ "updated": "2026-12-24T05:38:19Z",
+ "rounds": 22
 }
