@@ -1,0 +1,6247 @@
+{
+ "companies": {
+  "Apple": {
+   "name": "Apple",
+   "homepage": "https://www.apple.com",
+   "tier": 1,
+   "final_home": "https://www.apple.com",
+   "careers_candidates": [
+    "https://www.apple.com/careers/us/"
+   ],
+   "careers_url": "https://www.apple.com/careers/us/",
+   "careers_http": 200,
+   "careers_final": "https://www.apple.com/careers/us/",
+   "custom_links": [
+    {
+     "title": "Careers at Apple",
+     "url": "https://www.apple.com/careers/us/index.html"
+    },
+    {
+     "title": "Local Nav Close Menu",
+     "url": "https://www.apple.com/careers/us/"
+    },
+    {
+     "title": "Work at Apple",
+     "url": "https://www.apple.com/careers/us/work-at-apple.html"
+    },
+    {
+     "title": "Locations",
+     "url": "https://www.apple.com/careers/us/work-at-apple/locations.html"
+    },
+    {
+     "title": "Teams",
+     "url": "https://www.apple.com/careers/us/work-at-apple/teams.html"
+    },
+    {
+     "title": "Apple Retail",
+     "url": "https://www.apple.com/careers/us/work-at-apple/retail.html"
+    },
+    {
+     "title": "Students",
+     "url": "https://www.apple.com/careers/us/work-at-apple/students.html"
+    },
+    {
+     "title": "Life at Apple",
+     "url": "https://www.apple.com/careers/us/life-at-apple.html"
+    },
+    {
+     "title": "Diversity Network Associations",
+     "url": "https://www.apple.com/careers/us/life-at-apple/dna.html"
+    },
+    {
+     "title": "Shared Values",
+     "url": "https://www.apple.com/careers/us/life-at-apple/shared-values.html"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://www.apple.com/careers/us/life-at-apple/benefits.html"
+    },
+    {
+     "title": "My Profile",
+     "url": "https://jobs.apple.com/app/en-us/profile/info"
+    },
+    {
+     "title": "Search Roles",
+     "url": "https://jobs.apple.com/en-us/search"
+    },
+    {
+     "title": "Watch the film",
+     "url": "https://www.apple.com/careers/global/media/acvideo/2025-index/us/careers-index-cc-us-2025_1920x1080l.mp4"
+    },
+    {
+     "title": "Watch the film",
+     "url": "https://www.apple.com/careers/global/media/acvideo/2021/index/redesign/us/ehsan/ehsan-jobsite-cc-us-2021_1280x720h.mp4"
+    },
+    {
+     "title": "Learn about working in Hardware",
+     "url": "https://www.apple.com/careers/us/work-at-apple/teams/hardware.html"
+    },
+    {
+     "title": "Watch the film",
+     "url": "https://www.apple.com/careers/global/media/acvideo/2022/index/us/sujin/sujin-jobsite-cc-us-2022_1280x720h.mp4"
+    },
+    {
+     "title": "Apple Retail",
+     "url": "https://jobs.apple.com/en-us/search?location=united-states-USA&team=sales-APPST-ARSS+support-APPST-ARSCS+leadership-APPST-ARSLD"
+    },
+    {
+     "title": "Hardware engineer",
+     "url": "https://jobs.apple.com/en-us/search?search=%22Hardware+Engineer%22&sort=relevance&location=united-states-USA"
+    },
+    {
+     "title": "Software engineer",
+     "url": "https://jobs.apple.com/en-us/search?search=%22Software+Engineer%22&sort=relevance&location=united-states-USA"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Microsoft": {
+   "name": "Microsoft",
+   "homepage": "https://www.microsoft.com",
+   "tier": 1,
+   "final_home": "https://www.microsoft.com",
+   "careers_candidates": [
+    "https://careers.microsoft.com/"
+   ],
+   "careers_url": "https://careers.microsoft.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.microsoft.com/v2/global/en/home.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Alphabet": {
+   "name": "Alphabet",
+   "homepage": "https://abc.xyz",
+   "tier": 1,
+   "final_home": "https://abc.xyz",
+   "careers_candidates": [
+    "http://www.calicolabs.com/"
+   ],
+   "careers_url": "http://www.calicolabs.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.calicolabs.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.calicolabs.com/careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Amazon": {
+   "name": "Amazon",
+   "homepage": "https://www.amazon.com",
+   "tier": 1,
+   "homepage_http": 202,
+   "careers_candidates": [
+    "https://careers.amazon.com/",
+    "https://jobs.amazon.com/",
+    "https://www.amazon.com/careers",
+    "https://amazon.com/careers",
+    "https://www.amazon.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 202
+  },
+  "Meta": {
+   "name": "Meta",
+   "homepage": "https://www.meta.com",
+   "tier": 1,
+   "homepage_http": 400,
+   "careers_candidates": [
+    "https://careers.meta.com/",
+    "https://jobs.meta.com/",
+    "https://www.meta.com/careers",
+    "https://meta.com/careers",
+    "https://www.meta.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 400
+  },
+  "NVIDIA": {
+   "name": "NVIDIA",
+   "homepage": "https://www.nvidia.com",
+   "tier": 1,
+   "final_home": "https://www.nvidia.cn/",
+   "careers_candidates": [
+    "https://www.nvidia.cn/about-nvidia/careers/",
+    "https://www.nvidia.cn/deep-learning-ai/solutions/data-science/workbench/"
+   ],
+   "careers_url": "https://www.nvidia.cn/about-nvidia/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.nvidia.cn/about-nvidia/careers/",
+   "custom_links": [
+    {
+     "title": "Login",
+     "url": "https://www.nvidia.cn/about-nvidia/careers/"
+    },
+    {
+     "title": "\u5728 NVIDIA \u7684\u751f\u6d3b",
+     "url": "https://www.nvidia.cn/about-nvidia/careers/life-at-nvidia/"
+    },
+    {
+     "title": "\u70ed\u62db\u804c\u4f4d",
+     "url": "https://jobs.nvidia.com/careers"
+    },
+    {
+     "title": "\u5982\u4f55\u62db\u8058",
+     "url": "https://www.nvidia.cn/about-nvidia/careers/how-we-hire/"
+    },
+    {
+     "title": "\u6821\u56ed\u62db\u8058",
+     "url": "https://www.nvidia.cn/about-nvidia/careers/university-recruiting/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "MuleSoft": {
+   "name": "MuleSoft",
+   "homepage": "https://www.mulesoft.com",
+   "tier": 2,
+   "final_home": "https://www.mulesoft.com",
+   "careers_candidates": [
+    "https://careers.mulesoft.com/",
+    "https://jobs.mulesoft.com/",
+    "https://www.mulesoft.com/careers",
+    "https://mulesoft.com/careers",
+    "https://www.mulesoft.com/en/careers"
+   ],
+   "careers_url": "https://www.mulesoft.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.salesforce.com/company/careers/?d=70130000000i80S&bc=OTH",
+   "custom_links": [
+    {
+     "title": "Search jobs",
+     "url": "https://www.salesforce.com/company/careers/jobs/"
+    },
+    {
+     "title": "Join our Talent Community",
+     "url": "https://careers.mail.salesforce.com/wtlv2?cid=7017y00001vMNzGAAW&utm_source=careerssite&utm_medium=Careersite&utm_campaign=global_tc_globallg&utm_content=link&_ga=2.135028081.1350631556.1751906920-1927315699.1751906920"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/teams/tech-and-product/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/teams/sales/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/teams/customer-success/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/teams/corp/"
+    },
+    {
+     "title": "Learn about life at Salesforce",
+     "url": "https://careers.salesforce.com/en/salesforce-stories/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/north-america/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/emea/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/latam/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/japac/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/india/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.salesforce.com/company/careers/locations/southeast-asia/"
+    },
+    {
+     "title": "Salesforce Careers blog",
+     "url": "https://www.salesforce.com/blog/careers/"
+    },
+    {
+     "title": "early career programs",
+     "url": "https://www.salesforce.com/company/careers/university/"
+    },
+    {
+     "title": "Talent Community",
+     "url": "https://careers.mail.salesforce.com/wtlv2?cid=7017y00001vMNzGAAW&utm_source=careerssite&utm_medium=Careersite&utm_campaign=global_tc_globallg&utm_content=link&_ga=2.72049680.266927521.1788193934-1914052223.1784325799"
+    },
+    {
+     "title": "how we hire",
+     "url": "https://www.salesforce.com/company/careers/culture/how-we-hire/"
+    },
+    {
+     "title": "Salesforce employee experience",
+     "url": "https://www.salesforce.com/company/careers/culture/"
+    },
+    {
+     "title": "Dublin",
+     "url": "https://www.salesforce.com/company/careers/locations/emea/ireland/"
+    },
+    {
+     "title": "Sydney",
+     "url": "https://www.salesforce.com/company/careers/locations/japac/australia/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Atlassian": {
+   "name": "Atlassian",
+   "homepage": "https://www.atlassian.com",
+   "tier": 2,
+   "homepage_http": 405,
+   "careers_candidates": [
+    "https://careers.atlassian.com/",
+    "https://jobs.atlassian.com/",
+    "https://www.atlassian.com/careers",
+    "https://atlassian.com/careers",
+    "https://www.atlassian.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 405
+  },
+  "GitLab": {
+   "name": "GitLab",
+   "homepage": "https://about.gitlab.com",
+   "tier": 2,
+   "final_home": "https://about.gitlab.com",
+   "careers_candidates": [
+    "https://about.gitlab.com/jobs/",
+    "https://about.gitlab.com/gitlab-duo-agent-platform/"
+   ],
+   "careers_url": "https://about.gitlab.com/jobs/",
+   "careers_http": 200,
+   "careers_final": "https://about.gitlab.com/jobs/",
+   "custom_links": [
+    {
+     "title": "Jobs",
+     "url": "https://about.gitlab.com/jobs/"
+    },
+    {
+     "title": "See open positions",
+     "url": "https://about.gitlab.com/jobs/all-jobs/"
+    },
+    {
+     "title": "Learn more about our accommodations and accessibility.",
+     "url": "https://about.gitlab.com/jobs/accessibility/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://about.gitlab.com/jobs/ai-interview-process/"
+    },
+    {
+     "title": "Get your free trial",
+     "url": "https://gitlab.com/-/trial_registrations/new?glm_content=default-saas-trial&glm_source=about.gitlab.com/jobs"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 2,
+    "file": "ingest/data/tech_directory/jobs/gitlab.jsonl",
+    "at": "2026-12-24T01:58:00Z"
+   }
+  },
+  "GitHub": {
+   "name": "GitHub",
+   "homepage": "https://github.com",
+   "tier": 2,
+   "final_home": "https://github.com",
+   "careers_candidates": [
+    "https://github.com/features/copilot",
+    "https://github.com/sundowndev/phoneinfoga"
+   ],
+   "careers_url": "https://github.com/features/copilot",
+   "careers_http": 200,
+   "careers_final": "https://github.com/features/copilot",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://github.careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "JetBrains": {
+   "name": "JetBrains",
+   "homepage": "https://www.jetbrains.com",
+   "tier": 2,
+   "final_home": "https://www.jetbrains.com",
+   "careers_candidates": [
+    "https://www.jetbrains.com/careers/"
+   ],
+   "careers_url": "https://www.jetbrains.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.jetbrains.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "jetbrains"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "jetbrains",
+     "status": "live",
+     "jobs": 6
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "jetbrains",
+   "jobs": 6,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 6,
+    "file": "ingest/data/tech_directory/jobs/jetbrains.jsonl",
+    "at": "2026-12-24T01:58:00Z"
+   }
+  },
+  "Postman": {
+   "name": "Postman",
+   "homepage": "https://www.postman.com",
+   "tier": 2,
+   "final_home": "https://www.postman.com",
+   "careers_candidates": [
+    "https://www.postman.com/company/careers/",
+    "https://www.postman.com/explore"
+   ],
+   "careers_url": "https://www.postman.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.postman.com/company/careers/",
+   "custom_links": [
+    {
+     "title": "English",
+     "url": "https://www.postman.com/company/careers/"
+    },
+    {
+     "title": "View Open Positions",
+     "url": "https://www.postman.com/company/careers/open-positions/"
+    },
+    {
+     "title": "Careers page",
+     "url": "https://postman.wd108.myworkdayjobs.com/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Vercel": {
+   "name": "Vercel",
+   "homepage": "https://vercel.com",
+   "tier": 2,
+   "final_home": "https://vercel.com",
+   "careers_candidates": [
+    "https://vercel.com/careers",
+    "https://vercel.com/workflows"
+   ],
+   "careers_url": "https://vercel.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://vercel.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "vercel"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "vercel",
+     "status": "live",
+     "jobs": 81
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "vercel",
+   "jobs": 81,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 81,
+    "file": "ingest/data/tech_directory/jobs/vercel.jsonl",
+    "at": "2026-12-24T01:58:01Z"
+   }
+  },
+  "Netlify": {
+   "name": "Netlify",
+   "homepage": "https://www.netlify.com",
+   "tier": 2,
+   "final_home": "https://www.netlify.com",
+   "careers_candidates": [
+    "https://www.netlify.com/careers/",
+    "https://www.netlify.com/platform/"
+   ],
+   "careers_url": "https://www.netlify.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.netlify.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "netlify"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "netlify",
+     "status": "live",
+     "jobs": 2
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "netlify",
+   "jobs": 2,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 2,
+    "file": "ingest/data/tech_directory/jobs/netlify.jsonl",
+    "at": "2026-12-24T01:58:01Z"
+   }
+  },
+  "Replit": {
+   "name": "Replit",
+   "homepage": "https://replit.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.replit.com/",
+    "https://jobs.replit.com/",
+    "https://www.replit.com/careers",
+    "https://replit.com/careers",
+    "https://www.replit.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Supabase": {
+   "name": "Supabase",
+   "homepage": "https://supabase.com",
+   "tier": 2,
+   "final_home": "https://supabase.com",
+   "careers_candidates": [
+    "https://supabase.com/careers",
+    "https://supabase.com/modules/cron"
+   ],
+   "careers_url": "https://supabase.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://supabase.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "supabase"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "supabase",
+     "status": "live",
+     "jobs": 78
+    }
+   ],
+   "ats": "ashby",
+   "slug": "supabase",
+   "jobs": 78,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 78,
+    "file": "ingest/data/tech_directory/jobs/supabase.jsonl",
+    "at": "2026-12-24T01:58:02Z"
+   }
+  },
+  "MongoDB": {
+   "name": "MongoDB",
+   "homepage": "https://www.mongodb.com",
+   "tier": 2,
+   "final_home": "https://www.mongodb.com",
+   "careers_candidates": [
+    "https://www.mongodb.com/company/careers",
+    "https://www.mongodb.com/products/tools/compass"
+   ],
+   "careers_url": "https://www.mongodb.com/company/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.mongodb.com/company/careers",
+   "custom_links": [
+    {
+     "title": "Careers Start your next adventure",
+     "url": "https://www.mongodb.com/company/careers"
+    },
+    {
+     "title": "See Open Jobs",
+     "url": "https://www.mongodb.com/company/careers/see-jobs"
+    },
+    {
+     "title": "Read more",
+     "url": "https://www.mongodb.com/blog/post/mongodb-changing-way-we-hire-veterans?utm_campaign=life_at_mongodb_blog&utm_source=careers_site&utm_medium=life_at_mongodb"
+    },
+    {
+     "title": "Read more",
+     "url": "https://www.mongodb.com/blog/post/efficiency-empathy-conversation-mongodbs-director-business-systems?utm_campaign=life_at_mongodb_blog&utm_source=careers_site&utm_medium=life_at_mongodb"
+    },
+    {
+     "title": "Meet Our Teams",
+     "url": "https://www.mongodb.com/careers/departments"
+    },
+    {
+     "title": "Portugu\u00eas",
+     "url": "https://www.mongodb.com/pt-br/company/careers"
+    },
+    {
+     "title": "Espa\u00f1ol",
+     "url": "https://www.mongodb.com/es/company/careers"
+    },
+    {
+     "title": "Italiano",
+     "url": "https://www.mongodb.com/it-it/company/careers"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://www.mongodb.com/de-de/company/careers"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://www.mongodb.com/fr-fr/company/careers"
+    },
+    {
+     "title": "\u7b80\u4f53\u4e2d\u6587",
+     "url": "https://www.mongodb.com/zh-cn/company/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Elastic": {
+   "name": "Elastic",
+   "homepage": "https://www.elastic.co",
+   "tier": 2,
+   "homepage_http": 406,
+   "careers_candidates": [
+    "https://careers.elastic.co/",
+    "https://jobs.elastic.co/",
+    "https://www.elastic.co/careers",
+    "https://elastic.co/careers",
+    "https://www.elastic.co/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 406
+  },
+  "Confluent": {
+   "name": "Confluent",
+   "homepage": "https://www.confluent.io",
+   "tier": 2,
+   "final_home": "https://www.confluent.io",
+   "careers_candidates": [
+    "https://careers.confluent.io",
+    "https://www.confluent.io/data-monster/"
+   ],
+   "careers_url": "https://careers.confluent.io",
+   "careers_http": 200,
+   "careers_final": "https://www.ibm.com/careers/search?q=confluent",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.ibm.com/careers"
+    },
+    {
+     "title": "Join our Talent Network",
+     "url": "https://careers.ibm.com/en_US/globalform?source=WEB_Search_NA"
+    },
+    {
+     "title": "Turn on Job Alerts",
+     "url": "https://careers.ibm.com/en_US/careers/JobAlerts?source=WEB_Search_NA"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://www.ibm.com/careers/search"
+    },
+    {
+     "title": "Explore our Locations",
+     "url": "https://www.ibm.com/careers/locations"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Grafana Labs": {
+   "name": "Grafana Labs",
+   "homepage": "https://grafana.com",
+   "tier": 2,
+   "final_home": "https://grafana.com",
+   "careers_candidates": [
+    "https://grafana.com/careers/"
+   ],
+   "careers_url": "https://grafana.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://grafana.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "grafanalabs"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "grafanalabs",
+     "status": "live",
+     "jobs": 97
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "grafanalabs",
+   "jobs": 97,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 97,
+    "file": "ingest/data/tech_directory/jobs/grafana-labs.jsonl",
+    "at": "2026-12-24T01:58:03Z"
+   }
+  },
+  "Sentry": {
+   "name": "Sentry",
+   "homepage": "https://sentry.io",
+   "tier": 2,
+   "final_home": "https://sentry.io/welcome/",
+   "careers_candidates": [
+    "https://sentry.io/careers/",
+    "https://sentry.io/resources/find-fix-test/"
+   ],
+   "careers_url": "https://sentry.io/careers/",
+   "careers_http": 200,
+   "careers_final": "https://sentry.io/careers/",
+   "custom_links": [
+    {
+     "title": "Senior Technical Customer Success Manager",
+     "url": "https://sentry.io/careers/960b966a-849f-421f-8c75-72924f28293e/"
+    },
+    {
+     "title": "Senior Technical Customer Success Manager",
+     "url": "https://sentry.io/careers/c736c27c-406d-43eb-8f88-bc7defb7ff32/"
+    },
+    {
+     "title": "Director of Engineering, Platform",
+     "url": "https://sentry.io/careers/b7c17591-c9f1-449a-b0c1-39f2d6ff650e/"
+    },
+    {
+     "title": "Engineering Manager, Data Platform",
+     "url": "https://sentry.io/careers/20f76384-83a0-4e49-b3d8-5bde14c7d0f2/"
+    },
+    {
+     "title": "Engineering Manager, Growth",
+     "url": "https://sentry.io/careers/75ef5e93-cc2e-4e3e-b031-d7d0c3ffdd5d/"
+    },
+    {
+     "title": "Engineering Manager, Infrastructure",
+     "url": "https://sentry.io/careers/ad10ec02-e439-4e2b-9f2b-d32b5a8a4b7a/"
+    },
+    {
+     "title": "Senior Software Engineer, AI Platform",
+     "url": "https://sentry.io/careers/6eb8d5f2-977e-4ff4-bdbe-fccb8747b5d7/"
+    },
+    {
+     "title": "Senior Software Engineer, Billing Platform",
+     "url": "https://sentry.io/careers/f7b4f37b-4293-433d-910e-9033bf10d6d4/"
+    },
+    {
+     "title": "Senior Software Engineer, Billing Platform",
+     "url": "https://sentry.io/careers/26c3535f-fcaa-4419-8272-43faa00582f1/"
+    },
+    {
+     "title": "Senior Software Engineer, Developer Infrastructure",
+     "url": "https://sentry.io/careers/35193bfb-bb6b-4479-85be-0945e5b94a3e/"
+    },
+    {
+     "title": "Senior Software Engineer, Foundational Storage",
+     "url": "https://sentry.io/careers/ccbee884-5fc1-492e-ba18-df568587ccc2/"
+    },
+    {
+     "title": "Senior Software Engineer, Foundational Storage",
+     "url": "https://sentry.io/careers/c1479d26-cf69-48ff-8424-c42ce05a8698/"
+    },
+    {
+     "title": "Senior Software Engineer, Issue Detection",
+     "url": "https://sentry.io/careers/92f30f40-9596-4b66-9fd0-7ca5203f629d/"
+    },
+    {
+     "title": "Senior Software Engineer, Telemetry Experience",
+     "url": "https://sentry.io/careers/bf150464-a7bc-4357-beb7-341535538370/"
+    },
+    {
+     "title": "Senior Staff Software Engineer, Platform",
+     "url": "https://sentry.io/careers/af7fab29-5d68-4041-9794-de4de3f41953/"
+    },
+    {
+     "title": "Software Engineer, Size Analysis & Snapshots",
+     "url": "https://sentry.io/careers/29de413e-afbb-437f-9e69-e18ae5c4dd26/"
+    },
+    {
+     "title": "Software Engineer, Streaming Platform",
+     "url": "https://sentry.io/careers/1c34ea48-ab62-4b71-a7d7-d0ac9eb07bba/"
+    },
+    {
+     "title": "Staff Software Engineer, AI Platform",
+     "url": "https://sentry.io/careers/81f09568-da7d-4ed1-8283-614f846c9b00/"
+    },
+    {
+     "title": "Staff Software Engineer, Issues",
+     "url": "https://sentry.io/careers/c3ed6481-f031-4fe9-a456-775b7b3d2eda/"
+    },
+    {
+     "title": "Staff Software Engineer, Issues",
+     "url": "https://sentry.io/careers/68757804-a892-40ed-8ea7-f2d13500f29c/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Datadog": {
+   "name": "Datadog",
+   "homepage": "https://www.datadoghq.com",
+   "tier": 2,
+   "final_home": "https://www.datadoghq.com",
+   "careers_candidates": [
+    "https://careers.datadoghq.com/",
+    "https://jobs.datadoghq.com/",
+    "https://www.datadoghq.com/careers",
+    "https://datadoghq.com/careers",
+    "https://www.datadoghq.com/en/careers"
+   ],
+   "careers_url": "https://careers.datadoghq.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.datadoghq.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://careers.datadoghq.com/"
+    },
+    {
+     "title": "Workplace Benefits",
+     "url": "https://careers.datadoghq.com/benefits/"
+    },
+    {
+     "title": "Candidate Experience",
+     "url": "https://careers.datadoghq.com/candidate-experience/"
+    },
+    {
+     "title": "Inclusion",
+     "url": "https://careers.datadoghq.com/inclusion/"
+    },
+    {
+     "title": "Learning & Development",
+     "url": "https://careers.datadoghq.com/learning-and-development/"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://careers.datadoghq.com/engineering/"
+    },
+    {
+     "title": "General & Administrative",
+     "url": "https://careers.datadoghq.com/general-and-administrative/"
+    },
+    {
+     "title": "Marketing",
+     "url": "https://careers.datadoghq.com/marketing/"
+    },
+    {
+     "title": "Product Design",
+     "url": "https://careers.datadoghq.com/product-design/"
+    },
+    {
+     "title": "Product Management",
+     "url": "https://careers.datadoghq.com/product-management/"
+    },
+    {
+     "title": "Sales",
+     "url": "https://careers.datadoghq.com/sales/"
+    },
+    {
+     "title": "Technical Solutions",
+     "url": "https://careers.datadoghq.com/technical-solutions/"
+    },
+    {
+     "title": "Early Career & Internships",
+     "url": "https://careers.datadoghq.com/early-careers/"
+    },
+    {
+     "title": "Americas",
+     "url": "https://careers.datadoghq.com/americas/"
+    },
+    {
+     "title": "Asia Pacific",
+     "url": "https://careers.datadoghq.com/apac/"
+    },
+    {
+     "title": "EMEA",
+     "url": "https://careers.datadoghq.com/emea/"
+    },
+    {
+     "title": "Remote",
+     "url": "https://careers.datadoghq.com/remote/"
+    },
+    {
+     "title": "All Jobs",
+     "url": "https://careers.datadoghq.com/all-jobs"
+    },
+    {
+     "title": "Candidate Experience",
+     "url": "https://careers.datadoghq.com/candidate-experience"
+    },
+    {
+     "title": "Inclusion at Datadog",
+     "url": "https://careers.datadoghq.com/inclusion"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Okta": {
+   "name": "Okta",
+   "homepage": "https://www.okta.com",
+   "tier": 2,
+   "final_home": "https://www.okta.com",
+   "careers_candidates": [
+    "https://www.okta.com/company/careers/",
+    "https://www.okta.com/solutions/okta-integration-network/"
+   ],
+   "careers_url": "https://www.okta.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.okta.com/company/careers/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.okta.com/company/careers/"
+    },
+    {
+     "title": "View open roles",
+     "url": "https://www.okta.com/company/careers/job-listing/"
+    },
+    {
+     "title": "Get started",
+     "url": "https://www.okta.com/company/careers/intern-program/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "CrowdStrike": {
+   "name": "CrowdStrike",
+   "homepage": "https://www.crowdstrike.com",
+   "tier": 2,
+   "final_home": "https://www.crowdstrike.com/en-us/",
+   "careers_candidates": [
+    "https://www.crowdstrike.com/en-us/careers/",
+    "https://www.crowdstrike.com/en-us/platform/falcon-seraphic-enterprise-browser/"
+   ],
+   "careers_url": "https://www.crowdstrike.com/en-us/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.crowdstrike.com/en-us/careers/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.crowdstrike.com/en-us/careers/"
+    },
+    {
+     "title": "View job postings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+    },
+    {
+     "title": "Join our talent community",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/page/56040874354a1000d20c322b45450000"
+    },
+    {
+     "title": "View openings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e2017e954d08f7b000f40b&Job_Family=1408861ee6e20177a63efbf6b000ec0b"
+    },
+    {
+     "title": "View openings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=cb19f044639b1001f6a02595bc920000&Job_Family=1408861ee6e201641be2c2f6b000c00b&Job_Family=1408861ee6e201b287b816f7b000020c&Job_Family=1408861ee6e20197f95adbf6b000d20b"
+    },
+    {
+     "title": "View openings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201d67af3e0f6b000d60b"
+    },
+    {
+     "title": "View openings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201dd8f7601f7b000f00b&Job_Family=1408861ee6e201739a99bbf6b000bc0b&Job_Family=1408861ee6e201df327f0ff7b000fa0b"
+    },
+    {
+     "title": "View openings",
+     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201d8b5decef6b000ca0b&Job_Family=1408861ee6e20164b2b5d4f6b000ce0b&Job_Family=1408861ee6e201ed65abf4f6b000e60b&Job_Family=1408861ee6e201e6d8ddc8f6b000c60b&Job_Family=1408861ee6e201d4db6ea7f6b000ae0b"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.crowdstrike.com/en-us/careers/university-interns/"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://www.crowdstrike.com/de-de/careers/"
+    },
+    {
+     "title": "English (AU)",
+     "url": "https://www.crowdstrike.com/en-au/careers/"
+    },
+    {
+     "title": "English (UK)",
+     "url": "https://www.crowdstrike.com/en-gb/careers/"
+    },
+    {
+     "title": "Espa\u00f1ol (Espa\u00f1a)",
+     "url": "https://www.crowdstrike.com/es-es/careers/"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://www.crowdstrike.com/fr-fr/careers/"
+    },
+    {
+     "title": "Portugu\u00eas (Brasil)",
+     "url": "https://www.crowdstrike.com/pt-br/careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Palo Alto Networks": {
+   "name": "Palo Alto Networks",
+   "homepage": "https://www.paloaltonetworks.com",
+   "tier": 2,
+   "final_home": "https://www.paloaltonetworks.com",
+   "careers_candidates": [
+    "https://www.paloaltonetworks.com/secure-claude",
+    "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
+   ],
+   "careers_url": "https://www.paloaltonetworks.com/secure-claude",
+   "careers_http": 200,
+   "careers_final": "https://www.paloaltonetworks.com/secure-claude",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://jobs.paloaltonetworks.com/en/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Zscaler": {
+   "name": "Zscaler",
+   "homepage": "https://www.zscaler.com",
+   "tier": 2,
+   "homepage_http": 406,
+   "careers_candidates": [
+    "https://careers.zscaler.com/",
+    "https://jobs.zscaler.com/",
+    "https://www.zscaler.com/careers",
+    "https://zscaler.com/careers",
+    "https://www.zscaler.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 406
+  },
+  "SentinelOne": {
+   "name": "SentinelOne",
+   "homepage": "https://www.sentinelone.com",
+   "tier": 2,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.sentinelone.com/",
+    "https://jobs.sentinelone.com/",
+    "https://www.sentinelone.com/careers",
+    "https://sentinelone.com/careers",
+    "https://www.sentinelone.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "Fortinet": {
+   "name": "Fortinet",
+   "homepage": "https://www.fortinet.com",
+   "tier": 2,
+   "final_home": "https://www.fortinet.com",
+   "careers_candidates": [
+    "https://www.fortinet.com/corporate/careers",
+    "https://www.fortinet.com/corporate/careers/early-talent-program"
+   ],
+   "careers_url": "https://www.fortinet.com/corporate/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.fortinet.com/corporate/careers",
+   "custom_links": [
+    {
+     "title": "USA (English)",
+     "url": "https://www.fortinet.com/corporate/careers"
+    },
+    {
+     "title": "UK & Ireland (English)",
+     "url": "https://www.fortinet.com/uk/corporate/careers"
+    },
+    {
+     "title": "Germany (Deutsch)",
+     "url": "https://www.fortinet.com/de/corporate/careers"
+    },
+    {
+     "title": "France (Fran\u00e7ais)",
+     "url": "https://www.fortinet.com/fr/corporate/careers"
+    },
+    {
+     "title": "Italy (Italiano)",
+     "url": "https://www.fortinet.com/it/corporate/careers"
+    },
+    {
+     "title": "Brazil (Portugu\u00e9s)",
+     "url": "https://www.fortinet.com/br/corporate/careers"
+    },
+    {
+     "title": "Latin America (Espa\u00f1ol)",
+     "url": "https://www.fortinet.com/lat/corporate/careers"
+    },
+    {
+     "title": "Mainland China (\u7b80\u4f53\u4e2d\u6587)",
+     "url": "https://www.fortinet.com/cn/corporate/careers"
+    },
+    {
+     "title": "Taiwan (\u7e41\u9ad4\u4e2d\u6587)",
+     "url": "https://www.fortinet.com/tw/corporate/careers"
+    },
+    {
+     "title": "Korea (\ud55c\uad6d\uc5b4)",
+     "url": "https://www.fortinet.com/kr/corporate/careers"
+    },
+    {
+     "title": "Japan (\u65e5\u672c\u8a9e)",
+     "url": "https://www.fortinet.com/jp/corporate/careers"
+    },
+    {
+     "title": "Early Talent Programs",
+     "url": "https://www.fortinet.com/corporate/careers/early-talent-program"
+    },
+    {
+     "title": "Careers at Fortinet Federal",
+     "url": "https://www.fortinetfederal.com/jobs/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Snyk": {
+   "name": "Snyk",
+   "homepage": "https://snyk.io",
+   "tier": 2,
+   "final_home": "https://snyk.io",
+   "careers_candidates": [
+    "https://snyk.io/careers/"
+   ],
+   "careers_url": "https://snyk.io/careers/",
+   "careers_http": 200,
+   "careers_final": "https://snyk.io/careers/",
+   "custom_links": [
+    {
+     "title": "Careers Join Snyk today",
+     "url": "https://snyk.io/careers/"
+    },
+    {
+     "title": "See open jobs",
+     "url": "https://snyk.io/careers/all-jobs/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Wiz": {
+   "name": "Wiz",
+   "homepage": "https://www.wiz.io",
+   "tier": 2,
+   "final_home": "https://www.wiz.io",
+   "careers_candidates": [
+    "https://www.wiz.io/careers",
+    "https://www.wiz.io/customers/thoughtworks"
+   ],
+   "careers_url": "https://www.wiz.io/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.wiz.io/careers",
+   "custom_links": [
+    {
+     "title": "Pricing",
+     "url": "https://www.wiz.io/pricing?cta_source=careers&cta_page=/careers&cta_placement=nav"
+    },
+    {
+     "title": "Get a demo",
+     "url": "https://www.wiz.io/demo?cta_source=careers&cta_page=/careers&cta_placement=nav"
+    },
+    {
+     "title": "www.wiz.io/careers",
+     "url": "https://www.wiz.io/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Discord": {
+   "name": "Discord",
+   "homepage": "https://discord.com",
+   "tier": 2,
+   "final_home": "https://discord.com",
+   "careers_candidates": [
+    "https://discord.com/careers"
+   ],
+   "careers_url": "https://discord.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://discord.com/careers",
+   "custom_links": [
+    {
+     "title": "Careers 9 of 9",
+     "url": "https://discord.com/careers"
+    },
+    {
+     "title": "Learn More",
+     "url": "https://discord.com/careers/lisbon"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Reddit": {
+   "name": "Reddit",
+   "homepage": "https://www.reddit.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.reddit.com/",
+    "https://jobs.reddit.com/",
+    "https://www.reddit.com/careers",
+    "https://reddit.com/careers",
+    "https://www.reddit.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Snap": {
+   "name": "Snap",
+   "homepage": "https://www.snap.com",
+   "tier": 2,
+   "final_home": "https://www.snap.com",
+   "careers_candidates": [
+    "https://careers.snap.com/?lang=en-US"
+   ],
+   "careers_url": "https://careers.snap.com/?lang=en-US",
+   "careers_http": 200,
+   "careers_final": "https://careers.snap.com/?lang=en-US",
+   "custom_links": [
+    {
+     "title": "Life at Snap",
+     "url": "https://careers.snap.com/life-at-snap?lang=en-US"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://careers.snap.com/benefits?lang=en-US"
+    },
+    {
+     "title": "Belonging",
+     "url": "https://careers.snap.com/belonging?lang=en-US"
+    },
+    {
+     "title": "Offices",
+     "url": "https://careers.snap.com/offices?lang=en-US"
+    },
+    {
+     "title": "Internships",
+     "url": "https://careers.snap.com/internships?lang=en-US"
+    },
+    {
+     "title": "How We Interview",
+     "url": "https://careers.snap.com/how-we-interview?lang=en-US"
+    },
+    {
+     "title": "Snapchat",
+     "url": "https://careers.snap.com/snapchat?lang=en-US"
+    },
+    {
+     "title": "Our Products",
+     "url": "https://careers.snap.com/our-products?lang=en-US"
+    },
+    {
+     "title": "SPECS",
+     "url": "https://careers.snap.com/specs?lang=en-US"
+    },
+    {
+     "title": "Lens Studio",
+     "url": "https://careers.snap.com/lens-studio?lang=en-US"
+    },
+    {
+     "title": "View Openings",
+     "url": "https://careers.snap.com/jobs?lang=en-US"
+    },
+    {
+     "title": "Snap Inc.",
+     "url": "https://www.snap.com/?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Careers",
+     "url": "https://careers.snap.com/?lang=en-US"
+    },
+    {
+     "title": "News",
+     "url": "https://newsroom.snap.com/?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Privacy and Safety",
+     "url": "https://values.snap.com/?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Snapchat Support",
+     "url": "https://help.snapchat.com/hc?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Spectacles Support",
+     "url": "https://support.spectacles.com/?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Snapchat Ads",
+     "url": "https://forbusiness.snapchat.com/?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Advertising Policies",
+     "url": "https://www.snap.com/ad-policies?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    },
+    {
+     "title": "Political Ads Library",
+     "url": "https://www.snap.com/political-ads?utm_source=careers_snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Pinterest": {
+   "name": "Pinterest",
+   "homepage": "https://www.pinterest.com",
+   "tier": 2,
+   "final_home": "https://www.pinterest.com",
+   "careers_candidates": [
+    "https://careers.pinterest.com/",
+    "https://jobs.pinterest.com/",
+    "https://www.pinterest.com/careers",
+    "https://pinterest.com/careers",
+    "https://www.pinterest.com/en/careers"
+   ],
+   "careers_url": "https://careers.pinterest.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.pinterestcareers.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.pinterestcareers.com/"
+    },
+    {
+     "title": "Jobs",
+     "url": "https://www.pinterestcareers.com/jobs/"
+    },
+    {
+     "title": "Locations",
+     "url": "https://www.pinterestcareers.com/locations/"
+    },
+    {
+     "title": "North America",
+     "url": "https://www.pinterestcareers.com/locations/north-america/"
+    },
+    {
+     "title": "Europe",
+     "url": "https://www.pinterestcareers.com/locations/europe/"
+    },
+    {
+     "title": "Latin America",
+     "url": "https://www.pinterestcareers.com/locations/latin-america/"
+    },
+    {
+     "title": "Asia Pacific",
+     "url": "https://www.pinterestcareers.com/locations/asia-pacific/"
+    },
+    {
+     "title": "Remote",
+     "url": "https://www.pinterestcareers.com/locations/remote/"
+    },
+    {
+     "title": "Departments",
+     "url": "https://www.pinterestcareers.com/departments/"
+    },
+    {
+     "title": "Administration",
+     "url": "https://www.pinterestcareers.com/departments/administration/"
+    },
+    {
+     "title": "Apprenticeship",
+     "url": "https://www.pinterestcareers.com/departments/apprenticeship/"
+    },
+    {
+     "title": "Corporate Strategy",
+     "url": "https://www.pinterestcareers.com/departments/corporate-strategy/"
+    },
+    {
+     "title": "Design",
+     "url": "https://www.pinterestcareers.com/departments/design/"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://www.pinterestcareers.com/departments/engineering/"
+    },
+    {
+     "title": "Finance",
+     "url": "https://www.pinterestcareers.com/departments/finance/"
+    },
+    {
+     "title": "Global Content Organization",
+     "url": "https://www.pinterestcareers.com/departments/global-content-organization/"
+    },
+    {
+     "title": "Go-to-Market Solutions & Innovations",
+     "url": "https://www.pinterestcareers.com/departments/go-to-market-solutions-innovations/"
+    },
+    {
+     "title": "Government & Corporate Affairs",
+     "url": "https://www.pinterestcareers.com/departments/government-corporate-affairs/"
+    },
+    {
+     "title": "Marketing, Communications, and Creative",
+     "url": "https://www.pinterestcareers.com/departments/marketing-communications-and-creative/"
+    },
+    {
+     "title": "Product",
+     "url": "https://www.pinterestcareers.com/departments/product/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/pinterest.jsonl",
+    "at": "2026-12-24T01:58:07Z"
+   }
+  },
+  "Slack": {
+   "name": "Slack",
+   "homepage": "https://slack.com",
+   "tier": 2,
+   "final_home": "https://slack.com",
+   "careers_candidates": [
+    "https://slack.com/careers",
+    "https://slack.com/features/channels"
+   ],
+   "careers_url": "https://slack.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://slack.com/careers",
+   "custom_links": [
+    {
+     "title": "Search",
+     "url": "https://slack.com/careers"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Staff-Security-Software-Engineer--SecOps---Slack_JR368091"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Ireland---Dublin/Marketing-Specialist--EMEA---Slack_JR370714"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Ireland---Dublin/Senior-Executive-Marketing-Coordinator---EMEA--Slack-_JR370096-2"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Georgia---Atlanta/Staff-Technical-Program-Manager--Growth_JR365306"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Head-of-Technical-Program-Management---Slack_JR371863"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-2"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Slack-AI-Solution-Strategist_JR367656"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/Georgia---Atlanta/Sr-Engineering-Manager--Core-Services---Slack_JR363019"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Senior-Director--Security-Engineering---Slack_JR361721-1"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837-2"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/New-York---New-York/Senior-Product-Designer_JR369058"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Senior-Research-Operations-Lead_JR368405"
+    },
+    {
+     "title": "Apply",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Slack-VP--Product-Design--Individual-Contributor--Principal-Architect-_JR358869-2"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 22,
+    "file": "ingest/data/tech_directory/jobs/slack.jsonl",
+    "at": "2026-12-24T01:58:07Z"
+   }
+  },
+  "Instacart": {
+   "name": "Instacart",
+   "homepage": "https://www.instacart.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.instacart.com/",
+    "https://jobs.instacart.com/",
+    "https://www.instacart.com/careers",
+    "https://instacart.com/careers",
+    "https://www.instacart.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "DoorDash": {
+   "name": "DoorDash",
+   "homepage": "https://www.doordash.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.doordash.com/",
+    "https://jobs.doordash.com/",
+    "https://www.doordash.com/careers",
+    "https://doordash.com/careers",
+    "https://www.doordash.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Lyft": {
+   "name": "Lyft",
+   "homepage": "https://www.lyft.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.lyft.com/",
+    "https://jobs.lyft.com/",
+    "https://www.lyft.com/careers",
+    "https://lyft.com/careers",
+    "https://www.lyft.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Grab": {
+   "name": "Grab",
+   "homepage": "https://www.grab.com",
+   "tier": 2,
+   "final_home": "https://www.grab.com/sg/",
+   "careers_candidates": [
+    "https://www.grab.com/sg/driver/drive",
+    "https://www.grab.com/sg/press/others/opening-remarks-by-grabs-group-managing-director-of-operations-mr-yee-wee-tang-at-press-conference-on-release-of-recommendations-by-platform-workers-trilateral-group/"
+   ],
+   "careers_url": "https://www.grab.com/sg/driver/drive",
+   "careers_http": 200,
+   "careers_final": "https://www.grab.com/sg/driver/drive/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://grab.careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Rivian": {
+   "name": "Rivian",
+   "homepage": "https://rivian.com",
+   "tier": 2,
+   "final_home": "https://rivian.com",
+   "careers_candidates": [
+    "https://rivian.com/careers",
+    "https://rivian.com/support/article/where-does-rivian-offer-leasing?utm_source=google&utm_medium=cpc&utm_campaign=M:Rivian_CT:PMax_FS:TOF_RG:US_TG:Prospecting_CD:store-visit&adgroup_id=&utm_term=&network=x&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE&gad_source=1&gad_campaignid=23675791358&gbraid=0AAAAApvMSYUufcDFYMiX51xCrKyMAlFXv&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE"
+   ],
+   "careers_url": "https://rivian.com/support/article/where-does-rivian-offer-leasing?utm_source=google&utm_medium=cpc&utm_campaign=M:Rivian_CT:PMax_FS:TOF_RG:US_TG:Prospecting_CD:store-visit&adgroup_id=&utm_term=&network=x&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE&gad_source=1&gad_campaignid=23675791358&gbraid=0AAAAApvMSYUufcDFYMiX51xCrKyMAlFXv&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE",
+   "careers_http": 200,
+   "careers_final": "https://rivian.com/support/article/where-does-rivian-offer-leasing?utm_source=google&utm_medium=cpc&utm_campaign=M:Rivian_CT:PMax_FS:TOF_RG:US_TG:Prospecting_CD:store-visit&adgroup_id=&utm_term=&network=x&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE&gad_source=1&gad_campaignid=23675791358&gbraid=0AAAAApvMSYUufcDFYMiX51xCrKyMAlFXv&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://rivian.com/support/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Lucid Motors": {
+   "name": "Lucid Motors",
+   "homepage": "https://www.lucidmotors.com",
+   "tier": 2,
+   "final_home": "https://lucidmotors.com:443/",
+   "careers_candidates": [
+    "https://lucidmotors.com:443/careers",
+    "https://lucidmotors.com:443/stories/expanding-lucid-service"
+   ],
+   "careers_url": "https://lucidmotors.com:443/careers",
+   "careers_http": 200,
+   "careers_final": "https://lucidmotors.com:443/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://lucidmotors.com:443/careers"
+    },
+    {
+     "title": "Life at Lucid",
+     "url": "https://lucidmotors.com:443/careers/life-at-lucid"
+    },
+    {
+     "title": "Early Talent",
+     "url": "https://lucidmotors.com:443/careers/early-talent"
+    },
+    {
+     "title": "Open Roles",
+     "url": "https://lucidmotors.com:443/careers/search"
+    },
+    {
+     "title": "English",
+     "url": "https://lucidmotors.com:443/en-ca/careers"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://lucidmotors.com:443/fr-ca/careers"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://lucidmotors.com:443/fr-be/careers"
+    },
+    {
+     "title": "Nederlands",
+     "url": "https://lucidmotors.com:443/nl-be/careers"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://lucidmotors.com:443/de-de/careers"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://lucidmotors.com:443/fr-fr/careers"
+    },
+    {
+     "title": "Nederlands",
+     "url": "https://lucidmotors.com:443/nl-nl/careers"
+    },
+    {
+     "title": "Norsk",
+     "url": "https://lucidmotors.com:443/nb-no/careers"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://lucidmotors.com:443/de-ch/careers"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://lucidmotors.com:443/fr-ch/careers"
+    },
+    {
+     "title": "English",
+     "url": "https://lucidmotors.com:443/en-sa/careers"
+    },
+    {
+     "title": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+     "url": "https://lucidmotors.com:443/ar-sa/careers"
+    },
+    {
+     "title": "English",
+     "url": "https://lucidmotors.com:443/en-ae/careers"
+    },
+    {
+     "title": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+     "url": "https://lucidmotors.com:443/ar-ae/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Waymo": {
+   "name": "Waymo",
+   "homepage": "https://waymo.com",
+   "tier": 2,
+   "final_home": "https://waymo.com",
+   "careers_candidates": [
+    "https://careers.withwaymo.com",
+    "https://careers.withwaymo.com/working-at-waymo"
+   ],
+   "careers_url": "https://careers.withwaymo.com",
+   "careers_http": 200,
+   "careers_final": "https://careers.withwaymo.com",
+   "custom_links": [
+    {
+     "title": "Why Waymo",
+     "url": "https://careers.withwaymo.com/why-waymo"
+    },
+    {
+     "title": "Working at Waymo",
+     "url": "https://careers.withwaymo.com/working-at-waymo"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://careers.withwaymo.com/benefits"
+    },
+    {
+     "title": "Belonging",
+     "url": "https://careers.withwaymo.com/belonging"
+    },
+    {
+     "title": "Teams",
+     "url": "https://careers.withwaymo.com/teams"
+    },
+    {
+     "title": "Software Engineering",
+     "url": "https://careers.withwaymo.com/software-engineering"
+    },
+    {
+     "title": "Ops & Supply Chain",
+     "url": "https://careers.withwaymo.com/operations-supply-chain"
+    },
+    {
+     "title": "AI Foundations",
+     "url": "https://careers.withwaymo.com/ai-foundations"
+    },
+    {
+     "title": "Hardware Engineering",
+     "url": "https://careers.withwaymo.com/hardware-engineering"
+    },
+    {
+     "title": "Product & Design",
+     "url": "https://careers.withwaymo.com/product-design"
+    },
+    {
+     "title": "G & A",
+     "url": "https://careers.withwaymo.com/jobs/search?page=1&department_uids%5B%5D=a66edadddf5b8ece039882a8a6e4b8ba&department_uids%5B%5D=6246a629556790894a3066cbf49fa51b&department_uids%5B%5D=3503c70a7b8491b36a91893b28b49d49&department_uids%5B%5D=ae77697e4ae74fc3a23e7c599bd6f631&department_uids%5B%5D=e66ed462b11519c688915c4103e02cd4&department_uids%5B%5D=7263a1f70bbe60919f53127ead1bda34&department_uids%5B%5D=47a7cb8fc6919c7de9a6ba53c8bf23d4&department_uids%5B%5D=1b8700f78a9766c1ba18c9be224febd1&department_uids%5B%5D=e60d5d51c0537801c9622c8c40a23328&department_uids%5B%5D=270f3d41115e22d87e4179ba62b717bf&department_uids%5B%5D=472adbc492405ea0f48033f7e132d96f&department_uids%5B%5D=19d17c748ffd57fdd1b8b34510a5ee10&query="
+    },
+    {
+     "title": "Early Careers",
+     "url": "https://careers.withwaymo.com/early-careers"
+    },
+    {
+     "title": "How we hire",
+     "url": "https://careers.withwaymo.com/how-we-hire"
+    },
+    {
+     "title": "Open roles",
+     "url": "https://careers.withwaymo.com/jobs/search"
+    },
+    {
+     "title": "My settings",
+     "url": "https://careers.withwaymo.com/me/settings"
+    },
+    {
+     "title": "Working at Waymo",
+     "url": "https://careers.withwaymo.com"
+    },
+    {
+     "title": "G & A",
+     "url": "https://careers.withwaymo.com/jobs/search?page=1&department_uids%5B%5D=6246a629556790894a3066cbf49fa51b&department_uids%5B%5D=3503c70a7b8491b36a91893b28b49d49&department_uids%5B%5D=ae77697e4ae74fc3a23e7c599bd6f631&department_uids%5B%5D=7263a1f70bbe60919f53127ead1bda34&department_uids%5B%5D=47a7cb8fc6919c7de9a6ba53c8bf23d4&department_uids%5B%5D=270f3d41115e22d87e4179ba62b717bf&query="
+    },
+    {
+     "title": "See our internships",
+     "url": "https://careers.withwaymo.com/jobs/search?page=1&employment_type_uids%5B%5D=fa4c4a8317c6c87309f488cb0d63aa7c&query="
+    },
+    {
+     "title": "Candidate Details",
+     "url": "https://careers.withwaymo.com/v1/candidate_details"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 4,
+    "file": "ingest/data/tech_directory/jobs/waymo.jsonl",
+    "at": "2026-12-24T01:58:09Z"
+   }
+  },
+  "Robinhood": {
+   "name": "Robinhood",
+   "homepage": "https://robinhood.com",
+   "tier": 2,
+   "final_home": "https://robinhood.com/int/en/",
+   "careers_candidates": [
+    "https://careers.robinhood.com"
+   ],
+   "careers_url": "https://careers.robinhood.com",
+   "careers_http": 200,
+   "careers_final": "https://careers.robinhood.com",
+   "custom_links": [
+    {
+     "title": "Early Talent",
+     "url": "https://robinhood.com/us/en/careers/early-talent/"
+    },
+    {
+     "title": "Blog",
+     "url": "https://robinhood.com/us/en/careers/blog/"
+    },
+    {
+     "title": "${jobse.title}",
+     "url": "https://careers.robinhood.com/${url}"
+    },
+    {
+     "title": "Canada General Integrated Accessibility Standards Policy.",
+     "url": "https://careers.robinhood.com/robinhoodcanadaaccessibilitystandardspolicy"
+    },
+    {
+     "title": "' + i.label + '",
+     "url": "https://careers.robinhood.com/' + i.href + '"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Klarna": {
+   "name": "Klarna",
+   "homepage": "https://www.klarna.com",
+   "tier": 2,
+   "homepage_http": 202,
+   "careers_candidates": [
+    "https://careers.klarna.com/",
+    "https://jobs.klarna.com/",
+    "https://www.klarna.com/careers",
+    "https://klarna.com/careers",
+    "https://www.klarna.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 202
+  },
+  "Adyen": {
+   "name": "Adyen",
+   "homepage": "https://www.adyen.com",
+   "tier": 2,
+   "final_home": "https://www.adyen.com",
+   "careers_candidates": [
+    "https://careers.adyen.com"
+   ],
+   "careers_url": "https://careers.adyen.com",
+   "careers_http": 200,
+   "careers_final": "https://careers.adyen.com",
+   "custom_links": [
+    {
+     "title": "Adyen Logo careers",
+     "url": "https://careers.adyen.com/"
+    },
+    {
+     "title": "Locations",
+     "url": "https://careers.adyen.com/locations"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adyen.com/vacancies"
+    },
+    {
+     "title": "Talon.One Careers",
+     "url": "https://www.talon.one/jobs"
+    },
+    {
+     "title": "Orb Careers",
+     "url": "https://www.withorb.com/careers"
+    },
+    {
+     "title": "Learn more here.",
+     "url": "https://careers.adyen.com/formula"
+    },
+    {
+     "title": "More info on tech careers",
+     "url": "https://careers.adyen.com/career-types/tech"
+    },
+    {
+     "title": "More info commercial careers",
+     "url": "https://careers.adyen.com/career-types/commercial"
+    },
+    {
+     "title": "More info on product careers",
+     "url": "https://careers.adyen.com/career-types/product"
+    },
+    {
+     "title": "More info on operational careers",
+     "url": "https://careers.adyen.com/career-types/operational"
+    },
+    {
+     "title": "Amsterdam",
+     "url": "https://careers.adyen.com/locations/amsterdam"
+    },
+    {
+     "title": "Berlin",
+     "url": "https://careers.adyen.com/locations/berlin"
+    },
+    {
+     "title": "Brussels",
+     "url": "https://careers.adyen.com/locations/brussels"
+    },
+    {
+     "title": "London",
+     "url": "https://careers.adyen.com/locations/london"
+    },
+    {
+     "title": "Madrid",
+     "url": "https://careers.adyen.com/locations/madrid"
+    },
+    {
+     "title": "Manchester",
+     "url": "https://careers.adyen.com/locations/manchester"
+    },
+    {
+     "title": "Milan",
+     "url": "https://careers.adyen.com/locations/milan"
+    },
+    {
+     "title": "Munich",
+     "url": "https://careers.adyen.com/locations/munich"
+    },
+    {
+     "title": "Paris",
+     "url": "https://careers.adyen.com/locations/paris"
+    },
+    {
+     "title": "Prague",
+     "url": "https://careers.adyen.com/locations/prague"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Revolut": {
+   "name": "Revolut",
+   "homepage": "https://www.revolut.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.revolut.com/",
+    "https://jobs.revolut.com/",
+    "https://www.revolut.com/careers",
+    "https://revolut.com/careers",
+    "https://www.revolut.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Wise": {
+   "name": "Wise",
+   "homepage": "https://wise.com",
+   "tier": 2,
+   "final_home": "https://wise.com",
+   "careers_candidates": [
+    "https://wise.com/platform/",
+    "https://wise.com/platform/workforce-platforms/"
+   ],
+   "careers_url": "https://wise.com/platform/",
+   "careers_http": 200,
+   "careers_final": "https://wise.com/platform/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.wise.jobs/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Nubank": {
+   "name": "Nubank",
+   "homepage": "https://www.nubank.com.br",
+   "tier": 2,
+   "final_home": "https://nubank.com.br/",
+   "careers_candidates": [
+    "https://careers.nubank.com.br/",
+    "https://jobs.nubank.com.br/",
+    "https://www.nubank.com.br/careers",
+    "https://nubank.com.br/careers",
+    "https://www.nubank.com.br/en/careers"
+   ],
+   "careers_url": "https://www.nubank.com.br/en/careers",
+   "careers_http": 200,
+   "careers_final": "https://nu.com/en/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "nubank"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "nubank",
+     "status": "live",
+     "jobs": 92
+    }
+   ],
+   "ats": "ashby",
+   "slug": "nubank",
+   "jobs": 92,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 92,
+    "file": "ingest/data/tech_directory/jobs/nubank.jsonl",
+    "at": "2026-12-24T01:58:10Z"
+   }
+  },
+  "Plaid": {
+   "name": "Plaid",
+   "homepage": "https://plaid.com",
+   "tier": 2,
+   "final_home": "https://plaid.com",
+   "careers_candidates": [
+    "https://plaid.com/careers/",
+    "https://plaid.com/how-it-works-for-consumers/"
+   ],
+   "careers_url": "https://plaid.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://plaid.com/careers/",
+   "custom_links": [
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/brand-marketing/san-francisco-hq/content-producer/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/business-operations/london-office/business-operations/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/business-operations/new-york-city-office/business-operations-2/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/business-operations/san-francisco-hq/strategic-initiatives/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/commercial/commercial-lead-banking-and-wealth/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/communications/internal-communications/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/communications/new-york-city-office/product-communications-manager/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/creative/senior-brand-designer-systems/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-banking-and-wealth/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-enterprise/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-public-sector/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-regulated-industries/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/customer-engineering-solutions/technical-account-manager-enterprise/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/data-science-manager-fraud/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/economist-macro-economic-insights/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/new-york-city-office/data-scientist-credit-retros/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/new-york-city-office/machine-learning-engineer-income-insights/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/new-york-city-office/manager-machine-learning-engineer-credit/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/san-francisco-hq/senior-analytics-engineer/"
+    },
+    {
+     "title": "See role",
+     "url": "https://plaid.com/careers/openings/data/senior-data-scientist-embedded-insights/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 100,
+    "file": "ingest/data/tech_directory/jobs/plaid.jsonl",
+    "at": "2026-12-24T01:58:11Z"
+   }
+  },
+  "Brex": {
+   "name": "Brex",
+   "homepage": "https://www.brex.com",
+   "tier": 2,
+   "final_home": "https://www.brex.com",
+   "careers_candidates": [
+    "https://www.brex.com/careers"
+   ],
+   "careers_url": "https://www.brex.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.brex.com/careers",
+   "custom_links": [
+    {
+     "title": "Senior Accountant \u2013 International Financial Reporting New York New York Apply",
+     "url": "https://www.brex.com/careers/8969926002"
+    },
+    {
+     "title": "Travel & Expense (T&E) Manager New York New York Apply",
+     "url": "https://www.brex.com/careers/8974975002"
+    },
+    {
+     "title": "Travel & Expense (T&E) Manager San Francisco San Francisco Apply",
+     "url": "https://www.brex.com/careers/8960584002"
+    },
+    {
+     "title": "Support Specialist Vancouver Vancouver Apply",
+     "url": "https://www.brex.com/careers/8964227002"
+    },
+    {
+     "title": "Travel VIP Specialist New York New York Apply",
+     "url": "https://www.brex.com/careers/8998896002"
+    },
+    {
+     "title": "Careers",
+     "url": "https://www.brex.com/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Ramp": {
+   "name": "Ramp",
+   "homepage": "https://ramp.com",
+   "tier": 2,
+   "final_home": "https://ramp.com",
+   "careers_candidates": [
+    "https://ramp.com/careers"
+   ],
+   "careers_url": "https://ramp.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://ramp.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "ramp"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "ramp",
+     "status": "live",
+     "jobs": 178
+    }
+   ],
+   "ats": "ashby",
+   "slug": "ramp",
+   "jobs": 178,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 178,
+    "file": "ingest/data/tech_directory/jobs/ramp.jsonl",
+    "at": "2026-12-24T01:58:11Z"
+   }
+  },
+  "Figma": {
+   "name": "Figma",
+   "homepage": "https://www.figma.com",
+   "tier": 2,
+   "final_home": "https://www.figma.com",
+   "careers_candidates": [
+    "https://www.figma.com/careers/",
+    "https://www.figma.com/ai/"
+   ],
+   "careers_url": "https://www.figma.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.figma.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "figma"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "figma",
+     "status": "live",
+     "jobs": 152
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "figma",
+   "jobs": 152,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 152,
+    "file": "ingest/data/tech_directory/jobs/figma.jsonl",
+    "at": "2026-12-24T01:58:12Z"
+   }
+  },
+  "Canva": {
+   "name": "Canva",
+   "homepage": "https://www.canva.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.canva.com/",
+    "https://jobs.canva.com/",
+    "https://www.canva.com/careers",
+    "https://canva.com/careers",
+    "https://www.canva.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Notion": {
+   "name": "Notion",
+   "homepage": "https://www.notion.so",
+   "tier": 2,
+   "final_home": "https://www.notion.com/",
+   "careers_candidates": [
+    "https://www.notion.com/careers",
+    "https://www.notion.com/customers"
+   ],
+   "careers_url": "https://www.notion.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.notion.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "notion"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "notion",
+     "status": "live",
+     "jobs": 174
+    }
+   ],
+   "ats": "ashby",
+   "slug": "notion",
+   "jobs": 174,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 174,
+    "file": "ingest/data/tech_directory/jobs/notion.jsonl",
+    "at": "2026-12-24T01:58:12Z"
+   }
+  },
+  "Linear": {
+   "name": "Linear",
+   "homepage": "https://linear.app",
+   "tier": 2,
+   "final_home": "https://linear.app",
+   "careers_candidates": [
+    "https://linear.app/careers",
+    "https://linear.app/workbench"
+   ],
+   "careers_url": "https://linear.app/careers",
+   "careers_http": 200,
+   "careers_final": "https://linear.app/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "linear"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "linear",
+     "status": "live",
+     "jobs": 30
+    }
+   ],
+   "ats": "ashby",
+   "slug": "linear",
+   "jobs": 30,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 30,
+    "file": "ingest/data/tech_directory/jobs/linear.jsonl",
+    "at": "2026-12-24T01:58:12Z"
+   }
+  },
+  "Miro": {
+   "name": "Miro",
+   "homepage": "https://miro.com",
+   "tier": 2,
+   "final_home": "https://miro.com",
+   "careers_candidates": [
+    "https://miro.com/careers/",
+    "https://miro.com/products/ai-workflows/"
+   ],
+   "careers_url": "https://miro.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://miro.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "realtimeboardglobal"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "realtimeboardglobal",
+     "status": "live",
+     "jobs": 10
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "realtimeboardglobal",
+   "jobs": 10,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 10,
+    "file": "ingest/data/tech_directory/jobs/miro.jsonl",
+    "at": "2026-12-24T01:58:12Z"
+   }
+  },
+  "Docker": {
+   "name": "Docker",
+   "homepage": "https://www.docker.com",
+   "tier": 2,
+   "final_home": "https://www.docker.com",
+   "careers_candidates": [
+    "https://www.docker.com/careers/",
+    "https://www.docker.com/products/docker-offload/"
+   ],
+   "careers_url": "https://www.docker.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.docker.com/careers/",
+   "custom_links": [
+    {
+     "title": "Working at Docker",
+     "url": "https://www.docker.com/careers/"
+    },
+    {
+     "title": "Hiring & Onboarding",
+     "url": "https://www.docker.com/careers/hiring-onboarding/"
+    },
+    {
+     "title": "Benefits & Perks",
+     "url": "https://www.docker.com/careers/benefits-and-perks/"
+    },
+    {
+     "title": "ProdDev",
+     "url": "https://www.docker.com/careers/proddev/"
+    },
+    {
+     "title": "Inclusion & Belonging",
+     "url": "https://www.docker.com/careers/women-of-docker/"
+    },
+    {
+     "title": "Current Openings",
+     "url": "https://www.docker.com/career-openings/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "HashiCorp": {
+   "name": "HashiCorp",
+   "homepage": "https://www.hashicorp.com",
+   "tier": 2,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.hashicorp.com/",
+    "https://jobs.hashicorp.com/",
+    "https://www.hashicorp.com/careers",
+    "https://hashicorp.com/careers",
+    "https://www.hashicorp.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "DigitalOcean": {
+   "name": "DigitalOcean",
+   "homepage": "https://www.digitalocean.com",
+   "tier": 2,
+   "final_home": "https://www.digitalocean.com",
+   "careers_candidates": [
+    "https://www.digitalocean.com/careers",
+    "https://www.digitalocean.com/products/storage/network-file-storage"
+   ],
+   "careers_url": "https://www.digitalocean.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.digitalocean.com/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.digitalocean.com/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Akamai": {
+   "name": "Akamai",
+   "homepage": "https://www.akamai.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.akamai.com/",
+    "https://jobs.akamai.com/",
+    "https://www.akamai.com/careers",
+    "https://akamai.com/careers",
+    "https://www.akamai.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Fastly": {
+   "name": "Fastly",
+   "homepage": "https://www.fastly.com",
+   "tier": 2,
+   "final_home": "https://www.fastly.com",
+   "careers_candidates": [
+    "https://www.fastly.com/careers",
+    "https://www.fastly.com/network-map"
+   ],
+   "careers_url": "https://www.fastly.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.fastly.com/about/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.fastly.com/careers"
+    },
+    {
+     "title": "Explore Opportunities",
+     "url": "https://www.fastly.com/about/careers/current-openings"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Booking.com": {
+   "name": "Booking.com",
+   "homepage": "https://www.booking.com",
+   "tier": 2,
+   "homepage_http": 202,
+   "careers_candidates": [
+    "https://careers.booking.com/",
+    "https://jobs.booking.com/",
+    "https://www.booking.com/careers",
+    "https://booking.com/careers",
+    "https://www.booking.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 202
+  },
+  "Expedia": {
+   "name": "Expedia",
+   "homepage": "https://www.expedia.com",
+   "tier": 2,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.expedia.com/",
+    "https://jobs.expedia.com/",
+    "https://www.expedia.com/careers",
+    "https://expedia.com/careers",
+    "https://www.expedia.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "Zillow": {
+   "name": "Zillow",
+   "homepage": "https://www.zillow.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.zillow.com/",
+    "https://jobs.zillow.com/",
+    "https://www.zillow.com/careers",
+    "https://zillow.com/careers",
+    "https://www.zillow.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "eBay": {
+   "name": "eBay",
+   "homepage": "https://www.ebay.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.ebay.com/",
+    "https://jobs.ebay.com/",
+    "https://www.ebay.com/careers",
+    "https://ebay.com/careers",
+    "https://www.ebay.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Etsy": {
+   "name": "Etsy",
+   "homepage": "https://www.etsy.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.etsy.com/",
+    "https://jobs.etsy.com/",
+    "https://www.etsy.com/careers",
+    "https://etsy.com/careers",
+    "https://www.etsy.com/en/careers"
+   ],
+   "careers_url": "https://careers.etsy.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.etsy.com/",
+   "custom_links": [
+    {
+     "title": "Home",
+     "url": "https://careers.etsy.com/home"
+    },
+    {
+     "title": "Departments",
+     "url": "https://careers.etsy.com/"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://careers.etsy.com/jobs/search/engineering"
+    },
+    {
+     "title": "Finance",
+     "url": "https://careers.etsy.com/finance"
+    },
+    {
+     "title": "Marketing & Communications",
+     "url": "https://careers.etsy.com/marketing-communications"
+    },
+    {
+     "title": "People & Workplace",
+     "url": "https://careers.etsy.com/people-workplace"
+    },
+    {
+     "title": "Product, Design & Research",
+     "url": "https://careers.etsy.com/product-design-research"
+    },
+    {
+     "title": "Strategy & Operations",
+     "url": "https://careers.etsy.com/strategy-operations"
+    },
+    {
+     "title": "Sustainability & Impact",
+     "url": "https://careers.etsy.com/sustainability-impact"
+    },
+    {
+     "title": "Support & Managed Services",
+     "url": "https://careers.etsy.com/support-managed-services"
+    },
+    {
+     "title": "Trust & Safety",
+     "url": "https://careers.etsy.com/trust-safety"
+    },
+    {
+     "title": "People",
+     "url": "https://careers.etsy.com/people"
+    },
+    {
+     "title": "Careers",
+     "url": "https://careers.etsy.com/jobs/search"
+    },
+    {
+     "title": "Talent Community",
+     "url": "https://careers.etsy.com/talent-community"
+    },
+    {
+     "title": "Candidate Settings",
+     "url": "https://careers.etsy.com/me/settings"
+    },
+    {
+     "title": "our flexible work modes",
+     "url": "https://careers.etsy.com/how-and-where-we-work"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://careers.etsy.com/guiding-principles"
+    },
+    {
+     "title": "Fraud Investigator Dublin, Ireland Risk & Fraud",
+     "url": "https://careers.etsy.com/jobs/fraud-investigator-dublin-ireland"
+    },
+    {
+     "title": "Internal Audit, Senior Auditor Brooklyn, Brooklyn Heights, New York, United States, 11201 Internal Audit",
+     "url": "https://careers.etsy.com/jobs/internal-audit-senior-auditor-brooklyn-new-york-united-states"
+    },
+    {
+     "title": "Candidate Details",
+     "url": "https://careers.etsy.com/v1/candidate_details"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 3,
+    "file": "ingest/data/tech_directory/jobs/etsy.jsonl",
+    "at": "2026-12-24T01:58:15Z"
+   }
+  },
+  "Zalando": {
+   "name": "Zalando",
+   "homepage": "https://www.zalando.com",
+   "tier": 2,
+   "final_home": "https://www.zalando.com",
+   "careers_candidates": [
+    "https://careers.zalando.com/",
+    "https://jobs.zalando.com/",
+    "https://www.zalando.com/careers",
+    "https://zalando.com/careers",
+    "https://www.zalando.com/en/careers"
+   ],
+   "careers_url": "https://careers.zalando.com/",
+   "careers_http": 200,
+   "careers_final": "https://jobs.zalando.com/en",
+   "custom_links": [
+    {
+     "title": "All Jobs",
+     "url": "https://jobs.zalando.com/en/jobs"
+    },
+    {
+     "title": "Careers Home",
+     "url": "https://jobs.zalando.com/en"
+    },
+    {
+     "title": "Our Culture",
+     "url": "https://jobs.zalando.com/en/our-culture"
+    },
+    {
+     "title": "Perks & Benefits",
+     "url": "https://jobs.zalando.com/en/our-culture/perks-and-benefits"
+    },
+    {
+     "title": "Diversity & Inclusion",
+     "url": "https://jobs.zalando.com/en/our-culture/diversity-and-inclusion"
+    },
+    {
+     "title": "Sustainability",
+     "url": "https://jobs.zalando.com/en/our-culture/sustainability"
+    },
+    {
+     "title": "What We Do",
+     "url": "https://jobs.zalando.com/en/what-we-do"
+    },
+    {
+     "title": "Early Careers",
+     "url": "https://jobs.zalando.com/en/what-we-do/early-careers"
+    },
+    {
+     "title": "Where We Work",
+     "url": "https://jobs.zalando.com/en/where-we-work"
+    },
+    {
+     "title": "How We Hire",
+     "url": "https://jobs.zalando.com/en/how-we-hire"
+    },
+    {
+     "title": "Blog",
+     "url": "https://jobs.zalando.com/en/blog"
+    },
+    {
+     "title": "Legal Notice",
+     "url": "https://jobs.zalando.com/en/imprint"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Delivery Hero": {
+   "name": "Delivery Hero",
+   "homepage": "https://www.deliveryhero.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.deliveryhero.com/",
+    "https://jobs.deliveryhero.com/",
+    "https://www.deliveryhero.com/careers",
+    "https://deliveryhero.com/careers",
+    "https://www.deliveryhero.com/en/careers"
+   ],
+   "careers_url": "https://careers.deliveryhero.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.deliveryhero.com/",
+   "custom_links": [
+    {
+     "title": "Category Sr Analyst",
+     "url": "https://careers.deliveryhero.com/job/category-sr-analyst-in-managua-nicaragua-jid-12135"
+    },
+    {
+     "title": "John Doe",
+     "url": "https://careers.deliveryhero.com/Profile/john-doe"
+    },
+    {
+     "title": "Operations Planning & Control Sr Analyst",
+     "url": "https://careers.deliveryhero.com/job/operations-planning-and-control-sr-analyst-in-buenos-aires-argentina-jid-12196"
+    },
+    {
+     "title": "Sales Executive",
+     "url": "https://careers.deliveryhero.com/job/sales-executive-in-buenos-aires-argentina-jid-12155"
+    },
+    {
+     "title": "Account Manager (w/m/d) Wien",
+     "url": "https://careers.deliveryhero.com/job/account-manager-w-m-d-wien-in-vienna-austria-jid-12195"
+    },
+    {
+     "title": "Specialist Sustainability & Corporate Responsibility",
+     "url": "https://careers.deliveryhero.com/job/specialist-sustainability-and-corporate-responsibility-in-dubai-uae-jid-12194"
+    },
+    {
+     "title": "Intern Catalog Content Global HQ",
+     "url": "https://careers.deliveryhero.com/job/intern-catalog-content-global-hq-in-barcelona-spain-jid-12193"
+    },
+    {
+     "title": "Senior Manager, Pricing",
+     "url": "https://careers.deliveryhero.com/job/senior-manager-pricing-in-singapore-jid-12192"
+    },
+    {
+     "title": "Regional Partnerships Manager",
+     "url": "https://careers.deliveryhero.com/job/regional-partnerships-manager-in-kuala-lumpur-malaysia-jid-12191"
+    },
+    {
+     "title": "Account Manager",
+     "url": "https://careers.deliveryhero.com/job/account-manager-in-maadi-egypt-jid-12190"
+    },
+    {
+     "title": "Software Engineer",
+     "url": "https://careers.deliveryhero.com/job/software-engineer-in-athens-greece-jid-12035"
+    },
+    {
+     "title": "See all",
+     "url": "https://careers.deliveryhero.com/jobs"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 10,
+    "file": "ingest/data/tech_directory/jobs/delivery-hero.jsonl",
+    "at": "2026-12-24T01:58:19Z"
+   }
+  },
+  "Micron": {
+   "name": "Micron",
+   "homepage": "https://www.micron.com",
+   "tier": 2,
+   "final_home": "https://www.micron.com",
+   "careers_candidates": [
+    "https://www.micron.com/about/careers",
+    "https://careers.micron.com/careers"
+   ],
+   "careers_url": "https://www.micron.com/about/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.micron.com/about/careers",
+   "custom_links": [
+    {
+     "title": "Forgot Password?",
+     "url": "https://www.micron.com/about/careers"
+    },
+    {
+     "title": "Search open jobs",
+     "url": "https://careers.micron.com/careers"
+    },
+    {
+     "title": "Jobs by location",
+     "url": "https://www.micron.com/about/careers/featured-opportunities"
+    },
+    {
+     "title": "Executive career opportunities",
+     "url": "https://www.micron.com/about/careers/executive-career-opportunities"
+    },
+    {
+     "title": "China - \u7b80\u4f53\u4e2d\u6587",
+     "url": "https://www.micron.cn/about/careers"
+    },
+    {
+     "title": "India - English",
+     "url": "https://in.micron.com/about/careers"
+    },
+    {
+     "title": "Japan - \u65e5\u672c\u8a9e",
+     "url": "https://jp.micron.com/about/careers"
+    },
+    {
+     "title": "Malaysia - English",
+     "url": "https://my.micron.com/about/careers"
+    },
+    {
+     "title": "Singapore - English",
+     "url": "https://sg.micron.com/about/careers"
+    },
+    {
+     "title": "Taiwan \u2013 \u7e41\u9ad4\u4e2d\u6587",
+     "url": "https://tw.micron.com/about/careers"
+    },
+    {
+     "title": "Logout",
+     "url": "https://www.micron.com/system/sling/logout.html?resource=https://www.micron.com/about/careers"
+    },
+    {
+     "title": "Join the workforce that powers what's next Find your path",
+     "url": "https://www.micron.com/about/careers/workforce"
+    },
+    {
+     "title": "Our commitment to veterans Learn more",
+     "url": "https://www.micron.com/about/careers/veterans"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://www.micron.com/about/careers/benefits"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Texas Instruments": {
+   "name": "Texas Instruments",
+   "homepage": "https://www.ti.com",
+   "tier": 2,
+   "final_home": "https://www.ti.com",
+   "careers_candidates": [
+    "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics",
+    "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics/"
+   ],
+   "careers_url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics",
+   "careers_http": 200,
+   "careers_final": "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Analog Devices": {
+   "name": "Analog Devices",
+   "homepage": "https://www.analog.com",
+   "tier": 2,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.analog.com/",
+    "https://jobs.analog.com/",
+    "https://www.analog.com/careers",
+    "https://analog.com/careers",
+    "https://www.analog.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Marvell": {
+   "name": "Marvell",
+   "homepage": "https://www.marvell.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.marvell.com/",
+    "https://jobs.marvell.com/",
+    "https://www.marvell.com/careers",
+    "https://marvell.com/careers",
+    "https://www.marvell.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "MediaTek": {
+   "name": "MediaTek",
+   "homepage": "https://www.mediatek.com",
+   "tier": 2,
+   "final_home": "https://www.mediatek.com",
+   "careers_candidates": [
+    "https://careers.mediatek.com/en",
+    "https://www.mediatek.com/products/networking-and-connectivity"
+   ],
+   "careers_url": "https://www.mediatek.com/products/networking-and-connectivity",
+   "careers_http": 200,
+   "careers_final": "https://www.mediatek.com/products/networking-and-connectivity",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://careers.mediatek.com/en"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Arm": {
+   "name": "Arm",
+   "homepage": "https://www.arm.com",
+   "tier": 2,
+   "final_home": "https://www.arm.com",
+   "careers_candidates": [
+    "https://careers.arm.com/",
+    "https://www.arm.com/markets/cloud-ai/telco-networking"
+   ],
+   "careers_url": "https://careers.arm.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.arm.com/",
+   "custom_links": [
+    {
+     "title": "Apprentices (UK)",
+     "url": "https://careers.arm.com/apprenticeships"
+    },
+    {
+     "title": "Interns",
+     "url": "https://careers.arm.com/internships"
+    },
+    {
+     "title": "Graduates",
+     "url": "https://careers.arm.com/graduates"
+    },
+    {
+     "title": "Explore Emerging Talent",
+     "url": "https://careers.arm.com/emerging-talent"
+    },
+    {
+     "title": "Get into Tech",
+     "url": "https://careers.arm.com/get-into-tech"
+    },
+    {
+     "title": "Hiring Process",
+     "url": "https://careers.arm.com/hiring-process"
+    },
+    {
+     "title": "Parents and Teachers",
+     "url": "https://careers.arm.com/Parents-and-Teachers"
+    },
+    {
+     "title": "FAQ: Your Questions Answered",
+     "url": "https://careers.arm.com/emerging-talent-faq"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://careers.arm.com/benefits"
+    },
+    {
+     "title": "Diversity, Equity, and Inclusion",
+     "url": "https://careers.arm.com/dei"
+    },
+    {
+     "title": "Learning and Development",
+     "url": "https://careers.arm.com/learning-and-development"
+    },
+    {
+     "title": "Volunteering",
+     "url": "https://careers.arm.com/volunteering"
+    },
+    {
+     "title": "Explore Life at Arm",
+     "url": "https://careers.arm.com/life-at-arm"
+    },
+    {
+     "title": "Teams",
+     "url": "https://careers.arm.com/teams"
+    },
+    {
+     "title": "Stories",
+     "url": "https://careers.arm.com/stories"
+    },
+    {
+     "title": "Locations",
+     "url": "https://careers.arm.com/locations"
+    },
+    {
+     "title": "View all Jobs",
+     "url": "https://careers.arm.com/search-jobs"
+    },
+    {
+     "title": "Explore Emerging Talent",
+     "url": "https://careers.arm.com/"
+    },
+    {
+     "title": "Hardware Engineering",
+     "url": "https://careers.arm.com/Hardware-Engineering"
+    },
+    {
+     "title": "Software Engineering",
+     "url": "https://careers.arm.com/software-Engineering"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 3,
+    "file": "ingest/data/tech_directory/jobs/arm.jsonl",
+    "at": "2026-12-24T01:58:20Z"
+   }
+  },
+  "Xiaomi": {
+   "name": "Xiaomi",
+   "homepage": "https://www.mi.com",
+   "tier": 2,
+   "final_home": "https://www.mi.com/hk/",
+   "careers_candidates": [
+    "https://careers.mi.com/",
+    "https://jobs.mi.com/",
+    "https://www.mi.com/careers",
+    "https://mi.com/careers",
+    "https://www.mi.com/en/careers"
+   ],
+   "careers_url": "https://www.mi.com/careers",
+   "careers_http": 200,
+   "careers_final": "http://err.www.mi.com/04.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Lenovo": {
+   "name": "Lenovo",
+   "homepage": "https://www.lenovo.com",
+   "tier": 2,
+   "final_home": "https://www.lenovo.com/hk/zh/",
+   "careers_candidates": [
+    "https://jobs.lenovo.com/en_US/careers",
+    "https://www.lenovo.com/hk/zh/servers-storage/"
+   ],
+   "careers_url": "https://jobs.lenovo.com/en_US/careers",
+   "careers_http": 200,
+   "careers_final": "https://jobs.lenovo.com/en_US/careers",
+   "custom_links": [
+    {
+     "title": "Lenovo",
+     "url": "https://jobs.lenovo.com/en_US/careers"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://jobs.lenovo.com/en_US/careers/Perks"
+    },
+    {
+     "title": "Culture",
+     "url": "https://jobs.lenovo.com/en_US/careers/Culture"
+    },
+    {
+     "title": "Locations",
+     "url": "https://jobs.lenovo.com/en_US/careers/Locations"
+    },
+    {
+     "title": "University",
+     "url": "https://jobs.lenovo.com/en_US/careers/University"
+    },
+    {
+     "title": "Early Career",
+     "url": "https://jobs.lenovo.com/en_US/careers/EarlyCareer"
+    },
+    {
+     "title": "Internships",
+     "url": "https://jobs.lenovo.com/en_US/careers/Internship"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://jobs.lenovo.com/de_DE/careers"
+    },
+    {
+     "title": "Espa\u00f1ol - ES",
+     "url": "https://jobs.lenovo.com/es_ES/careers"
+    },
+    {
+     "title": "Fran\u00e7ais - France",
+     "url": "https://jobs.lenovo.com/fr_FR/careers"
+    },
+    {
+     "title": "Portugu\u00eas - Brasil",
+     "url": "https://jobs.lenovo.com/pt_BR/careers"
+    },
+    {
+     "title": "\u4e2d\u6587 - \u7b80\u4f53",
+     "url": "https://jobs.lenovo.com/zh_CN/careers"
+    },
+    {
+     "title": "\u4e2d\u6587 - \u7e41\u9ad4",
+     "url": "https://jobs.lenovo.com/zh_TW/careers"
+    },
+    {
+     "title": "Advanced Search",
+     "url": "https://jobs.lenovo.com/careers/SearchJobs"
+    },
+    {
+     "title": "Get recommendations",
+     "url": "https://jobs.lenovo.com/en_US/careers/RecommendationMethods"
+    },
+    {
+     "title": "Join our Talent Community",
+     "url": "https://jobs.lenovo.com/en_US/careers/TalentCommunity?jobId=78103"
+    },
+    {
+     "title": "Search Opportunities",
+     "url": "https://jobs.lenovo.com/careers/SearchJobs/?jobRecordsPerPage=10&"
+    },
+    {
+     "title": "Explore all jobs",
+     "url": "https://jobs.lenovo.com/en_US/careers/SearchJobs"
+    },
+    {
+     "title": "FAQs",
+     "url": "https://jobs.lenovo.com/en_US/careers/FAQ"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Huawei": {
+   "name": "Huawei",
+   "homepage": "https://www.huawei.com",
+   "tier": 2,
+   "final_home": "https://www.huawei.com/en/",
+   "careers_candidates": [
+    "https://career.huawei.com/en",
+    "https://carrier.huawei.com/en/"
+   ],
+   "careers_url": "https://career.huawei.com/en",
+   "careers_http": 200,
+   "careers_final": "https://career.huawei.com/en",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "DJI": {
+   "name": "DJI",
+   "homepage": "https://www.dji.com",
+   "tier": 2,
+   "final_home": "https://www.dji.com/hk",
+   "careers_candidates": [
+    "https://careers.dji.com/",
+    "https://jobs.dji.com/",
+    "https://www.dji.com/careers",
+    "https://dji.com/careers",
+    "https://www.dji.com/en/careers"
+   ],
+   "careers_url": "https://careers.dji.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.dji.com/zh-CN",
+   "custom_links": [
+    {
+     "title": "\u793e\u4f1a\u62db\u8058",
+     "url": "https://apply.careers.dji.com/social-recruitment/dji/170070?hash=%23%2Fjobs"
+    },
+    {
+     "title": "\u6821\u56ed\u62db\u8058",
+     "url": "https://careers.dji.com/zh-CN/campus"
+    },
+    {
+     "title": "\u4eba\u5728\u5927\u7586",
+     "url": "https://careers.dji.com/zh-CN/better-us"
+    },
+    {
+     "title": "\u5173\u4e8e\u5927\u7586",
+     "url": "https://careers.dji.com/zh-CN/about"
+    },
+    {
+     "title": "\u4e86\u89e3\u66f4\u591a",
+     "url": "https://careers.dji.com/zh-CN/better-us?from=home_page"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Baidu": {
+   "name": "Baidu",
+   "homepage": "https://www.baidu.com",
+   "tier": 2,
+   "final_home": "https://www.baidu.com",
+   "careers_candidates": [
+    "https://careers.baidu.com/",
+    "https://jobs.baidu.com/",
+    "https://www.baidu.com/careers",
+    "https://baidu.com/careers",
+    "https://www.baidu.com/en/careers"
+   ],
+   "careers_url": "https://careers.baidu.com/",
+   "careers_http": 0,
+   "status": "careers_error"
+  },
+  "JD.com": {
+   "name": "JD.com",
+   "homepage": "https://www.jd.com",
+   "tier": 2,
+   "final_home": "https://hk.jd.com/",
+   "careers_candidates": [
+    "https://careers.jd.com/",
+    "https://jobs.jd.com/",
+    "https://www.jd.com/careers",
+    "https://jd.com/careers",
+    "https://www.jd.com/en/careers"
+   ],
+   "careers_url": "https://careers.jd.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.jd.com/error2.aspx?from=shopdomain",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Meituan": {
+   "name": "Meituan",
+   "homepage": "https://www.meituan.com",
+   "tier": 2,
+   "final_home": "https://www.meituan.com",
+   "careers_candidates": [
+    "https://career.meituan.com?source=mtgw",
+    "https://career.meituan.com/web/social?source=mtgw"
+   ],
+   "careers_url": "https://career.meituan.com?source=mtgw",
+   "careers_http": 200,
+   "careers_final": "https://career.meituan.com/web/home?source=mtgw",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "NIO": {
+   "name": "NIO",
+   "homepage": "https://www.nio.com",
+   "tier": 2,
+   "final_home": "https://www.nio.com",
+   "careers_candidates": [
+    "https://www.nio.com/careers"
+   ],
+   "careers_url": "https://www.nio.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.nio.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "lever",
+     "slug": "nio-usa"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "lever",
+     "slug": "nio-usa",
+     "status": "live",
+     "jobs": 6
+    }
+   ],
+   "seeded_new": true,
+   "ats": "lever",
+   "slug": "nio-usa",
+   "jobs": 6,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 6,
+    "file": "ingest/data/tech_directory/jobs/nio.jsonl",
+    "at": "2026-12-24T01:58:39Z"
+   }
+  },
+  "XPeng": {
+   "name": "XPeng",
+   "homepage": "https://www.xpeng.com",
+   "tier": 2,
+   "final_home": "https://www.xpeng.com",
+   "careers_candidates": [
+    "https://www.xpeng.com/join-us"
+   ],
+   "careers_url": "https://www.xpeng.com/join-us",
+   "careers_http": 200,
+   "careers_final": "https://www.xpeng.com/join-us",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "xpengmotors"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "xpengmotors",
+     "status": "live",
+     "jobs": 14
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "xpengmotors",
+   "jobs": 14,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 14,
+    "file": "ingest/data/tech_directory/jobs/xpeng.jsonl",
+    "at": "2026-12-24T01:58:39Z"
+   }
+  },
+  "Sony": {
+   "name": "Sony",
+   "homepage": "https://www.sony.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.sony.com/",
+    "https://jobs.sony.com/",
+    "https://www.sony.com/careers",
+    "https://sony.com/careers",
+    "https://www.sony.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "LG Electronics": {
+   "name": "LG Electronics",
+   "homepage": "https://www.lg.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.lg.com/",
+    "https://jobs.lg.com/",
+    "https://www.lg.com/careers",
+    "https://lg.com/careers",
+    "https://www.lg.com/en/careers"
+   ],
+   "careers_url": "https://careers.lg.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.lg.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Panasonic": {
+   "name": "Panasonic",
+   "homepage": "https://www.panasonic.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.panasonic.com/",
+    "https://jobs.panasonic.com/",
+    "https://www.panasonic.com/careers",
+    "https://panasonic.com/careers",
+    "https://www.panasonic.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Mistral AI": {
+   "name": "Mistral AI",
+   "homepage": "https://mistral.ai",
+   "tier": 2,
+   "final_home": "https://mistral.ai",
+   "careers_candidates": [
+    "https://mistral.ai/careers/"
+   ],
+   "careers_url": "https://mistral.ai/careers/",
+   "careers_http": 200,
+   "careers_final": "https://mistral.ai/careers/",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "mistral.ai"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "mistral.ai",
+     "status": "live",
+     "jobs": 289
+    }
+   ],
+   "ats": "ashby",
+   "slug": "mistral.ai",
+   "jobs": 289,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 289,
+    "file": "ingest/data/tech_directory/jobs/mistral-ai.jsonl",
+    "at": "2026-12-24T01:58:39Z"
+   }
+  },
+  "Hugging Face": {
+   "name": "Hugging Face",
+   "homepage": "https://huggingface.co",
+   "tier": 2,
+   "final_home": "https://huggingface.co",
+   "careers_candidates": [
+    "https://huggingface.co/docs/safetensors"
+   ],
+   "careers_url": "https://huggingface.co/docs/safetensors",
+   "careers_http": 200,
+   "careers_final": "https://huggingface.co/docs/safetensors/index",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Perplexity": {
+   "name": "Perplexity",
+   "homepage": "https://www.perplexity.ai",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.perplexity.ai/",
+    "https://jobs.perplexity.ai/",
+    "https://www.perplexity.ai/careers",
+    "https://perplexity.ai/careers",
+    "https://www.perplexity.ai/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Scale AI": {
+   "name": "Scale AI",
+   "homepage": "https://scale.com",
+   "tier": 2,
+   "final_home": "https://scale.com",
+   "careers_candidates": [
+    "https://scale.com/careers",
+    "https://scale.com/generative-ai-data-engine"
+   ],
+   "careers_url": "https://scale.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://scale.com/careers",
+   "custom_links": [
+    {
+     "title": "Explore Opportunities",
+     "url": "https://scale.com/careers/university"
+    },
+    {
+     "title": "Careers",
+     "url": "https://scale.com/careers"
+    },
+    {
+     "title": "Research Careers",
+     "url": "https://labs.scale.com/jobs"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Glean": {
+   "name": "Glean",
+   "homepage": "https://www.glean.com",
+   "tier": 2,
+   "final_home": "https://www.glean.com",
+   "careers_candidates": [
+    "https://www.glean.com/careers",
+    "https://www.glean.com/platform"
+   ],
+   "careers_url": "https://www.glean.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.glean.com/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.glean.com/careers"
+    },
+    {
+     "title": "Japanese",
+     "url": "https://www.glean.com/jp/careers"
+    },
+    {
+     "title": "French",
+     "url": "https://www.glean.com/fr/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Runway": {
+   "name": "Runway",
+   "homepage": "https://runwayml.com",
+   "tier": 2,
+   "final_home": "https://runway.com/",
+   "careers_candidates": [
+    "https://runway.com/careers",
+    "https://runway.com/workflows"
+   ],
+   "careers_url": "https://runway.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://runway.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "runway-ml"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "runway-ml",
+     "status": "live",
+     "jobs": 22
+    }
+   ],
+   "ats": "ashby",
+   "slug": "runway-ml",
+   "jobs": 22,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 22,
+    "file": "ingest/data/tech_directory/jobs/runway.jsonl",
+    "at": "2026-12-24T01:58:39Z"
+   }
+  },
+  "ElevenLabs": {
+   "name": "ElevenLabs",
+   "homepage": "https://elevenlabs.io",
+   "tier": 2,
+   "final_home": "https://elevenlabs.io",
+   "careers_candidates": [
+    "https://elevenlabs.io/careers",
+    "https://elevenlabs.io/blog/elevenai"
+   ],
+   "careers_url": "https://elevenlabs.io/careers",
+   "careers_http": 200,
+   "careers_final": "https://elevenlabs.io/careers",
+   "custom_links": [
+    {
+     "title": "See open positions",
+     "url": "https://elevenlabs.io/careers/positions"
+    },
+    {
+     "title": "Careers",
+     "url": "https://elevenlabs.io/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Midjourney": {
+   "name": "Midjourney",
+   "homepage": "https://www.midjourney.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.midjourney.com/",
+    "https://jobs.midjourney.com/",
+    "https://www.midjourney.com/careers",
+    "https://midjourney.com/careers",
+    "https://www.midjourney.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Cohere": {
+   "name": "Cohere",
+   "homepage": "https://cohere.com",
+   "tier": 2,
+   "final_home": "https://cohere.com",
+   "careers_candidates": [
+    "https://cohere.com/careers",
+    "https://cohere.com/research/futures-of-work"
+   ],
+   "careers_url": "https://cohere.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://cohere.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "cohere"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "cohere",
+     "status": "live",
+     "jobs": 139
+    }
+   ],
+   "ats": "ashby",
+   "slug": "cohere",
+   "jobs": 139,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 139,
+    "file": "ingest/data/tech_directory/jobs/cohere.jsonl",
+    "at": "2026-12-24T01:58:40Z"
+   }
+  },
+  "Groq": {
+   "name": "Groq",
+   "homepage": "https://groq.com",
+   "tier": 2,
+   "final_home": "https://groq.com",
+   "careers_candidates": [
+    "https://jobs.gem.com/groq"
+   ],
+   "careers_url": "https://jobs.gem.com/groq",
+   "careers_http": 200,
+   "careers_final": "https://jobs.gem.com/groq",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cerebras": {
+   "name": "Cerebras",
+   "homepage": "https://www.cerebras.net",
+   "tier": 2,
+   "final_home": "https://www.cerebras.ai/",
+   "careers_candidates": [
+    "https://www.cerebras.ai/join-us"
+   ],
+   "careers_url": "https://www.cerebras.ai/join-us",
+   "careers_http": 200,
+   "careers_final": "https://www.cerebras.ai/join-us",
+   "custom_links": [
+    {
+     "title": "View open positions",
+     "url": "https://www.cerebras.ai/open-positions"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Synopsys": {
+   "name": "Synopsys",
+   "homepage": "https://www.synopsys.com",
+   "tier": 2,
+   "final_home": "https://www.synopsys.com",
+   "careers_candidates": [
+    "https://careers.synopsys.com/",
+    "https://www.synopsys.com/ai/agentic-ai.html"
+   ],
+   "careers_url": "https://careers.synopsys.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.synopsys.com/",
+   "custom_links": [
+    {
+     "title": "Click here",
+     "url": "https://synopsys.avature.net/talentcommunity?jobId=88&source=Radancy&tags=Careersite_leads"
+    },
+    {
+     "title": "Stay safe and know the signs of recruitment fraud.",
+     "url": "https://careers.synopsys.com/UnderstandingRecruitmentFraud"
+    },
+    {
+     "title": "Career Areas",
+     "url": "https://careers.synopsys.com/"
+    },
+    {
+     "title": "Software Engineering",
+     "url": "https://careers.synopsys.com/software-engineering-jobs"
+    },
+    {
+     "title": "Applications Engineering",
+     "url": "https://careers.synopsys.com/applications-engineering-jobs"
+    },
+    {
+     "title": "ASIC Digital Design",
+     "url": "https://careers.synopsys.com/asic-digital-design-jobs"
+    },
+    {
+     "title": "ASIC Physical Design",
+     "url": "https://careers.synopsys.com/asic-physical-design-jobs"
+    },
+    {
+     "title": "Analog Design Engineering",
+     "url": "https://careers.synopsys.com/analog-design-engineering-jobs"
+    },
+    {
+     "title": "R&D Engineering",
+     "url": "https://careers.synopsys.com/rd-engineering-jobs"
+    },
+    {
+     "title": "Sales Account Management",
+     "url": "https://careers.synopsys.com/sales-account-management-jobs"
+    },
+    {
+     "title": "Early Careers",
+     "url": "https://careers.synopsys.com/early-careers"
+    },
+    {
+     "title": "Life at Synopsys",
+     "url": "https://careers.synopsys.com/life-at-synopsys"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://careers.synopsys.com/benefits"
+    },
+    {
+     "title": "Blog",
+     "url": "https://careers.synopsys.com/hub"
+    },
+    {
+     "title": "Saved Jobs",
+     "url": "https://careers.synopsys.com/saved-jobs"
+    },
+    {
+     "title": "Search Jobs",
+     "url": "https://careers.synopsys.com/search-jobs"
+    },
+    {
+     "title": "Find out more",
+     "url": "https://careers.synopsys.com/be-excellent-here"
+    },
+    {
+     "title": "13 open roles",
+     "url": "https://careers.synopsys.com/category/information-technology-jobs/44408/8738528/1"
+    },
+    {
+     "title": "655 open roles",
+     "url": "https://careers.synopsys.com/category/engineering-jobs/44408/8675488/1"
+    },
+    {
+     "title": "1 open roles",
+     "url": "https://careers.synopsys.com/category/marketing-jobs/44408/8675712/1"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 4,
+    "file": "ingest/data/tech_directory/jobs/synopsys.jsonl",
+    "at": "2026-12-24T01:58:40Z"
+   }
+  },
+  "Cadence": {
+   "name": "Cadence",
+   "homepage": "https://www.cadence.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.cadence.com/",
+    "https://jobs.cadence.com/",
+    "https://www.cadence.com/careers",
+    "https://cadence.com/careers",
+    "https://www.cadence.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Freshworks": {
+   "name": "Freshworks",
+   "homepage": "https://www.freshworks.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.freshworks.com/",
+    "https://jobs.freshworks.com/",
+    "https://www.freshworks.com/careers",
+    "https://freshworks.com/careers",
+    "https://www.freshworks.com/en/careers"
+   ],
+   "careers_url": "https://careers.freshworks.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.smartrecruiters.com/Freshworks",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.freshworks.com/company/careers/"
+    },
+    {
+     "title": "Get in touch!",
+     "url": "https://careers.smartrecruiters.com/Freshworks?oga=true"
+    },
+    {
+     "title": "Clear search results",
+     "url": "https://careers.smartrecruiters.com/Freshworks"
+    },
+    {
+     "title": "Senior SOC Analyst Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000168700409-senior-soc-analyst"
+    },
+    {
+     "title": "Senior Account Management (EX) - Top Tier NA Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000168162185-senior-account-management-ex-top-tier-na-"
+    },
+    {
+     "title": "Manager - Inside Sales (North America) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000167436040-manager-inside-sales-north-america-"
+    },
+    {
+     "title": "Senior Manager - Advisory Account Management (North America) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000167427269-senior-manager-advisory-account-management-north-america-"
+    },
+    {
+     "title": "Advisory Account Manager Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000165908179-advisory-account-manager"
+    },
+    {
+     "title": "Lead - Business Systems Services Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000164960599-lead-business-systems-services-"
+    },
+    {
+     "title": "Senior Engineering Manager - Billing Platform Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000163994059-senior-engineering-manager-billing-platform"
+    },
+    {
+     "title": "Lead - Solution Engineer Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000145701049-lead-solution-engineer"
+    },
+    {
+     "title": "Business Development Manager DACH (m/f/d) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000162014559-business-development-manager-dach-m-f-d-"
+    },
+    {
+     "title": "Lead - Solution Engineer Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000161455705-lead-solution-engineer"
+    },
+    {
+     "title": "Lead - Solution Engineer Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000161316490-lead-solution-engineer"
+    },
+    {
+     "title": "Senior Manager - Sales (Expansion) (m/f/d) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000161276930-senior-manager-sales-expansion-m-f-d-"
+    },
+    {
+     "title": "Lead - Account Executive Mid-Market Germany (m/f/d) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000161274299-lead-account-executive-mid-market-germany-m-f-d-"
+    },
+    {
+     "title": "Senior Graphic Designer Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000168800351-senior-graphic-designer"
+    },
+    {
+     "title": "RVP, Sales (Enterprise/Strategic) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000168299699-rvp-sales-enterprise-strategic-"
+    },
+    {
+     "title": "Vice President - Customer Success Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000167698079-vice-president-customer-success"
+    },
+    {
+     "title": "Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial) Full-time",
+     "url": "https://jobs.smartrecruiters.com/Freshworks/744000167289929-lead-incident-responder-soc-analyst-us-fedramp-and-commercial-"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Zoho": {
+   "name": "Zoho",
+   "homepage": "https://www.zoho.com",
+   "tier": 2,
+   "final_home": "https://www.zoho.com",
+   "careers_candidates": [
+    "https://careers.zoho.com/",
+    "https://jobs.zoho.com/",
+    "https://www.zoho.com/careers",
+    "https://zoho.com/careers",
+    "https://www.zoho.com/en/careers"
+   ],
+   "careers_url": "https://www.zoho.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.zoho.com/careers/",
+   "custom_links": [
+    {
+     "title": "REGISTER HERE",
+     "url": "https://careers.zohocorp.com/candidateportal?register=true"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Wix": {
+   "name": "Wix",
+   "homepage": "https://www.wix.com",
+   "tier": 2,
+   "final_home": "https://www.wix.com",
+   "careers_candidates": [
+    "https://careers.wix.com",
+    "https://www.wix.com/marketplace"
+   ],
+   "careers_url": "https://careers.wix.com",
+   "careers_http": 200,
+   "careers_final": "https://careers.wix.com",
+   "custom_links": [
+    {
+     "title": "Wix Teams",
+     "url": "https://careers.wix.com/teams"
+    },
+    {
+     "title": "Locations",
+     "url": "https://careers.wix.com/locations"
+    },
+    {
+     "title": "Early Talent",
+     "url": "https://careers.wix.com/early-talent"
+    },
+    {
+     "title": "Life at Wix",
+     "url": "https://careers.wix.com/life-at-wix"
+    },
+    {
+     "title": "The Wix Way",
+     "url": "https://careers.wix.com/wix-way"
+    },
+    {
+     "title": "How We Hire",
+     "url": "https://careers.wix.com/how-we-hire"
+    },
+    {
+     "title": "Open Positions",
+     "url": "https://careers.wix.com/positions"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "monday.com": {
+   "name": "monday.com",
+   "homepage": "https://monday.com",
+   "tier": 2,
+   "final_home": "https://monday.com",
+   "careers_candidates": [
+    "https://monday.com/careers/",
+    "https://monday.com/features/workflows?utm_medium=website&utm_source=website-menu&utm_campaign=AI-menu"
+   ],
+   "careers_url": "https://monday.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://monday.com/careers/",
+   "custom_links": [
+    {
+     "title": "Account Executive - Israel Market Consulting (Sales) Tel-Aviv, IL",
+     "url": "https://monday.com/careers/d8e1cd08-bd82-4045-a8c0-a64a30f771e2"
+    },
+    {
+     "title": "Account Executive - Mid Market Consulting (Sales) Sydney, AU",
+     "url": "https://monday.com/careers/c1a1fefc-50f3-48f3-b95b-8553a5227244"
+    },
+    {
+     "title": "Account Executive - Mid Market Consulting (Sales) Melbourne, AU",
+     "url": "https://monday.com/careers/131cc7e6-034d-4a5e-a0a1-48f728885cc6"
+    },
+    {
+     "title": "Account Executive Mid-Market Consulting (Sales) New York, US",
+     "url": "https://monday.com/careers/bdabf31a-f5d2-47f3-91d2-7f5dafb1b389"
+    },
+    {
+     "title": "Account Executive Mid-Market Consulting (Sales) Denver, US",
+     "url": "https://monday.com/careers/3414a8d2-d3a3-4aed-ad97-cf7f24e9f41f"
+    },
+    {
+     "title": "Account Executive, Mid-Market Consulting (Sales) Munich, DE",
+     "url": "https://monday.com/careers/434d0329-e424-4c42-a1cd-99a865b1d607"
+    },
+    {
+     "title": "Account Executive - SMB Consulting (Sales) Sydney, AU",
+     "url": "https://monday.com/careers/7ab97473-2f25-4421-ac19-7ada7a871b69"
+    },
+    {
+     "title": "Account Manager - Israel market Consulting (Sales) Tel-Aviv, IL",
+     "url": "https://monday.com/careers/a8cf65ef-eebc-49ed-a39e-56bcc1073f3e"
+    },
+    {
+     "title": "Account Manager, Mid-Market Consulting (Sales) Munich, DE",
+     "url": "https://monday.com/careers/7d4589fc-70da-45b6-8ed0-934686d93a6b"
+    },
+    {
+     "title": "Careers - We're hiring!",
+     "url": "https://monday.com/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Fiverr": {
+   "name": "Fiverr",
+   "homepage": "https://www.fiverr.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.fiverr.com/",
+    "https://jobs.fiverr.com/",
+    "https://www.fiverr.com/careers",
+    "https://fiverr.com/careers",
+    "https://www.fiverr.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "UiPath": {
+   "name": "UiPath",
+   "homepage": "https://www.uipath.com",
+   "tier": 2,
+   "final_home": "https://www.uipath.com",
+   "careers_candidates": [
+    "https://www.uipath.com/careers",
+    "https://www.uipath.com/company/careers/fraudulent-job-scams"
+   ],
+   "careers_url": "https://www.uipath.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.uipath.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "uipath"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "uipath",
+     "status": "live",
+     "jobs": 101
+    }
+   ],
+   "ats": "ashby",
+   "slug": "uipath",
+   "jobs": 101,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 101,
+    "file": "ingest/data/tech_directory/jobs/uipath.jsonl",
+    "at": "2026-12-24T01:58:43Z"
+   }
+  },
+  "Bolt": {
+   "name": "Bolt",
+   "homepage": "https://bolt.eu",
+   "tier": 2,
+   "final_home": "https://bolt.eu/en/",
+   "careers_candidates": [
+    "https://bolt.eu/en/careers/"
+   ],
+   "careers_url": "https://bolt.eu/en/careers/",
+   "careers_http": 200,
+   "careers_final": "https://bolt.eu/en/careers/",
+   "custom_links": [
+    {
+     "title": "View open roles",
+     "url": "https://bolt.eu/en/careers/positions/"
+    },
+    {
+     "title": "Explore life at Bolt",
+     "url": "https://bolt.eu/en/careers/life-at-bolt/"
+    },
+    {
+     "title": "Our locations",
+     "url": "https://bolt.eu/en/careers/locations/"
+    },
+    {
+     "title": "View location",
+     "url": "https://bolt.eu/en/careers/locations/tallinn/"
+    },
+    {
+     "title": "View location",
+     "url": "https://bolt.eu/en/careers/locations/berlin/"
+    },
+    {
+     "title": "View location",
+     "url": "https://bolt.eu/en/careers/locations/bucharest/"
+    },
+    {
+     "title": "View location",
+     "url": "https://bolt.eu/en/careers/locations/warsaw/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://bolt.eu/en/careers/teams/marketing/"
+    },
+    {
+     "title": "Find your team",
+     "url": "https://bolt.eu/en/careers/teams/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://bolt.eu/en/careers/teams/product-and-design/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://bolt.eu/en/careers/teams/fleet-and-warehouse-operations/"
+    },
+    {
+     "title": "Learn more",
+     "url": "https://bolt.eu/en/careers/teams/engineering/"
+    },
+    {
+     "title": "CV tips",
+     "url": "https://bolt.eu/en/blog/tips-for-applying-for-non-tech-jobs/"
+    },
+    {
+     "title": "Careers",
+     "url": "https://bolt.eu/en/careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Vinted": {
+   "name": "Vinted",
+   "homepage": "https://www.vinted.com",
+   "tier": 2,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.vinted.com/",
+    "https://jobs.vinted.com/",
+    "https://www.vinted.com/careers",
+    "https://vinted.com/careers",
+    "https://www.vinted.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Nord Security": {
+   "name": "Nord Security",
+   "homepage": "https://nordsecurity.com",
+   "tier": 2,
+   "final_home": "https://nordsecurity.com",
+   "careers_candidates": [
+    "https://nordsecurity.com/careers/",
+    "https://nordsecurity.com/press-area/nord-security-and-acronis-announce-partnership-to-unite-network-and-endpoint-security-management-for-msps/"
+   ],
+   "careers_url": "https://nordsecurity.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://nordsecurity.com/careers/",
+   "custom_links": [
+    {
+     "title": "Open jobs",
+     "url": "https://nordsecurity.com/careers/"
+    },
+    {
+     "title": "Apply for role",
+     "url": "https://nordsecurity.com/careers/6d1347d3-e566-40b8-8294-60e89108c023/"
+    },
+    {
+     "title": "Apply for role",
+     "url": "https://nordsecurity.com/careers/7dd3e8f9-9fd4-40eb-85d3-abf6cb31ccc2/"
+    },
+    {
+     "title": "Apply for role",
+     "url": "https://nordsecurity.com/careers/9d1d7f61-c350-491a-9f9f-8195fb505808/"
+    },
+    {
+     "title": "Apply for role",
+     "url": "https://nordsecurity.com/careers/c7fc5127-28d3-4adc-b742-3bfbf5b5d4ff/"
+    },
+    {
+     "title": "Apply for role",
+     "url": "https://nordsecurity.com/careers/6542dcf2-b690-4c19-bc6e-007979052ecb/"
+    },
+    {
+     "title": "Accountant \u00b7 Senior Nord Security Warsaw Hybrid Finance",
+     "url": "https://nordsecurity.com/careers/83b2ad79-fad0-4dfe-af2b-1c4f0c032eaf/"
+    },
+    {
+     "title": "Agentic Product Engineer \u00b7 Senior \u00b7 Saily Saily Warsaw Hybrid Saily GO",
+     "url": "https://nordsecurity.com/careers/8a44b343-24e5-4336-a07e-7d0f110e370e/"
+    },
+    {
+     "title": "Agentic Product Engineer \u00b7 Senior \u00b7 Saily Saily Vilnius / Kaunas Hybrid Saily GO",
+     "url": "https://nordsecurity.com/careers/e28c220f-9695-4dd9-93ac-d2592e08385c/"
+    },
+    {
+     "title": "Agentic Product Manager \u00b7 Senior \u00b7 Saily Saily Vilnius / Kaunas Hybrid Product",
+     "url": "https://nordsecurity.com/careers/94f1c942-10c9-4436-a5e8-df8461d5a6bd/"
+    },
+    {
+     "title": "AP Accountant \u00b7 Mid-Senior Nord Security Warsaw Hybrid Finance",
+     "url": "https://nordsecurity.com/careers/d3d7bde6-6ec9-4f6d-9a3e-58700302a14e/"
+    },
+    {
+     "title": "Application Security Engineer \u00b7 Mid-Senior \u00b7 iOS Nord Security Poland Remote Engineering",
+     "url": "https://nordsecurity.com/careers/b978dead-dbb8-4670-b225-f632425da787/"
+    },
+    {
+     "title": "Application Security Engineer \u00b7 Mid-Senior \u00b7 iOS Nord Security Vilnius / Kaunas Hybrid Engineering",
+     "url": "https://nordsecurity.com/careers/48a3f4fe-0574-4b70-b1b0-9e6e2bbd7ce3/"
+    },
+    {
+     "title": "Application Security Engineer \u00b7 Senior NordVPN Vilnius / Kaunas Hybrid Engineering",
+     "url": "https://nordsecurity.com/careers/877a42a7-db71-4bdf-b4d2-74b7a3392be8/"
+    },
+    {
+     "title": "Application Security Engineer \u00b7 Senior NordVPN Poland Remote Engineering",
+     "url": "https://nordsecurity.com/careers/d3457664-ad58-43c0-bc37-e4c55302849c/"
+    },
+    {
+     "title": "Backend Engineer \u00b7 Senior \u00b7 Saily Saily Vilnius / Kaunas Hybrid Saily GO",
+     "url": "https://nordsecurity.com/careers/69e11751-0106-4c7a-8221-9fd6642804eb/"
+    },
+    {
+     "title": "Backend Engineer \u00b7 Senior \u00b7 Saily Saily Poland Hybrid Saily GO",
+     "url": "https://nordsecurity.com/careers/a900839b-a50a-43b1-822a-478c0ef475a7/"
+    },
+    {
+     "title": "Business Insight Manager \u00b7 Mid-Senior Nord Security Vilnius Hybrid Marketing & Communications",
+     "url": "https://nordsecurity.com/careers/5eefced8-7f9f-4f42-ae39-871af03a3d6e/"
+    },
+    {
+     "title": "Channel Product Marketing Manager \u00b7 Mid \u00b7 B2B Nord B2B Vilnius / Kaunas Hybrid Marketing & Communications",
+     "url": "https://nordsecurity.com/careers/e75115e5-1f5b-4269-ad62-7073910e045d/"
+    },
+    {
+     "title": "Copywriter \u00b7 German \u00b7 Junior NordVPN Berlin Hybrid Marketing & Communications",
+     "url": "https://nordsecurity.com/careers/5c25fa8e-a702-4b10-ab45-8604fb0ee8b9/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Check Point": {
+   "name": "Check Point",
+   "homepage": "https://www.checkpoint.com",
+   "tier": 2,
+   "final_home": "https://www.checkpoint.com",
+   "careers_candidates": [
+    "https://www.checkpoint.com/careers/",
+    "https://careers.checkpoint.com/"
+   ],
+   "careers_url": "https://www.checkpoint.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.checkpoint.com/careers/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.checkpoint.com/careers/"
+    },
+    {
+     "title": "View AI Jobs",
+     "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search&golden=1"
+    },
+    {
+     "title": "Come Join Us",
+     "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search"
+    },
+    {
+     "title": "View Our Associate Program",
+     "url": "https://www.checkpoint.com/careers/programs/"
+    },
+    {
+     "title": "See All FAQs",
+     "url": "https://www.checkpoint.com/careers/faq/"
+    },
+    {
+     "title": "Careers",
+     "url": "https://careers.checkpoint.com/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Tenable": {
+   "name": "Tenable",
+   "homepage": "https://www.tenable.com",
+   "tier": 2,
+   "final_home": "https://www.tenable.com",
+   "careers_candidates": [
+    "https://www.tenable.com/careers",
+    "https://www.tenable.com/blog/anthropic-claude-mythos-tenable-joins-project-glasswing"
+   ],
+   "careers_url": "https://www.tenable.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.tenable.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "tenableinc"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "tenableinc",
+     "status": "live",
+     "jobs": 53
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "tenableinc",
+   "jobs": 53,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 53,
+    "file": "ingest/data/tech_directory/jobs/tenable.jsonl",
+    "at": "2026-12-24T01:58:45Z"
+   }
+  },
+  "Rocket Lab": {
+   "name": "Rocket Lab",
+   "homepage": "https://www.rocketlabusa.com",
+   "tier": 2,
+   "final_home": "https://rocketlabcorp.com/",
+   "careers_candidates": [
+    "https://rocketlabcorp.com/careers/",
+    "https://rocketlabcorp.com/careers/scholarships/"
+   ],
+   "careers_url": "https://rocketlabcorp.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://rocketlabcorp.com/careers/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://rocketlabcorp.com/careers/"
+    },
+    {
+     "title": "Scholarships",
+     "url": "https://rocketlabcorp.com/careers/scholarships/"
+    },
+    {
+     "title": "Internships",
+     "url": "https://rocketlabcorp.com/careers/internships/"
+    },
+    {
+     "title": "View all roles",
+     "url": "https://rocketlabcorp.com/careers/positions/"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Long+Beach%2C+CA"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Albuquerque%2C+NM"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Middle+River%2C+MD"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Littleton%2C+CO"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Silver+Spring%2C+MD"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Stennis+Space+Center%2C+MS"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Wallops+Island%2C+VA"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Washington%2C+DC"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Toronto%2C+CAN"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Auckland%2C+NZ"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Mahia%2C+NZ"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Waikato%2C+NZ"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://rocketlabcorp.com/careers/positions//filter?location=Warkworth%2C+NZ"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Planet Labs": {
+   "name": "Planet Labs",
+   "homepage": "https://www.planet.com",
+   "tier": 2,
+   "final_home": "https://www.planet.com",
+   "careers_candidates": [
+    "https://www.planet.com/company/careers/",
+    "https://www.planet.com/products/professional-services/"
+   ],
+   "careers_url": "https://www.planet.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.planet.com/company/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "planetlabs"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "planetlabs",
+     "status": "live",
+     "jobs": 124
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "planetlabs",
+   "jobs": 124,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 124,
+    "file": "ingest/data/tech_directory/jobs/planet-labs.jsonl",
+    "at": "2026-12-24T01:58:45Z"
+   }
+  },
+  "Aurora": {
+   "name": "Aurora",
+   "homepage": "https://aurora.tech",
+   "tier": 2,
+   "final_home": "https://aurora.tech",
+   "careers_candidates": [
+    "https://aurora.tech/careers",
+    "https://aurora.tech/newsroom/trust-and-transparency-auroras-work-with-government-leaders-ahead-of-self"
+   ],
+   "careers_url": "https://aurora.tech/careers",
+   "careers_http": 200,
+   "careers_final": "https://aurora.tech/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://aurora.tech/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Tesla": {
+   "name": "Tesla",
+   "homepage": "https://www.tesla.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.tesla.com/",
+    "https://jobs.tesla.com/",
+    "https://www.tesla.com/careers",
+    "https://tesla.com/careers",
+    "https://www.tesla.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Netflix": {
+   "name": "Netflix",
+   "homepage": "https://www.netflix.com",
+   "tier": 1,
+   "final_home": "https://www.netflix.com/hk-en/",
+   "careers_candidates": [
+    "https://jobs.netflix.com/jobs"
+   ],
+   "careers_url": "https://jobs.netflix.com/jobs",
+   "careers_http": 200,
+   "careers_final": "https://jobs.netflix.com/",
+   "custom_links": [
+    {
+     "title": "VIEW ROLES",
+     "url": "https://explore.jobs.netflix.net/careers"
+    },
+    {
+     "title": "Cookie Preferences",
+     "url": "https://jobs.netflix.com/"
+    },
+    {
+     "title": "Netflix House Jobs",
+     "url": "https://jobs.netflixhouse.com/"
+    },
+    {
+     "title": "Do Not Sell Or Share My Personal Information",
+     "url": "https://jobs.netflix.com/dnssi"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Adobe": {
+   "name": "Adobe",
+   "homepage": "https://www.adobe.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.adobe.com/",
+    "https://jobs.adobe.com/",
+    "https://www.adobe.com/careers",
+    "https://adobe.com/careers",
+    "https://www.adobe.com/en/careers"
+   ],
+   "careers_url": "https://careers.adobe.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.adobe.com/us/en",
+   "custom_links": [
+    {
+     "title": "Search results",
+     "url": "https://careers.adobe.com/us/search-results"
+    },
+    {
+     "title": "Search Adobe Careers",
+     "url": "https://careers.adobe.com/us/en/teams"
+    },
+    {
+     "title": "Semrush Careers",
+     "url": "https://careers.semrush.com/"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/engineering-and-product-jobs"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/design-jobs"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/research-jobs"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/sales-jobs"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/marketing-and-strategy-jobs"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://careers.adobe.com/us/en/c/finance-and-operations-jobs"
+    },
+    {
+     "title": "See next steps",
+     "url": "https://careers.adobe.com/us/en/hiring-process"
+    },
+    {
+     "title": "Explore university opportunities",
+     "url": "https://careers.adobe.com/us/en/university"
+    },
+    {
+     "title": "Join our talent community",
+     "url": "https://careers.adobe.com/us/en/jointalentcommunity"
+    },
+    {
+     "title": "Career Site Cookie Settings",
+     "url": "https://careers.adobe.com/us/cookiesettings"
+    },
+    {
+     "title": "Personal Information",
+     "url": "https://careers.adobe.com/us/personal-information"
+    },
+    {
+     "title": "Careers",
+     "url": "https://www.adobe.com/careers.html"
+    },
+    {
+     "title": "Cookie preferences",
+     "url": "https://careers.adobe.com/us/en/cookiesettings"
+    },
+    {
+     "title": "Photoshop",
+     "url": "https://careers.adobe.com/us/photoshop"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Salesforce": {
+   "name": "Salesforce",
+   "homepage": "https://www.salesforce.com",
+   "tier": 1,
+   "final_home": "https://www.salesforce.com/ap/?ir=1&bc=OTH",
+   "careers_candidates": [
+    "https://trailhead.salesforce.com/career-path/",
+    "https://careers.salesforce.com/en/our-locations/asia-pacific/singapore/"
+   ],
+   "careers_url": "https://trailhead.salesforce.com/career-path/",
+   "careers_http": 200,
+   "careers_final": "https://trailhead.salesforce.com/career-path/",
+   "custom_links": [
+    {
+     "title": "Role-Based Career Paths Explore which career is right for you and learn role-based skills",
+     "url": "https://trailhead.salesforce.com/career-path"
+    },
+    {
+     "title": "Salesforce Admin",
+     "url": "https://trailhead.salesforce.com/career-path/admin"
+    },
+    {
+     "title": "Salesforce Developer",
+     "url": "https://trailhead.salesforce.com/career-path/developer"
+    },
+    {
+     "title": "Salesforce Architect",
+     "url": "https://trailhead.salesforce.com/career-path/architect"
+    },
+    {
+     "title": "Salesforce Consultant",
+     "url": "https://trailhead.salesforce.com/career-path/consultant"
+    },
+    {
+     "title": "Salesforce Designer",
+     "url": "https://trailhead.salesforce.com/career-path/designer"
+    },
+    {
+     "title": "Salesforce Analyst",
+     "url": "https://trailhead.salesforce.com/career-path/business-analyst"
+    },
+    {
+     "title": "Cybersecurity Careers",
+     "url": "https://trailhead.salesforce.com/career-path/cybersecurity"
+    },
+    {
+     "title": "Marketing Careers",
+     "url": "https://trailhead.salesforce.com/career-path/marketer"
+    },
+    {
+     "title": "Sales Careers",
+     "url": "https://trailhead.salesforce.com/career-path/sales"
+    },
+    {
+     "title": "Service Careers",
+     "url": "https://trailhead.salesforce.com/career-path/service"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Oracle": {
+   "name": "Oracle",
+   "homepage": "https://www.oracle.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.oracle.com/",
+    "https://jobs.oracle.com/",
+    "https://www.oracle.com/careers",
+    "https://oracle.com/careers",
+    "https://www.oracle.com/en/careers"
+   ],
+   "careers_url": "https://careers.oracle.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.oracle.com/en/sites/jobsearch",
+   "custom_links": [
+    {
+     "title": "Oracle's Pre-employment Screening Process",
+     "url": "https://www.oracle.com/corporate/careers/background-check.html"
+    },
+    {
+     "title": "Careers",
+     "url": "https://www.oracle.com/corporate/careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Cisco": {
+   "name": "Cisco",
+   "homepage": "https://www.cisco.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.cisco.com/",
+    "https://jobs.cisco.com/",
+    "https://www.cisco.com/careers",
+    "https://cisco.com/careers",
+    "https://www.cisco.com/en/careers"
+   ],
+   "careers_url": "https://careers.cisco.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.cisco.com/global/en",
+   "custom_links": [
+    {
+     "title": "Search results",
+     "url": "https://careers.cisco.com/global/search-results"
+    },
+    {
+     "title": "Feel the difference",
+     "url": "https://careers.cisco.com/global/en/why-work-here"
+    },
+    {
+     "title": "AI at work",
+     "url": "https://careers.cisco.com/global/en/ai-and-innovation"
+    },
+    {
+     "title": "Explore options",
+     "url": "https://careers.cisco.com/global/en/career-growth-and-learning"
+    },
+    {
+     "title": "Explore benefits",
+     "url": "https://careers.cisco.com/global/en/benefits-and-perks"
+    },
+    {
+     "title": "Join our talent community",
+     "url": "https://careers.cisco.com/global/en/jointalentcommunity"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Intel": {
+   "name": "Intel",
+   "homepage": "https://www.intel.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.intel.com/",
+    "https://jobs.intel.com/",
+    "https://www.intel.com/careers",
+    "https://intel.com/careers",
+    "https://www.intel.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "AMD": {
+   "name": "AMD",
+   "homepage": "https://www.amd.com",
+   "tier": 1,
+   "final_home": "https://www.amd.com/en.html",
+   "careers_candidates": [
+    "https://www.amd.com/en/corporate/careers.html",
+    "https://www.amd.com/en/products/processors/server/epyc/network-edge.html"
+   ],
+   "careers_url": "https://www.amd.com/en/corporate/careers.html",
+   "careers_http": 200,
+   "careers_final": "https://www.amd.com/en/corporate/careers.html",
+   "custom_links": [
+    {
+     "title": "Skip to main content",
+     "url": "https://www.amd.com/en/corporate/careers.html"
+    },
+    {
+     "title": "\u7b80\u4f53\u4e2d\u6587",
+     "url": "https://www.amd.com/zh-cn/corporate/careers.html"
+    },
+    {
+     "title": "\u7e41\u9ad4\u4e2d\u6587",
+     "url": "https://www.amd.com/zh-tw/corporate/careers.html"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://www.amd.com/fr/corporate/careers.html"
+    },
+    {
+     "title": "Deutsch",
+     "url": "https://www.amd.com/de/corporate/careers.html"
+    },
+    {
+     "title": "Portugu\u00eas",
+     "url": "https://www.amd.com/pt/corporate/careers.html"
+    },
+    {
+     "title": "Espa\u00f1ol",
+     "url": "https://www.amd.com/es/corporate/careers.html"
+    },
+    {
+     "title": "View All Jobs",
+     "url": "https://careers.amd.com/careers-home/jobs"
+    },
+    {
+     "title": "Internal Career Site",
+     "url": "https://internal-amd.icims.com/jobs/search?back=none&redirect=search"
+    },
+    {
+     "title": "here",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2025/07/job-scammers-are-looking-hire-you"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://careers.amd.com/careers-home/jobs?categories=Engineering&page=1"
+    },
+    {
+     "title": "Marketing & Sales",
+     "url": "https://careers.amd.com/careers-home/jobs?page=1&categories=Sales%20%2F%20Marketing"
+    },
+    {
+     "title": "Explore Student Programs",
+     "url": "https://www.amd.com/en/corporate/careers/student-programs.html"
+    },
+    {
+     "title": "Explore Benefits",
+     "url": "https://www.amd.com/en/corporate/careers/benefits.html"
+    },
+    {
+     "title": "Talent Community",
+     "url": "https://careers.amd.com/talent-network/talentcommunity"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/amd.jsonl",
+    "at": "2026-12-24T01:57:47Z"
+   }
+  },
+  "Broadcom": {
+   "name": "Broadcom",
+   "homepage": "https://www.broadcom.com",
+   "tier": 1,
+   "final_home": "https://www.broadcom.com",
+   "careers_candidates": [
+    "https://careers.broadcom.com/",
+    "https://jobs.broadcom.com/",
+    "https://www.broadcom.com/careers",
+    "https://broadcom.com/careers",
+    "https://www.broadcom.com/en/careers"
+   ],
+   "careers_url": "https://www.broadcom.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.broadcom.com/company/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Qualcomm": {
+   "name": "Qualcomm",
+   "homepage": "https://www.qualcomm.com",
+   "tier": 1,
+   "final_home": "https://www.qualcomm.com",
+   "careers_candidates": [
+    "https://careers.qualcomm.com/",
+    "https://jobs.qualcomm.com/",
+    "https://www.qualcomm.com/careers",
+    "https://qualcomm.com/careers",
+    "https://www.qualcomm.com/en/careers"
+   ],
+   "careers_url": "https://careers.qualcomm.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.qualcomm.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "IBM": {
+   "name": "IBM",
+   "homepage": "https://www.ibm.com",
+   "tier": 1,
+   "final_home": "https://www.ibm.com/us-en",
+   "careers_candidates": [
+    "https://careers.ibm.com/",
+    "https://jobs.ibm.com/",
+    "https://www.ibm.com/careers",
+    "https://ibm.com/careers",
+    "https://www.ibm.com/en/careers"
+   ],
+   "careers_url": "https://www.ibm.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.ibm.com/careers",
+   "custom_links": [
+    {
+     "title": "Search Jobs",
+     "url": "https://www.ibm.com/careers/search"
+    },
+    {
+     "title": "Explore our Career Areas",
+     "url": "https://www.ibm.com/careers/areas"
+    },
+    {
+     "title": "Explore Entry Level Opportunities",
+     "url": "https://www.ibm.com/careers/career-opportunities"
+    },
+    {
+     "title": "Explore our Application Steps and Tips",
+     "url": "https://www.ibm.com/careers/application-process"
+    },
+    {
+     "title": "Explore our Culture",
+     "url": "https://www.ibm.com/careers/culture"
+    },
+    {
+     "title": "Explore our Careers Blog",
+     "url": "https://www.ibm.com/careers/blog"
+    },
+    {
+     "title": "Explore our Locations",
+     "url": "https://www.ibm.com/careers/locations"
+    },
+    {
+     "title": "Learn more about Alumni program",
+     "url": "https://www.ibm.com/careers/blog/once-an-ibmer-always-an-ibmer"
+    },
+    {
+     "title": "Join our Talent Network",
+     "url": "https://careers.ibm.com/en_US/globalform?source=WEB_Search_NA"
+    },
+    {
+     "title": "Turn on Job Alerts",
+     "url": "https://careers.ibm.com/en_US/careers/JobAlerts?source=WEB_Search_NA"
+    },
+    {
+     "title": "See your results",
+     "url": "https://www.ibm.com/careers"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "SAP": {
+   "name": "SAP",
+   "homepage": "https://www.sap.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.sap.com/",
+    "https://jobs.sap.com/",
+    "https://www.sap.com/careers",
+    "https://sap.com/careers",
+    "https://www.sap.com/en/careers"
+   ],
+   "careers_url": "https://careers.sap.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.sap.com/",
+   "custom_links": [
+    {
+     "title": "Language",
+     "url": "https://careers.sap.com/"
+    },
+    {
+     "title": "Deutsch (Deutschland)",
+     "url": "https://careers.sap.com/?locale=de_DE"
+    },
+    {
+     "title": "English (Global)",
+     "url": "https://careers.sap.com/?locale=en_US"
+    },
+    {
+     "title": "Fran\u00e7ais (France)",
+     "url": "https://careers.sap.com/?locale=fr_FR"
+    },
+    {
+     "title": "\u65e5\u672c\u8a9e (\u65e5\u672c)",
+     "url": "https://careers.sap.com/?locale=ja_JP"
+    },
+    {
+     "title": "\u7b80\u4f53\u4e2d\u6587 (\u4e2d\u56fd\u5927\u9646)",
+     "url": "https://careers.sap.com/?locale=zh_CN"
+    },
+    {
+     "title": "Top jobs",
+     "url": "https://careers.sap.com/topjobs/"
+    },
+    {
+     "title": "View all jobs",
+     "url": "https://careers.sap.com/viewalljobs/"
+    },
+    {
+     "title": "Recruiting scams and fraud",
+     "url": "https://careers.sap.com/content/Recruiting-Scams-and-Fraud/?locale=en_US"
+    },
+    {
+     "title": "Taulia careers",
+     "url": "https://taulia.com/company/careers/"
+    },
+    {
+     "title": "Careers",
+     "url": "https://jobs.sap.com/"
+    },
+    {
+     "title": "Contact us",
+     "url": "https://www.sap.com/registration/contact.html?pageTitle=Jobs+at+SAP&countryOfOrigin=en_us&refererPagePath=https%3A%2F%2Fjobs.sap.com"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "ServiceNow": {
+   "name": "ServiceNow",
+   "homepage": "https://www.servicenow.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.servicenow.com/",
+    "https://jobs.servicenow.com/",
+    "https://www.servicenow.com/careers",
+    "https://servicenow.com/careers",
+    "https://www.servicenow.com/en/careers"
+   ],
+   "careers_url": "https://careers.servicenow.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.servicenow.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://careers.servicenow.com/"
+    },
+    {
+     "title": "Jobs",
+     "url": "https://careers.servicenow.com/jobs/"
+    },
+    {
+     "title": "Life at ServiceNow",
+     "url": "https://careers.servicenow.com/life-at-servicenow/"
+    },
+    {
+     "title": "Teams",
+     "url": "https://careers.servicenow.com/teams/"
+    },
+    {
+     "title": "AI, Engineering, & Product",
+     "url": "https://careers.servicenow.com/teams/ai-engineering-product/"
+    },
+    {
+     "title": "Corporate Functions",
+     "url": "https://careers.servicenow.com/teams/corporate-functions/"
+    },
+    {
+     "title": "Digital Technology",
+     "url": "https://careers.servicenow.com/teams/digital-technology/"
+    },
+    {
+     "title": "Marketing",
+     "url": "https://careers.servicenow.com/teams/marketing/"
+    },
+    {
+     "title": "Sales",
+     "url": "https://careers.servicenow.com/teams/sales/"
+    },
+    {
+     "title": "User Experience",
+     "url": "https://careers.servicenow.com/teams/user-experience/"
+    },
+    {
+     "title": "Locations",
+     "url": "https://careers.servicenow.com/locations/"
+    },
+    {
+     "title": "North America",
+     "url": "https://careers.servicenow.com/locations/ams/"
+    },
+    {
+     "title": "Europe, Middle East, & Africa",
+     "url": "https://careers.servicenow.com/locations/emea/"
+    },
+    {
+     "title": "Asia Pacific",
+     "url": "https://careers.servicenow.com/locations/apj/"
+    },
+    {
+     "title": "Latin America",
+     "url": "https://careers.servicenow.com/locations/latam/"
+    },
+    {
+     "title": "Early Careers",
+     "url": "https://careers.servicenow.com/early-careers/"
+    },
+    {
+     "title": "How We Hire",
+     "url": "https://careers.servicenow.com/how-we-hire/"
+    },
+    {
+     "title": "Saved Jobs 0",
+     "url": "https://careers.servicenow.com/jobs/saved-jobs/"
+    },
+    {
+     "title": "Sitemap",
+     "url": "https://careers.servicenow.com/sitemap/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/servicenow.jsonl",
+    "at": "2026-12-24T01:57:50Z"
+   }
+  },
+  "Spotify": {
+   "name": "Spotify",
+   "homepage": "https://www.spotify.com",
+   "tier": 1,
+   "final_home": "https://open.spotify.com/",
+   "careers_candidates": [
+    "https://careers.spotify.com/",
+    "https://jobs.spotify.com/",
+    "https://www.spotify.com/careers",
+    "https://spotify.com/careers",
+    "https://www.spotify.com/en/careers"
+   ],
+   "careers_url": "https://www.spotify.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.spotify.com/hk-zh/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Uber": {
+   "name": "Uber",
+   "homepage": "https://www.uber.com",
+   "tier": 1,
+   "final_home": "https://www.uber.com/hk/en/",
+   "careers_candidates": [
+    "https://www.uber.com/hk/en/about/how-does-uber-work/",
+    "https://jobs.uber.com/en/"
+   ],
+   "careers_url": "https://www.uber.com/hk/en/about/how-does-uber-work/",
+   "careers_http": 200,
+   "careers_final": "https://www.uber.com/hk/en/about/how-does-uber-work/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://jobs.uber.com/en/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Airbnb": {
+   "name": "Airbnb",
+   "homepage": "https://www.airbnb.com",
+   "tier": 1,
+   "final_home": "https://www.airbnb.com",
+   "careers_candidates": [
+    "https://careers.airbnb.com/",
+    "https://jobs.airbnb.com/",
+    "https://www.airbnb.com/careers",
+    "https://airbnb.com/careers",
+    "https://www.airbnb.com/en/careers"
+   ],
+   "careers_url": "https://careers.airbnb.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.airbnb.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://careers.airbnb.com/"
+    },
+    {
+     "title": "Life at Airbnb",
+     "url": "https://careers.airbnb.com/life-at-airbnb/"
+    },
+    {
+     "title": "Job Search",
+     "url": "https://careers.airbnb.com/positions"
+    },
+    {
+     "title": "Connect Engineering Apprenticeship",
+     "url": "https://careers.airbnb.com/connect-engineering-apprenticeship/"
+    },
+    {
+     "title": "Internship Programs",
+     "url": "https://careers.airbnb.com/internship-programs/"
+    },
+    {
+     "title": "Airbnb Customer-Supporting Roles",
+     "url": "https://careers.airbnb.com/customer-supporting-roles/"
+    },
+    {
+     "title": "Fran\u00e7ais",
+     "url": "https://careers.airbnb.com/fr/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Stripe": {
+   "name": "Stripe",
+   "homepage": "https://stripe.com",
+   "tier": 1,
+   "final_home": "https://stripe.com/en-hk",
+   "careers_candidates": [
+    "https://stripe.com/en-hk/careers",
+    "https://stripe.com/en-hk/customers/jobber"
+   ],
+   "careers_url": "https://stripe.com/en-hk/careers",
+   "careers_http": 200,
+   "careers_final": "https://stripe.com/en-hk/careers",
+   "custom_links": [
+    {
+     "title": "Opportunity",
+     "url": "https://stripe.com/en-hk/careers"
+    },
+    {
+     "title": "Compatibility",
+     "url": "https://stripe.com/en-hk/careers/compatibility"
+    },
+    {
+     "title": "Emerging talent",
+     "url": "https://stripe.com/en-hk/careers/emerging-talent"
+    },
+    {
+     "title": "Open roles",
+     "url": "https://stripe.com/en-hk/careers/search"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "OpenAI": {
+   "name": "OpenAI",
+   "homepage": "https://openai.com",
+   "tier": 1,
+   "final_home": "https://openai.com",
+   "careers_candidates": [
+    "https://openai.com/careers/",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors/"
+   ],
+   "careers_url": "https://openai.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://openai.com/careers/",
+   "custom_links": [
+    {
+     "title": "Explore roles at OpenAI",
+     "url": "https://openai.com/careers/search/"
+    },
+    {
+     "title": "Careers",
+     "url": "https://openai.com/careers/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Anthropic": {
+   "name": "Anthropic",
+   "homepage": "https://www.anthropic.com",
+   "tier": 1,
+   "final_home": "https://www.anthropic.com",
+   "careers_candidates": [
+    "https://www.anthropic.com/responsible-scaling-policy"
+   ],
+   "careers_url": "https://www.anthropic.com/responsible-scaling-policy",
+   "careers_http": 200,
+   "careers_final": "https://www.anthropic.com/responsible-scaling-policy",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "ByteDance": {
+   "name": "ByteDance",
+   "homepage": "https://www.bytedance.com",
+   "tier": 1,
+   "final_home": "https://www.bytedance.com",
+   "careers_candidates": [
+    "https://careers.bytedance.com/",
+    "https://jobs.bytedance.com/",
+    "https://www.bytedance.com/careers",
+    "https://bytedance.com/careers",
+    "https://www.bytedance.com/en/careers"
+   ],
+   "careers_url": "https://jobs.bytedance.com/",
+   "careers_http": 200,
+   "careers_final": "https://jobs.bytedance.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Samsung": {
+   "name": "Samsung",
+   "homepage": "https://www.samsung.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.samsung.com/",
+    "https://jobs.samsung.com/",
+    "https://www.samsung.com/careers",
+    "https://samsung.com/careers",
+    "https://www.samsung.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "TSMC": {
+   "name": "TSMC",
+   "homepage": "https://www.tsmc.com",
+   "tier": 1,
+   "final_home": "https://www.tsmc.com/english",
+   "careers_candidates": [
+    "https://www.tsmc.com/english/careers/index.htm",
+    "https://www.tsmc.com/english/careers/life_at_tsmc.htm"
+   ],
+   "careers_url": "https://www.tsmc.com/english/careers/index.htm",
+   "careers_http": 200,
+   "careers_final": "https://www.tsmc.com/static/english/careers/index.htm",
+   "ats_candidates": [
+    {
+     "ats": "personio",
+     "slug": "esmc"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "personio",
+     "slug": "esmc",
+     "status": "live",
+     "jobs": 43
+    }
+   ],
+   "ats": "personio",
+   "slug": "esmc",
+   "jobs": 43,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:personio",
+    "jobs": 43,
+    "file": "ingest/data/tech_directory/jobs/tsmc.jsonl",
+    "at": "2026-12-24T01:57:51Z"
+   }
+  },
+  "ASML": {
+   "name": "ASML",
+   "homepage": "https://www.asml.com",
+   "tier": 1,
+   "final_home": "https://www.asml.com/en",
+   "careers_candidates": [
+    "https://www.asml.com/en/careers",
+    "https://www.asml.com/en/careers/saved-jobs"
+   ],
+   "careers_url": "https://www.asml.com/en/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.asml.com/en/careers",
+   "custom_links": [
+    {
+     "title": "Saved jobs",
+     "url": "https://www.asml.com/en/careers/saved-jobs"
+    },
+    {
+     "title": "Careers overview",
+     "url": "https://www.asml.com/en/careers"
+    },
+    {
+     "title": "Search jobs",
+     "url": "https://www.asml.com/en/careers/find-your-job"
+    },
+    {
+     "title": "Interviewing at ASML",
+     "url": "https://www.asml.com/en/careers/interview-tips"
+    },
+    {
+     "title": "Working at ASML overview",
+     "url": "https://www.asml.com/en/careers/working-at-asml"
+    },
+    {
+     "title": "The Netherlands",
+     "url": "https://www.asml.com/en/careers/working-at-asml/netherlands"
+    },
+    {
+     "title": "United States",
+     "url": "https://www.asml.com/en/careers/working-at-asml/united-states"
+    },
+    {
+     "title": "Taiwan",
+     "url": "https://www.asml.com/en/careers/working-at-asml/taiwan"
+    },
+    {
+     "title": "South Korea",
+     "url": "https://www.asml.com/en/careers/working-at-asml/south-korea"
+    },
+    {
+     "title": "China",
+     "url": "https://www.asml.com/en/careers/working-at-asml/china"
+    },
+    {
+     "title": "Japan",
+     "url": "https://www.asml.com/en/careers/working-at-asml/japan"
+    },
+    {
+     "title": "Germany",
+     "url": "https://www.asml.com/en/careers/working-at-asml/germany"
+    },
+    {
+     "title": "Technical fields",
+     "url": "https://www.asml.com/en/careers/technical-fields"
+    },
+    {
+     "title": "Teams",
+     "url": "https://www.asml.com/en/careers/teams"
+    },
+    {
+     "title": "Students & graduates overview",
+     "url": "https://www.asml.com/en/careers/students-new-graduates"
+    },
+    {
+     "title": "Early careers",
+     "url": "https://www.asml.com/en/careers/students-new-graduates/early-career-programs"
+    },
+    {
+     "title": "The Netherlands",
+     "url": "https://www.asml.com/en/careers/students-new-graduates/netherlands"
+    },
+    {
+     "title": "United States",
+     "url": "https://www.asml.com/en/careers/students-new-graduates/us"
+    },
+    {
+     "title": "Taiwan",
+     "url": "https://www.asml.com/en/careers/students-new-graduates/taiwan"
+    },
+    {
+     "title": "South Korea",
+     "url": "https://www.asml.com/en/careers/students-new-graduates/south-korea"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Shopify": {
+   "name": "Shopify",
+   "homepage": "https://www.shopify.com",
+   "tier": 1,
+   "final_home": "https://www.shopify.com",
+   "careers_candidates": [
+    "https://www.shopify.com/careers",
+    "https://www.shopify.com/flow"
+   ],
+   "careers_url": "https://www.shopify.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.shopify.com/careers",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://www.shopify.com/careers"
+    },
+    {
+     "title": "Take the /alt path /alt path",
+     "url": "https://www.shopify.com/careers/extraordinary"
+    },
+    {
+     "title": "Applied Machine Learning Engineering Managers Remote - Americas",
+     "url": "https://www.shopify.com/careers/applied-machine-learning-engineering-managers_62d779d3-51c8-4b0a-ab2e-1a440276bb37"
+    },
+    {
+     "title": "Applied Machine Learning Engineers Remote - Americas",
+     "url": "https://www.shopify.com/careers/applied-machine-learning-engineers_9f16f862-28ec-42d7-a9fa-948bf2eeeb4a"
+    },
+    {
+     "title": "Applied ML Engineering - GenAI, AI Agent Remote - Americas",
+     "url": "https://www.shopify.com/careers/applied-ml-engineering-genai-ai-agent_ea6c6b0b-a935-40b8-96ea-f61e882901d9"
+    },
+    {
+     "title": "Dev Degree 2027 Remote - Americas",
+     "url": "https://www.shopify.com/careers/dev-degree-2027_1c145a88-cc82-4728-b725-98184e494be3"
+    },
+    {
+     "title": "Engineering Manager Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager_227e8512-a274-4253-a0a1-825df6bbc0b9"
+    },
+    {
+     "title": "Engineering Manager - Analytics Platform Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-analytics-platform_5d7a3394-b973-4737-81fe-fab3473bbd7e"
+    },
+    {
+     "title": "Engineering Manager - Cloud Systems Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-cloud-systems_0c3c9c04-18db-4e02-ab7d-d7bb32ac7bea"
+    },
+    {
+     "title": "Engineering Manager - Design Systems Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e"
+    },
+    {
+     "title": "Engineering Manager - Edge Infrastructure Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-edge-infrastructure_2f6e63f3-d3e2-4537-b994-ac46fc3fafa0"
+    },
+    {
+     "title": "Engineering Manager, Identity and Access Management Remote - Americas, Canada",
+     "url": "https://www.shopify.com/careers/engineering-manager-identity-and-access-management_0871522f-151b-4afd-b82c-122c5d287ba7"
+    },
+    {
+     "title": "Engineering Manager -ML Optimization Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-ml-optimization_e2ebc967-ea93-47a6-9b5a-948bb9e0e0b6"
+    },
+    {
+     "title": "Engineering Manager - ML Platform Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-ml-platform_66cff4f4-f588-49b9-be62-ad890597a447"
+    },
+    {
+     "title": "Engineering Manager - Shopify Mobile Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-shopify-mobile_3e3239d0-7816-437e-bfe4-dcf41ca300e2"
+    },
+    {
+     "title": "Engineering Manager - Streaming Foundations Remote - Americas",
+     "url": "https://www.shopify.com/careers/engineering-manager-streaming-foundations_db9432e7-637b-442b-b5c6-8068be623426"
+    },
+    {
+     "title": "Infrastructure Engineers Remote - Americas",
+     "url": "https://www.shopify.com/careers/infrastructure-engineers_202c9f29-47fa-4b55-8cbb-337eed7d92e2"
+    },
+    {
+     "title": "Machine Learning Applied Scientists Remote - Americas",
+     "url": "https://www.shopify.com/careers/machine-learning-applied-scientists_731ad829-1800-4964-be1b-e4f44e1f109c"
+    },
+    {
+     "title": "Machine Learning Engineer - Ads Remote - Americas",
+     "url": "https://www.shopify.com/careers/machine-learning-engineer-ads_4d2e09db-2f4b-4217-974d-7dcfffd26af6"
+    },
+    {
+     "title": "Machine Learning Engineer - Recommendations Remote - Americas",
+     "url": "https://www.shopify.com/careers/machine-learning-engineer-recommendations_b464a8e4-bed0-47e9-bbd6-ee528610a0a5"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "PayPal": {
+   "name": "PayPal",
+   "homepage": "https://www.paypal.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.paypal.com/",
+    "https://jobs.paypal.com/",
+    "https://www.paypal.com/careers",
+    "https://paypal.com/careers",
+    "https://www.paypal.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Zoom": {
+   "name": "Zoom",
+   "homepage": "https://zoom.us",
+   "tier": 1,
+   "final_home": "https://www.zoom.com/",
+   "careers_candidates": [
+    "https://www.zoom.com/en/products/workforce-management/",
+    "https://www.zoom.com/en/products/meeting-rooms/features/workspace/"
+   ],
+   "careers_url": "https://careers.zoom.us/",
+   "careers_http": 200,
+   "careers_final": "https://www.careers.zoom.us/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Dropbox": {
+   "name": "Dropbox",
+   "homepage": "https://www.dropbox.com",
+   "tier": 1,
+   "final_home": "https://www.dropbox.com",
+   "careers_candidates": [
+    "https://jobs.dropbox.com",
+    "https://blog.dropbox.com/podcast/working-smarter"
+   ],
+   "careers_url": "https://jobs.dropbox.com",
+   "careers_http": 200,
+   "careers_final": "https://www.dropbox.jobs/en/",
+   "custom_links": [
+    {
+     "title": "0 Jobs that caught your eye",
+     "url": "https://www.dropbox.jobs/en/jobs/saved-jobs/"
+    },
+    {
+     "title": "Jobs",
+     "url": "https://www.dropbox.jobs/en/jobs/"
+    },
+    {
+     "title": "Life Inside Dropbox",
+     "url": "https://www.dropbox.jobs/en/life-inside-dropbox/"
+    },
+    {
+     "title": "Teams",
+     "url": "https://www.dropbox.jobs/en/teams/"
+    },
+    {
+     "title": "Admin",
+     "url": "https://www.dropbox.jobs/en/teams/admin/"
+    },
+    {
+     "title": "Business Development",
+     "url": "https://www.dropbox.jobs/en/teams/business-development/"
+    },
+    {
+     "title": "Business Strategy & Ops",
+     "url": "https://www.dropbox.jobs/en/teams/business-strategy-ops/"
+    },
+    {
+     "title": "Communications & Brand",
+     "url": "https://www.dropbox.jobs/en/teams/communications-brand/"
+    },
+    {
+     "title": "Company Strategy & Ops",
+     "url": "https://www.dropbox.jobs/en/teams/company-strategy-ops/"
+    },
+    {
+     "title": "Corporate IT Engineering",
+     "url": "https://www.dropbox.jobs/en/teams/corporate-it-engineering/"
+    },
+    {
+     "title": "Customer Experience and Success",
+     "url": "https://www.dropbox.jobs/en/teams/customer-experience-and-success/"
+    },
+    {
+     "title": "Data Science",
+     "url": "https://www.dropbox.jobs/en/teams/data-science/"
+    },
+    {
+     "title": "Design & Research",
+     "url": "https://www.dropbox.jobs/en/teams/design-research/"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://www.dropbox.jobs/en/teams/engineering/"
+    },
+    {
+     "title": "Finance",
+     "url": "https://www.dropbox.jobs/en/teams/finance/"
+    },
+    {
+     "title": "Marketing",
+     "url": "https://www.dropbox.jobs/en/teams/marketing/"
+    },
+    {
+     "title": "Office",
+     "url": "https://www.dropbox.jobs/en/teams/office/"
+    },
+    {
+     "title": "People",
+     "url": "https://www.dropbox.jobs/en/teams/people/"
+    },
+    {
+     "title": "Product",
+     "url": "https://www.dropbox.jobs/en/teams/product/"
+    },
+    {
+     "title": "Sales",
+     "url": "https://www.dropbox.jobs/en/teams/sales/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/dropbox.jsonl",
+    "at": "2026-12-24T01:57:53Z"
+   }
+  },
+  "Snowflake": {
+   "name": "Snowflake",
+   "homepage": "https://www.snowflake.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.snowflake.com/",
+    "https://jobs.snowflake.com/",
+    "https://www.snowflake.com/careers",
+    "https://snowflake.com/careers",
+    "https://www.snowflake.com/en/careers"
+   ],
+   "careers_url": "https://careers.snowflake.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.snowflake.com/us/en",
+   "custom_links": [
+    {
+     "title": "Search results",
+     "url": "https://careers.snowflake.com/us/search-results"
+    },
+    {
+     "title": "EXPLORE ROLES",
+     "url": "https://careers.snowflake.com/us/en/search-results"
+    },
+    {
+     "title": "Learn More",
+     "url": "https://careers.snowflake.com/us/university"
+    },
+    {
+     "title": "Latest Features",
+     "url": "https://careers.snowflake.com/us/en/builtby"
+    },
+    {
+     "title": "Learn More",
+     "url": "https://careers.snowflake.com/us/en/snowflake-life"
+    },
+    {
+     "title": "Hiring Process",
+     "url": "https://careers.snowflake.com/us/en/gethired"
+    },
+    {
+     "title": "Explore Benefits",
+     "url": "https://careers.snowflake.com/us/en/benefits"
+    },
+    {
+     "title": "SIGN ME UP",
+     "url": "https://careers.snowflake.com/us/en/jointalentcommunity"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Cloudflare": {
+   "name": "Cloudflare",
+   "homepage": "https://www.cloudflare.com",
+   "tier": 1,
+   "final_home": "https://www.cloudflare.com",
+   "careers_candidates": [
+    "https://www.cloudflare.com/careers/",
+    "https://www.cloudflare.com/network/"
+   ],
+   "careers_url": "https://www.cloudflare.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.cloudflare.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "cloudflare"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "cloudflare",
+     "status": "live",
+     "jobs": 543
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "cloudflare",
+   "jobs": 543,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 543,
+    "file": "ingest/data/tech_directory/jobs/cloudflare.jsonl",
+    "at": "2026-12-24T01:57:54Z"
+   }
+  },
+  "Databricks": {
+   "name": "Databricks",
+   "homepage": "https://www.databricks.com",
+   "tier": 1,
+   "final_home": "https://www.databricks.com",
+   "careers_candidates": [
+    "https://www.databricks.com/company/careers",
+    "https://www.databricks.com/company/careers/open-positions"
+   ],
+   "careers_url": "https://www.databricks.com/company/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.databricks.com/company/careers",
+   "custom_links": [
+    {
+     "title": "Working at Databricks",
+     "url": "https://www.databricks.com/company/careers"
+    },
+    {
+     "title": "Open Jobs",
+     "url": "https://www.databricks.com/company/careers/open-positions"
+    },
+    {
+     "title": "See open jobs",
+     "url": "https://www.databricks.com/company/careers/open-positions?itm_source=www&itm_category=home&itm_page=home&itm_offer=open-positions"
+    },
+    {
+     "title": "Culture",
+     "url": "https://www.databricks.com/company/careers/culture"
+    },
+    {
+     "title": "Benefits",
+     "url": "https://www.databricks.com/company/careers/benefits"
+    },
+    {
+     "title": "Engineering",
+     "url": "https://www.databricks.com/company/careers/engineering-at-databricks"
+    },
+    {
+     "title": "Go to Market",
+     "url": "https://www.databricks.com/company/careers/go-to-market"
+    },
+    {
+     "title": "Interviewing With Us",
+     "url": "https://www.databricks.com/company/careers/interview-prep"
+    },
+    {
+     "title": "Internships & Early Careers",
+     "url": "https://www.databricks.com/company/careers/university-recruiting"
+    },
+    {
+     "title": "Recruitment Fraud",
+     "url": "https://www.databricks.com/company/careers/recruitment-fraud"
+    },
+    {
+     "title": "See all awards and recognition",
+     "url": "https://www.databricks.com/company/awards-and-recognition?itm_data=careers-hp-awards-slider"
+    },
+    {
+     "title": "Check out our benefits",
+     "url": "https://www.databricks.com/company/careers/benefits?itm_data=careers-hp-benefits-cta"
+    },
+    {
+     "title": "Check out our offices around the world",
+     "url": "https://www.databricks.com/company/contact/office-locations?itm_data=careers-hp-locations-cta"
+    },
+    {
+     "title": "San Francisco",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=san%20francisco%2C%20california"
+    },
+    {
+     "title": "Seattle",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=seattle%2C%20washington"
+    },
+    {
+     "title": "Washington, D.C.",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=washington%2C%20D.C."
+    },
+    {
+     "title": "New York City",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=new%20york%20city%2C%20new%20york"
+    },
+    {
+     "title": "London",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=london%2C%20united%20kingdom"
+    },
+    {
+     "title": "Amsterdam",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=amsterdam%2C%20netherlands"
+    },
+    {
+     "title": "Berlin",
+     "url": "https://www.databricks.com/company/careers/open-positions?location=berlin%2C%20germany"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Palantir": {
+   "name": "Palantir",
+   "homepage": "https://www.palantir.com",
+   "tier": 1,
+   "final_home": "https://www.palantir.com",
+   "careers_candidates": [
+    "https://careers.palantir.com/",
+    "https://jobs.palantir.com/",
+    "https://www.palantir.com/careers",
+    "https://palantir.com/careers",
+    "https://www.palantir.com/en/careers"
+   ],
+   "careers_url": "https://www.palantir.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.palantir.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "lever",
+     "slug": "palantir"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "lever",
+     "slug": "palantir",
+     "status": "live",
+     "jobs": 315
+    }
+   ],
+   "ats": "lever",
+   "slug": "palantir",
+   "jobs": 315,
+   "status": "ats_live",
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 315,
+    "file": "ingest/data/tech_directory/jobs/palantir.jsonl",
+    "at": "2026-12-24T01:57:58Z"
+   }
+  },
+  "Roblox": {
+   "name": "Roblox",
+   "homepage": "https://www.roblox.com",
+   "tier": 1,
+   "final_home": "https://www.roblox.com",
+   "careers_candidates": [
+    "https://careers.roblox.com/",
+    "https://jobs.roblox.com/",
+    "https://www.roblox.com/careers",
+    "https://roblox.com/careers",
+    "https://www.roblox.com/en/careers"
+   ],
+   "careers_url": "https://careers.roblox.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.roblox.com/",
+   "custom_links": [
+    {
+     "title": "Careers",
+     "url": "https://careers.roblox.com/"
+    },
+    {
+     "title": "Work At Roblox",
+     "url": "https://careers.roblox.com/work-at-roblox"
+    },
+    {
+     "title": "Early Career",
+     "url": "https://careers.roblox.com/early-career"
+    },
+    {
+     "title": "Newsroom",
+     "url": "https://about.roblox.com/newsroom?filter=careers"
+    },
+    {
+     "title": "View Jobs",
+     "url": "https://careers.roblox.com/jobs"
+    },
+    {
+     "title": "Learn More",
+     "url": "https://careers.roblox.com/total-rewards"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
+  },
+  "Coinbase": {
+   "name": "Coinbase",
+   "homepage": "https://www.coinbase.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.coinbase.com/",
+    "https://jobs.coinbase.com/",
+    "https://www.coinbase.com/careers",
+    "https://coinbase.com/careers",
+    "https://www.coinbase.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Epic Games": {
+   "name": "Epic Games",
+   "homepage": "https://www.epicgames.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.epicgames.com/",
+    "https://jobs.epicgames.com/",
+    "https://www.epicgames.com/careers",
+    "https://epicgames.com/careers",
+    "https://www.epicgames.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "SpaceX": {
+   "name": "SpaceX",
+   "homepage": "https://www.spacex.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.spacex.com/",
+    "https://jobs.spacex.com/",
+    "https://www.spacex.com/careers",
+    "https://spacex.com/careers",
+    "https://www.spacex.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Alibaba": {
+   "name": "Alibaba",
+   "homepage": "https://www.alibaba.com",
+   "tier": 1,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.alibaba.com/",
+    "https://jobs.alibaba.com/",
+    "https://www.alibaba.com/careers",
+    "https://alibaba.com/careers",
+    "https://www.alibaba.com/en/careers"
+   ],
+   "careers_url": "https://careers.alibaba.com/",
+   "careers_http": 200,
+   "careers_final": "https://talent.alibaba.com/en/home",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Tencent": {
+   "name": "Tencent",
+   "homepage": "https://www.tencent.com",
+   "tier": 1,
+   "final_home": "https://www.tencent.com",
+   "careers_candidates": [
+    "https://careers.tencent.com/en-us/home.html"
+   ],
+   "careers_url": "https://careers.tencent.com/en-us/home.html",
+   "careers_http": 200,
+   "careers_final": "https://careers.tencent.com/en-us/home.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  }
+ },
+ "_summary": {
+  "companies": 150,
+  "statuses": {
+   "custom": 74,
+   "custom_unknown": 17,
+   "homepage_error": 36,
+   "ats_live": 22,
+   "careers_error": 1
+  },
+  "ats_live": {
+   "greenhouse": 10,
+   "ashby": 9,
+   "lever": 2,
+   "personio": 1
+  },
+  "at": "2026-12-24T01:58:45Z"
+ }
+}

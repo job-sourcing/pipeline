@@ -6,6 +6,7 @@ ingest/data/*
 !ingest/data/ats_directory_snapshot.json
 !ingest/data/ats_directory.db
 !ingest/data/ats_seed/
+!ingest/data/tech_directory/
 !ingest/data/workday/
 !ingest/data/board_watch/
 !ingest/data/corpus/

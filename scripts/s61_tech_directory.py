@@ -107,6 +107,11 @@ CAREERS_RE = re.compile(
 ANCHOR_RE = re.compile(
     r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', re.I | re.S)
 
+GENERIC_TITLE = re.compile(
+    r"^(?:careers?|jobs?|view open positions?|open positions?|see all "
+    r"(?:jobs|roles|openings)|search jobs|apply now|current openings?|"
+    r"job search|work with us|join us|opportunities|vacancies|learn more|"
+    r"explore (?:jobs|roles)|all (?:jobs|roles|openings))\s*$", re.I)
 JOB_LINK_STOP = re.compile(r"(?:privacy|terms|legal|login|signin|signup|"
                           r"linkedin|twitter|facebook|instagram|youtube|"
                           r"mailto:|tel:|#)", re.I)
@@ -249,20 +254,34 @@ def _detect_ats(page_html: str) -> list[tuple[str, str]]:
     return out[:6]
 
 
-def _custom_job_links(page_html: str, base_url: str) -> list[dict]:
-    """The generic custom-site adapter: every custom careers page lists its
-    jobs as anchors — title + absolute url (the minimum viable job feed)."""
+def _custom_job_links(page_html: str, base_url: str,
+                      careers_url: str = "") -> list[dict]:
+    """The generic custom-site adapter: emit JOB DETAIL links only.
+
+    A careers landing page ("Careers", "VIEW ROLES", "My Profile") is never
+    a job — the adapter requires a job/role segment or a numeric id in the
+    URL, and never emits the careers page itself. JS-driven sites that list
+    nothing are the real custom-adapter queue (report.json)."""
     out, seen = [], set()
+    base_l = (base_url or "").rstrip("/").lower()
+    car_l = (careers_url or "").rstrip("/").lower()
     for href, anchor in ANCHOR_RE.findall(page_html):
         url = urllib.parse.urljoin(base_url, html.unescape(href))
         if JOB_LINK_STOP.search(url):
             continue
-        if not re.search(r"job|role|position|career|opening|requisition",
-                         url, re.I):
+        u_l = url.rstrip("/").lower()
+        if u_l in (base_l, car_l) or u_l.rstrip("/") in (car_l, base_l):
+            continue
+        # a JOB PATH SEGMENT (…/jobs/<x>, /role/<id>, /careers/<id>) — the
+        # loose forms matched hosts ("//jobs.apple.com") and app-store links
+        if not re.search(r"/(?:jobs?|roles?|positions?|requisitions?|"
+                         r"openings?)/[^/?#]+", url, re.I):
             continue
         title = html.unescape(re.sub(r"<[^>]+>", " ", anchor))
         title = re.sub(r"\s+", " ", title).strip()
         if len(title) < 4 or len(title) > 120:
+            continue
+        if GENERIC_TITLE.match(title):
             continue
         if url in seen:
             continue
@@ -339,7 +358,7 @@ def resolve_company(name: str, homepage: str, tier: int,
             rec["ats_candidates"] = [{"ats": x, "slug": y} for x, y in hits]
             _probe_and_seed(rec, hits, name, probes)
         if not rec.get("ats"):
-            links = _custom_job_links(cbody, cfinal)
+            links = _custom_job_links(cbody, cfinal, rec.get("careers_url", ""))
             rec["custom_links"] = links[:20]
             rec["status"] = "custom" if links else "custom_unknown"
         else:
@@ -376,7 +395,7 @@ def resolve_company(name: str, homepage: str, tier: int,
         rec["status"] = "ats_live"
         return rec
     # no live ATS: the custom-site path (the adapter queue)
-    links = _custom_job_links(cbody, cfinal)
+    links = _custom_job_links(cbody, cfinal, rec.get("careers_url", ""))
     rec["custom_links"] = links[:20]
     rec["status"] = "custom" if links else "custom_unknown"
     return rec
@@ -420,8 +439,11 @@ def _jobs_ashby(slug: str) -> list[dict]:
         f"{urllib.parse.quote(slug)}?includeCompensation=true")
     if st != 200:
         return []
+    # the measured posting-api shape: {"jobs":[{title, location, jobUrl,
+    # publishedAt, id, department, ...}], "apiVersion":"1"} — NOT the
+    # "jobBoard.jobPostings" form (that guess produced nothing)
     out = []
-    for j in json.loads(body).get("jobBoard", {}).get("jobPostings", []):
+    for j in json.loads(body).get("jobs", []):
         out.append({"title": j.get("title", ""),
                     "location": (j.get("location") or ""),
                     "url": j.get("jobUrl", ""),
@@ -555,9 +577,21 @@ def fetch_company(rec: dict) -> dict:
         # the generic custom-site adapter
         st, body, final = _get(rec["careers_url"])
         if st == 200 and body:
-            jobs = _custom_job_links(body, final)
+            jobs = _custom_job_links(body, final,
+                                     rec.get("careers_url", ""))
             adapter = "custom:html-links"
     if not jobs:
+        # never leave a stale file behind — a tightened adapter that now
+        # finds nothing must remove the earlier (looser) output
+        stale = JOBS / f"{_slug(name)}.jsonl"
+        # a custom adapter that now finds nothing removes its stale output;
+        # an ATS fetch error keeps the last good file (transient — the next
+        # run re-fetches)
+        if stale.exists() and ats not in FETCHERS:
+            stale.unlink()
+            rec["fetch"] = {"adapter": adapter or "none", "jobs": 0,
+                            "error": "no jobs returned (stale file removed)"}
+            return rec
         rec["fetch"] = {"adapter": adapter or "none", "jobs": 0,
                         "error": "no jobs returned"}
         return rec
@@ -582,6 +616,8 @@ def main() -> int:
     ap.add_argument("--tier", type=int, default=0,
                     help="only this tier (0 = all, tier order)")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--refresh", action="store_true",
+                    help="force a re-fetch even when a fetch record exists")
     a = ap.parse_args()
 
     DATA.mkdir(parents=True, exist_ok=True)
@@ -617,7 +653,7 @@ def main() -> int:
             counts[rec["status"]] = counts.get(rec["status"], 0) + 1
             _save_report(rep)
         if a.cmd in ("fetch", "run") and rec.get("status") in (
-                "ats_live", "custom") and not rec.get("fetch"):
+                "ats_live", "custom") and (a.refresh or not rec.get("fetch")):
             rec = fetch_company(rec)
             report[name] = rec
             fetched += 1
