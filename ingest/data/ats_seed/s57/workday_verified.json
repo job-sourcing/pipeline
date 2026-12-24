@@ -210,5 +210,285 @@
  "finnair|wd103|finnair": {
   "jobs": 5,
   "company": "finnair"
+ },
+ "2020companies|wd1|external_careers": {
+  "jobs": 1193,
+  "company": "2020companies"
+ },
+ "7eleven|wd3|7eleven": {
+  "jobs": 5,
+  "company": "7eleven"
+ },
+ "7eleven|wd3|7elevenv2": {
+  "jobs": 2,
+  "company": "7eleven"
+ },
+ "8x8inc|wd5|8x8_external_careers": {
+  "jobs": 27,
+  "company": "8x8inc"
+ },
+ "9dot|wd503|ofl_careers": {
+  "jobs": 7,
+  "company": "9dot"
+ },
+ "9dot|wd503|skyrocket": {
+  "jobs": 4,
+  "company": "9dot"
+ },
+ "a1group|wd3|a1_jobs": {
+  "jobs": 1,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_at": {
+  "jobs": 47,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_bg": {
+  "jobs": 79,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_cr": {
+  "jobs": 16,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_mk": {
+  "jobs": 17,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_sl": {
+  "jobs": 3,
+  "company": "a1group"
+ },
+ "a1group|wd3|a1_jobs_sr": {
+  "jobs": 2,
+  "company": "a1group"
+ },
+ "a1group|wd3|karriere_at": {
+  "jobs": 36,
+  "company": "a1group"
+ },
+ "aaaie|wd1|csaacareers": {
+  "jobs": 22,
+  "company": "aaaie"
+ },
+ "aaaie|wd1|csaacareers2": {
+  "jobs": 3,
+  "company": "aaaie"
+ },
+ "aaaie|wd1|csaacareersexecutives": {
+  "jobs": 2,
+  "company": "aaaie"
+ },
+ "aaamidatlantic|wd5|external_career_ase": {
+  "jobs": 110,
+  "company": "aaamidatlantic"
+ },
+ "aalto|wd3|aalto": {
+  "jobs": 41,
+  "company": "aalto"
+ },
+ "aalto|wd3|tuntiopettajapooli": {
+  "jobs": 1,
+  "company": "aalto"
+ },
+ "aba|wd1|aba": {
+  "jobs": 6,
+  "company": "aba"
+ },
+ "abbluecross|wd3|careers": {
+  "jobs": 11,
+  "company": "abbluecross"
+ },
+ "abbott|wd5|abbottcareers2": {
+  "jobs": 852,
+  "company": "abbott"
+ },
+ "abbott|wd5|agency": {
+  "jobs": 10,
+  "company": "abbott"
+ },
+ "abb|wd3|external_career_page": {
+  "jobs": 2000,
+  "company": "abb"
+ },
+ "abcfinancial|wd5|abcfinancialservices": {
+  "jobs": 39,
+  "company": "abcfinancial"
+ },
+ "abcfws|wd1|abcfws": {
+  "jobs": 65,
+  "company": "abcfws"
+ },
+ "abcsupply|wd1|abcsupplycareers": {
+  "jobs": 172,
+  "company": "abcsupply"
+ },
+ "abcsupply|wd1|acmcareers": {
+  "jobs": 4,
+  "company": "abcsupply"
+ },
+ "abcsupply|wd1|canadaabcsupplycareers": {
+  "jobs": 2,
+  "company": "abcsupply"
+ },
+ "abcsupply|wd1|mulehidecareers": {
+  "jobs": 5,
+  "company": "abcsupply"
+ },
+ "abglobal|wd1|abcampuscareers": {
+  "jobs": 4,
+  "company": "abglobal"
+ },
+ "abglobal|wd1|alliancebernsteincareers": {
+  "jobs": 93,
+  "company": "abglobal"
+ },
+ "abinbev|wd1|eur": {
+  "jobs": 130,
+  "company": "abinbev"
+ },
+ "abrdn|wd3|abrdn": {
+  "jobs": 19,
+  "company": "abrdn"
+ },
+ "absa|wd3|absacareersite": {
+  "jobs": 62,
+  "company": "absa"
+ },
+ "absa|wd3|nbc_careers": {
+  "jobs": 1,
+  "company": "absa"
+ },
+ "acaciumgroup|wd3|favorite_external_careers": {
+  "jobs": 1,
+  "company": "acaciumgroup"
+ },
+ "academyofartuniversity|wd5|academy_of_art": {
+  "jobs": 11,
+  "company": "academyofartuniversity"
+ },
+ "academyofartuniversity|wd5|academy_of_art_federal_work_study": {
+  "jobs": 19,
+  "company": "academyofartuniversity"
+ },
+ "academy|wd1|careers": {
+  "jobs": 789,
+  "company": "academy"
+ },
+ "accelentertainment|wd12|accelentertainment_careers": {
+  "jobs": 29,
+  "company": "accelentertainment"
+ },
+ "accelentertainment|wd12|bulldoggamingcareers": {
+  "jobs": 1,
+  "company": "accelentertainment"
+ },
+ "accelentertainment|wd12|centurygamingmontanacareers": {
+  "jobs": 3,
+  "company": "accelentertainment"
+ },
+ "accelentertainment|wd12|centurygamingnevadacareers": {
+  "jobs": 8,
+  "company": "accelentertainment"
+ },
+ "accelentertainment|wd12|grandvisiongamingcareers": {
+  "jobs": 1,
+  "company": "accelentertainment"
+ },
+ "accelentertainment|wd12|yellowstonecasinocareers": {
+  "jobs": 4,
+  "company": "accelentertainment"
+ },
+ "accelleron|wd3|accelleron": {
+  "jobs": 101,
+  "company": "accelleron"
+ },
+ "accelleron|wd3|omt": {
+  "jobs": 11,
+  "company": "accelleron"
+ },
+ "accelya|wd103|careers": {
+  "jobs": 15,
+  "company": "accelya"
+ },
+ "accenture|wd103|avanadecareers": {
+  "jobs": 636,
+  "company": "accenture"
+ },
+ "accesscu|wd3|access_careers": {
+  "jobs": 14,
+  "company": "accesscu"
+ },
+ "accesscu|wd3|brio_careers": {
+  "jobs": 3,
+  "company": "accesscu"
+ },
+ "acciona|wd3|acciona_employment_channel": {
+  "jobs": 525,
+  "company": "acciona"
+ },
+ "accuray|wd5|external": {
+  "jobs": 33,
+  "company": "accuray"
+ },
+ "acehardware|wd1|ahhs_external": {
+  "jobs": 37,
+  "company": "acehardware"
+ },
+ "acehardware|wd1|aih_external": {
+  "jobs": 3,
+  "company": "acehardware"
+ },
+ "acehardware|wd1|arg_external": {
+  "jobs": 623,
+  "company": "acehardware"
+ },
+ "acehardware|wd1|ejdexternal": {
+  "jobs": 7,
+  "company": "acehardware"
+ },
+ "acehardware|wd1|external": {
+  "jobs": 140,
+  "company": "acehardware"
+ },
+ "acelero|wd1|acelerolearningcareers": {
+  "jobs": 61,
+  "company": "acelero"
+ },
+ "acelero|wd1|shineearlylearningcareers": {
+  "jobs": 23,
+  "company": "acelero"
+ },
+ "ace|wd5|careers": {
+  "jobs": 476,
+  "company": "ace"
+ },
+ "acg|wd1|Careers": {
+  "jobs": 176,
+  "company": "acg"
+ },
+ "acg|wd1|careers": {
+  "jobs": 176,
+  "company": "acg"
+ },
+ "acrisure|wd1|Acrisure": {
+  "jobs": 206,
+  "company": "acrisure"
+ },
+ "acronis|wd502|acronis_careers": {
+  "jobs": 45,
+  "company": "acronis"
+ },
+ "acrt|wd1|acrt_careers": {
+  "jobs": 42,
+  "company": "acrt"
+ },
+ "acrt|wd1|careerbuilder": {
+  "jobs": 5,
+  "company": "acrt"
+ },
+ "acrt|wd1|enviroscienceinc": {
+  "jobs": 8,
+  "company": "acrt"
  }
 }

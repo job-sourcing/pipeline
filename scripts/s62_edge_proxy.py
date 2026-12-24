@@ -48,14 +48,20 @@ export default async (request, context) => {
   if (!target || !/^https?:\\/\\//.test(target)) {
     return new Response("missing ?u=", { status: 400 });
   }
-  const token = request.headers.get("x-nf-token") || "";
+  const token = u.searchParams.get("t") ||
+                request.headers.get("x-nf-token") || "";
   const method = (u.searchParams.get("m") ||
                   (request.method === "POST" ? "POST" : "GET")).toUpperCase();
   let body;
   if (method === "POST" || method === "PUT" || method === "PATCH") {
     body = await request.text();
   }
-  const headers = { accept: "application/json, text/*" };
+  const headers = {
+    accept: "text/html,application/xhtml+xml,application/json,*/*",
+    "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+      + "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "accept-language": "en-US,en;q=0.9",
+  };
   if (token) headers.authorization = "Bearer " + token;
   if (body !== undefined) headers["content-type"] = "application/json";
   try {
@@ -131,19 +137,22 @@ def save_state(d: dict) -> None:
 
 def deploy(label: str, site_name: str) -> dict:
     tok = fleet_tok(label)
+    # Netlify subdomains are GLOBAL — suffix the account label
+    site_name = f"{site_name}-{label}"
     # 1) find-or-create the site
     st, sites = api(tok, "GET", "/sites?filter=all&per_page=100")
-    site = next((s for s in (sites or []) if s.get("name") == site_name), None) \
-        if isinstance(sites, list) else None
+    site = next((s for s in (sites or []) if s.get("name") == site_name),
+                None) if isinstance(sites, list) else None
     if site is None:
         st, site = api(tok, "POST", "/sites", {"name": site_name})
         if st not in (200, 201):
             return {"error": f"site create {st}: {str(site)[:160]}"}
     site_id = site["id"]
 
-    # 2) the draft deploy with the FULL file manifest (the CLI form —
-    #    required files are known up front, the deploy goes ready once all
-    #    shas are uploaded)
+    # 2) the digest deploy (NO draft flag — measured: draft deploys answer
+    #    422 'no records matched' on file PUT; the NON-draft API deploy
+    #    uploads fine, goes ready with NO build (build_id null), and costs
+    #    ZERO build minutes — the API-deploy class)
     files = {
         "index.html": INDEX,
         "netlify.toml": TOML,
@@ -153,33 +162,35 @@ def deploy(label: str, site_name: str) -> dict:
     shas = {p: hashlib.sha1(c.encode()).hexdigest()
             for p, c in files.items()}
     st, dep = api(tok, "POST", f"/sites/{site_id}/deploys",
-                  {"draft": True, "files": shas})
+                  {"files": shas})
     if st not in (200, 201):
-        return {"error": f"draft deploy {st}: {str(dep)[:200]}"}
+        return {"error": f"deploy create {st}: {str(dep)[:200]}"}
     dep_id = dep.get("id")
-    # 3) upload each file
+
+    # 3) PUT each file (the official form: PUT .../files/{path}?size=N)
     for path, content in files.items():
         q = urllib.parse.quote(path, safe="/")
-        st2, up = api(tok, "POST", f"/deploys/{dep_id}/files/{q}",
+        st2, up = api(tok, "PUT",
+                     f"/deploys/{dep_id}/files/{q}?size={len(content.encode())}",
                      raw=content.encode(),
                      ctype="application/octet-stream", timeout=120)
         if st2 not in (200, 201, 204):
             return {"error": f"upload {path} {st2}: {str(up)[:160]}"}
+
     # 4) poll to ready
     url = ""
     for _ in range(40):
         time.sleep(3)
         st3, d = api(tok, "GET", f"/deploys/{dep_id}")
         state = (d or {}).get("state")
-        if state in ("ready", "uploaded", "prepared", "processing"):
-            if state == "ready":
-                url = (d.get("ssl_url") or d.get("url") or
-                       f"https://{dep_id}--{site_name}.netlify.app")
-                break
+        if state == "ready":
+            url = (d.get("ssl_url") or d.get("url") or
+                   f"https://{site_name}.netlify.app")
+            break
         if state in ("error", "rejected"):
             return {"error": f"deploy state {state}: {str(d)[:200]}"}
     if not url:
-        url = f"https://{dep_id}--{site_name}.netlify.app"
+        url = f"https://{site_name}.netlify.app"
     rec = {"label": label, "site": site_name, "site_id": site_id,
            "deploy_id": dep_id, "url": url,
            "proxy": f"{url}/proxy",
