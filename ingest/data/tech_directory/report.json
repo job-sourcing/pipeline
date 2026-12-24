@@ -9328,6 +9328,255 @@
    "careers_final": "https://www.zetwerk.com/careers/",
    "custom_links": [],
    "status": "custom_unknown"
+  },
+  "GPClub": {
+   "name": "GPClub",
+   "homepage": "https://www.gpclub.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.gpclub.com/",
+    "https://jobs.gpclub.com/",
+    "https://www.gpclub.com/careers",
+    "https://gpclub.com/careers",
+    "https://www.gpclub.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Corgi": {
+   "name": "Corgi",
+   "homepage": "https://www.corgi.com",
+   "tier": 4,
+   "final_home": "https://corgi.com/",
+   "careers_candidates": [
+    "https://corgi.com/careers"
+   ],
+   "careers_url": "https://corgi.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://corgi.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "ETCP": {
+   "name": "ETCP",
+   "homepage": "https://www.etcp.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.etcp.com/",
+    "https://jobs.etcp.com/",
+    "https://www.etcp.com/careers",
+    "https://etcp.com/careers",
+    "https://www.etcp.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Konfio": {
+   "name": "Konfio",
+   "homepage": "https://www.konfio.com",
+   "tier": 4,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.konfio.com/",
+    "https://jobs.konfio.com/",
+    "https://www.konfio.com/careers",
+    "https://konfio.com/careers",
+    "https://www.konfio.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Kr Space": {
+   "name": "Kr Space",
+   "homepage": "https://www.krspace.com",
+   "tier": 4,
+   "final_home": "https://www.krspace.com",
+   "careers_candidates": [
+    "https://careers.krspace.com/",
+    "https://jobs.krspace.com/",
+    "https://www.krspace.com/careers",
+    "https://krspace.com/careers",
+    "https://www.krspace.com/en/careers"
+   ],
+   "careers_url": "https://www.krspace.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.krspace.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cart.com": {
+   "name": "Cart.com",
+   "homepage": "https://www.cartcom.com",
+   "tier": 4,
+   "final_home": "https://www.cartcom.com",
+   "careers_candidates": [
+    "https://careers.cartcom.com/",
+    "https://jobs.cartcom.com/",
+    "https://www.cartcom.com/careers",
+    "https://cartcom.com/careers",
+    "https://www.cartcom.com/en/careers"
+   ],
+   "careers_url": "https://www.cartcom.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.cartcom.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Incode": {
+   "name": "Incode",
+   "homepage": "https://www.incode.com",
+   "tier": 4,
+   "final_home": "https://www.incode.com",
+   "careers_candidates": [
+    "https://www.incode.com/careers/",
+    "https://www.incode.com/platform/trustgraph/"
+   ],
+   "careers_url": "https://www.incode.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.incode.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "incode"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "incode",
+     "status": "live",
+     "jobs": 20
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "incode",
+   "jobs": 20,
+   "status": "ats_live"
+  },
+  "ezCater": {
+   "name": "ezCater",
+   "homepage": "https://www.ezcater.com",
+   "tier": 4,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.ezcater.com/",
+    "https://jobs.ezcater.com/",
+    "https://www.ezcater.com/careers",
+    "https://ezcater.com/careers",
+    "https://www.ezcater.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Iwjw": {
+   "name": "Iwjw",
+   "homepage": "https://www.iwjw.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.iwjw.com/",
+    "https://jobs.iwjw.com/",
+    "https://www.iwjw.com/careers",
+    "https://iwjw.com/careers",
+    "https://www.iwjw.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Rec Room": {
+   "name": "Rec Room",
+   "homepage": "https://www.recroom.com",
+   "tier": 4,
+   "final_home": "https://www.recroom.com",
+   "careers_candidates": [
+    "https://careers.recroom.com/",
+    "https://jobs.recroom.com/",
+    "https://www.recroom.com/careers",
+    "https://recroom.com/careers",
+    "https://www.recroom.com/en/careers"
+   ],
+   "careers_url": "https://www.recroom.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.recroom.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Wabi": {
+   "name": "Wabi",
+   "homepage": "https://www.wabi.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.wabi.com/",
+    "https://jobs.wabi.com/",
+    "https://www.wabi.com/careers",
+    "https://wabi.com/careers",
+    "https://www.wabi.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Spiber": {
+   "name": "Spiber",
+   "homepage": "https://www.spiber.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.spiber.com/",
+    "https://jobs.spiber.com/",
+    "https://www.spiber.com/careers",
+    "https://spiber.com/careers",
+    "https://www.spiber.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Insider": {
+   "name": "Insider",
+   "homepage": "https://www.insider.com",
+   "tier": 4,
+   "final_home": "https://www.businessinsider.com/",
+   "careers_candidates": [
+    "https://www.businessinsider.com/careers",
+    "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12"
+   ],
+   "careers_url": "https://www.businessinsider.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.businessinsider.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Merama": {
+   "name": "Merama",
+   "homepage": "https://www.merama.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.merama.com/",
+    "https://jobs.merama.com/",
+    "https://www.merama.com/careers",
+    "https://merama.com/careers",
+    "https://www.merama.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "CarDekho": {
+   "name": "CarDekho",
+   "homepage": "https://www.cardekho.com",
+   "tier": 4,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.cardekho.com/",
+    "https://jobs.cardekho.com/",
+    "https://www.cardekho.com/careers",
+    "https://cardekho.com/careers",
+    "https://www.cardekho.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
   }
  },
  "_summary": {

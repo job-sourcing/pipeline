@@ -34,6 +34,9 @@ WD_URL = ("https://raw.githubusercontent.com/strbtwc/jsr-grinder/"
 SEED = REPO / "ingest/data/ats_seed/s57/workday_verified.json"
 # [S61] the wdx lane's hits (the CDX-resolved triples probed org-side)
 CDX_HITS = REPO / "ingest/data/ats_seed/cdx_pools/cdx_wd_hits.json"
+# [S62] the edge-proxy worker's hits (the 429-walled class resolved through
+# the Netlify CDN egress — the highest-yield workday lane)
+S62_HITS = REPO / "ingest/data/ats_seed/cdx_pools/s62_wd_hits.json"
 
 
 def main() -> int:
@@ -52,16 +55,18 @@ def main() -> int:
         except Exception as e:                                    # noqa: BLE001
             print(f"[wd-seed] grinder fetch failed: {e}")
         # [S61] the wdx lane rides the same seeder (the same hit shape)
-        if CDX_HITS.exists():
-            try:
-                cdx = json.loads(CDX_HITS.read_text())
-                have = {h.get("triple") for h in hits}
-                hits += [h for h in cdx
-                         if isinstance(h, dict) and h.get("triple")
-                         and h.get("triple") not in have]
-                print(f"[wd-seed] wdx hits merged: {len(cdx)}")
-            except Exception as e:                                 # noqa: BLE001
-                print(f"[wd-seed] wdx hits unreadable: {e}")
+        for hits_file in (CDX_HITS, S62_HITS):
+            if hits_file.exists():
+                try:
+                    extra = json.loads(hits_file.read_text())
+                    have = {h.get("triple") for h in hits}
+                    merged = [h for h in extra
+                              if isinstance(h, dict) and h.get("triple")
+                              and h.get("triple") not in have]
+                    hits += merged
+                    print(f"[wd-seed] {hits_file.name} merged: {len(merged)}")
+                except Exception as e:                             # noqa: BLE001
+                    print(f"[wd-seed] {hits_file.name} unreadable: {e}")
 
     if not isinstance(hits, list):
         print("[wd-seed] unreadable hits")
