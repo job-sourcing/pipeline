@@ -36,7 +36,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0            # the checkpoint reset needs a real tip
+          # fetch-depth 0 (the full history of a repo carrying a 13MB DB)
+          # took >10 min just to CHECK OUT (measured run #6) — the
+          # checkpoint only needs a real tip, which a depth-1 fetch gives
+          fetch-depth: 1
       - name: Advance the CDX page cursors
         env:
           CDX_BUDGET: 600
@@ -89,7 +92,7 @@ jobs:
           mkdir -p /tmp/hold && cp $POOLS/*.json $POOLS/*.txt /tmp/hold/ 2>/dev/null || true
           push_ok=0
           for i in 1 2 3; do
-            git fetch origin -q || true
+            git fetch origin main --depth=1 -q || git fetch origin -q || true
             git reset --hard origin/main -q
             mkdir -p $POOLS && cp /tmp/hold/*.json /tmp/hold/*.txt $POOLS/ 2>/dev/null || true
             git add $POOLS
