@@ -234,36 +234,37 @@ def _pages_hint(domain: str) -> int | None:
     return None
 
 
-def _page(domain: str, page: int) -> list[str]:
-    # pageSize=50 is the DEFAULT: one request returns a full zipnum-block
-    # page (up to ~150k collapsed rows) — measured: a pageSize=1 request
-    # costs the same tens of seconds for 1/50th of the rows, so the page
-    # count from showNumPages only matches the iteration at the default
+def _batch(domain: str, resume: str = "", limit: int = 20000) -> tuple[list[str], str]:
+    """→ (urls, next_resume_key). The resumeKey form, NOT page pagination:
+    `collapse=urlkey` is applied AFTER pagination, so a page-based query
+    yields mostly-collapsed (empty) pages (measured: a 150k-row page gave
+    2 slugs). The resumeKey walk collapses as it scans — the documented
+    way to enumerate unique URLs."""
     q = (f"{CDX}?url={urllib.parse.quote(domain)}&matchType=domain"
-         f"&output=json&fl=original&collapse=urlkey&page={page}")
-    st, body = _fetch(q, timeout=120)
+         f"&output=json&fl=original&collapse=urlkey&limit={limit}"
+         f"&showResumeKey=true")
+    if resume:
+        q += f"&resumeKey={urllib.parse.quote(resume, safe='')}"
+    st, body = _fetch(q, timeout=180)
     if st != 200:
         raise RuntimeError(f"cdx http {st}: {body[:80]!r}")
-    if len(body) > 90_000_000:
-        raise RuntimeError(f"cdx page too large ({len(body)} bytes)")
     try:
         rows = json.loads(body)
     except ValueError:
-        # the CDX server sometimes answers a plain-text error
-        raise RuntimeError(f"cdx non-json: {body[:80]!r}")
+        raise RuntimeError(f"cdx non-json: {body[:80]!r}")      # noqa: B904
     urls: list[str] = []
+    next_resume = ""
     for row in rows:
-        if isinstance(row, list) and row and isinstance(row[0], str):
-            urls.append(row[0])
-        elif isinstance(row, dict):
-            u = row.get("url") or row.get("original")
-            if isinstance(u, str):
-                urls.append(u)
-    # the CDX json form carries the `fl` column name as a header row
-    # (measured: a page yields ["original"] first) — drop it
-    while urls and urls[0] in ("original", "urlkey", "url"):
-        urls = urls[1:]
-    return urls
+        if not (isinstance(row, list) and row and isinstance(row[0], str)):
+            continue
+        val = row[0]
+        if val in ("original", "urlkey", "url"):
+            continue                        # the fl column header row
+        if val.startswith("http"):
+            urls.append(val)
+        else:
+            next_resume = val              # the trailing resume key
+    return urls, next_resume
 
 
 def _load_pool(path: Path) -> dict:
@@ -311,7 +312,6 @@ def main() -> int:
 
     # the per-query sampling cap: 600 pages × ~3,000 archived URL keys
     # ≈ 1.8M URLs per platform — far beyond what slug discovery needs
-    SAMPLE_CAP = 600
     for key, ats, domain, mode, _sfx in QUERIES:
         if a.only and key != a.only:
             continue
@@ -319,14 +319,14 @@ def main() -> int:
             done_all = False
             break
         q = queries.setdefault(key, {"done": False, "slugs": 0,
-                                     "pages_hint": None, "sampled": []})
+                                     "pages_hint": None, "resume": "",
+                                     "batches": 0})
         if q.get("done"):
             continue
         if q.get("pages_hint") is None:
             hint = _pages_hint(domain)
             if hint is None:
-                # the hint is an optimization, never a gate — sample a
-                # bounded range when it is unavailable
+                # the hint is an optimization, never a gate
                 hint = 400
                 q["hint_unknown"] = True
             q["pages_hint"] = hint
@@ -334,53 +334,24 @@ def main() -> int:
             if hint == 0:
                 q["done"] = True
                 continue
-        hint = int(q["pages_hint"])
-        sampled: list[int] = q.setdefault("sampled", [])
-        have_pages: set[int] = set(sampled)
         pool_path = POOLS / f"cdx_{key}.json"
         pool = _load_pool(pool_path)
         have: set[str] = set(pool.get(ats, []))
-        pages = 0
-        empty_streak = 0
-        while pages < a.max_pages and time.time() - t0 <= budget:
-            if len(sampled) >= min(hint, SAMPLE_CAP):
-                q["done"] = True
-                break
-            # RANDOM page sampling: the urlkey index is alphabetically
-            # sorted, so a sequential cursor only ever covers one slice of
-            # it — sampling spreads the coverage across the whole index
-            page = random.randrange(hint)
-            tries = 0
-            while page in have_pages and tries < 8:
-                page = random.randrange(hint)
-                tries += 1
-            if page in have_pages:
-                q["done"] = True      # the sampled set is dense — done
-                break
+        batches = 0
+        while batches < a.max_pages and time.time() - t0 <= budget:
             try:
-                urls = _page(domain, page)
+                urls, nxt = _batch(domain, q.get("resume", ""))
             except RuntimeError as e:
-                print(f"[cdx] {key} page {page}: {e} — resting", flush=True)
+                print(f"[cdx] {key} batch: {e} — resting", flush=True)
                 break
-            pages += 1
+            batches += 1
             pages_done += 1
-            if pages == 1:
-                print(f"[cdx] {key} page {page}: {len(urls)} rows "
-                      f"head={urls[:2]}", flush=True)
-            sampled.append(page)
-            have_pages.add(page)
-            if not a.dry_run:
-                state["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ",
-                                                time.gmtime())
-                _atomic_write(STATE, state)
+            if batches == 1:
+                print(f"[cdx] {key}: {len(urls)} rows head={urls[:2]} "
+                      f"resume={'yes' if nxt else 'END'}", flush=True)
             if not urls:
-                empty_streak += 1
-                if empty_streak >= 3:
-                    q["done"] = True
-                    print(f"[cdx] {key}: empty x3 — done", flush=True)
-                    break
-                continue
-            empty_streak = 0
+                q["done"] = True          # the index is exhausted
+                break
             before = len(have)
             for u in urls:
                 for item in extract(key, mode, u):
@@ -402,14 +373,23 @@ def main() -> int:
                         have.add(val)
             if len(have) > before:
                 q["slugs"] = len(have)
-                # commit the pool incrementally (a crash loses ≤ page)
+                # commit the pool incrementally (a crash loses ≤ batch)
                 pool[ats] = sorted(have)
                 if not a.dry_run:
                     _atomic_write(pool_path, pool)
+            q["resume"] = nxt
+            q["batches"] = int(q.get("batches", 0)) + 1
+            if not nxt:
+                q["done"] = True          # no further resume key
+                break
+            if not a.dry_run:
+                state["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ",
+                                                time.gmtime())
+                _atomic_write(STATE, state)
         if not q.get("done"):
             done_all = False
         q["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-        print(f"[cdx] {key}: sampled={len(sampled)}/{min(hint, SAMPLE_CAP)} "
+        print(f"[cdx] {key}: batches={q.get('batches')} "
               f"slugs={q.get('slugs')} done={q.get('done')} "
               f"(+{len(_PAIRS_NEW)} pairs, +{len(_TRIPLES_NEW)} triples "
               f"this run)", flush=True)
