@@ -11187,6 +11187,134 @@
    "slug": "vagaro",
    "jobs": 9,
    "status": "ats_live"
+  },
+  "VerSe Innovation": {
+   "name": "VerSe Innovation",
+   "homepage": "https://www.verseinnovation.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.verseinnovation.com/",
+    "https://jobs.verseinnovation.com/",
+    "https://www.verseinnovation.com/careers",
+    "https://verseinnovation.com/careers",
+    "https://www.verseinnovation.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Visier": {
+   "name": "Visier",
+   "homepage": "https://www.visier.com",
+   "tier": 4,
+   "final_home": "https://www.visier.com",
+   "careers_candidates": [
+    "https://www.visier.com/company/careers/",
+    "https://www.visier.com/workforce-ai/"
+   ],
+   "careers_url": "https://www.visier.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.visier.com/company/careers/",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "visier"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "visier",
+     "status": "live",
+     "jobs": 1
+    }
+   ],
+   "seeded_new": true,
+   "ats": "ashby",
+   "slug": "visier",
+   "jobs": 1,
+   "status": "ats_live"
+  },
+  "volocopter": {
+   "name": "volocopter",
+   "homepage": "https://www.volocopter.com",
+   "tier": 4,
+   "final_home": "https://www.volocopter.com/en",
+   "careers_candidates": [
+    "https://www.volocopter.com/en/career"
+   ],
+   "careers_url": "https://www.volocopter.com/en/career",
+   "careers_http": 200,
+   "careers_final": "https://www.volocopter.com/en/career",
+   "custom_links": [
+    {
+     "title": "here",
+     "url": "https://volocopter.careers.hibob.com/jobs/382d66f4-42c2-4363-b319-1b17652e1707"
+    }
+   ],
+   "status": "custom"
+  },
+  "Vox Media": {
+   "name": "Vox Media",
+   "homepage": "https://www.voxmedia.com",
+   "tier": 4,
+   "final_home": "https://www.voxmedia.com",
+   "careers_candidates": [
+    "https://www.voxmedia.com/jobs/",
+    "https://podcasts.voxmedia.com/"
+   ],
+   "careers_url": "https://www.voxmedia.com/jobs/",
+   "careers_http": 200,
+   "careers_final": "https://www.voxmedia.com/jobs/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "voxmedia"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "voxmedia",
+     "status": "live",
+     "jobs": 23
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "voxmedia",
+   "jobs": 23,
+   "status": "ats_live"
+  },
+  "Wacai.com": {
+   "name": "Wacai.com",
+   "homepage": "https://www.wacaicom.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.wacaicom.com/",
+    "https://jobs.wacaicom.com/",
+    "https://www.wacaicom.com/careers",
+    "https://wacaicom.com/careers",
+    "https://www.wacaicom.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "WeLab": {
+   "name": "WeLab",
+   "homepage": "https://www.welab.com",
+   "tier": 4,
+   "final_home": "https://www.welab.com",
+   "careers_candidates": [
+    "https://careers.welab.com/",
+    "https://jobs.welab.com/",
+    "https://www.welab.com/careers",
+    "https://welab.com/careers",
+    "https://www.welab.com/en/careers"
+   ],
+   "careers_url": "https://careers.welab.com/",
+   "careers_http": 0,
+   "status": "careers_error"
   }
  },
  "_summary": {
