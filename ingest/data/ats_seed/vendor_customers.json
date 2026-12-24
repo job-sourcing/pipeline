@@ -16,7 +16,7 @@
    "sambatv",
    "voro"
   ],
-  "seconds": 4.9
+  "seconds": 16.9
  },
  "ashby": {
   "names": 226,
@@ -67,7 +67,7 @@
    "xero",
    "zapier"
   ],
-  "seconds": 26.8
+  "seconds": 26.6
  },
  "teamtailor": {
   "names": 164,
@@ -141,13 +141,13 @@
    "worldpackers",
    "wwf"
   ],
-  "seconds": 36.3
+  "seconds": 35.9
  },
  "smartrecruiters": {
   "names": 28,
   "candidates": 36,
   "live": 36,
-  "new_live": 26,
+  "new_live": 25,
   "errors": 0,
   "live_slugs": [
    "asbury",
@@ -187,7 +187,7 @@
    "sanacustomerstory",
    "tipico"
   ],
-  "seconds": 2.8
+  "seconds": 2.5
  },
  "greenhouse": {
   "names": 6,
@@ -196,13 +196,13 @@
   "new_live": 0,
   "errors": 0,
   "live_slugs": [],
-  "seconds": 0.6
+  "seconds": 0.7
  },
  "recruitee": {
   "names": 31,
   "candidates": 48,
   "live": 48,
-  "new_live": 39,
+  "new_live": 38,
   "errors": 0,
   "live_slugs": [
    "betty",
@@ -254,7 +254,7 @@
    "woonzorg",
    "woonzorgflevoland"
   ],
-  "seconds": 37.6
+  "seconds": 38.7
  },
  "bamboohr": {
   "names": 24,
@@ -275,7 +275,7 @@
    "stance",
    "youngliving"
   ],
-  "seconds": 6.9
+  "seconds": 6.4
  },
  "jazzhr": {
   "names": 3,
@@ -289,7 +289,7 @@
    "g2leaderatssmallbusinesswinter2027",
    "g2momentumleaderapplicanttrackingsystemswinter2027"
   ],
-  "seconds": 2.1
+  "seconds": 1.7
  },
  "pinpoint": {
   "names": 1,
@@ -298,7 +298,7 @@
   "new_live": 0,
   "errors": 0,
   "live_slugs": [],
-  "seconds": 2.1
+  "seconds": 1.9
  },
  "workable": {
   "names": 33,

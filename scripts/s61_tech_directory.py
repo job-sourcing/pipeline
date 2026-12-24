@@ -611,7 +611,8 @@ def fetch_company(rec: dict) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["resolve", "fetch", "run", "report"])
+    ap.add_argument("cmd", choices=["resolve", "fetch", "run", "seed",
+                                    "report"])
     ap.add_argument("--budget", type=int, default=600)
     ap.add_argument("--tier", type=int, default=0,
                     help="only this tier (0 = all, tier order)")
@@ -629,6 +630,43 @@ def main() -> int:
         companies = companies[:a.limit]
 
     probes = _probes()
+    if a.cmd == "seed":
+        # re-apply the recorded probe evidence to the CURRENT DB — the
+        # drain's checkpoint is a single-writer overwrite, so a session's
+        # seedings must be re-applied after every drain checkpoint (the
+        # S61 lesson: 155k rows / 59,511 live reverted to 119k / 60,829
+        # when the drain's checkpoint landed on top of the session's DB)
+        import build_ats_directory as batd                            # noqa: PLC0415
+        conn = batd._connect()
+        now = batd._now()
+        n_new = n_res = 0
+        try:
+            for rec in json.loads(REPORT.read_text()).get("companies", {}).values():
+                if rec.get("status") != "ats_live" or not rec.get("ats"):
+                    continue
+                ats, slug = rec["ats"], rec["slug"]
+                jobs = int(rec.get("jobs") or 0)
+                row = conn.execute(
+                    "SELECT status FROM directory WHERE ats=? AND slug=?",
+                    (ats, slug)).fetchone()
+                if row is None:
+                    conn.execute(
+                        "INSERT OR IGNORE INTO directory (ats, slug, "
+                        "company, job_count, status, last_probed_at) "
+                        "VALUES (?,?,?,?,?,?)",
+                        (ats, slug, rec.get("name", ""), jobs, "live", now))
+                    n_new += 1
+                elif row[0] in ("dead", "error", "pending"):
+                    conn.execute(
+                        "UPDATE directory SET status='live', job_count=?, "
+                        "attempts=0, last_probed_at=? WHERE ats=? AND slug=?",
+                        (jobs, now, ats, slug))
+                    n_res += 1
+            conn.commit()
+        finally:
+            conn.close()
+        print(f"[tech] seed: new_live={n_new} resurrected={n_res}")
+        return 0
     st = _load_state()
     rep = _load_report()
     report: dict = rep.setdefault("companies", {})
