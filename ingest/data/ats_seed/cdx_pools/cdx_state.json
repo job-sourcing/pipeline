@@ -1,0 +1,120 @@
+{
+ "queries": {
+  "lever": {
+   "done": false,
+   "slugs": 2,
+   "pages_hint": 419,
+   "sampled": [
+    389
+   ],
+   "updated": "2026-12-24T01:34:22Z"
+  },
+  "ashby": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:35:09Z"
+  },
+  "smartrecruiters": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:35:58Z"
+  },
+  "greenhouse_boards": {
+   "done": false,
+   "slugs": 7,
+   "pages_hint": 400,
+   "sampled": [
+    133
+   ],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:36:44Z"
+  },
+  "greenhouse_jobboards": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:36:55Z"
+  },
+  "greenhouse_eu": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:37:44Z"
+  },
+  "workstream": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 29,
+   "sampled": [],
+   "updated": "2026-12-24T01:38:14Z"
+  },
+  "mokahr": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:39:02Z"
+  },
+  "rippling": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:39:50Z"
+  },
+  "ultipro": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 133,
+   "sampled": [],
+   "updated": "2026-12-24T01:40:21Z"
+  },
+  "greenhouse_hosts": {
+   "done": false,
+   "slugs": 1,
+   "pages_hint": 691,
+   "sampled": [
+    336
+   ],
+   "updated": "2026-12-24T01:41:11Z"
+  },
+  "personio": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:41:40Z"
+  },
+  "teamtailor": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:42:28Z"
+  },
+  "recruitee": {
+   "done": false,
+   "slugs": 0,
+   "pages_hint": 400,
+   "sampled": [],
+   "hint_unknown": true,
+   "updated": "2026-12-24T01:44:47Z"
+  }
+ },
+ "updated": "2026-12-24T01:44:47Z",
+ "rounds": 1
+}
