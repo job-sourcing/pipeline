@@ -213,11 +213,24 @@ def _fetch(url: str, timeout: int = 90) -> tuple[int, str]:
 
 
 def _pages_hint(domain: str) -> int | None:
+    """→ the page count, or None when unavailable.
+
+    Measured response form (the runner, 2026-12-24): `[["numpages"],
+    ["419"]]` — a JSON array, NOT a bare integer (the sandbox could not
+    measure this: web.archive.org is egress-refused).
+    """
     st, body = _fetch(f"{CDX}?url={urllib.parse.quote(domain)}"
                       "&matchType=domain&output=json&showNumPages=true",
                       timeout=120)
-    if st == 200 and body.strip().isdigit():
-        return int(body.strip())
+    if st != 200:
+        return None
+    try:
+        rows = json.loads(body)
+        if isinstance(rows, list) and len(rows) >= 2 and rows[1] \
+                and str(rows[1][0]).isdigit():
+            return int(rows[1][0])
+    except ValueError:
+        pass
     return None
 
 
@@ -286,49 +299,84 @@ def main() -> int:
     pages_done = 0
     done_all = True
 
+    # the per-query sampling cap: 600 pages × ~3,000 archived URL keys
+    # ≈ 1.8M URLs per platform — far beyond what slug discovery needs
+    SAMPLE_CAP = 600
     for key, ats, domain, mode, _sfx in QUERIES:
         if a.only and key != a.only:
             continue
         if time.time() - t0 > budget:
             done_all = False
             break
-        q = queries.setdefault(key, {"page": 0, "done": False,
-                                     "slugs": 0, "pages_hint": None})
+        q = queries.setdefault(key, {"done": False, "slugs": 0,
+                                     "pages_hint": None, "sampled": []})
         if q.get("done"):
             continue
         if q.get("pages_hint") is None:
             hint = _pages_hint(domain)
+            if hint is None:
+                # the hint is an optimization, never a gate — sample a
+                # bounded range when it is unavailable
+                hint = 400
+                q["hint_unknown"] = True
             q["pages_hint"] = hint
             print(f"[cdx] {key}: pages_hint={hint}", flush=True)
             if hint == 0:
                 q["done"] = True
                 continue
+        hint = int(q["pages_hint"])
+        sampled: list[int] = q.setdefault("sampled", [])
+        have_pages: set[int] = set(sampled)
         pool_path = POOLS / f"cdx_{key}.json"
         pool = _load_pool(pool_path)
         have: set[str] = set(pool.get(ats, []))
-        empty_streak = 0
         pages = 0
+        empty_streak = 0
         while pages < a.max_pages and time.time() - t0 <= budget:
+            if len(sampled) >= min(hint, SAMPLE_CAP):
+                q["done"] = True
+                break
+            # RANDOM page sampling: the urlkey index is alphabetically
+            # sorted, so a sequential cursor only ever covers one slice of
+            # it — sampling spreads the coverage across the whole index
+            page = random.randrange(hint)
+            tries = 0
+            while page in have_pages and tries < 8:
+                page = random.randrange(hint)
+                tries += 1
+            if page in have_pages:
+                q["done"] = True      # the sampled set is dense — done
+                break
             try:
-                urls = _page(domain, q["page"])
+                urls = _page(domain, page)
             except RuntimeError as e:
-                print(f"[cdx] {key} page {q['page']}: {e} — resting", flush=True)
+                print(f"[cdx] {key} page {page}: {e} — resting", flush=True)
                 break
             pages += 1
             pages_done += 1
+            sampled.append(page)
+            have_pages.add(page)
+            if not a.dry_run:
+                state["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ",
+                                                time.gmtime())
+                _atomic_write(STATE, state)
             if not urls:
                 empty_streak += 1
                 if empty_streak >= 3:
                     q["done"] = True
-                    print(f"[cdx] {key}: page {q['page']} empty x3 — done",
-                          flush=True)
+                    print(f"[cdx] {key}: empty x3 — done", flush=True)
                     break
-                q["page"] += 1
                 continue
             empty_streak = 0
             before = len(have)
             for u in urls:
-                for kind, val in extract(key, mode, u):
+                for item in extract(key, mode, u):
+                    # the workday branch yields (kind, value); the path/host
+                    # branches yield bare slugs — normalize here
+                    if isinstance(item, tuple):
+                        kind, val = item
+                    else:
+                        kind, val = "slug", item
                     if kind == "triple":
                         if val not in _TRIPLES:
                             _TRIPLES.add(val)
@@ -341,21 +389,17 @@ def main() -> int:
                         have.add(val)
             if len(have) > before:
                 q["slugs"] = len(have)
-                q["page"] += 1
                 # commit the pool incrementally (a crash loses ≤ page)
                 pool[ats] = sorted(have)
                 if not a.dry_run:
                     _atomic_write(pool_path, pool)
-            else:
-                q["page"] += 1
-        if pages >= a.max_pages and not q.get("done"):
-            done_all = False
         if not q.get("done"):
             done_all = False
         q["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-        print(f"[cdx] {key}: page={q['page']} slugs={q.get('slugs')} "
-              f"done={q.get('done')} (+{len(_PAIRS_NEW)} pairs, "
-              f"+{len(_TRIPLES_NEW)} triples this run)", flush=True)
+        print(f"[cdx] {key}: sampled={len(sampled)}/{min(hint, SAMPLE_CAP)} "
+              f"slugs={q.get('slugs')} done={q.get('done')} "
+              f"(+{len(_PAIRS_NEW)} pairs, +{len(_TRIPLES_NEW)} triples "
+              f"this run)", flush=True)
         if time.time() - t0 > budget:
             done_all = False
             break
