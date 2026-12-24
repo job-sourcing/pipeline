@@ -235,11 +235,17 @@ def _pages_hint(domain: str) -> int | None:
 
 
 def _page(domain: str, page: int) -> list[str]:
+    # pageSize=50 is the DEFAULT: one request returns a full zipnum-block
+    # page (up to ~150k collapsed rows) — measured: a pageSize=1 request
+    # costs the same tens of seconds for 1/50th of the rows, so the page
+    # count from showNumPages only matches the iteration at the default
     q = (f"{CDX}?url={urllib.parse.quote(domain)}&matchType=domain"
-         f"&output=json&fl=original&collapse=urlkey&pageSize=1&page={page}")
+         f"&output=json&fl=original&collapse=urlkey&page={page}")
     st, body = _fetch(q, timeout=120)
     if st != 200:
         raise RuntimeError(f"cdx http {st}: {body[:80]!r}")
+    if len(body) > 90_000_000:
+        raise RuntimeError(f"cdx page too large ({len(body)} bytes)")
     try:
         rows = json.loads(body)
     except ValueError:
