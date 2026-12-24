@@ -1810,5 +1810,29 @@
  {
   "triple": "awg|wd3|a1",
   "jobs": 25
+ },
+ {
+  "triple": "awg|wd3|broadbean_external",
+  "jobs": 135
+ },
+ {
+  "triple": "awg|wd3|spa",
+  "jobs": 9
+ },
+ {
+  "triple": "axalta|wd1|Axalta",
+  "jobs": 160
+ },
+ {
+  "triple": "axalta|wd1|axalta",
+  "jobs": 160
+ },
+ {
+  "triple": "axcelis|wd1|Axcelis",
+  "jobs": 145
+ },
+ {
+  "triple": "axcelis|wd1|axcelis",
+  "jobs": 145
  }
 ]
