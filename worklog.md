@@ -5226,3 +5226,64 @@ idempotent retry with clean resyncs — the org is now busy with chain-grind's
 (greenhouse 1,436 live — all already classified by the drain, so the DB
 moved by +1); the s58 diagnostic/secret-diag/chain-diag workflows added as
 reusable measurement instruments.
+
+## S60 — the starvation audit + the no-probe-dead hazard + the residence recurrence (2026-12-24)
+
+**Charter (user):** check the latest on the runner; close the remaining
+gaps; keep pushing slug discovery beyond the current index.
+
+**The runner audit (the headline finding):** chain-grind fired only 3 runs
+in 16h despite the */20 cron — **GitHub throttles high-frequency crons on
+busy repos** (slug-harvest's */2h was starved the same way: 3 runs/17h).
+The cron is DEMOTED to a dead-man switch; the engine is now the drain
+pattern — every run dispatches its own next leg (GITHUB_TOKEN +
+`actions: write`), with a daily cap as runaway insurance. chain-grind v2
+(also 19-min grind chunks: 184 employers/leg vs 80 before), slug-harvest
+v2 (the back-catalogue lands in ~2 days instead of 10 weeks), both
+verified self-chaining live.
+
+**The no-probe-dead hazard (the DB integrity find):** run_batch's
+no-contract branch had been marking claimed rows of unregistered ATS
+'dead' with ZERO probe evidence — the Dec 21-23 drain legs
+dead-classified ~2,800 boards (personio 2,027 / teamtailor 581 /
+pinpoint 73 / taleo 83 / jobvite 26). The refresh arm would eventually
+have flipped the LIVE rows of no-contract platforms too (30-day aging).
+Fixed: the s57 contracts merged into the runtime registry (22 platforms
+probed genuinely); every claim SQL + the drain's five-term predicate is
+probe-support-filtered (no evidence, no claim); the safety net labels
+'noprobe' not 'dead'; the damage repaired (2,687 requeued pending); the
+7 landed CC-pools' missing slugs seeded (10,219 fresh pending, RA16
+skips enforced at seed time); the drain's relic 8-leg cap raised to 16.
+e2e drift audit: 0.0%.
+
+**The mirror's 4-defect stack (all found by reading the ACTUAL git
+rejection, not the script's assumption):** (1) the org push was rejected
+as a GitHub-App-class credential — root cause: actions/checkout embeds
+GITHUB_TOKEN as http.extraheader in the workspace config and that
+credential WINS over GIT_ASKPASS; the org push had silently ridden the
+Actions App token, which cannot push workflow files (the rejection only
+bites once the archive's workflows differ from the org's — the S59
+residence repair made them differ). Fix: unset the embedded header so
+the askpass PAT serves the org push. (2) The heartbeat push lost its
+credential to that unset — the askpass serves it explicitly now. (3)
+GH_SHIP_PAT re-set to the workflow-scoped classic PAT. (4) The FAIL
+message now points at the real git rejection (the S59 "FF race" diagnosis
+was a misread of this permission class).
+
+**The residence rule's 4th recurrence (my own, live):** the repaired
+mirror then ran a forward rsync that silently REVERTED the whole S60 code
+set org-side mid-round (chain-grind v2, slug-harvest v2, the drain/builder
+repairs, the s60 scripts) — the DB and CC pools survived (their back-syncs
+carried them), code did not. Recovered from git history + made the entire
+S60 set ARCHIVE-RESIDENT (12 files pushed to the private archive) + the
+redaction drift aligned (8 signup files) + a NEW code-residence tripwire:
+the mirror now FAILS LOUDLY, naming every org-side code file that differs
+from the archive, instead of silently reverting live work. Mirror #30:
+the first green round after 7 consecutive failures.
+
+**The state:** DB 119,101 rows / 57,835 live / 12,906 pending (the drain
+chewing with real contracts); grinder cursor 3690, hits 502, wd resolver
+5 live triples; 11 CC pools landed (slug-harvest self-chaining); org at
+the mirror heartbeat commit; the engines: chain-grind self-chaining,
+slug-harvest self-chaining, mirror green, drain mid-leg on the pending
+queue.

@@ -2790,3 +2790,57 @@ not rows).
 the lever verification (4,749 slugs) is rate-wall-slow — let the drain
 classify instead; the January Netlify build-quota rollover re-lights the
 metered chain as the second pool.
+
+## Round S60 — the starvation audit + the no-probe-dead hazard + the residence recurrence (2026-12-24)
+
+**Charter (user):** check the latest on the runner; close the remaining
+gaps; keep pushing slug discovery beyond the current index.
+
+**The runner law (measured, decisive):** GitHub throttles high-frequency
+cron schedules on busy repos — chain-grind's */20 fired 3 runs in 16h;
+slug-harvest's */2h fired 3 in 17h (while the hourly lanes all ran). The
+cron is a dead-man switch; the ENGINE is the drain pattern: every run
+dispatches its own next leg via GITHUB_TOKEN (workflow_dispatch API,
+actions: write permission, daily cap as insurance). Both lanes converted
+(chain-grind v2 with 19-min grind chunks = 184 employers/leg; slug-harvest
+v2 = the 77 remaining older collections land in ~2 days instead of 10
+weeks), both verified self-chaining live.
+
+**The no-probe-dead hazard (closed):** the drain's no-contract branch was
+dead-classifying claimed rows of unregistered ATS with ZERO evidence
+(~2,800 boards damaged Dec 21-23: personio 2,027, teamtailor 581, pinpoint
+73, taleo 83, jobvite 26); the refresh arm would have eventually flipped
+LIVE rows of no-contract platforms (30-day aging). The S60 repair: the s57
+probe contracts merged into the runtime registry (22 platforms); every
+claim SQL + the five-term predicate probe-support-filtered; 'noprobe' as
+the honest no-evidence label; the damage requeued (2,687 pending); 10,219
+CC-pool slugs seeded pending; the drain's relic 8-leg cap raised to 16.
+The pending queue (12,906) now drains with REAL probes behind it.
+
+**The mirror repair (4 defects, the headline being the extraheader law):**
+actions/checkout embeds the workflow's GITHUB_TOKEN as
+http.<url>.extraheader in the workspace repo config, and that credential
+WINS over GIT_ASKPASS for github.com — the mirror's org push silently rode
+the Actions GitHub App token (contents:write), which cannot push workflow
+files. The rejection only appears once the archive's workflows differ from
+the org's (the S59 residence repair made them differ) — and the script's
+FAIL message mislabeled it as the FF race. Fixed: extraheader unset (the
+askpass PAT serves the org push), the heartbeat push gets the askpass env
+explicitly, GH_SHIP_PAT re-set to the workflow-scoped classic PAT, the FAIL
+message honest. Mirror #30 = the first green round after 7 failures.
+
+**The residence rule's 4th recurrence (and its teeth):** the repaired
+mirror's forward rsync then silently REVERTED the S60 code set org-side
+mid-round (code is not in any back-sync set; the DB and pools are). All of
+it recovered from git history, made ARCHIVE-RESIDENT (12 files), the S55-era
+redaction drift aligned (8 signup files), and a NEW code-residence tripwire
+added: the mirror FAILS LOUDLY naming every org-side code file that differs
+from the archive — silent reverts are now impossible.
+
+**The S60 open queue:** the drain chews the 12,906-pending queue (16
+legs/day now — the live-count trajectory is the metric); the grinder's
+cursor 3690/59,649 at ~184/leg (≈5 days to the queue end); the wd pair
+pool (8,325 pairs) is the slow lane — the Netlify build-quota rollover
+(Jan 1) re-lights the regional chains as the second compute pool; the
+pools keep landing (slug-harvest) — a session-side verify+seed pass per
+round; the January rollover re-arms the Netlify draft/build experiments.
