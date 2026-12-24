@@ -1449,3 +1449,30 @@ board-watch gea_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client 
 board-watch gea_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (46 legs) — escalating to failed: the source has been walled for 46 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
 (2026-12-24T14:31:21)
 
+board-watch gea_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GE+Appliances&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-24T17:31:24)
+
+GE Appliances board-watch 2026-12-24: +14 new, -0 gone (20 active [gea_us_fulltime])
+NEW Appliance Service Technician (Dallas,TX) | USA, Dallas, TX | 2026-12-23 | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Dallas-TX/Appliance-Service-Technician--Dallas-TX-_REQ-27635
+NEW STAY Program STUDENTS Monogram Refrigeration, LLC General Factory Operator | USA, Selmer, TN | Posted Yesterday | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Selmer-TN/STAY-Program-STUDENTS-Monogram-Refrigeration--LLC-General-Factory-Operator_REQ-27634
+NEW Advanced Manufacturing Engineer - Simulation | USA, Louisville, KY | Posted 2 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Advanced-Manufacturing-Engineer---Simulation_REQ-27620
+NEW Appliance Service Technician (Richmond, VA) | USA, Richmond, VA | Posted 3 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Richmond-VA/Appliance-Service-Technician--Richmond--VA-_REQ-27627
+NEW Appliance Service Technician (Oklahoma City, OK) | USA, Oklahoma City, OK | Posted 3 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Oklahoma-City-OK/Appliance-Service-Technician--Oklahoma-City--OK-_REQ-27626
+NEW Principal Tooling Engineer | USA, Louisville, KY | Posted 3 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Senior-Advanced-Manufacturing-Engineer_REQ-27619
+NEW Director of Materials | USA, Louisville, KY | Posted 3 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Director-of-Materials_REQ-27618
+NEW Wire EDM Technician, Metal Stamping | USA, LaFayette, GA | 2026-12-18 | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-LaFayette-GA/Wire-EDM-Technician--Metal-Stamping_REQ-27613-1
+NEW Digital Consumer Experience Advocate (Work from Home - Must Reside in the Louisville, KY Area | USA, Louisville, KY | Posted 6 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Digital-Consumer-Experience-Advocate--Work-from-Home---Must-Reside-in-the-Louisville--KY-Area_REQ-27610-1
+NEW Appliance Service Technician (East Portland/Gresham, OR) | USA, Portland, OR | Posted 7 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Portland-OR/Appliance-Service-Technician--East-Portland-Gresham--OR-_REQ-27602
+NEW Appliance Service Technician (Salt Lake City, UT) | USA, Salt Lake City, UT | Posted 7 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Salt-Lake-City-UT/Appliance-Service-Technician--Salt-Lake-City--UT-_REQ-27601
+NEW Advanced Quality Engineer | USA, Louisville, KY | Posted 7 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Advanced-Quality-Engineer_REQ-27598-1
+NEW Automation & Controls Technician - 2nd Shift | USA, Camden, SC | Posted 7 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Camden-SC/Automation---Controls-Technician---2nd-Shift_REQ-27599
+NEW Senior Commodity Buyer, Chemical and Plastic Resin | USA, Louisville, KY | Posted 7 Days Ago | https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Senior-Commodity-Buyer--Chemical-and-Plastic-Resin_REQ-27311-1
+REPOSTED (6)
+REPOSTED Manufacturing Assembly Operator-Lafayette, GA (label reset 25d→2d)
+REPOSTED Senior Manufacturing Quality Engineer - Plastics (label reset 4d→3d)
+REPOSTED Advanced Quality Engineer- Cooking (label reset 19d→3d)
+REPOSTED Manager, Manufacturing Operations – 2nd Shift (label reset 2d→3d)
+REPOSTED Senior Business Systems Analyst- EPM Cloud (label reset 19d→7d)
+REPOSTED EHS NPI and Change Management Leader, GE Appliances (label reset 3d→8d)
+(2026-12-24T17:31:24)
+

@@ -335,3 +335,6 @@ REPOSTED (1)
 REPOSTED Product Sales Specialist - Magnetic Resonance (MR), Northeast Region (label reset 1d→0d, startDate +82d)
 (2026-12-22T14:45:43)
 
+board-watch unitedimaging_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ConnectTimeout: HTTPSConnectionPool(host='recruiting.paylocity.com', port=443): Max retries exceeded with url: /recruiting/jobs/All/d527ad39-680d-45fa-9178-38a81898aec2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruiting.paylocity.com', port=443) at 0x7fc504c7d820>, 'Connection to recruiting.paylocity.com timed out. (connect timeout=15)'))) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-24T17:32:31)
+
