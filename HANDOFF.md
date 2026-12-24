@@ -17,9 +17,10 @@
 > **State one-liner (2026-12-24, S61 close):** FIVE self-retriggering
 > engines — chain-grind (cursor 4700/59,649, ~184 employers/leg), slug-
 > harvest (the older CC collections, ~2.5 min each), ats-drain (16 legs/day
-> on a **42,092-pending** queue), **cdx-harvest (the Wayback archive-union
-> front + the wdx triple lane)**, mirror-ship. DB **155,073 rows /
-> 59,511 live / 42,092 pending**. THREE new discovery fronts this round:
+> on the pending queue), **cdx-harvest (the Wayback archive-union front +
+> the wdx triple lane)**, mirror-ship. DB **157,271 rows / 61,004 live /
+> 38,614 pending** (after re-applying the session's seedings on the drain's
+> checkpoint base — see the single-writer law, §3.6). THREE new discovery fronts this round:
 > the vendor customer-list front (+118 live), the CDX lane (first pools
 > landed), and the NEW TRACK — **the tech-company directory** (210 curated
 > employers → 70 ats_live, 34 job feeds / 2,701 listings, 74-company
@@ -42,10 +43,15 @@
 (b) **The pending queue (42,092)** — the drain converts at 16 legs/day;
     seeding now outpaces conversion (7k+ pending per pool wave). Measure
     the live-count trajectory, then decide the leg cap (16→24?).
-(c) **Harvest + seed each round:** `python3 scripts/s58_harvest_grinder.py
-    --hits <grind-branch hits.jsonl>` + `python3 scripts/s60_seed_wd_hits.py
-    --hits <wd_hits.jsonl>` + `python3 scripts/s60_seed_pools.py` (it now
-    reads the CDX pools too) — then commit the DB (WAL-checkpoint first).
+(c) **Harvest + seed each round — AND after every drain checkpoint:**
+    `python3 scripts/s60_seed_pools.py` (reads CC + CDX pools) +
+    `python3 scripts/s58_harvest_grinder.py --hits <hits.jsonl>` +
+    `python3 scripts/s60_seed_wd_hits.py --hits <wd_hits.jsonl>` +
+    `python3 scripts/s61_tech_directory.py seed` — then commit the DB
+    (WAL-checkpoint first). THE SINGLE-WRITER LAW (§3.6): the drain's
+    checkpoint commits ITS checkout-time DB over origin, so any session-side
+    DB commit after that checkout is silently reverted — the seeders are
+    idempotent, so re-running them after each checkpoint is the repair.
 (d) **The tech directory** — `python3 scripts/s61_tech_directory.py run
     --budget 600` continues the resolve/fetch pass (resumable via
     `ingest/data/tech_directory/state.json`); the 74-company custom-adapter
@@ -118,7 +124,15 @@ git push gitlab gl-s61:main        # retry on WAF 403 (~1/3 block rate)
    emits JOB PATH SEGMENTS only (the loose forms matched `//jobs.apple.com`
    and app-store links); a tightened adapter that finds nothing must REMOVE
    its stale output; a fetch error keeps the last good file.
-5. **The earlier laws stand** (§A16-A24: the cron-starvation law, the
+5. **The single-writer DB law (§A25.6):** the DB is a single-writer
+   resource and the drain is the writer. Its checkpoint commits the
+   checkout-time DB over origin — a session's DB commits made after that
+   checkout are silently reverted (measured this round: 155k rows /
+   59,511 live reverted to 119k / 60,829; the drain's own probes were
+   kept, the session's seedings lost). The repair: the seeders are
+   idempotent — re-run them on the checkpoint base (pools + grinder + wd +
+   tech seed + vendor) and commit; never treat a local DB as authoritative.
+6. **The earlier laws stand** (§A16-A24: the cron-starvation law, the
    extraheader law, the no-evidence-no-flip law, the code-residence law
    with teeth, the failure-message honesty law, and the rest).
 
