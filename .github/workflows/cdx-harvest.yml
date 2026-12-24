@@ -41,6 +41,7 @@ jobs:
         env:
           CDX_BUDGET: 600
         run: |
+          set -o pipefail   # never mask a harvest crash behind `| tail`
           python3 - <<'EOF'
           import urllib.request, time
           t=time.time()
@@ -63,6 +64,7 @@ jobs:
         env:
           WDX_BUDGET: 240
         run: |
+          set -o pipefail   # never mask a probe crash behind `| tail`
           python3 scripts/s61_wdx_probe.py --budget "$WDX_BUDGET" 2>&1 | tail -12
       - name: Commit the pools (race-proof — the org moves every few minutes)
         run: |
