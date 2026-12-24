@@ -259,6 +259,10 @@ def _page(domain: str, page: int) -> list[str]:
             u = row.get("url") or row.get("original")
             if isinstance(u, str):
                 urls.append(u)
+    # the CDX json form carries the `fl` column name as a header row
+    # (measured: a page yields ["original"] first) — drop it
+    while urls and urls[0] in ("original", "urlkey", "url"):
+        urls = urls[1:]
     return urls
 
 
@@ -360,6 +364,9 @@ def main() -> int:
                 break
             pages += 1
             pages_done += 1
+            if pages == 1:
+                print(f"[cdx] {key} page {page}: {len(urls)} rows "
+                      f"head={urls[:2]}", flush=True)
             sampled.append(page)
             have_pages.add(page)
             if not a.dry_run:
