@@ -1,222 +1,3168 @@
 {
-  "_readme": [
-    "tech_directory/companies.json — THE TECH COMPANY DIRECTORY (S61).",
-    "The best-known / most-sought-after tech employers, tiered. v1 curated",
-    "from common knowledge (name + homepage only — no invented facts);",
-    "resolve.py finds each company's careers page, detects the ATS board,",
-    "probes it live and seeds the directory DB; companies with custom",
-    "career sites land in the custom-adapter queue (report.json).",
-    "tier 1 = the ~40 most famous; tier 2 = well-known; tier 3 = notable.",
-    "Add companies here — the resolver + the jobs fetcher do the rest."
-  ],
-  "companies": [
-    {"name": "Apple", "homepage": "https://www.apple.com", "tier": 1},
-    {"name": "Microsoft", "homepage": "https://www.microsoft.com", "tier": 1},
-    {"name": "Alphabet", "homepage": "https://abc.xyz", "tier": 1},
-    {"name": "Amazon", "homepage": "https://www.amazon.com", "tier": 1},
-    {"name": "Meta", "homepage": "https://www.meta.com", "tier": 1},
-    {"name": "NVIDIA", "homepage": "https://www.nvidia.com", "tier": 1},
-    {"name": "Tesla", "homepage": "https://www.tesla.com", "tier": 1},
-    {"name": "Netflix", "homepage": "https://www.netflix.com", "tier": 1},
-    {"name": "Adobe", "homepage": "https://www.adobe.com", "tier": 1},
-    {"name": "Salesforce", "homepage": "https://www.salesforce.com", "tier": 1},
-    {"name": "Oracle", "homepage": "https://www.oracle.com", "tier": 1},
-    {"name": "Cisco", "homepage": "https://www.cisco.com", "tier": 1},
-    {"name": "Intel", "homepage": "https://www.intel.com", "tier": 1},
-    {"name": "AMD", "homepage": "https://www.amd.com", "tier": 1},
-    {"name": "Broadcom", "homepage": "https://www.broadcom.com", "tier": 1},
-    {"name": "Qualcomm", "homepage": "https://www.qualcomm.com", "tier": 1},
-    {"name": "IBM", "homepage": "https://www.ibm.com", "tier": 1},
-    {"name": "SAP", "homepage": "https://www.sap.com", "tier": 1},
-    {"name": "ServiceNow", "homepage": "https://www.servicenow.com", "tier": 1},
-    {"name": "Spotify", "homepage": "https://www.spotify.com", "tier": 1},
-    {"name": "Uber", "homepage": "https://www.uber.com", "tier": 1},
-    {"name": "Airbnb", "homepage": "https://www.airbnb.com", "tier": 1},
-    {"name": "Stripe", "homepage": "https://stripe.com", "tier": 1},
-    {"name": "OpenAI", "homepage": "https://openai.com", "tier": 1},
-    {"name": "Anthropic", "homepage": "https://www.anthropic.com", "tier": 1},
-    {"name": "ByteDance", "homepage": "https://www.bytedance.com", "tier": 1},
-    {"name": "Samsung", "homepage": "https://www.samsung.com", "tier": 1},
-    {"name": "TSMC", "homepage": "https://www.tsmc.com", "tier": 1},
-    {"name": "ASML", "homepage": "https://www.asml.com", "tier": 1},
-    {"name": "Shopify", "homepage": "https://www.shopify.com", "tier": 1},
-    {"name": "PayPal", "homepage": "https://www.paypal.com", "tier": 1},
-    {"name": "Zoom", "homepage": "https://zoom.us", "tier": 1},
-    {"name": "Dropbox", "homepage": "https://www.dropbox.com", "tier": 1},
-    {"name": "Snowflake", "homepage": "https://www.snowflake.com", "tier": 1},
-    {"name": "Cloudflare", "homepage": "https://www.cloudflare.com", "tier": 1},
-    {"name": "Databricks", "homepage": "https://www.databricks.com", "tier": 1},
-    {"name": "Palantir", "homepage": "https://www.palantir.com", "tier": 1},
-    {"name": "Roblox", "homepage": "https://www.roblox.com", "tier": 1},
-    {"name": "Coinbase", "homepage": "https://www.coinbase.com", "tier": 1},
-    {"name": "Epic Games", "homepage": "https://www.epicgames.com", "tier": 1},
-    {"name": "SpaceX", "homepage": "https://www.spacex.com", "tier": 1},
-    {"name": "Alibaba", "homepage": "https://www.alibaba.com", "tier": 1},
-    {"name": "Tencent", "homepage": "https://www.tencent.com", "tier": 1},
-
-    {"name": "MuleSoft", "homepage": "https://www.mulesoft.com", "tier": 2},
-    {"name": "Atlassian", "homepage": "https://www.atlassian.com", "tier": 2},
-    {"name": "GitLab", "homepage": "https://about.gitlab.com", "tier": 2},
-    {"name": "GitHub", "homepage": "https://github.com", "tier": 2},
-    {"name": "JetBrains", "homepage": "https://www.jetbrains.com", "tier": 2},
-    {"name": "Postman", "homepage": "https://www.postman.com", "tier": 2},
-    {"name": "Vercel", "homepage": "https://vercel.com", "tier": 2},
-    {"name": "Netlify", "homepage": "https://www.netlify.com", "tier": 2},
-    {"name": "Replit", "homepage": "https://replit.com", "tier": 2},
-    {"name": "Supabase", "homepage": "https://supabase.com", "tier": 2},
-    {"name": "MongoDB", "homepage": "https://www.mongodb.com", "tier": 2},
-    {"name": "Elastic", "homepage": "https://www.elastic.co", "tier": 2},
-    {"name": "Confluent", "homepage": "https://www.confluent.io", "tier": 2},
-    {"name": "Grafana Labs", "homepage": "https://grafana.com", "tier": 2},
-    {"name": "Sentry", "homepage": "https://sentry.io", "tier": 2},
-    {"name": "Datadog", "homepage": "https://www.datadoghq.com", "tier": 2},
-    {"name": "Okta", "homepage": "https://www.okta.com", "tier": 2},
-    {"name": "CrowdStrike", "homepage": "https://www.crowdstrike.com", "tier": 2},
-    {"name": "Palo Alto Networks", "homepage": "https://www.paloaltonetworks.com", "tier": 2},
-    {"name": "Zscaler", "homepage": "https://www.zscaler.com", "tier": 2},
-    {"name": "SentinelOne", "homepage": "https://www.sentinelone.com", "tier": 2},
-    {"name": "Fortinet", "homepage": "https://www.fortinet.com", "tier": 2},
-    {"name": "Snyk", "homepage": "https://snyk.io", "tier": 2},
-    {"name": "Wiz", "homepage": "https://www.wiz.io", "tier": 2},
-    {"name": "Discord", "homepage": "https://discord.com", "tier": 2},
-    {"name": "Reddit", "homepage": "https://www.reddit.com", "tier": 2},
-    {"name": "Snap", "homepage": "https://www.snap.com", "tier": 2},
-    {"name": "Pinterest", "homepage": "https://www.pinterest.com", "tier": 2},
-    {"name": "Slack", "homepage": "https://slack.com", "tier": 2},
-    {"name": "Instacart", "homepage": "https://www.instacart.com", "tier": 2},
-    {"name": "DoorDash", "homepage": "https://www.doordash.com", "tier": 2},
-    {"name": "Lyft", "homepage": "https://www.lyft.com", "tier": 2},
-    {"name": "Grab", "homepage": "https://www.grab.com", "tier": 2},
-    {"name": "Rivian", "homepage": "https://rivian.com", "tier": 2},
-    {"name": "Lucid Motors", "homepage": "https://www.lucidmotors.com", "tier": 2},
-    {"name": "Waymo", "homepage": "https://waymo.com", "tier": 2},
-    {"name": "Robinhood", "homepage": "https://robinhood.com", "tier": 2},
-    {"name": "Klarna", "homepage": "https://www.klarna.com", "tier": 2},
-    {"name": "Adyen", "homepage": "https://www.adyen.com", "tier": 2},
-    {"name": "Revolut", "homepage": "https://www.revolut.com", "tier": 2},
-    {"name": "Wise", "homepage": "https://wise.com", "tier": 2},
-    {"name": "Nubank", "homepage": "https://www.nubank.com.br", "tier": 2},
-    {"name": "Plaid", "homepage": "https://plaid.com", "tier": 2},
-    {"name": "Brex", "homepage": "https://www.brex.com", "tier": 2},
-    {"name": "Ramp", "homepage": "https://ramp.com", "tier": 2},
-    {"name": "Figma", "homepage": "https://www.figma.com", "tier": 2},
-    {"name": "Canva", "homepage": "https://www.canva.com", "tier": 2},
-    {"name": "Notion", "homepage": "https://www.notion.so", "tier": 2},
-    {"name": "Linear", "homepage": "https://linear.app", "tier": 2},
-    {"name": "Miro", "homepage": "https://miro.com", "tier": 2},
-    {"name": "Docker", "homepage": "https://www.docker.com", "tier": 2},
-    {"name": "HashiCorp", "homepage": "https://www.hashicorp.com", "tier": 2},
-    {"name": "DigitalOcean", "homepage": "https://www.digitalocean.com", "tier": 2},
-    {"name": "Akamai", "homepage": "https://www.akamai.com", "tier": 2},
-    {"name": "Fastly", "homepage": "https://www.fastly.com", "tier": 2},
-    {"name": "Booking.com", "homepage": "https://www.booking.com", "tier": 2},
-    {"name": "Expedia", "homepage": "https://www.expedia.com", "tier": 2},
-    {"name": "Zillow", "homepage": "https://www.zillow.com", "tier": 2},
-    {"name": "eBay", "homepage": "https://www.ebay.com", "tier": 2},
-    {"name": "Etsy", "homepage": "https://www.etsy.com", "tier": 2},
-    {"name": "Zalando", "homepage": "https://www.zalando.com", "tier": 2},
-    {"name": "Delivery Hero", "homepage": "https://www.deliveryhero.com", "tier": 2},
-    {"name": "Micron", "homepage": "https://www.micron.com", "tier": 2},
-    {"name": "Texas Instruments", "homepage": "https://www.ti.com", "tier": 2},
-    {"name": "Analog Devices", "homepage": "https://www.analog.com", "tier": 2},
-    {"name": "Marvell", "homepage": "https://www.marvell.com", "tier": 2},
-    {"name": "MediaTek", "homepage": "https://www.mediatek.com", "tier": 2},
-    {"name": "Arm", "homepage": "https://www.arm.com", "tier": 2},
-    {"name": "Xiaomi", "homepage": "https://www.mi.com", "tier": 2},
-    {"name": "Lenovo", "homepage": "https://www.lenovo.com", "tier": 2},
-    {"name": "Huawei", "homepage": "https://www.huawei.com", "tier": 2},
-    {"name": "DJI", "homepage": "https://www.dji.com", "tier": 2},
-    {"name": "Baidu", "homepage": "https://www.baidu.com", "tier": 2},
-    {"name": "JD.com", "homepage": "https://www.jd.com", "tier": 2},
-    {"name": "Meituan", "homepage": "https://www.meituan.com", "tier": 2},
-    {"name": "NIO", "homepage": "https://www.nio.com", "tier": 2},
-    {"name": "XPeng", "homepage": "https://www.xpeng.com", "tier": 2},
-    {"name": "Sony", "homepage": "https://www.sony.com", "tier": 2},
-    {"name": "LG Electronics", "homepage": "https://www.lg.com", "tier": 2},
-    {"name": "Panasonic", "homepage": "https://www.panasonic.com", "tier": 2},
-    {"name": "Mistral AI", "homepage": "https://mistral.ai", "tier": 2},
-    {"name": "Hugging Face", "homepage": "https://huggingface.co", "tier": 2},
-    {"name": "Perplexity", "homepage": "https://www.perplexity.ai", "tier": 2},
-    {"name": "Scale AI", "homepage": "https://scale.com", "tier": 2},
-    {"name": "Glean", "homepage": "https://www.glean.com", "tier": 2},
-    {"name": "Runway", "homepage": "https://runwayml.com", "tier": 2},
-    {"name": "ElevenLabs", "homepage": "https://elevenlabs.io", "tier": 2},
-    {"name": "Midjourney", "homepage": "https://www.midjourney.com", "tier": 2},
-    {"name": "Cohere", "homepage": "https://cohere.com", "tier": 2},
-    {"name": "Groq", "homepage": "https://groq.com", "tier": 2},
-    {"name": "Cerebras", "homepage": "https://www.cerebras.net", "tier": 2},
-    {"name": "Synopsys", "homepage": "https://www.synopsys.com", "tier": 2},
-    {"name": "Cadence", "homepage": "https://www.cadence.com", "tier": 2},
-    {"name": "Freshworks", "homepage": "https://www.freshworks.com", "tier": 2},
-    {"name": "Zoho", "homepage": "https://www.zoho.com", "tier": 2},
-    {"name": "Wix", "homepage": "https://www.wix.com", "tier": 2},
-    {"name": "monday.com", "homepage": "https://monday.com", "tier": 2},
-    {"name": "Fiverr", "homepage": "https://www.fiverr.com", "tier": 2},
-    {"name": "UiPath", "homepage": "https://www.uipath.com", "tier": 2},
-    {"name": "Bolt", "homepage": "https://bolt.eu", "tier": 2},
-    {"name": "Vinted", "homepage": "https://www.vinted.com", "tier": 2},
-    {"name": "Nord Security", "homepage": "https://nordsecurity.com", "tier": 2},
-    {"name": "Check Point", "homepage": "https://www.checkpoint.com", "tier": 2},
-    {"name": "Tenable", "homepage": "https://www.tenable.com", "tier": 2},
-    {"name": "Rocket Lab", "homepage": "https://www.rocketlabusa.com", "tier": 2},
-    {"name": "Planet Labs", "homepage": "https://www.planet.com", "tier": 2},
-    {"name": "Aurora", "homepage": "https://aurora.tech", "tier": 2},
-
-    {"name": "Riot Games", "homepage": "https://www.riotgames.com", "tier": 3},
-    {"name": "Supercell", "homepage": "https://supercell.com", "tier": 3},
-    {"name": "Niantic", "homepage": "https://nianticlabs.com", "tier": 3},
-    {"name": "King", "homepage": "https://king.com", "tier": 3},
-    {"name": "Zynga", "homepage": "https://www.zynga.com", "tier": 3},
-    {"name": "Anysphere", "homepage": "https://www.anysphere.co", "tier": 3},
-    {"name": "Cognition", "homepage": "https://cognition.ai", "tier": 3},
-    {"name": "Lovable", "homepage": "https://lovable.dev", "tier": 3},
-    {"name": "Suno", "homepage": "https://suno.com", "tier": 3},
-    {"name": "Character.AI", "homepage": "https://character.ai", "tier": 3},
-    {"name": "Together AI", "homepage": "https://www.together.ai", "tier": 3},
-    {"name": "LangChain", "homepage": "https://www.langchain.com", "tier": 3},
-    {"name": "Weights & Biases", "homepage": "https://wandb.ai", "tier": 3},
-    {"name": "Modal", "homepage": "https://modal.com", "tier": 3},
-    {"name": "Replicate", "homepage": "https://replicate.com", "tier": 3},
-    {"name": "Airtable", "homepage": "https://www.airtable.com", "tier": 3},
-    {"name": "Asana", "homepage": "https://asana.com", "tier": 3},
-    {"name": "Calendly", "homepage": "https://calendly.com", "tier": 3},
-    {"name": "Loom", "homepage": "https://www.loom.com", "tier": 3},
-    {"name": "1Password", "homepage": "https://1password.com", "tier": 3},
-    {"name": "Bitwarden", "homepage": "https://bitwarden.com", "tier": 3},
-    {"name": "Tailscale", "homepage": "https://tailscale.com", "tier": 3},
-    {"name": "Fly.io", "homepage": "https://fly.io", "tier": 3},
-    {"name": "Render", "homepage": "https://render.com", "tier": 3},
-    {"name": "Railway", "homepage": "https://railway.com", "tier": 3},
-    {"name": "Neon", "homepage": "https://neon.tech", "tier": 3},
-    {"name": "PlanetScale", "homepage": "https://planetscale.com", "tier": 3},
-    {"name": "Cockroach Labs", "homepage": "https://www.cockroachlabs.com", "tier": 3},
-    {"name": "ClickHouse", "homepage": "https://clickhouse.com", "tier": 3},
-    {"name": "Timescale", "homepage": "https://www.timescale.com", "tier": 3},
-    {"name": "Temporal", "homepage": "https://temporal.io", "tier": 3},
-    {"name": "Airbyte", "homepage": "https://airbyte.com", "tier": 3},
-    {"name": "Fivetran", "homepage": "https://fivetran.com", "tier": 3},
-    {"name": "dbt Labs", "homepage": "https://www.getdbt.com", "tier": 3},
-    {"name": "Dagster", "homepage": "https://dagster.io", "tier": 3},
-    {"name": "Prefect", "homepage": "https://www.prefect.io", "tier": 3},
-    {"name": "Metabase", "homepage": "https://www.metabase.com", "tier": 3},
-    {"name": "Looker", "homepage": "https://looker.com", "tier": 3},
-    {"name": "Hex", "homepage": "https://hex.tech", "tier": 3},
-    {"name": "Deepnote", "homepage": "https://www.deepnote.com", "tier": 3},
-    {"name": "Mozilla", "homepage": "https://www.mozilla.org", "tier": 3},
-    {"name": "Wikimedia", "homepage": "https://wikimediafoundation.org", "tier": 3},
-    {"name": "Internet Archive", "homepage": "https://archive.org", "tier": 3},
-    {"name": "Signal", "homepage": "https://signal.org", "tier": 3},
-    {"name": "Proton", "homepage": "https://proton.me", "tier": 3},
-    {"name": "Brave", "homepage": "https://brave.com", "tier": 3},
-    {"name": "DuckDuckGo", "homepage": "https://duckduckgo.com", "tier": 3},
-    {"name": "Kagi", "homepage": "https://kagi.com", "tier": 3},
-    {"name": "Exa", "homepage": "https://exa.ai", "tier": 3},
-    {"name": "Tavily", "homepage": "https://tavily.com", "tier": 3},
-    {"name": "Jina AI", "homepage": "https://jina.ai", "tier": 3},
-    {"name": "Firecrawl", "homepage": "https://www.firecrawl.dev", "tier": 3},
-    {"name": "Browserbase", "homepage": "https://www.browserbase.com", "tier": 3},
-    {"name": "E2B", "homepage": "https://e2b.dev", "tier": 3},
-    {"name": "Daytona", "homepage": "https://www.daytona.io", "tier": 3},
-    {"name": "Val Town", "homepage": "https://www.val.town", "tier": 3}
-  ]
+ "_readme": [
+  "tech_directory/companies.json \u2014 THE TECH COMPANY DIRECTORY.",
+  "tier 1-3: curated best-known employers (S61). tier 4: the",
+  "Wikipedia unicorn wide-net (S62, Series-B+ by definition,",
+  "deduped against the startup layer + the DB + tiers 1-3)."
+ ],
+ "companies": [
+  {
+   "name": "Apple",
+   "homepage": "https://www.apple.com",
+   "tier": 1
+  },
+  {
+   "name": "Microsoft",
+   "homepage": "https://www.microsoft.com",
+   "tier": 1
+  },
+  {
+   "name": "Alphabet",
+   "homepage": "https://abc.xyz",
+   "tier": 1
+  },
+  {
+   "name": "Amazon",
+   "homepage": "https://www.amazon.com",
+   "tier": 1
+  },
+  {
+   "name": "Meta",
+   "homepage": "https://www.meta.com",
+   "tier": 1
+  },
+  {
+   "name": "NVIDIA",
+   "homepage": "https://www.nvidia.com",
+   "tier": 1
+  },
+  {
+   "name": "Tesla",
+   "homepage": "https://www.tesla.com",
+   "tier": 1
+  },
+  {
+   "name": "Netflix",
+   "homepage": "https://www.netflix.com",
+   "tier": 1
+  },
+  {
+   "name": "Adobe",
+   "homepage": "https://www.adobe.com",
+   "tier": 1
+  },
+  {
+   "name": "Salesforce",
+   "homepage": "https://www.salesforce.com",
+   "tier": 1
+  },
+  {
+   "name": "Oracle",
+   "homepage": "https://www.oracle.com",
+   "tier": 1
+  },
+  {
+   "name": "Cisco",
+   "homepage": "https://www.cisco.com",
+   "tier": 1
+  },
+  {
+   "name": "Intel",
+   "homepage": "https://www.intel.com",
+   "tier": 1
+  },
+  {
+   "name": "AMD",
+   "homepage": "https://www.amd.com",
+   "tier": 1
+  },
+  {
+   "name": "Broadcom",
+   "homepage": "https://www.broadcom.com",
+   "tier": 1
+  },
+  {
+   "name": "Qualcomm",
+   "homepage": "https://www.qualcomm.com",
+   "tier": 1
+  },
+  {
+   "name": "IBM",
+   "homepage": "https://www.ibm.com",
+   "tier": 1
+  },
+  {
+   "name": "SAP",
+   "homepage": "https://www.sap.com",
+   "tier": 1
+  },
+  {
+   "name": "ServiceNow",
+   "homepage": "https://www.servicenow.com",
+   "tier": 1
+  },
+  {
+   "name": "Spotify",
+   "homepage": "https://www.spotify.com",
+   "tier": 1
+  },
+  {
+   "name": "Uber",
+   "homepage": "https://www.uber.com",
+   "tier": 1
+  },
+  {
+   "name": "Airbnb",
+   "homepage": "https://www.airbnb.com",
+   "tier": 1
+  },
+  {
+   "name": "Stripe",
+   "homepage": "https://stripe.com",
+   "tier": 1
+  },
+  {
+   "name": "OpenAI",
+   "homepage": "https://openai.com",
+   "tier": 1
+  },
+  {
+   "name": "Anthropic",
+   "homepage": "https://www.anthropic.com",
+   "tier": 1
+  },
+  {
+   "name": "ByteDance",
+   "homepage": "https://www.bytedance.com",
+   "tier": 1
+  },
+  {
+   "name": "Samsung",
+   "homepage": "https://www.samsung.com",
+   "tier": 1
+  },
+  {
+   "name": "TSMC",
+   "homepage": "https://www.tsmc.com",
+   "tier": 1
+  },
+  {
+   "name": "ASML",
+   "homepage": "https://www.asml.com",
+   "tier": 1
+  },
+  {
+   "name": "Shopify",
+   "homepage": "https://www.shopify.com",
+   "tier": 1
+  },
+  {
+   "name": "PayPal",
+   "homepage": "https://www.paypal.com",
+   "tier": 1
+  },
+  {
+   "name": "Zoom",
+   "homepage": "https://zoom.us",
+   "tier": 1
+  },
+  {
+   "name": "Dropbox",
+   "homepage": "https://www.dropbox.com",
+   "tier": 1
+  },
+  {
+   "name": "Snowflake",
+   "homepage": "https://www.snowflake.com",
+   "tier": 1
+  },
+  {
+   "name": "Cloudflare",
+   "homepage": "https://www.cloudflare.com",
+   "tier": 1
+  },
+  {
+   "name": "Databricks",
+   "homepage": "https://www.databricks.com",
+   "tier": 1
+  },
+  {
+   "name": "Palantir",
+   "homepage": "https://www.palantir.com",
+   "tier": 1
+  },
+  {
+   "name": "Roblox",
+   "homepage": "https://www.roblox.com",
+   "tier": 1
+  },
+  {
+   "name": "Coinbase",
+   "homepage": "https://www.coinbase.com",
+   "tier": 1
+  },
+  {
+   "name": "Epic Games",
+   "homepage": "https://www.epicgames.com",
+   "tier": 1
+  },
+  {
+   "name": "SpaceX",
+   "homepage": "https://www.spacex.com",
+   "tier": 1
+  },
+  {
+   "name": "Alibaba",
+   "homepage": "https://www.alibaba.com",
+   "tier": 1
+  },
+  {
+   "name": "Tencent",
+   "homepage": "https://www.tencent.com",
+   "tier": 1
+  },
+  {
+   "name": "MuleSoft",
+   "homepage": "https://www.mulesoft.com",
+   "tier": 2
+  },
+  {
+   "name": "Atlassian",
+   "homepage": "https://www.atlassian.com",
+   "tier": 2
+  },
+  {
+   "name": "GitLab",
+   "homepage": "https://about.gitlab.com",
+   "tier": 2
+  },
+  {
+   "name": "GitHub",
+   "homepage": "https://github.com",
+   "tier": 2
+  },
+  {
+   "name": "JetBrains",
+   "homepage": "https://www.jetbrains.com",
+   "tier": 2
+  },
+  {
+   "name": "Postman",
+   "homepage": "https://www.postman.com",
+   "tier": 2
+  },
+  {
+   "name": "Vercel",
+   "homepage": "https://vercel.com",
+   "tier": 2
+  },
+  {
+   "name": "Netlify",
+   "homepage": "https://www.netlify.com",
+   "tier": 2
+  },
+  {
+   "name": "Replit",
+   "homepage": "https://replit.com",
+   "tier": 2
+  },
+  {
+   "name": "Supabase",
+   "homepage": "https://supabase.com",
+   "tier": 2
+  },
+  {
+   "name": "MongoDB",
+   "homepage": "https://www.mongodb.com",
+   "tier": 2
+  },
+  {
+   "name": "Elastic",
+   "homepage": "https://www.elastic.co",
+   "tier": 2
+  },
+  {
+   "name": "Confluent",
+   "homepage": "https://www.confluent.io",
+   "tier": 2
+  },
+  {
+   "name": "Grafana Labs",
+   "homepage": "https://grafana.com",
+   "tier": 2
+  },
+  {
+   "name": "Sentry",
+   "homepage": "https://sentry.io",
+   "tier": 2
+  },
+  {
+   "name": "Datadog",
+   "homepage": "https://www.datadoghq.com",
+   "tier": 2
+  },
+  {
+   "name": "Okta",
+   "homepage": "https://www.okta.com",
+   "tier": 2
+  },
+  {
+   "name": "CrowdStrike",
+   "homepage": "https://www.crowdstrike.com",
+   "tier": 2
+  },
+  {
+   "name": "Palo Alto Networks",
+   "homepage": "https://www.paloaltonetworks.com",
+   "tier": 2
+  },
+  {
+   "name": "Zscaler",
+   "homepage": "https://www.zscaler.com",
+   "tier": 2
+  },
+  {
+   "name": "SentinelOne",
+   "homepage": "https://www.sentinelone.com",
+   "tier": 2
+  },
+  {
+   "name": "Fortinet",
+   "homepage": "https://www.fortinet.com",
+   "tier": 2
+  },
+  {
+   "name": "Snyk",
+   "homepage": "https://snyk.io",
+   "tier": 2
+  },
+  {
+   "name": "Wiz",
+   "homepage": "https://www.wiz.io",
+   "tier": 2
+  },
+  {
+   "name": "Discord",
+   "homepage": "https://discord.com",
+   "tier": 2
+  },
+  {
+   "name": "Reddit",
+   "homepage": "https://www.reddit.com",
+   "tier": 2
+  },
+  {
+   "name": "Snap",
+   "homepage": "https://www.snap.com",
+   "tier": 2
+  },
+  {
+   "name": "Pinterest",
+   "homepage": "https://www.pinterest.com",
+   "tier": 2
+  },
+  {
+   "name": "Slack",
+   "homepage": "https://slack.com",
+   "tier": 2
+  },
+  {
+   "name": "Instacart",
+   "homepage": "https://www.instacart.com",
+   "tier": 2
+  },
+  {
+   "name": "DoorDash",
+   "homepage": "https://www.doordash.com",
+   "tier": 2
+  },
+  {
+   "name": "Lyft",
+   "homepage": "https://www.lyft.com",
+   "tier": 2
+  },
+  {
+   "name": "Grab",
+   "homepage": "https://www.grab.com",
+   "tier": 2
+  },
+  {
+   "name": "Rivian",
+   "homepage": "https://rivian.com",
+   "tier": 2
+  },
+  {
+   "name": "Lucid Motors",
+   "homepage": "https://www.lucidmotors.com",
+   "tier": 2
+  },
+  {
+   "name": "Waymo",
+   "homepage": "https://waymo.com",
+   "tier": 2
+  },
+  {
+   "name": "Robinhood",
+   "homepage": "https://robinhood.com",
+   "tier": 2
+  },
+  {
+   "name": "Klarna",
+   "homepage": "https://www.klarna.com",
+   "tier": 2
+  },
+  {
+   "name": "Adyen",
+   "homepage": "https://www.adyen.com",
+   "tier": 2
+  },
+  {
+   "name": "Revolut",
+   "homepage": "https://www.revolut.com",
+   "tier": 2
+  },
+  {
+   "name": "Wise",
+   "homepage": "https://wise.com",
+   "tier": 2
+  },
+  {
+   "name": "Nubank",
+   "homepage": "https://www.nubank.com.br",
+   "tier": 2
+  },
+  {
+   "name": "Plaid",
+   "homepage": "https://plaid.com",
+   "tier": 2
+  },
+  {
+   "name": "Brex",
+   "homepage": "https://www.brex.com",
+   "tier": 2
+  },
+  {
+   "name": "Ramp",
+   "homepage": "https://ramp.com",
+   "tier": 2
+  },
+  {
+   "name": "Figma",
+   "homepage": "https://www.figma.com",
+   "tier": 2
+  },
+  {
+   "name": "Canva",
+   "homepage": "https://www.canva.com",
+   "tier": 2
+  },
+  {
+   "name": "Notion",
+   "homepage": "https://www.notion.so",
+   "tier": 2
+  },
+  {
+   "name": "Linear",
+   "homepage": "https://linear.app",
+   "tier": 2
+  },
+  {
+   "name": "Miro",
+   "homepage": "https://miro.com",
+   "tier": 2
+  },
+  {
+   "name": "Docker",
+   "homepage": "https://www.docker.com",
+   "tier": 2
+  },
+  {
+   "name": "HashiCorp",
+   "homepage": "https://www.hashicorp.com",
+   "tier": 2
+  },
+  {
+   "name": "DigitalOcean",
+   "homepage": "https://www.digitalocean.com",
+   "tier": 2
+  },
+  {
+   "name": "Akamai",
+   "homepage": "https://www.akamai.com",
+   "tier": 2
+  },
+  {
+   "name": "Fastly",
+   "homepage": "https://www.fastly.com",
+   "tier": 2
+  },
+  {
+   "name": "Booking.com",
+   "homepage": "https://www.booking.com",
+   "tier": 2
+  },
+  {
+   "name": "Expedia",
+   "homepage": "https://www.expedia.com",
+   "tier": 2
+  },
+  {
+   "name": "Zillow",
+   "homepage": "https://www.zillow.com",
+   "tier": 2
+  },
+  {
+   "name": "eBay",
+   "homepage": "https://www.ebay.com",
+   "tier": 2
+  },
+  {
+   "name": "Etsy",
+   "homepage": "https://www.etsy.com",
+   "tier": 2
+  },
+  {
+   "name": "Zalando",
+   "homepage": "https://www.zalando.com",
+   "tier": 2
+  },
+  {
+   "name": "Delivery Hero",
+   "homepage": "https://www.deliveryhero.com",
+   "tier": 2
+  },
+  {
+   "name": "Micron",
+   "homepage": "https://www.micron.com",
+   "tier": 2
+  },
+  {
+   "name": "Texas Instruments",
+   "homepage": "https://www.ti.com",
+   "tier": 2
+  },
+  {
+   "name": "Analog Devices",
+   "homepage": "https://www.analog.com",
+   "tier": 2
+  },
+  {
+   "name": "Marvell",
+   "homepage": "https://www.marvell.com",
+   "tier": 2
+  },
+  {
+   "name": "MediaTek",
+   "homepage": "https://www.mediatek.com",
+   "tier": 2
+  },
+  {
+   "name": "Arm",
+   "homepage": "https://www.arm.com",
+   "tier": 2
+  },
+  {
+   "name": "Xiaomi",
+   "homepage": "https://www.mi.com",
+   "tier": 2
+  },
+  {
+   "name": "Lenovo",
+   "homepage": "https://www.lenovo.com",
+   "tier": 2
+  },
+  {
+   "name": "Huawei",
+   "homepage": "https://www.huawei.com",
+   "tier": 2
+  },
+  {
+   "name": "DJI",
+   "homepage": "https://www.dji.com",
+   "tier": 2
+  },
+  {
+   "name": "Baidu",
+   "homepage": "https://www.baidu.com",
+   "tier": 2
+  },
+  {
+   "name": "JD.com",
+   "homepage": "https://www.jd.com",
+   "tier": 2
+  },
+  {
+   "name": "Meituan",
+   "homepage": "https://www.meituan.com",
+   "tier": 2
+  },
+  {
+   "name": "NIO",
+   "homepage": "https://www.nio.com",
+   "tier": 2
+  },
+  {
+   "name": "XPeng",
+   "homepage": "https://www.xpeng.com",
+   "tier": 2
+  },
+  {
+   "name": "Sony",
+   "homepage": "https://www.sony.com",
+   "tier": 2
+  },
+  {
+   "name": "LG Electronics",
+   "homepage": "https://www.lg.com",
+   "tier": 2
+  },
+  {
+   "name": "Panasonic",
+   "homepage": "https://www.panasonic.com",
+   "tier": 2
+  },
+  {
+   "name": "Mistral AI",
+   "homepage": "https://mistral.ai",
+   "tier": 2
+  },
+  {
+   "name": "Hugging Face",
+   "homepage": "https://huggingface.co",
+   "tier": 2
+  },
+  {
+   "name": "Perplexity",
+   "homepage": "https://www.perplexity.ai",
+   "tier": 2
+  },
+  {
+   "name": "Scale AI",
+   "homepage": "https://scale.com",
+   "tier": 2
+  },
+  {
+   "name": "Glean",
+   "homepage": "https://www.glean.com",
+   "tier": 2
+  },
+  {
+   "name": "Runway",
+   "homepage": "https://runwayml.com",
+   "tier": 2
+  },
+  {
+   "name": "ElevenLabs",
+   "homepage": "https://elevenlabs.io",
+   "tier": 2
+  },
+  {
+   "name": "Midjourney",
+   "homepage": "https://www.midjourney.com",
+   "tier": 2
+  },
+  {
+   "name": "Cohere",
+   "homepage": "https://cohere.com",
+   "tier": 2
+  },
+  {
+   "name": "Groq",
+   "homepage": "https://groq.com",
+   "tier": 2
+  },
+  {
+   "name": "Cerebras",
+   "homepage": "https://www.cerebras.net",
+   "tier": 2
+  },
+  {
+   "name": "Synopsys",
+   "homepage": "https://www.synopsys.com",
+   "tier": 2
+  },
+  {
+   "name": "Cadence",
+   "homepage": "https://www.cadence.com",
+   "tier": 2
+  },
+  {
+   "name": "Freshworks",
+   "homepage": "https://www.freshworks.com",
+   "tier": 2
+  },
+  {
+   "name": "Zoho",
+   "homepage": "https://www.zoho.com",
+   "tier": 2
+  },
+  {
+   "name": "Wix",
+   "homepage": "https://www.wix.com",
+   "tier": 2
+  },
+  {
+   "name": "monday.com",
+   "homepage": "https://monday.com",
+   "tier": 2
+  },
+  {
+   "name": "Fiverr",
+   "homepage": "https://www.fiverr.com",
+   "tier": 2
+  },
+  {
+   "name": "UiPath",
+   "homepage": "https://www.uipath.com",
+   "tier": 2
+  },
+  {
+   "name": "Bolt",
+   "homepage": "https://bolt.eu",
+   "tier": 2
+  },
+  {
+   "name": "Vinted",
+   "homepage": "https://www.vinted.com",
+   "tier": 2
+  },
+  {
+   "name": "Nord Security",
+   "homepage": "https://nordsecurity.com",
+   "tier": 2
+  },
+  {
+   "name": "Check Point",
+   "homepage": "https://www.checkpoint.com",
+   "tier": 2
+  },
+  {
+   "name": "Tenable",
+   "homepage": "https://www.tenable.com",
+   "tier": 2
+  },
+  {
+   "name": "Rocket Lab",
+   "homepage": "https://www.rocketlabusa.com",
+   "tier": 2
+  },
+  {
+   "name": "Planet Labs",
+   "homepage": "https://www.planet.com",
+   "tier": 2
+  },
+  {
+   "name": "Aurora",
+   "homepage": "https://aurora.tech",
+   "tier": 2
+  },
+  {
+   "name": "Riot Games",
+   "homepage": "https://www.riotgames.com",
+   "tier": 3
+  },
+  {
+   "name": "Supercell",
+   "homepage": "https://supercell.com",
+   "tier": 3
+  },
+  {
+   "name": "Niantic",
+   "homepage": "https://nianticlabs.com",
+   "tier": 3
+  },
+  {
+   "name": "King",
+   "homepage": "https://king.com",
+   "tier": 3
+  },
+  {
+   "name": "Zynga",
+   "homepage": "https://www.zynga.com",
+   "tier": 3
+  },
+  {
+   "name": "Anysphere",
+   "homepage": "https://www.anysphere.co",
+   "tier": 3
+  },
+  {
+   "name": "Cognition",
+   "homepage": "https://cognition.ai",
+   "tier": 3
+  },
+  {
+   "name": "Lovable",
+   "homepage": "https://lovable.dev",
+   "tier": 3
+  },
+  {
+   "name": "Suno",
+   "homepage": "https://suno.com",
+   "tier": 3
+  },
+  {
+   "name": "Character.AI",
+   "homepage": "https://character.ai",
+   "tier": 3
+  },
+  {
+   "name": "Together AI",
+   "homepage": "https://www.together.ai",
+   "tier": 3
+  },
+  {
+   "name": "LangChain",
+   "homepage": "https://www.langchain.com",
+   "tier": 3
+  },
+  {
+   "name": "Weights & Biases",
+   "homepage": "https://wandb.ai",
+   "tier": 3
+  },
+  {
+   "name": "Modal",
+   "homepage": "https://modal.com",
+   "tier": 3
+  },
+  {
+   "name": "Replicate",
+   "homepage": "https://replicate.com",
+   "tier": 3
+  },
+  {
+   "name": "Airtable",
+   "homepage": "https://www.airtable.com",
+   "tier": 3
+  },
+  {
+   "name": "Asana",
+   "homepage": "https://asana.com",
+   "tier": 3
+  },
+  {
+   "name": "Calendly",
+   "homepage": "https://calendly.com",
+   "tier": 3
+  },
+  {
+   "name": "Loom",
+   "homepage": "https://www.loom.com",
+   "tier": 3
+  },
+  {
+   "name": "1Password",
+   "homepage": "https://1password.com",
+   "tier": 3
+  },
+  {
+   "name": "Bitwarden",
+   "homepage": "https://bitwarden.com",
+   "tier": 3
+  },
+  {
+   "name": "Tailscale",
+   "homepage": "https://tailscale.com",
+   "tier": 3
+  },
+  {
+   "name": "Fly.io",
+   "homepage": "https://fly.io",
+   "tier": 3
+  },
+  {
+   "name": "Render",
+   "homepage": "https://render.com",
+   "tier": 3
+  },
+  {
+   "name": "Railway",
+   "homepage": "https://railway.com",
+   "tier": 3
+  },
+  {
+   "name": "Neon",
+   "homepage": "https://neon.tech",
+   "tier": 3
+  },
+  {
+   "name": "PlanetScale",
+   "homepage": "https://planetscale.com",
+   "tier": 3
+  },
+  {
+   "name": "Cockroach Labs",
+   "homepage": "https://www.cockroachlabs.com",
+   "tier": 3
+  },
+  {
+   "name": "ClickHouse",
+   "homepage": "https://clickhouse.com",
+   "tier": 3
+  },
+  {
+   "name": "Timescale",
+   "homepage": "https://www.timescale.com",
+   "tier": 3
+  },
+  {
+   "name": "Temporal",
+   "homepage": "https://temporal.io",
+   "tier": 3
+  },
+  {
+   "name": "Airbyte",
+   "homepage": "https://airbyte.com",
+   "tier": 3
+  },
+  {
+   "name": "Fivetran",
+   "homepage": "https://fivetran.com",
+   "tier": 3
+  },
+  {
+   "name": "dbt Labs",
+   "homepage": "https://www.getdbt.com",
+   "tier": 3
+  },
+  {
+   "name": "Dagster",
+   "homepage": "https://dagster.io",
+   "tier": 3
+  },
+  {
+   "name": "Prefect",
+   "homepage": "https://www.prefect.io",
+   "tier": 3
+  },
+  {
+   "name": "Metabase",
+   "homepage": "https://www.metabase.com",
+   "tier": 3
+  },
+  {
+   "name": "Looker",
+   "homepage": "https://looker.com",
+   "tier": 3
+  },
+  {
+   "name": "Hex",
+   "homepage": "https://hex.tech",
+   "tier": 3
+  },
+  {
+   "name": "Deepnote",
+   "homepage": "https://www.deepnote.com",
+   "tier": 3
+  },
+  {
+   "name": "Mozilla",
+   "homepage": "https://www.mozilla.org",
+   "tier": 3
+  },
+  {
+   "name": "Wikimedia",
+   "homepage": "https://wikimediafoundation.org",
+   "tier": 3
+  },
+  {
+   "name": "Internet Archive",
+   "homepage": "https://archive.org",
+   "tier": 3
+  },
+  {
+   "name": "Signal",
+   "homepage": "https://signal.org",
+   "tier": 3
+  },
+  {
+   "name": "Proton",
+   "homepage": "https://proton.me",
+   "tier": 3
+  },
+  {
+   "name": "Brave",
+   "homepage": "https://brave.com",
+   "tier": 3
+  },
+  {
+   "name": "DuckDuckGo",
+   "homepage": "https://duckduckgo.com",
+   "tier": 3
+  },
+  {
+   "name": "Kagi",
+   "homepage": "https://kagi.com",
+   "tier": 3
+  },
+  {
+   "name": "Exa",
+   "homepage": "https://exa.ai",
+   "tier": 3
+  },
+  {
+   "name": "Tavily",
+   "homepage": "https://tavily.com",
+   "tier": 3
+  },
+  {
+   "name": "Jina AI",
+   "homepage": "https://jina.ai",
+   "tier": 3
+  },
+  {
+   "name": "Firecrawl",
+   "homepage": "https://www.firecrawl.dev",
+   "tier": 3
+  },
+  {
+   "name": "Browserbase",
+   "homepage": "https://www.browserbase.com",
+   "tier": 3
+  },
+  {
+   "name": "E2B",
+   "homepage": "https://e2b.dev",
+   "tier": 3
+  },
+  {
+   "name": "Daytona",
+   "homepage": "https://www.daytona.io",
+   "tier": 3
+  },
+  {
+   "name": "Val Town",
+   "homepage": "https://www.val.town",
+   "tier": 3
+  },
+  {
+   "name": "iFinex Inc.",
+   "homepage": "https://www.ifinexinc.com",
+   "tier": 4,
+   "country": "",
+   "valuation_usd_b": "350"
+  },
+  {
+   "name": "Prometheus",
+   "homepage": "https://www.prometheus.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "41"
+  },
+  {
+   "name": "Figure AI",
+   "homepage": "https://www.figureai.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "39"
+  },
+  {
+   "name": "Safe Superintelligence",
+   "homepage": "https://www.safesuperintelligence.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "32"
+  },
+  {
+   "name": "Telegram",
+   "homepage": "https://www.telegram.com",
+   "tier": 4,
+   "country": "United Arab Emirates",
+   "valuation_usd_b": "30"
+  },
+  {
+   "name": "Fanatics",
+   "homepage": "https://www.fanatics.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "27"
+  },
+  {
+   "name": "Chobani",
+   "homepage": "https://www.chobani.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "20"
+  },
+  {
+   "name": "Fal",
+   "homepage": "https://www.fal.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "16"
+  },
+  {
+   "name": "Helion Energy",
+   "homepage": "https://www.helionenergy.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "15.5"
+  },
+  {
+   "name": "Yuanfudao",
+   "homepage": "https://www.yuanfudao.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "15.5"
+  },
+  {
+   "name": "GoPuff",
+   "homepage": "https://www.gopuff.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "15"
+  },
+  {
+   "name": "Shield AI",
+   "homepage": "https://www.shieldai.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "12.6"
+  },
+  {
+   "name": "Devoted Health",
+   "homepage": "https://www.devotedhealth.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "12.6"
+  },
+  {
+   "name": "Labs Companies",
+   "homepage": "https://www.labscompanies.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "12.5"
+  },
+  {
+   "name": "Biosplice Therapeutics",
+   "homepage": "https://www.biosplicetherapeutics.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "12"
+  },
+  {
+   "name": "Bitmain",
+   "homepage": "https://www.bitmain.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "12"
+  },
+  {
+   "name": "GoodLeap",
+   "homepage": "https://www.goodleap.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "12"
+  },
+  {
+   "name": "ZongMu Technology",
+   "homepage": "https://www.zongmutechnology.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "11"
+  },
+  {
+   "name": "Chehaoduo",
+   "homepage": "https://www.chehaoduo.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "10"
+  },
+  {
+   "name": "Instinct",
+   "homepage": "https://www.instinct.com",
+   "tier": 4,
+   "country": "Artificial Intelligence",
+   "valuation_usd_b": "10"
+  },
+  {
+   "name": "KuCoin",
+   "homepage": "https://www.kucoin.com",
+   "tier": 4,
+   "country": "Seychelles",
+   "valuation_usd_b": "10"
+  },
+  {
+   "name": "Oyo",
+   "homepage": "https://www.oyo.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "9.6"
+  },
+  {
+   "name": "Kavak",
+   "homepage": "https://www.kavak.com",
+   "tier": 4,
+   "country": "Mexico",
+   "valuation_usd_b": "8.7"
+  },
+  {
+   "name": "Rapyd",
+   "homepage": "https://www.rapyd.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "8.7"
+  },
+  {
+   "name": "Dream11",
+   "homepage": "https://www.dream11.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "8"
+  },
+  {
+   "name": "StarkWare Industries",
+   "homepage": "https://www.starkwareindustries.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "8"
+  },
+  {
+   "name": "Dapper Labs",
+   "homepage": "https://www.dapperlabs.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "7.6"
+  },
+  {
+   "name": "Razorpay",
+   "homepage": "https://www.razorpay.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "7.5"
+  },
+  {
+   "name": "Ola Consumer",
+   "homepage": "https://www.olaconsumer.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "7.3"
+  },
+  {
+   "name": "WeDoctor",
+   "homepage": "https://www.wedoctor.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "6.8"
+  },
+  {
+   "name": "Ziroom",
+   "homepage": "https://www.ziroom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "6.6"
+  },
+  {
+   "name": "CRED",
+   "homepage": "https://www.cred.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "6.4"
+  },
+  {
+   "name": "Personio",
+   "homepage": "https://www.personio.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "6.3"
+  },
+  {
+   "name": "Flapping Airplanes",
+   "homepage": "https://www.flappingairplanes.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "6"
+  },
+  {
+   "name": "Xingsheng Youxuan",
+   "homepage": "https://www.xingshengyouxuan.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "6"
+  },
+  {
+   "name": "The Boring Company",
+   "homepage": "https://www.theboringcompany.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "5.7"
+  },
+  {
+   "name": "PhonePe",
+   "homepage": "https://www.phonepe.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "5.5"
+  },
+  {
+   "name": "Viva Republica",
+   "homepage": "https://www.vivarepublica.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "5.48"
+  },
+  {
+   "name": "Oura Health",
+   "homepage": "https://www.ourahealth.com",
+   "tier": 4,
+   "country": "Finland",
+   "valuation_usd_b": "5.2"
+  },
+  {
+   "name": "Hello TransTech",
+   "homepage": "https://www.hellotranstech.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "OfBusiness",
+   "homepage": "https://www.ofbusiness.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "Qonto",
+   "homepage": "https://www.qonto.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "River AI",
+   "homepage": "https://www.riverai.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "Wonderful",
+   "homepage": "https://www.wonderful.com",
+   "tier": 4,
+   "country": "Artificial intelligence",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "Animoca Brands",
+   "homepage": "https://www.animocabrands.com",
+   "tier": 4,
+   "country": "Hong Kong",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "Octopus Energy",
+   "homepage": "https://www.octopusenergy.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "5"
+  },
+  {
+   "name": "GetBlock",
+   "homepage": "https://www.getblock.com",
+   "tier": 4,
+   "country": "Georgia",
+   "valuation_usd_b": "4.6"
+  },
+  {
+   "name": "Magic Leap",
+   "homepage": "https://www.magicleap.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "4.5"
+  },
+  {
+   "name": "Yello Mobile",
+   "homepage": "https://www.yellomobile.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "4.05"
+  },
+  {
+   "name": "Megvii",
+   "homepage": "https://www.megvii.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "4"
+  },
+  {
+   "name": "QuintoAndar",
+   "homepage": "https://www.quintoandar.com",
+   "tier": 4,
+   "country": "Brazil",
+   "valuation_usd_b": "4"
+  },
+  {
+   "name": "Articulate",
+   "homepage": "https://www.articulate.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "3.75"
+  },
+  {
+   "name": "ShareChat",
+   "homepage": "https://www.sharechat.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "3.7"
+  },
+  {
+   "name": "Shouqi",
+   "homepage": "https://www.shouqi.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "3.55"
+  },
+  {
+   "name": "Coalition",
+   "homepage": "https://www.coalition.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "3.5"
+  },
+  {
+   "name": "Preferred Networks",
+   "homepage": "https://www.preferrednetworks.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "3.33"
+  },
+  {
+   "name": "CARS24",
+   "homepage": "https://www.cars24.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "3.3"
+  },
+  {
+   "name": "Kurly",
+   "homepage": "https://www.kurly.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "3.3"
+  },
+  {
+   "name": "Youxia Motors",
+   "homepage": "https://www.youxiamotors.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "3.3"
+  },
+  {
+   "name": "Upstox",
+   "homepage": "https://www.upstox.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "3.4"
+  },
+  {
+   "name": "Plus.ai",
+   "homepage": "https://www.plusai.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "3.3"
+  },
+  {
+   "name": "Starburst Data",
+   "homepage": "https://www.starburstdata.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "3.3"
+  },
+  {
+   "name": "Flutterwave",
+   "homepage": "https://www.flutterwave.com",
+   "tier": 4,
+   "country": "Nigeria",
+   "valuation_usd_b": "3.2"
+  },
+  {
+   "name": "Eruditus",
+   "homepage": "https://www.eruditus.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "3.2"
+  },
+  {
+   "name": "TiendaNube",
+   "homepage": "https://www.tiendanube.com",
+   "tier": 4,
+   "country": "Argentina",
+   "valuation_usd_b": "3.1"
+  },
+  {
+   "name": "Udaan",
+   "homepage": "https://www.udaan.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "3.1"
+  },
+  {
+   "name": "Wildlife",
+   "homepage": "https://www.wildlife.com",
+   "tier": 4,
+   "country": "Brazil",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "CMR Surgical",
+   "homepage": "https://www.cmrsurgical.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "Traveloka",
+   "homepage": "https://www.traveloka.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "MessageBird",
+   "homepage": "https://www.messagebird.com",
+   "tier": 4,
+   "country": "Netherlands",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "Souche",
+   "homepage": "https://www.souche.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "VANCL",
+   "homepage": "https://www.vancl.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "Veepee",
+   "homepage": "https://www.veepee.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "VIPKID",
+   "homepage": "https://www.vipkid.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "Wefox",
+   "homepage": "https://www.wefox.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "3"
+  },
+  {
+   "name": "Workrise",
+   "homepage": "https://www.workrise.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.9"
+  },
+  {
+   "name": "BharatPe",
+   "homepage": "https://www.bharatpe.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "2.8"
+  },
+  {
+   "name": "OakNorth",
+   "homepage": "https://www.oaknorth.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "2.8"
+  },
+  {
+   "name": "Dream Games",
+   "homepage": "https://www.dreamgames.com",
+   "tier": 4,
+   "country": "Turkey",
+   "valuation_usd_b": "2.75"
+  },
+  {
+   "name": "Daangn Market",
+   "homepage": "https://www.daangnmarket.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "2.7"
+  },
+  {
+   "name": "Tridge",
+   "homepage": "https://www.tridge.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "2.7"
+  },
+  {
+   "name": "Odoo",
+   "homepage": "https://www.odoo.com",
+   "tier": 4,
+   "country": "Belgium",
+   "valuation_usd_b": "2.63"
+  },
+  {
+   "name": "AmWINS Group",
+   "homepage": "https://www.amwinsgroup.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.6"
+  },
+  {
+   "name": "ManoMano",
+   "homepage": "https://www.manomano.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "2.6"
+  },
+  {
+   "name": "EasyA",
+   "homepage": "https://www.easya.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "2.5"
+  },
+  {
+   "name": "Infra.Market",
+   "homepage": "https://www.inframarket.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "2.5"
+  },
+  {
+   "name": "Mews (company)",
+   "homepage": "https://www.mewscompany.com",
+   "tier": 4,
+   "country": "Czech Republic",
+   "valuation_usd_b": "2.5"
+  },
+  {
+   "name": "Ual\u00e1",
+   "homepage": "https://www.ual.com",
+   "tier": 4,
+   "country": "Argentina",
+   "valuation_usd_b": "2.45"
+  },
+  {
+   "name": "HoneyBook",
+   "homepage": "https://www.honeybook.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "2.4"
+  },
+  {
+   "name": "Mozido",
+   "homepage": "https://www.mozido.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.39"
+  },
+  {
+   "name": "Highspot",
+   "homepage": "https://www.highspot.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.3"
+  },
+  {
+   "name": "MPL",
+   "homepage": "https://www.mpl.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "2.3"
+  },
+  {
+   "name": "Uzum",
+   "homepage": "https://www.uzum.com",
+   "tier": 4,
+   "country": "Uzbekistan",
+   "valuation_usd_b": "2.3"
+  },
+  {
+   "name": "Uptake",
+   "homepage": "https://www.uptake.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.3"
+  },
+  {
+   "name": "KeepTruckin",
+   "homepage": "https://www.keeptruckin.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.25"
+  },
+  {
+   "name": "Blackwall",
+   "homepage": "https://www.blackwall.com",
+   "tier": 4,
+   "country": "Estonia",
+   "valuation_usd_b": "2.2"
+  },
+  {
+   "name": "Eightfold.ai",
+   "homepage": "https://www.eightfoldai.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2.1"
+  },
+  {
+   "name": "bKash",
+   "homepage": "https://www.bkash.com",
+   "tier": 4,
+   "country": "Bangladesh",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Bought By Many",
+   "homepage": "https://www.boughtbymany.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "FlixMobility",
+   "homepage": "https://www.flixmobility.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Calm",
+   "homepage": "https://www.calm.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Clip",
+   "homepage": "https://www.clip.com",
+   "tier": 4,
+   "country": "Mexico",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Divvy Homes",
+   "homepage": "https://www.divvyhomes.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Firstp2p",
+   "homepage": "https://www.firstp2p.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Huimin.cn",
+   "homepage": "https://www.huimincn.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Meicai.cn",
+   "homepage": "https://www.meicaicn.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Mynt",
+   "homepage": "https://www.mynt.com",
+   "tier": 4,
+   "country": "Philippines",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "OPay",
+   "homepage": "https://www.opay.com",
+   "tier": 4,
+   "country": "Nigeria",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Simile",
+   "homepage": "https://www.simile.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Sword Health",
+   "homepage": "https://www.swordhealth.com",
+   "tier": 4,
+   "country": "Portugal",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Trendy International Group",
+   "homepage": "https://www.trendyinternationalgroup.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Zerodha",
+   "homepage": "https://www.zerodha.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Zilch",
+   "homepage": "https://www.zilch.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Akulaku",
+   "homepage": "https://www.akulaku.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "2"
+  },
+  {
+   "name": "Sanpower Group",
+   "homepage": "https://www.sanpowergroup.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.93"
+  },
+  {
+   "name": "ZigBang",
+   "homepage": "https://www.zigbang.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.93"
+  },
+  {
+   "name": "Bunq",
+   "homepage": "https://www.bunq.com",
+   "tier": 4,
+   "country": "Netherlands",
+   "valuation_usd_b": "1.9"
+  },
+  {
+   "name": "CoinSwitch Kuber",
+   "homepage": "https://www.coinswitchkuber.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.9"
+  },
+  {
+   "name": "Prosper Marketplace",
+   "homepage": "https://www.prospermarketplace.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.9"
+  },
+  {
+   "name": "Musinsa",
+   "homepage": "https://www.musinsa.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.89"
+  },
+  {
+   "name": "Apus Group",
+   "homepage": "https://www.apusgroup.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.85"
+  },
+  {
+   "name": "MEGAZONE",
+   "homepage": "https://www.megazone.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.83"
+  },
+  {
+   "name": "Landa Digital Printing",
+   "homepage": "https://www.landadigitalprinting.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1.8"
+  },
+  {
+   "name": "NantOmics",
+   "homepage": "https://www.nantomics.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.8"
+  },
+  {
+   "name": "L&P Cosmetic",
+   "homepage": "https://www.lpcosmetic.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.78"
+  },
+  {
+   "name": "Creditas",
+   "homepage": "https://www.creditas.com",
+   "tier": 4,
+   "country": "Brazil",
+   "valuation_usd_b": "1.75"
+  },
+  {
+   "name": "Spinny",
+   "homepage": "https://www.spinny.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.75"
+  },
+  {
+   "name": "ADVASA",
+   "homepage": "https://www.advasa.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.7"
+  },
+  {
+   "name": "Carsome",
+   "homepage": "https://www.carsome.com",
+   "tier": 4,
+   "country": "Malaysia",
+   "valuation_usd_b": "1.7"
+  },
+  {
+   "name": "Dutchie.com",
+   "homepage": "https://www.dutchiecom.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.7"
+  },
+  {
+   "name": "GVE",
+   "homepage": "https://www.gve.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.7"
+  },
+  {
+   "name": "Vestiaire Collective",
+   "homepage": "https://www.vestiairecollective.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1.7"
+  },
+  {
+   "name": "Incredible Health",
+   "homepage": "https://www.incrediblehealth.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.65"
+  },
+  {
+   "name": "Solarisbank",
+   "homepage": "https://www.solarisbank.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1.65"
+  },
+  {
+   "name": "Aiways",
+   "homepage": "https://www.aiways.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.6"
+  },
+  {
+   "name": "Clari",
+   "homepage": "https://www.clari.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.6"
+  },
+  {
+   "name": "SmartHR",
+   "homepage": "https://www.smarthr.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.6"
+  },
+  {
+   "name": "CureFit",
+   "homepage": "https://www.curefit.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.56"
+  },
+  {
+   "name": "KreditBee",
+   "homepage": "https://www.kreditbee.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Devo, Inc.",
+   "homepage": "https://www.devoinc.com",
+   "tier": 4,
+   "country": "Spain",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Molbio Diagnostics",
+   "homepage": "https://www.molbiodiagnostics.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Mu Sigma",
+   "homepage": "https://www.musigma.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "NextSilicon",
+   "homepage": "https://www.nextsilicon.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "NotCo",
+   "homepage": "https://www.notco.com",
+   "tier": 4,
+   "country": "Chile",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Spring Rain Software",
+   "homepage": "https://www.springrainsoftware.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Starling Bank",
+   "homepage": "https://www.starlingbank.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "5ire",
+   "homepage": "https://www.5ire.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Tujia.com",
+   "homepage": "https://www.tujiacom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "ZBJ.com",
+   "homepage": "https://www.zbjcom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Ascend Money",
+   "homepage": "https://www.ascendmoney.com",
+   "tier": 4,
+   "country": "Thailand",
+   "valuation_usd_b": "1.5"
+  },
+  {
+   "name": "Hellobike",
+   "homepage": "https://www.hellobike.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.47"
+  },
+  {
+   "name": "Suning Sports",
+   "homepage": "https://www.suningsports.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.47"
+  },
+  {
+   "name": "Eka Robotics",
+   "homepage": "https://www.ekarobotics.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.45"
+  },
+  {
+   "name": "Koudai Gouwu",
+   "homepage": "https://www.koudaigouwu.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.45"
+  },
+  {
+   "name": "Zeta",
+   "homepage": "https://www.zeta.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.45"
+  },
+  {
+   "name": "Einride",
+   "homepage": "https://www.einride.com",
+   "tier": 4,
+   "country": "Sweden",
+   "valuation_usd_b": "1.44"
+  },
+  {
+   "name": "Eucalyptus Health",
+   "homepage": "https://www.eucalyptushealth.com",
+   "tier": 4,
+   "country": "Australia",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Deliverect",
+   "homepage": "https://www.deliverect.com",
+   "tier": 4,
+   "country": "Belgium",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "OneCard",
+   "homepage": "https://www.onecard.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Bucketplace",
+   "homepage": "https://www.bucketplace.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Chargebee",
+   "homepage": "https://www.chargebee.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Five Star Finance",
+   "homepage": "https://www.fivestarfinance.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Panther Labs, Inc.",
+   "homepage": "https://www.pantherlabsinc.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Pristyn Care",
+   "homepage": "https://www.pristyncare.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "QOMPLX, Inc.",
+   "homepage": "https://www.qomplxinc.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Rebel Foods",
+   "homepage": "https://www.rebelfoods.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Slash",
+   "homepage": "https://www.slash.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Symphony",
+   "homepage": "https://www.symphony.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "Voyager",
+   "homepage": "https://www.voyager.com",
+   "tier": 4,
+   "country": "Philippines",
+   "valuation_usd_b": "1.4"
+  },
+  {
+   "name": "RIDI",
+   "homepage": "https://www.ridi.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.33"
+  },
+  {
+   "name": "Zetwerk",
+   "homepage": "https://www.zetwerk.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.33"
+  },
+  {
+   "name": "GPClub",
+   "homepage": "https://www.gpclub.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1.32"
+  },
+  {
+   "name": "Corgi",
+   "homepage": "https://www.corgi.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.3"
+  },
+  {
+   "name": "ETCP",
+   "homepage": "https://www.etcp.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.3"
+  },
+  {
+   "name": "Konfio",
+   "homepage": "https://www.konfio.com",
+   "tier": 4,
+   "country": "Mexico",
+   "valuation_usd_b": "1.3"
+  },
+  {
+   "name": "Kr Space",
+   "homepage": "https://www.krspace.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.3"
+  },
+  {
+   "name": "Cart.com",
+   "homepage": "https://www.cartcom.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.27"
+  },
+  {
+   "name": "Incode",
+   "homepage": "https://www.incode.com",
+   "tier": 4,
+   "country": "Mexico",
+   "valuation_usd_b": "1.25"
+  },
+  {
+   "name": "ezCater",
+   "homepage": "https://www.ezcater.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.25"
+  },
+  {
+   "name": "Iwjw",
+   "homepage": "https://www.iwjw.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.25"
+  },
+  {
+   "name": "Rec Room",
+   "homepage": "https://www.recroom.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.25"
+  },
+  {
+   "name": "Wabi",
+   "homepage": "https://www.wabi.com",
+   "tier": 4,
+   "country": "Artificial intelligence",
+   "valuation_usd_b": "1.25"
+  },
+  {
+   "name": "Spiber",
+   "homepage": "https://www.spiber.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.22"
+  },
+  {
+   "name": "Insider",
+   "homepage": "https://www.insider.com",
+   "tier": 4,
+   "country": "Turkey",
+   "valuation_usd_b": "1.22"
+  },
+  {
+   "name": "Merama",
+   "homepage": "https://www.merama.com",
+   "tier": 4,
+   "country": "Mexico",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "CarDekho",
+   "homepage": "https://www.cardekho.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Dental Monitoring",
+   "homepage": "https://www.dentalmonitoring.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Deutsche Health",
+   "homepage": "https://www.deutschehealth.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Droom",
+   "homepage": "https://www.droom.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Fair",
+   "homepage": "https://www.fair.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Forto",
+   "homepage": "https://www.forto.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Mindtickle",
+   "homepage": "https://www.mindtickle.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "MyGlamm",
+   "homepage": "https://www.myglamm.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Triple-1",
+   "homepage": "https://www.triple1.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "upGrad",
+   "homepage": "https://www.upgrad.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Warhound",
+   "homepage": "https://www.warhound.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1.2"
+  },
+  {
+   "name": "Deputy",
+   "homepage": "https://www.deputy.com",
+   "tier": 4,
+   "country": "Australia",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "3DOM Alliance, Inc.",
+   "homepage": "https://www.3domallianceinc.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Acko",
+   "homepage": "https://www.acko.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Carousell",
+   "homepage": "https://www.carousell.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "CoinDCX",
+   "homepage": "https://www.coindcx.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Purplle",
+   "homepage": "https://www.purplle.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "GlobalBees",
+   "homepage": "https://www.globalbees.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Luoji Siwei",
+   "homepage": "https://www.luojisiwei.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Drools",
+   "homepage": "https://www.drools.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Trax",
+   "homepage": "https://www.trax.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "YouniteD",
+   "homepage": "https://www.younited.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "Zego",
+   "homepage": "https://www.zego.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "1.1"
+  },
+  {
+   "name": "VALD",
+   "homepage": "https://www.vald.com",
+   "tier": 4,
+   "country": "Technology",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Substrate",
+   "homepage": "https://www.substrate.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Pentera",
+   "homepage": "https://www.pentera.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "VectorBuilder, Inc.",
+   "homepage": "https://www.vectorbuilderinc.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Kopi Kenangan",
+   "homepage": "https://www.kopikenangan.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "58 Daojia",
+   "homepage": "https://www.58daojia.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Amber Group",
+   "homepage": "https://www.ambergroup.com",
+   "tier": 4,
+   "country": "Hong Kong",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Aqua Security",
+   "homepage": "https://www.aquasecurity.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Asia First Media",
+   "homepage": "https://www.asiafirstmedia.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Assent Compliance",
+   "homepage": "https://www.assentcompliance.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Krutrim",
+   "homepage": "https://www.krutrim.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Beibei",
+   "homepage": "https://www.beibei.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Bluecore",
+   "homepage": "https://www.bluecore.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Cadence Solutions, Inc.",
+   "homepage": "https://www.cadencesolutionsinc.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Carro",
+   "homepage": "https://www.carro.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Chubao Technology",
+   "homepage": "https://www.chubaotechnology.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Dt Dream",
+   "homepage": "https://www.dtdream.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Dunamu",
+   "homepage": "https://www.dunamu.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "DXY",
+   "homepage": "https://www.dxy.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Earnix",
+   "homepage": "https://www.earnix.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "EMPG",
+   "homepage": "https://www.empg.com",
+   "tier": 4,
+   "country": "United Arab Emirates",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "eSentire",
+   "homepage": "https://www.esentire.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Flash Express",
+   "homepage": "https://www.flashexpress.com",
+   "tier": 4,
+   "country": "Thailand",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "FreshBooks",
+   "homepage": "https://www.freshbooks.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "FXiaoKe",
+   "homepage": "https://www.fxiaoke.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "GeoComply",
+   "homepage": "https://www.geocomply.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Go1",
+   "homepage": "https://www.go1.com",
+   "tier": 4,
+   "country": "Australia",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Gousto",
+   "homepage": "https://www.gousto.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Hailo",
+   "homepage": "https://www.hailo.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Huikedu Group",
+   "homepage": "https://www.huikedugroup.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "iCarbonX",
+   "homepage": "https://www.icarbonx.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "IGAWorks",
+   "homepage": "https://www.igaworks.com",
+   "tier": 4,
+   "country": "South Korea",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Jollychic",
+   "homepage": "https://www.jollychic.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "JoyTunes",
+   "homepage": "https://www.joytunes.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Kitopi",
+   "homepage": "https://www.kitopi.com",
+   "tier": 4,
+   "country": "United Arab Emirates",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Lydia",
+   "homepage": "https://www.lydia.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "LinkSure Network",
+   "homepage": "https://www.linksurenetwork.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Loft Brazil Technology",
+   "homepage": "https://www.loftbraziltechnology.com",
+   "tier": 4,
+   "country": "Brazil",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Loggi",
+   "homepage": "https://www.loggi.com",
+   "tier": 4,
+   "country": "Brazil",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Maimai",
+   "homepage": "https://www.maimai.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Matrixport",
+   "homepage": "https://www.matrixport.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Meero",
+   "homepage": "https://www.meero.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Mensa Brands",
+   "homepage": "https://www.mensabrands.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Mia.com",
+   "homepage": "https://www.miacom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "MobileCoin",
+   "homepage": "https://www.mobilecoin.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Mofang Apartment",
+   "homepage": "https://www.mofangapartment.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Moglix",
+   "homepage": "https://www.moglix.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Moka",
+   "homepage": "https://www.moka.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Morning Consult",
+   "homepage": "https://www.morningconsult.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Ninja Van",
+   "homepage": "https://www.ninjavan.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "NoBroker",
+   "homepage": "https://www.nobroker.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Kredivo",
+   "homepage": "https://www.kredivo.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "OCSiAl",
+   "homepage": "https://www.ocsial.com",
+   "tier": 4,
+   "country": "Luxembourg",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Opn (Synqa)",
+   "homepage": "https://www.opnsynqa.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "OrCam",
+   "homepage": "https://www.orcam.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "PatSnap",
+   "homepage": "https://www.patsnap.com",
+   "tier": 4,
+   "country": "Singapore",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Playco",
+   "homepage": "https://www.playco.com",
+   "tier": 4,
+   "country": "Japan",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Redis Labs",
+   "homepage": "https://www.redislabs.com",
+   "tier": 4,
+   "country": "Israel",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "REEF Technology",
+   "homepage": "https://www.reeftechnology.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Revolution Precrafted",
+   "homepage": "https://www.revolutionprecrafted.com",
+   "tier": 4,
+   "country": "Philippines",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Sennder",
+   "homepage": "https://www.sennder.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "SmartMore",
+   "homepage": "https://www.smartmore.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Snapdeal",
+   "homepage": "https://www.snapdeal.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Spendesk",
+   "homepage": "https://www.spendesk.com",
+   "tier": 4,
+   "country": "France",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Splashtop",
+   "homepage": "https://www.splashtop.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Taxfix",
+   "homepage": "https://www.taxfix.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Tezign",
+   "homepage": "https://www.tezign.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Tongdun Technology",
+   "homepage": "https://www.tongduntechnology.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Town",
+   "homepage": "https://www.town.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Tresata",
+   "homepage": "https://www.tresata.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "TrueLayer",
+   "homepage": "https://www.truelayer.com",
+   "tier": 4,
+   "country": "United Kingdom",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Vagaro",
+   "homepage": "https://www.vagaro.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "VerSe Innovation",
+   "homepage": "https://www.verseinnovation.com",
+   "tier": 4,
+   "country": "India",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Visier",
+   "homepage": "https://www.visier.com",
+   "tier": 4,
+   "country": "Canada",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "volocopter",
+   "homepage": "https://www.volocopter.com",
+   "tier": 4,
+   "country": "Germany",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Vox Media",
+   "homepage": "https://www.voxmedia.com",
+   "tier": 4,
+   "country": "United States",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Wacai.com",
+   "homepage": "https://www.wacaicom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "WeLab",
+   "homepage": "https://www.welab.com",
+   "tier": 4,
+   "country": "Hong Kong",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Womai",
+   "homepage": "https://www.womai.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Xiaozhu.com",
+   "homepage": "https://www.xiaozhucom.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "YH Global",
+   "homepage": "https://www.yhglobal.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Yidian Zixun",
+   "homepage": "https://www.yidianzixun.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Yitu Technology",
+   "homepage": "https://www.yitutechnology.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "YunQuNa",
+   "homepage": "https://www.yunquna.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Zhuanzhuan",
+   "homepage": "https://www.zhuanzhuan.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Zuoyebang",
+   "homepage": "https://www.zuoyebang.com",
+   "tier": 4,
+   "country": "China",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "eFishery",
+   "homepage": "https://www.efishery.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "LINE MAN Wongnai",
+   "homepage": "https://www.linemanwongnai.com",
+   "tier": 4,
+   "country": "Thailand",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "DANA",
+   "homepage": "https://www.dana.com",
+   "tier": 4,
+   "country": "Indonesia",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Nagad",
+   "homepage": "https://www.nagad.com",
+   "tier": 4,
+   "country": "Bangladesh",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Voi",
+   "homepage": "https://www.voi.com",
+   "tier": 4,
+   "country": "Sweden",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Epassi",
+   "homepage": "https://www.epassi.com",
+   "tier": 4,
+   "country": "Finland",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "HMD Global",
+   "homepage": "https://www.hmdglobal.com",
+   "tier": 4,
+   "country": "Finland",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Hostaway",
+   "homepage": "https://www.hostaway.com",
+   "tier": 4,
+   "country": "Finland",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "Papara",
+   "homepage": "https://www.papara.com",
+   "tier": 4,
+   "country": "Turkey",
+   "valuation_usd_b": "1"
+  },
+  {
+   "name": "MNT-Halan",
+   "homepage": "https://www.mnthalan.com",
+   "tier": 4,
+   "country": "Egypt",
+   "valuation_usd_b": "1"
+  }
+ ]
 }

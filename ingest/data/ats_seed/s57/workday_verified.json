@@ -42,5 +42,173 @@
  "avesis|wd5|avesis": {
   "jobs": 5,
   "company": "avesis"
+ },
+ "barryu|wd5|barryu": {
+  "jobs": 58,
+  "company": "barryu"
+ },
+ "bavariannordic|wd103|bavariannordic": {
+  "jobs": 44,
+  "company": "bavariannordic"
+ },
+ "beigene|wd5|beigene": {
+  "jobs": 252,
+  "company": "beigene"
+ },
+ "biotechne|wd5|biotechne": {
+  "jobs": 90,
+  "company": "biotechne"
+ },
+ "bitsight|wd1|bitsight": {
+  "jobs": 36,
+  "company": "bitsight"
+ },
+ "blueorigin|wd5|blueorigin": {
+  "jobs": 1810,
+  "company": "blueorigin"
+ },
+ "brookfield|wd5|brookfield": {
+  "jobs": 155,
+  "company": "brookfield"
+ },
+ "bso|wd1|bso": {
+  "jobs": 5,
+  "company": "bso"
+ },
+ "caresource|wd1|caresource": {
+  "jobs": 124,
+  "company": "caresource"
+ },
+ "cars|wd12|cars": {
+  "jobs": 23,
+  "company": "cars"
+ },
+ "catalight|wd1|catalight": {
+  "jobs": 32,
+  "company": "catalight"
+ },
+ "ccsbts|wd12|ccsbts": {
+  "jobs": 807,
+  "company": "ccsbts"
+ },
+ "cdpq|wd10|cdpq": {
+  "jobs": 23,
+  "company": "cdpq"
+ },
+ "cerved|wd3|cerved": {
+  "jobs": 41,
+  "company": "cerved"
+ },
+ "cgm|wd3|cgm": {
+  "jobs": 269,
+  "company": "cgm"
+ },
+ "chfs|wd12|chfs": {
+  "jobs": 42,
+  "company": "chfs"
+ },
+ "clunegc|wd12|clunegc": {
+  "jobs": 118,
+  "company": "clunegc"
+ },
+ "cmu|wd115|cmu": {
+  "jobs": 244,
+  "company": "cmu"
+ },
+ "copart|wd12|copart": {
+  "jobs": 486,
+  "company": "copart"
+ },
+ "coreandmain|wd1|coreandmain": {
+  "jobs": 297,
+  "company": "coreandmain"
+ },
+ "csagroup|wd3|csagroup": {
+  "jobs": 109,
+  "company": "csagroup"
+ },
+ "customink|wd5|customink": {
+  "jobs": 1,
+  "company": "customink"
+ },
+ "cytokinetics|wd1|cytokinetics": {
+  "jobs": 53,
+  "company": "cytokinetics"
+ },
+ "dataminr|wd12|dataminr": {
+  "jobs": 28,
+  "company": "dataminr"
+ },
+ "datasite|wd1|datasite": {
+  "jobs": 86,
+  "company": "datasite"
+ },
+ "dcsd|wd5|dcsd": {
+  "jobs": 217,
+  "company": "dcsd"
+ },
+ "deckers|wd5|deckers": {
+  "jobs": 262,
+  "company": "deckers"
+ },
+ "desjardins|wd10|desjardins": {
+  "jobs": 200,
+  "company": "desjardins"
+ },
+ "dlapiper|wd1|dlapiper": {
+  "jobs": 167,
+  "company": "dlapiper"
+ },
+ "docgo|wd1|docgo": {
+  "jobs": 82,
+  "company": "docgo"
+ },
+ "ebnhc|wd1|ebnhc": {
+  "jobs": 91,
+  "company": "ebnhc"
+ },
+ "embl|wd103|embl": {
+  "jobs": 31,
+  "company": "embl"
+ },
+ "empower|wd12|empower": {
+  "jobs": 111,
+  "company": "empower"
+ },
+ "emwd|wd12|emwd": {
+  "jobs": 2,
+  "company": "emwd"
+ },
+ "endicott|wd1|endicott": {
+  "jobs": 40,
+  "company": "endicott"
+ },
+ "enovis|wd5|enovis": {
+  "jobs": 166,
+  "company": "enovis"
+ },
+ "ensign|wd1|ensign": {
+  "jobs": 2,
+  "company": "ensign"
+ },
+ "eppendorf|wd502|eppendorf": {
+  "jobs": 50,
+  "company": "eppendorf"
+ },
+ "ewe|wd116|ewe": {
+  "jobs": 74,
+  "company": "ewe"
+ },
+ "farmerfocus|wd5|farmerfocus": {
+  "jobs": 49,
+  "company": "farmerfocus"
+ },
+ "ferring|wd3|ferring": {
+  "jobs": 86,
+  "company": "ferring"
+ },
+ "finnair|wd103|finnair": {
+  "jobs": 5,
+  "company": "finnair"
  }
 }
