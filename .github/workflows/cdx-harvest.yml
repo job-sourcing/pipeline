@@ -42,7 +42,7 @@ jobs:
           fetch-depth: 1
       - name: Advance the CDX page cursors
         env:
-          CDX_BUDGET: 600
+          CDX_BUDGET: 480
         run: |
           set -o pipefail   # never mask a harvest crash behind `| tail`
           python3 - <<'EOF'
@@ -80,11 +80,15 @@ jobs:
         # the slow resolver is bypassed — only the CXS probe remains, and
         # it is 429-walled, so it runs as a budgeted polite loop here.
         env:
-          WDX_BUDGET: 240
+          WDX_BUDGET: 180
         run: |
           set -o pipefail   # never mask a probe crash behind `| tail`
           python3 scripts/s61_wdx_probe.py --budget "$WDX_BUDGET" 2>&1 | tail -12
       - name: Commit the pools (race-proof — the org moves every few minutes)
+        # [A25] the always() checkpoint: a job killed at the timeout still
+        # commits the pools its budgeted loop already wrote (the drain's
+        # checkpoint law — partial progress must never be lost)
+        if: always()
         run: |
           git config user.email "harvest@local" || true
           git config user.name "cdx-harvest" || true
