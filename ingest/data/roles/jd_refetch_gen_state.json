@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-24T20:32:25Z",
+ "last_leg": "2026-12-24T20:52:32Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 6247,
+ "remaining": 6095,
  "targets_seen": 7704,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5961114997?utm_medium=api&utm_source=46fd1e82",
