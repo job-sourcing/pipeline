@@ -359,3 +359,46 @@ Each law's one-line form (the full session narrative lives in the kb file):
    least label the message with every class the failure could be — the
    git rejection line above the message is what closed this round's
    four-defect stack.
+
+## A25. The S61 session laws — the archive-union front, the client-list front, and the tech-directory track (2026-12-24 — generalized, forward-worthy)
+
+1. **The archive-union law (Wayback CDX):** the urlkey index is a
+   passive-DNS + crawl-union source no Common Crawl collection samples —
+   every tenant host/path ever archived is a slug candidate with real
+   evidence. For the tenant-host platforms the subdomain label IS the slug
+   (measured: `tripadvisor.greenhouse.io` → a live greenhouse board);
+   for the path platforms the first segment is the slug; an archived
+   `/wday/cxs/<tenant>/<site>/` URL is a RESOLVED workday triple (the site
+   in the path — the 429-throttled resolver is bypassed). The four CDX
+   API facts that cost a round to learn: `showNumPages` answers a JSON
+   array; `collapse=urlkey` applies AFTER pagination (the **resumeKey
+   walk** is the correct enumeration); the json form carries the `fl`
+   column name as a header row; a 503 is the server's transient class —
+   rest and retry, never treat it as an egress death. Detail:
+   `.agents/kb/domain-wayback-cdx.md`.
+2. **The client-list law (the user's own strategy):** a company named on
+   an ATS vendor's own customer page is a high-prior slug for THAT
+   platform — probe it against its own vendor's contract. Measured: 10
+   vendors' pages → 900+ candidates → 154 live / 118 NEW in ~2 min. The
+   derivation hit rate is highest where the case-study URL carries the
+   exact slug (smartrecruiters 36/36) and lower where the slug is not the
+   concatenated name (ashby 41/386).
+3. **The directory law (the new track):** a curated directory of
+   best-known employers converts into live job sources through ONE rule —
+   **the probe is the evidence**: detect the board from the platform host
+   patterns, probe it live, and only then seed (RA16). Companies whose
+   career sites are custom become the adapter queue (build the adapter for
+   the marquee ones — the "we've done this before" class). The blocked-
+   from-sandbox class (amazon/meta refuse the sandbox IP) resolves from a
+   runner's egress — a lane-side pass, not a local one. Detail:
+   `.agents/kb/domain-tech-directory.md`.
+4. **The stale-output law:** when an adapter is tightened, it must REMOVE
+   its earlier (looser) output — a stale file survives every later
+   "improvement" round and silently keeps shipping the junk (three
+   tightening rounds were needed before this was found). A fetch ERROR
+   keeps the last good file; a fetch that legitimately finds nothing
+   deletes it.
+5. **The pipe-masking law:** `cmd | tail` in a workflow step returns the
+   exit code of `tail` — a crashing harvester reported success for three
+   consecutive runs. `set -o pipefail` on every piped step that must fail
+   loudly.

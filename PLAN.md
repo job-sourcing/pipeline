@@ -2844,3 +2844,70 @@ pool (8,325 pairs) is the slow lane — the Netlify build-quota rollover
 (Jan 1) re-lights the regional chains as the second compute pool; the
 pools keep landing (slug-harvest) — a session-side verify+seed pass per
 round; the January rollover re-arms the Netlify draft/build experiments.
+
+## Round S61 — the discovery push (vendor customers + Wayback CDX) + the tech-company directory track (2026-12-24)
+
+**Charter (user):** keep pushing slug discovery with NEW strategies (public
+client lists among them); bootstrap a NEW strategy/track — a tech-company
+directory of the best-known employers (ATS = free adapter, custom sites =
+custom adapters), run locally until IP issues then scale out; ensure
+everything ongoing runs smoothly; factor additional VMs into the plan.
+
+**The runner check:** all four engines self-chaining green (chain-grind
+#12 mid-leg cursor 4700/59,649 hits 635; slug-harvest #66; ats-drain #31
+on the 42k pending queue; cdx-harvest #7 the new lane). The reds are the
+known classes (Board Watch 429, GJ lanes).
+
+**New strategy #1 — the vendor customer-list front:** the ATS vendors'
+own customer pages → 900+ candidates → **118 NEW live boards** in ~2 min
+(`s61_vendor_customers.py`; teamtailor 42, smartrecruiters 26, jazzhr 4,
+ashby 3, ...).
+
+**New strategy #2 — the Wayback CDX archive-union lane (the scale play):**
+the urlkey index is a passive-DNS + crawl-union source no CC collection
+samples; tenant hosts under greenhouse.io ARE live boards (measured:
+tripadvisor 25, agoda 301, d2l 27, axiom 18). Runs as a self-retriggering
+GHA lane (`cdx-harvest.yml`, 40/day cap) because web.archive.org is
+sandbox-refused. Four measured CDX lessons: showNumPages is a JSON array;
+`collapse=urlkey` applies AFTER pagination (a 150k-row page gave 2 slugs —
+the **resumeKey walk** is the correct enumeration); the json form carries
+the fl column name as a header row; a 503 is the server's transient class,
+not an egress death. Plus the wdx lane (CDX-resolved workday triples get a
+budgeted polite CXS probe loop — the site is already in the archived path).
+
+**New strategy #3 — the tech-company directory (the new track,
+bootstrapped):** 210 curated best-known tech employers → resolve (homepage
+→ careers link + domain-derived fallbacks) → ATS detection → **the probe is
+the evidence** → seed the DB → job feeds. Measured v1: **70 ats_live**,
+**34 job feeds / 2,701 listings** (Cloudflare 543, Palantir 315, Ramp 178,
+Notion 174, Figma 152, Planet Labs 124, Plaid 100, Grafana 97, Nubank 92,
+Vercel 81, ...), **74 custom** (the adapter queue: Apple, Netflix, Adobe,
+Google, Amazon, Meta), **36 homepage_error** (the blocked-from-sandbox
+class — Amazon/Meta refuse the sandbox IP: the "IP issues" the user named),
+17 custom_unknown. Local and resumable (state.json), archive-resident.
+
+**The numbers:** DB 155,073 rows / 59,511 live / 42,092 pending (28,147 pool
+slugs seeded this round); grinder hits 635 (+9 live this pass); wd lane 11
+live triples. The pending queue now grows faster than the 16-leg/day drain
+converts.
+
+**The S61 open queue (priority order):**
+1. **The CDX lane's page cursors** — the pools are landing (lever 419
+   pages, then the rest); watch the seeder pick them up. The wdx triples
+   queue follows.
+2. **The tech directory's custom adapters** — the 74-company queue (Apple,
+   Netflix, Adobe, Google, Amazon, Meta first: their career-site APIs); a
+   GHA-side resolve pass for the 36 homepage_error companies (the
+   blocked-from-sandbox class resolves from a runner's egress).
+3. **The drain's leg cap** (16→24?) — measure the live-count trajectory
+   first; the DB-write race keeps concurrency at 1.
+4. **The wd pairs file** (cdx_wd_pairs.txt) → the grinder's wd lane (the
+   pairs are collected; the triples already ride the wdx lane).
+5. **The additional-VM question (the user's standing ask):** more compute
+   converts directly into (a) the CDX lane's page throughput (more parallel
+   queries — today one page at a time), (b) the wdx/wd 429 wall (fresh
+   IPs per VM), (c) the tech directory's custom-adapter fetch loop, and
+   (d) a second drain writer if the DB-write race is partitioned. The
+   current constraint is NOT compute on the public GHA (unlimited) — it is
+   the shared-egress 429 walls and the single-writer DB; VMs help most as
+   *distinct egress IPs*.
