@@ -1418,5 +1418,397 @@
  {
   "triple": "arianegroup|wd3|groupmobility-parentcompanies",
   "jobs": 133
+ },
+ {
+  "triple": "arianegroup|wd3|groupmobility-subsidiaries",
+  "jobs": 133
+ },
+ {
+  "triple": "arienscompany|wd5|external",
+  "jobs": 57
+ },
+ {
+  "triple": "aristocrat|wd3|aristocratexternalcareerssite",
+  "jobs": 193
+ },
+ {
+  "triple": "aritzia|wd3|calling_new_graduates",
+  "jobs": 1
+ },
+ {
+  "triple": "aritzia|wd3|external",
+  "jobs": 521
+ },
+ {
+  "triple": "arkbluecross|wd1|abcbs_external_careers",
+  "jobs": 23
+ },
+ {
+  "triple": "armacell|wd3|career-armacell",
+  "jobs": 63
+ },
+ {
+  "triple": "armaninollp|wd1|Armanino",
+  "jobs": 155
+ },
+ {
+  "triple": "armaninollp|wd1|Armanino_India",
+  "jobs": 77
+ },
+ {
+  "triple": "armaninollp|wd1|armanino",
+  "jobs": 155
+ },
+ {
+  "triple": "armaninollp|wd1|armanino_india",
+  "jobs": 77
+ },
+ {
+  "triple": "arraytechinc|wd5|array_careers",
+  "jobs": 31
+ },
+ {
+  "triple": "arriva|wd3|careers",
+  "jobs": 158
+ },
+ {
+  "triple": "arrowstreetcapital|wd5|arrowstreet",
+  "jobs": 10
+ },
+ {
+  "triple": "ascendperformancematerials|wd1|ascend",
+  "jobs": 33
+ },
+ {
+  "triple": "ascensushr|wd1|ascensuscareers",
+  "jobs": 48
+ },
+ {
+  "triple": "ascentgl|wd1|asg",
+  "jobs": 10
+ },
+ {
+  "triple": "ascentgl|wd1|usj",
+  "jobs": 2
+ },
+ {
+  "triple": "asco|wd5|asco",
+  "jobs": 5
+ },
+ {
+  "triple": "asda|wd103|asdajobs",
+  "jobs": 314
+ },
+ {
+  "triple": "ashealthnet|wd1|ashn",
+  "jobs": 201
+ },
+ {
+  "triple": "ashealthnet|wd1|beaumonthomehealthandhospice",
+  "jobs": 27
+ },
+ {
+  "triple": "ashealthnet|wd1|genesishomecare",
+  "jobs": 6
+ },
+ {
+  "triple": "ashealthnet|wd1|ketteringhomecare",
+  "jobs": 23
+ },
+ {
+  "triple": "ashealthnet|wd1|mercymedicalcenterhomehealthandhospice",
+  "jobs": 33
+ },
+ {
+  "triple": "ashealthnet|wd1|summahealthathomeandhospice",
+  "jobs": 23
+ },
+ {
+  "triple": "asmglobal|wd1|careers",
+  "jobs": 1469
+ },
+ {
+  "triple": "asml|wd3|asmlext1",
+  "jobs": 966
+ },
+ {
+  "triple": "aspca|wd1|aspcawebsite",
+  "jobs": 47
+ },
+ {
+  "triple": "aspca|wd1|contingentworkerssourcedbyaspca",
+  "jobs": 6
+ },
+ {
+  "triple": "aspendental|wd1|azpetvet",
+  "jobs": 47
+ },
+ {
+  "triple": "aspendental|wd1|careers_aspen_dental",
+  "jobs": 1629
+ },
+ {
+  "triple": "aspendental|wd1|careers_clearchoice",
+  "jobs": 102
+ },
+ {
+  "triple": "aspendental|wd1|careers_the_aspen_group",
+  "jobs": 39
+ },
+ {
+  "triple": "aspendental|wd1|mychaptercom-careers",
+  "jobs": 17
+ },
+ {
+  "triple": "aspendental|wd1|wellnowurgentcarecareers",
+  "jobs": 200
+ },
+ {
+  "triple": "assetmark|wd5|assetmark_careers",
+  "jobs": 35
+ },
+ {
+  "triple": "associatedbank|wd1|external_careers",
+  "jobs": 145
+ },
+ {
+  "triple": "assurant|wd1|assurant_careers",
+  "jobs": 121
+ },
+ {
+  "triple": "assurant|wd1|ismash_external_career_site",
+  "jobs": 7
+ },
+ {
+  "triple": "astound|wd108|astound_careers",
+  "jobs": 50
+ },
+ {
+  "triple": "astrazeneca|wd3|broadbean_external",
+  "jobs": 165
+ },
+ {
+  "triple": "astrazeneca|wd3|careers",
+  "jobs": 1404
+ },
+ {
+  "triple": "astrazeneca|wd3|emerging-talent",
+  "jobs": 7
+ },
+ {
+  "triple": "astreya|wd5|life-at-astreya-opportunities",
+  "jobs": 307
+ },
+ {
+  "triple": "astro|wd3|astro_careers",
+  "jobs": 59
+ },
+ {
+  "triple": "asuep|wd5|asufoundation",
+  "jobs": 19
+ },
+ {
+  "triple": "asurion|wd5|asurioncareers_us",
+  "jobs": 93
+ },
+ {
+  "triple": "asurion|wd5|usextprivate",
+  "jobs": 3
+ },
+ {
+  "triple": "asu|wd1|asustaffcareers",
+  "jobs": 128
+ },
+ {
+  "triple": "atcllc|wd5|atcllc",
+  "jobs": 20
+ },
+ {
+  "triple": "atd|wd1|american_tire_distributors",
+  "jobs": 204
+ },
+ {
+  "triple": "athenago|wd108|athena",
+  "jobs": 14
+ },
+ {
+  "triple": "athenahealth|wd1|external",
+  "jobs": 82
+ },
+ {
+  "triple": "athene|wd5|apollo_careers",
+  "jobs": 48
+ },
+ {
+  "triple": "athene|wd5|athene_careers",
+  "jobs": 27
+ },
+ {
+  "triple": "athensservices|wd1|Athens_Services",
+  "jobs": 42
+ },
+ {
+  "triple": "athensservices|wd1|Drivers",
+  "jobs": 1
+ },
+ {
+  "triple": "athensservices|wd1|athens_services",
+  "jobs": 42
+ },
+ {
+  "triple": "athensservices|wd1|drivers",
+  "jobs": 1
+ },
+ {
+  "triple": "athora|wd3|athora-careers",
+  "jobs": 7
+ },
+ {
+  "triple": "atlantabravesmlb|wd5|atlantabraves",
+  "jobs": 3
+ },
+ {
+  "triple": "atlanticmedia|wd1|careers",
+  "jobs": 24
+ },
+ {
+  "triple": "att|wd1|ATTCollege",
+  "jobs": 6
+ },
+ {
+  "triple": "att|wd1|ATTGeneral",
+  "jobs": 1131
+ },
+ {
+  "triple": "att|wd1|ATTcollege",
+  "jobs": 6
+ },
+ {
+  "triple": "att|wd1|attcollege",
+  "jobs": 6
+ },
+ {
+  "triple": "att|wd1|attgeneral",
+  "jobs": 1131
+ },
+ {
+  "triple": "auchanportugal|wd3|auchan-retail",
+  "jobs": 163
+ },
+ {
+  "triple": "aurecongroup|wd3|aurecon",
+  "jobs": 222
+ },
+ {
+  "triple": "auroragov|wd1|Careers",
+  "jobs": 43
+ },
+ {
+  "triple": "auroragov|wd1|careers",
+  "jobs": 43
+ },
+ {
+  "triple": "austalusa|wd1|austal",
+  "jobs": 92
+ },
+ {
+  "triple": "austincc|wd1|external",
+  "jobs": 64
+ },
+ {
+  "triple": "austintexas|wd5|coa_careers",
+  "jobs": 105
+ },
+ {
+  "triple": "autodesk|wd1|ext",
+  "jobs": 3
+ },
+ {
+  "triple": "automationanywhere|wd5|automationanywherejobs",
+  "jobs": 20
+ },
+ {
+  "triple": "autostore|wd3|autostore",
+  "jobs": 48
+ },
+ {
+  "triple": "availity|wd1|availity_careers_india",
+  "jobs": 16
+ },
+ {
+  "triple": "availity|wd1|availity_careers_us",
+  "jobs": 10
+ },
+ {
+  "triple": "avera|wd5|avera-careers",
+  "jobs": 1128
+ },
+ {
+  "triple": "averis|wd3|averis",
+  "jobs": 17
+ },
+ {
+  "triple": "averis|wd3|rge",
+  "jobs": 142
+ },
+ {
+  "triple": "aveva|wd3|aveva_careers",
+  "jobs": 168
+ },
+ {
+  "triple": "aveva|wd3|etap_careers",
+  "jobs": 64
+ },
+ {
+  "triple": "aveva|wd3|rib_careers",
+  "jobs": 44
+ },
+ {
+  "triple": "aviagen|wd1|aviagen-careers",
+  "jobs": 134
+ },
+ {
+  "triple": "avisbudget|wd1|abg_careers",
+  "jobs": 510
+ },
+ {
+  "triple": "aviva|wd1|external",
+  "jobs": 137
+ },
+ {
+  "triple": "avnet|wd1|external",
+  "jobs": 324
+ },
+ {
+  "triple": "awc|wd3|awc_career_site",
+  "jobs": 37
+ },
+ {
+  "triple": "awc|wd3|wine_rack_career_site",
+  "jobs": 22
+ },
+ {
+  "triple": "awepeople|wd3|apprentice_careers",
+  "jobs": 6
+ },
+ {
+  "triple": "awepeople|wd3|external_careers",
+  "jobs": 121
+ },
+ {
+  "triple": "awepeople|wd3|grad_careers",
+  "jobs": 4
+ },
+ {
+  "triple": "awe|wd1|Art_and_Wellness",
+  "jobs": 64
+ },
+ {
+  "triple": "awe|wd1|art_and_wellness",
+  "jobs": 64
+ },
+ {
+  "triple": "awg|wd3|a1",
+  "jobs": 25
  }
 ]
