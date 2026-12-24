@@ -47,7 +47,7 @@ def main() -> int:
         hits = []
         try:
             with urllib.request.urlopen(
-                    urllib.request.Request(WD_URL, timeout=60)) as r:
+                    urllib.request.Request(WD_URL), timeout=60) as r:
                 hits = json.loads(r.read())
         except Exception as e:                                    # noqa: BLE001
             print(f"[wd-seed] grinder fetch failed: {e}")

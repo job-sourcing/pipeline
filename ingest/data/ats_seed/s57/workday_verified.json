@@ -18,5 +18,21 @@
  "ally|wd1|ally": {
   "jobs": 66,
   "company": "ally"
+ },
+ "amerivet|wd5|amerivet": {
+  "jobs": 338,
+  "company": "amerivet"
+ },
+ "aspentech|wd5|aspentech": {
+  "jobs": 268,
+  "company": "aspentech"
+ },
+ "assuranceamerica|wd12|assuranceamerica": {
+  "jobs": 21,
+  "company": "assuranceamerica"
+ },
+ "asuep|wd5|asuep": {
+  "jobs": 11,
+  "company": "asuep"
  }
 }
