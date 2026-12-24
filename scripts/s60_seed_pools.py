@@ -31,6 +31,12 @@ POOLS = REPO / "ingest/data/ats_seed/cc_pools"
 
 SKIP_ATS = {"workable", "taleo", "jobvite", "sapsf", "successfactors",
             "workday", "workday_pair"}
+# [S61] 'workday' stays skipped: the drain's CXS probes 429-stall from the
+# shared GHA egress (the wd lane's whole reason for existing) — CDX-resolved
+# triples (the site in the archived /wday/cxs/ path) go to the grinder's
+# wd lane instead (cdx-harvest feeds its wd_triples.txt), where the slow
+# resolver's 429 reality is already the design constraint. The shape filter
+# below stays as the RA16 guard for any future workday seeding.
 
 
 def main() -> int:
@@ -40,9 +46,19 @@ def main() -> int:
 
     union: dict[str, set[str]] = {}
     files = sorted(glob.glob(str(POOLS / "seek_*.json")))
+    # [S61] the Wayback CDX pools ride the same seeder (the archive-union
+    # front; the same {ats: [slugs]} shape)
+    files += sorted(glob.glob(str(POOLS / "cdx_*.json")))
     for p in files:
         for ats, slugs in json.load(open(p)).items():
             union.setdefault(ats, set()).update(slugs)
+    # the workday SHAPE rule (RA16): only a resolved triple
+    # (tenant|wdN|site) may seed — the CDX lane emits exactly that shape;
+    # a bare tenant/pair from any other pool can never seed here
+    if "workday" in union:
+        union["workday"] = {s for s in union["workday"] if s.count("|") == 2}
+        if not union["workday"]:
+            del union["workday"]
 
     conn = sqlite3.connect(DB)
     try:

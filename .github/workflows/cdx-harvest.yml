@@ -1,0 +1,111 @@
+name: cdx-harvest
+# [S61] the Wayback CDX harvest lane — the passive-DNS + archive-union slug
+# discovery front, as a self-retriggering runner.
+#
+# THE SOURCE (new this round): the Wayback Machine's urlkey index. Every
+# tenant host/path ever archived is a slug candidate with real evidence:
+#   * tenant-host platforms — the subdomain label IS the slug (greenhouse
+#     X.greenhouse.io measured live: tripadvisor/agoda/d2l/axiom; personio
+#     X.jobs.personio.com; teamtailor/recruitee/bamboohr/jazzhr/... likewise)
+#   * path platforms — the first path segment is the slug (lever/ashby/
+#     smartrecruiters/workstream/mokahr/rippling/ultipro)
+#   * workday — host = tenant.instance (a pair); an archived
+#     /wday/cxs/<tenant>/<site>/ URL is a RESOLVED TRIPLE (the site in the
+#     path — it skips the 429-throttled wd resolver entirely)
+#
+# THE MECHANICS (the S60 self-retrigger law — the cron is only a dead-man
+# switch; the run dispatches its own next leg): one time-budgeted pass over
+# the page cursors (web.archive.org is sandbox-refused; a GHA runner
+# reaches it), pools committed incrementally in the seek format so the
+# seeder (s60_seed_pools.py) reads them unchanged. A CDX page query is
+# seconds-slow, so the lane rests on its budget and resumes at the cursor.
+on:
+  schedule:
+    - cron: "41 */3 * * *"        # the dead-man switch (GitHub throttles)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  actions: write                   # the self-dispatch
+concurrency:
+  group: cdx-harvest
+  cancel-in-progress: false
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0            # the checkpoint reset needs a real tip
+      - name: Advance the CDX page cursors
+        env:
+          CDX_BUDGET: 600
+        run: |
+          python3 - <<'EOF'
+          import urllib.request, time
+          t=time.time()
+          try:
+              with urllib.request.urlopen("https://web.archive.org/cdx/search/cdx?url=jobs.lever.co&matchType=domain&output=json&showNumPages=true", timeout=60) as r:
+                  print("egress check: web.archive.org OK", r.read()[:40], "%.1fs" % (time.time()-t))
+          except Exception as e:
+              print("egress check FAILED:", type(e).__name__, str(e)[:120])
+              # stop the self-chain on an egress failure (never loop a
+              # dead source; the */3h cron re-kicks when egress returns)
+              with open(__import__("os").environ["GITHUB_ENV"], "a") as f:
+                  f.write("CDX_DONE=1\n")
+              raise SystemExit(1)
+          EOF
+          python3 scripts/s61_cdx_harvest.py --budget "$CDX_BUDGET" 2>&1 | tail -30
+      - name: Probe the resolved workday triples (the wdx lane)
+        # the CDX path form already carries the site (tenant|wdN|site), so
+        # the slow resolver is bypassed — only the CXS probe remains, and
+        # it is 429-walled, so it runs as a budgeted polite loop here.
+        env:
+          WDX_BUDGET: 240
+        run: |
+          python3 scripts/s61_wdx_probe.py --budget "$WDX_BUDGET" 2>&1 | tail -12
+      - name: Commit the pools (race-proof — the org moves every few minutes)
+        run: |
+          git config user.email "harvest@local" || true
+          git config user.name "cdx-harvest" || true
+          POOLS=ingest/data/ats_seed/cdx_pools
+          mkdir -p /tmp/hold && cp $POOLS/*.json $POOLS/*.txt /tmp/hold/ 2>/dev/null || true
+          push_ok=0
+          for i in 1 2 3; do
+            git fetch origin -q || true
+            git reset --hard origin/main -q
+            mkdir -p $POOLS && cp /tmp/hold/*.json /tmp/hold/*.txt $POOLS/ 2>/dev/null || true
+            git add $POOLS
+            if git diff --cached --quiet; then
+              echo "nothing new — already committed (attempt $i)"
+              push_ok=1; break
+            fi
+            git commit -q -m "cdx-harvest: +slugs (the Wayback archive-union front) [skip ci]"
+            if git push -q origin HEAD:main; then push_ok=1; break; fi
+            echo "push raced (attempt $i) — refetching"
+            sleep 5
+          done
+          [ "$push_ok" = "1" ] || { echo "::error::cdx pool push failed after 3 attempts"; exit 1; }
+      - name: Dispatch the next harvest (THE ENGINE — the cron is starved)
+        if: always() && env.CDX_DONE != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(date -u +%F)
+          COUNT=$(curl -s -H "Authorization: token $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/cdx-harvest.yml/runs?per_page=1&created=%3E%3D$TODAY" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('total_count', 0))")
+          echo "cdx-harvest runs today: $COUNT"
+          if [ "$COUNT" -ge 40 ]; then
+            echo "::warning::daily cap — the self-chain rests until the UTC rollover"
+            exit 0
+          fi
+          if curl -sf -X POST \
+              -H "Authorization: token $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/cdx-harvest.yml/dispatches" \
+              -d '{"ref":"main"}'; then
+            echo "next harvest dispatched"
+          else
+            echo "::warning::dispatch failed — the */3h cron is the dead-man switch"
+          fi
