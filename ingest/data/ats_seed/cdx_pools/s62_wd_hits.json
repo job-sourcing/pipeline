@@ -1394,5 +1394,29 @@
  {
   "triple": "aresmgmt|wd1|external",
   "jobs": 227
+ },
+ {
+  "triple": "aresmgmt|wd1|external-ada",
+  "jobs": 18
+ },
+ {
+  "triple": "argenx|wd3|external_careers",
+  "jobs": 178
+ },
+ {
+  "triple": "argonne|wd1|argonne_careers",
+  "jobs": 94
+ },
+ {
+  "triple": "argonne|wd1|edu_pub",
+  "jobs": 14
+ },
+ {
+  "triple": "arianegroup|wd3|externalall",
+  "jobs": 192
+ },
+ {
+  "triple": "arianegroup|wd3|groupmobility-parentcompanies",
+  "jobs": 133
  }
 ]

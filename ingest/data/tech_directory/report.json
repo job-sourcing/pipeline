@@ -11315,23 +11315,381 @@
    "careers_url": "https://careers.welab.com/",
    "careers_http": 0,
    "status": "careers_error"
+  },
+  "Womai": {
+   "name": "Womai",
+   "homepage": "https://www.womai.com",
+   "tier": 4,
+   "final_home": "https://www.womai.com",
+   "careers_candidates": [
+    "https://careers.womai.com/",
+    "https://jobs.womai.com/",
+    "https://www.womai.com/careers",
+    "https://womai.com/careers",
+    "https://www.womai.com/en/careers"
+   ],
+   "careers_url": "https://careers.womai.com/",
+   "careers_http": 0,
+   "status": "careers_error"
+  },
+  "Xiaozhu.com": {
+   "name": "Xiaozhu.com",
+   "homepage": "https://www.xiaozhucom.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.xiaozhucom.com/",
+    "https://jobs.xiaozhucom.com/",
+    "https://www.xiaozhucom.com/careers",
+    "https://xiaozhucom.com/careers",
+    "https://www.xiaozhucom.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "YH Global": {
+   "name": "YH Global",
+   "homepage": "https://www.yhglobal.com",
+   "tier": 4,
+   "final_home": "https://www.yhglobal.com",
+   "careers_candidates": [
+    "https://careers.yhglobal.com/",
+    "https://jobs.yhglobal.com/",
+    "https://www.yhglobal.com/careers",
+    "https://yhglobal.com/careers",
+    "https://www.yhglobal.com/en/careers"
+   ],
+   "careers_url": "https://careers.yhglobal.com/",
+   "careers_http": 0,
+   "status": "careers_error"
+  },
+  "Yidian Zixun": {
+   "name": "Yidian Zixun",
+   "homepage": "https://www.yidianzixun.com",
+   "tier": 4,
+   "final_home": "https://www.yidianzixun.com",
+   "careers_candidates": [
+    "https://careers.yidianzixun.com/",
+    "https://jobs.yidianzixun.com/",
+    "https://www.yidianzixun.com/careers",
+    "https://yidianzixun.com/careers",
+    "https://www.yidianzixun.com/en/careers"
+   ],
+   "careers_url": "https://www.yidianzixun.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.yidianzixun.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Yitu Technology": {
+   "name": "Yitu Technology",
+   "homepage": "https://www.yitutechnology.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.yitutechnology.com/",
+    "https://jobs.yitutechnology.com/",
+    "https://www.yitutechnology.com/careers",
+    "https://yitutechnology.com/careers",
+    "https://www.yitutechnology.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "YunQuNa": {
+   "name": "YunQuNa",
+   "homepage": "https://www.yunquna.com",
+   "tier": 4,
+   "final_home": "https://www.yqn.com/cn/",
+   "careers_candidates": [
+    "https://www.yqn.com/nav/workbench",
+    "https://hwc.yqn.com/33099/mx/workbench/oms/sku/list?lang=en"
+   ],
+   "careers_url": "https://www.yqn.com/nav/workbench",
+   "careers_http": 200,
+   "careers_final": "https://www.yqn.com/nav/workbench",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Zhuanzhuan": {
+   "name": "Zhuanzhuan",
+   "homepage": "https://www.zhuanzhuan.com",
+   "tier": 4,
+   "final_home": "https://www.zhuanzhuan.com",
+   "careers_candidates": [
+    "https://careers.zhuanzhuan.com/",
+    "https://jobs.zhuanzhuan.com/",
+    "https://www.zhuanzhuan.com/careers",
+    "https://zhuanzhuan.com/careers",
+    "https://www.zhuanzhuan.com/en/careers"
+   ],
+   "careers_url": "https://careers.zhuanzhuan.com/",
+   "careers_http": 0,
+   "status": "careers_error"
+  },
+  "Zuoyebang": {
+   "name": "Zuoyebang",
+   "homepage": "https://www.zuoyebang.com",
+   "tier": 4,
+   "final_home": "https://www.zuoyebang.com",
+   "careers_candidates": [
+    "https://base-vue.zuoyebang.com/static/hy/base-vue/treaty.html?treaty=homework-service",
+    "https://base-vue.zuoyebang.com/static/hy/base-vue/treaty.html?treaty=homework-children"
+   ],
+   "careers_url": "https://base-vue.zuoyebang.com/static/hy/base-vue/treaty.html?treaty=homework-service",
+   "careers_http": 200,
+   "careers_final": "https://base-vue.zuoyebang.com/static/hy/base-vue/treaty.html?treaty=homework-service",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "eFishery": {
+   "name": "eFishery",
+   "homepage": "https://www.efishery.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.efishery.com/",
+    "https://jobs.efishery.com/",
+    "https://www.efishery.com/careers",
+    "https://efishery.com/careers",
+    "https://www.efishery.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "LINE MAN Wongnai": {
+   "name": "LINE MAN Wongnai",
+   "homepage": "https://www.linemanwongnai.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.linemanwongnai.com/",
+    "https://jobs.linemanwongnai.com/",
+    "https://www.linemanwongnai.com/careers",
+    "https://linemanwongnai.com/careers",
+    "https://www.linemanwongnai.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "DANA": {
+   "name": "DANA",
+   "homepage": "https://www.dana.com",
+   "tier": 4,
+   "homepage_http": 401,
+   "careers_candidates": [
+    "https://careers.dana.com/",
+    "https://jobs.dana.com/",
+    "https://www.dana.com/careers",
+    "https://dana.com/careers",
+    "https://www.dana.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 401
+  },
+  "Nagad": {
+   "name": "Nagad",
+   "homepage": "https://www.nagad.com",
+   "tier": 4,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.nagad.com/",
+    "https://jobs.nagad.com/",
+    "https://www.nagad.com/careers",
+    "https://nagad.com/careers",
+    "https://www.nagad.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Voi": {
+   "name": "Voi",
+   "homepage": "https://www.voi.com",
+   "tier": 4,
+   "final_home": "https://www.voi.com",
+   "careers_candidates": [
+    "https://careers.voi.com/",
+    "https://jobs.voi.com/",
+    "https://www.voi.com/careers",
+    "https://voi.com/careers",
+    "https://www.voi.com/en/careers"
+   ],
+   "careers_url": "https://careers.voi.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.voi.com/",
+   "ats_candidates": [
+    {
+     "ats": "teamtailor",
+     "slug": "app"
+    },
+    {
+     "ats": "teamtailor",
+     "slug": "www"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "teamtailor",
+     "slug": "app",
+     "status": "dead",
+     "jobs": 0
+    },
+    {
+     "ats": "teamtailor",
+     "slug": "www",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [
+    {
+     "title": "Warehouse Team Leader \u2013 Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8893187-warehouse-team-leader-bologna"
+    },
+    {
+     "title": "Supervisor Magazzino e Flotta e-bike \u2013 Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8881742-supervisor-magazzino-e-flotta-e-bike-bologna"
+    },
+    {
+     "title": "Caposquadra magazzino e flotta e-bike \u2013 Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8874323-caposquadra-magazzino-e-flotta-e-bike-bologna"
+    },
+    {
+     "title": "Specjalista/ka ds. Floty (Serwisant/ka) Fleet Operations \u00b7 Poznan \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8866942-specjalista-ka-ds-floty-serwisant-ka"
+    },
+    {
+     "title": "Team Lead - Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8832698-team-lead-bologna"
+    },
+    {
+     "title": "Operatore Logistica e Riparazioni Bici Elettriche \u2013 Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8832486-operatore-logistica-e-riparazioni-bici-elettriche-bologna"
+    },
+    {
+     "title": "City Operations Manager \u2013 Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8788254-city-operations-manager-bologna"
+    },
+    {
+     "title": "Fleet Manager- Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8784481-fleet-manager-bologna"
+    },
+    {
+     "title": "Meccanico Bici Elettriche e Autista- Bologna Fleet Operations \u00b7 Bologna \u00b7 On-site",
+     "url": "https://careers.voi.com/jobs/8781781-meccanico-bici-elettriche-e-autista-bologna"
+    }
+   ],
+   "status": "custom"
+  },
+  "Epassi": {
+   "name": "Epassi",
+   "homepage": "https://www.epassi.com",
+   "tier": 4,
+   "final_home": "https://www.epassi.com",
+   "careers_candidates": [
+    "https://www.epassi.com/careers"
+   ],
+   "careers_url": "https://www.epassi.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.epassi.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "HMD Global": {
+   "name": "HMD Global",
+   "homepage": "https://www.hmdglobal.com",
+   "tier": 4,
+   "final_home": "https://www.hmd.com/zh_hk?root=true",
+   "careers_candidates": [
+    "https://www.hmd.com/zh_hk",
+    "https://www.hmd.com/zh_hk/smartphones"
+   ],
+   "careers_url": "https://www.hmd.com/zh_hk",
+   "careers_http": 200,
+   "careers_final": "https://www.hmd.com/zh_hk",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Hostaway": {
+   "name": "Hostaway",
+   "homepage": "https://www.hostaway.com",
+   "tier": 4,
+   "final_home": "https://www.hostaway.com",
+   "careers_candidates": [
+    "https://careers.hostaway.com/",
+    "https://jobs.hostaway.com/",
+    "https://www.hostaway.com/careers",
+    "https://hostaway.com/careers",
+    "https://www.hostaway.com/en/careers"
+   ],
+   "careers_url": "https://careers.hostaway.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.hostaway.com/",
+   "ats_candidates": [
+    {
+     "ats": "recruitee",
+     "slug": "careers-analytics"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "recruitee",
+     "slug": "careers-analytics",
+     "status": "error",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Papara": {
+   "name": "Papara",
+   "homepage": "https://www.papara.com",
+   "tier": 4,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.papara.com/",
+    "https://jobs.papara.com/",
+    "https://www.papara.com/careers",
+    "https://papara.com/careers",
+    "https://www.papara.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "MNT-Halan": {
+   "name": "MNT-Halan",
+   "homepage": "https://www.mnthalan.com",
+   "tier": 4,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.mnthalan.com/",
+    "https://jobs.mnthalan.com/",
+    "https://www.mnthalan.com/careers",
+    "https://mnthalan.com/careers",
+    "https://www.mnthalan.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
   }
  },
  "_summary": {
-  "companies": 150,
+  "companies": 454,
   "statuses": {
-   "custom": 74,
-   "custom_unknown": 17,
-   "homepage_error": 36,
-   "ats_live": 22,
-   "careers_error": 1
+   "custom": 85,
+   "custom_unknown": 130,
+   "homepage_error": 164,
+   "ats_live": 41,
+   "careers_error": 34
   },
   "ats_live": {
-   "greenhouse": 10,
-   "ashby": 9,
-   "lever": 2,
-   "personio": 1
+   "greenhouse": 15,
+   "ashby": 20,
+   "lever": 3,
+   "personio": 1,
+   "recruitee": 1,
+   "breezy": 1
   },
-  "at": "2026-12-24T01:58:45Z"
+  "at": "2026-12-24T11:38:42Z"
  }
 }
