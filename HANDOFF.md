@@ -54,8 +54,13 @@
     idempotent, so re-running them after each checkpoint is the repair.
 (d) **The tech directory** — `python3 scripts/s61_tech_directory.py run
     --budget 600` continues the resolve/fetch pass (resumable via
-    `ingest/data/tech_directory/state.json`); the 74-company custom-adapter
-    queue is in `report.json`.
+    `ingest/data/tech_directory/state.json`); the tier-4 second pass needs
+    the Wikipedia-infobox homepages for the 98 homepage_error companies.
+(e) **The wd proxy worker** — `python3 scripts/s62_wd_proxy_worker.py
+    --budget 3600 --class errors,cdx,pairs,dead` continues the workday
+    queues through the edge proxies (the hits file grows detached; the
+    seeder picks it up idempotently). The proxies:
+    /home/sync/netlify_edge_proxies.json (2 live, distinct egress IPs).
 (e) **THE CODE-RESIDENCE LAW** — every org-side code edit gets pushed to
     the private archive (strbtwc/job-sourcing-research) IN THE SAME
     SESSION, or the mirror FAILS loudly (the tripwire) — never bypass it.

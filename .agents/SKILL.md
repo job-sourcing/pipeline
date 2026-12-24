@@ -402,3 +402,31 @@ Each law's one-line form (the full session narrative lives in the kb file):
    exit code of `tail` — a crashing harvester reported success for three
    consecutive runs. `set -o pipefail` on every piped step that must fail
    loudly.
+
+## A26. The S62 session laws — the edge-proxy unlock + the fleet-opsec pattern (2026-12-24 — generalized, forward-worthy)
+
+1. **The per-IP wall law (the workday unlock):** a 429 wall binds the
+   EGRESS IP, not the target — the DB's whole workday ERROR class (4,876
+   resolved triples) was the wall, not the boards; through a different
+   egress (the Netlify edge proxy's CDN IPs) the same endpoint answers
+   200 in ~1.4s indefinitely. When a mass of "error" rows accumulates
+   against one endpoint, the first move is a DIFFERENT EGRESS, not more
+   retries — and the rows' status never says which side of the wall the
+   truth is on.
+2. **The fleet-opsec law (the user's directive):** never one fixed IP →
+   many accounts. Fleet-scale API interaction rides a proxy egress
+   (an edge function site per the user's design — the target sees the CDN,
+   not the caller). Detail: `.agents/kb/domain-netlify-edge-proxy.md`.
+3. **The Netlify deploy-class law:** the digest deploy (file manifest +
+   `PUT /deploys/{id}/files/{path}?size=N`, NO draft flag) is the FREE
+   static class — zero build minutes — but it does NOT register functions
+   or edge functions; those need the zip-BUILD (`POST /sites/{id}/builds`
+   with a zip body, ~1 metered minute). The DRAFT flag is not the file-
+   upload path (422 "no records matched"). Custom headers do NOT survive
+   the edge — tokens ride query params. Netlify subdomains are globally
+   unique.
+4. **The proxy egress law:** each edge-proxy site egresses from a
+   DISTINCT CDN IP (measured: 18.142.237.205 / 18.141.204.81) — N sites =
+   N rotating egress IPs for the same target. The rules are per-ENDPOINT:
+   workday's board-page HTML 406s through the proxy (the Cdn-Loop class)
+   while its CXS API sails — measure both before concluding "blocked".

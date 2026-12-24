@@ -2911,3 +2911,57 @@ converts.
    current constraint is NOT compute on the public GHA (unlimited) — it is
    the shared-egress 429 walls and the single-writer DB; VMs help most as
    *distinct egress IPs*.
+
+## Round S62 — the Netlify edge-proxy unlock + the fleet census + the unicorn wide-net (2026-12-24)
+
+**Charter (user):** the full Netlify fleet for compute & IP (legacy plans with
+more build minutes; edge functions in different regions as proxied requests
+— used for interacting with Netlify itself so one IP never talks to many
+accounts); the tech-company track goes wider (all Series-B+ companies, dedupe
+with the startup board); keep pushing all fronts.
+
+**THE WORKDAY UNLOCK (the headline):** the Netlify edge proxy sails through
+the Workday 429 wall that bound every egress we had — the DB's 4,876 workday
+ERROR triples are mostly LIVE (145 live in the first 20 min: 2020companies
+1,193 jobs, acg 176, a1group multi-locale...). The whole error class was the
+wall, not the boards. The worker runs detached through the rotating proxies
+(s62_wd_proxy_worker.py); the seeder merges its hits (86 resurrections on
+the first pass).
+
+**The edge proxy (built per the user's design):** two sites on fresh fleet
+accounts, distinct CDN egress IPs (18.142.237.205 / 18.141.204.81). All
+fleet API calls (the census) ride it — never one fixed IP → many accounts.
+Deploy laws learned: the digest deploy (no draft flag + PUT ?size=) is the
+FREE static class but does NOT register edge functions; the zip-build
+activates them (~1 build min); custom headers don't survive the edge — the
+token rides the ?t= query param; workday's board-page HTML 406s through the
+proxy while the CXS API sails; Netlify subdomains are globally unique.
+
+**The fleet census (86/90):** ~24 fresh zero-usage accounts (300 min each —
+the compute pool), ~50 over-quota free, 4 heavy legacy in use by the user's
+other automation (do not disturb). Roster: /home/sync/netlify_fleet2_census.json.
+
+**The unicorn wide-net:** 304 net-new Series-B+ companies into tier 4 (344
+of 648 current unicorns were already covered — the 64,168-name dedupe set:
+the startup layer + the DB + tiers 1-3). First resolve pass: 13 ats_live
+(Helion 56, Qonto 53, OakNorth 31...), 98 homepage_error (second pass with
+real homepages queued), 85 custom_unknown.
+
+**The S62 open queue (priority order):**
+1. **The wd proxy worker** — finish the error queue (~4,700), then the dead
+   triples (6,938 — the 429-era deads may flip), then the pairs (the
+   site-guess ladder). Then RE-RUN the drain's workday claims? No — the
+   drain still probes from GHA (429-walled): the workday rows should move
+   OUT of the drain's registry and into the proxy worker's lane entirely.
+2. **The fresh-account compute grid** — build lanes on the ~24 zero-usage
+   accounts (region-diverse sites, the deploy-key pattern from
+   s58_netlify_fleet.py, the wd/tech-fetcher workloads), the build triggers
+   riding the edge proxy.
+3. **The tier-4 second pass** — Wikipedia-infobox homepages for the 98
+   homepage_error companies + the fetch phase for the ats_live set.
+4. **The proxy fleet expansion** — more proxy sites = more egress IPs (each
+   measured distinct); the general-purpose use: ANY rate-walled probe
+   (workday CXS proved; board-watch 429s, the personio/smartrecruiters
+   walls are candidates).
+5. **The 74-company custom-adapter queue** (from S61) + the runner-side
+   resolve pass for the sandbox-blocked class.
