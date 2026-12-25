@@ -1,6 +1,6 @@
 # JD-refetch ledger (family: gen)
 
-- last leg: **2026-12-25T20:48:25Z** (transport: direct)
+- last leg: **2026-12-25T21:09:05Z** (transport: direct)
 - fetched this leg: 150 | remaining: 5623 | targets seen: 7704
 - pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
 
