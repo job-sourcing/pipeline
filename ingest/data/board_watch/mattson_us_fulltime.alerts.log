@@ -146,3 +146,6 @@ NEW Sr. Manager, Global Product Support | Fremont, CA, United States | 2026-12-2
 NEW MTS, Technical Support | Fremont, CA, United States | 2026-12-22T18:10:48+00:00 | https://eidg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3239
 (2026-12-23T01:45:24)
 
+board-watch mattson_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Mattson+Technology&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-25T14:21:12)
+
