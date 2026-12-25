@@ -1632,3 +1632,9 @@ board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client E
 board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs) — SOURCE-BLOCKED, state untouched; streak 2/14
 (2026-12-25T01:48:29)
 
+board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs) — SOURCE-BLOCKED, state untouched; streak 3/14
+(2026-12-25T14:21:02)
+
+board-watch jd_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Careers_at_JD/jobs) — SOURCE-BLOCKED, state untouched; streak 4/14
+(2026-12-25T14:24:29)
+
