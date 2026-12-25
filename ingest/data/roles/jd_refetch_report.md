@@ -1,16 +1,13 @@
 # JD-refetch ledger (family: pm)
 
-- last leg: **2026-12-24T21:48:11Z** (transport: direct)
-- fetched this leg: 150 | remaining: 263 | targets seen: 4040
-- pending attrition since last leg: 0 (vanished without a verdict — F1 ledger)
+- last leg: **2026-12-25T19:55:43Z** (transport: direct)
+- fetched this leg: 150 | remaining: 330 | targets seen: 4050
+- pending attrition since last leg: 248 (vanished without a verdict — F1 ledger)
 
 ## per-source status counters
 
-- adzuna:http-error:403: 89
-- adzuna:http-error:404: 3
-- adzuna:http-error:410: 6
-- adzuna:ok: 17
-- dice:ok: 20
-- dice:q:too_short: 2
-- talent:http-error:404: 6
-- talent:ok: 7
+- adzuna:ok: 49
+- adzuna:q:too_short: 39
+- dice:ok: 3
+- jooble:http-error:403: 58
+- talent:ok: 1
