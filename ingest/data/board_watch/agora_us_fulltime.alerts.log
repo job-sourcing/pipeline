@@ -171,3 +171,9 @@ board-watch agora_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client 
 board-watch agora_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/agora/jobs?page=0)
 (2026-12-25T14:23:55)
 
+board-watch agora_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/agora/jobs?page=0)
+(2026-12-25T17:23:14)
+
+board-watch agora_us_fulltime FAILED: list fetch crashed (HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/agora/jobs?page=0)
+(2026-12-25T17:27:09)
+
