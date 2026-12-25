@@ -1641,3 +1641,9 @@ board-watch minisous_us_fulltime UNREACHABLE: list fetch network-failed (undecla
 board-watch minisous_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ConnectionError: HTTPSConnectionPool(host='careers-miniso-us.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all (Caused by NameResolutionError("HTTPSConnection(host='careers-miniso-us.icims.com', port=443): Failed to resolve 'careers-miniso-us.icims.com' ([Errno -2] Name or service not known)"))) — UNREACHABLE, state untouched; streak 13/14
 (2026-12-25T01:46:35)
 
+board-watch minisous_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ConnectionError: HTTPSConnectionPool(host='careers-miniso-us.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all (Caused by NameResolutionError("HTTPSConnection(host='careers-miniso-us.icims.com', port=443): Failed to resolve 'careers-miniso-us.icims.com' ([Errno -2] Name or service not known)"))) — UNREACHABLE, state untouched; streak 14/14
+(2026-12-25T14:25:14)
+
+board-watch minisous_us_fulltime FAILED: UNREACHABLE STREAK CAP HIT (14 legs) — QUARANTINED (network_death): the board is persistently network-dead from this egress; check the board URL and the adapter transport (delete the marker to re-admit after a fix)
+(2026-12-25T14:25:14)
+

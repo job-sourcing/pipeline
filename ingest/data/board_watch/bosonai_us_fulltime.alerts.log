@@ -45,3 +45,6 @@ GONE Project Manager - Higgs Audio (first seen 2026-10-29)
 GONE Project Manager - Higgs Audio (Toronto) (first seen 2026-10-29)
 (2026-12-10T09:59:53)
 
+board-watch bosonai_us_fulltime UNREACHABLE: list fetch network-failed (undeclared board; ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)) — UNREACHABLE, state untouched; streak 1/14
+(2026-12-25T14:23:48)
+

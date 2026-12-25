@@ -1,0 +1,9 @@
+{
+ "created_at": "2026-12-25T14:25:14",
+ "class": "network_death",
+ "reason": "unreach_streak cap 14 hit (14 legs): ConnectionError: HTTPSConnectionPool(host='careers-miniso-us.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&searchRelation=keyword_all (Caused by NameResolutionError(\"HTTPSConnection(host='careers-miniso-us.icims.com', port=443): Failed to resolve 'careers-miniso-us.icims.com' ([Errno -2] Name or service not known)\"))",
+ "label": "minisous_us_fulltime",
+ "board": "ats:icims:careers-miniso-us.icims.com",
+ "company": "MINISO (US)",
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}
