@@ -7,19 +7,19 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-25T03:47:08Z",
+   "updated": "2026-12-25T03:53:30Z",
    "resume": "eJxdjVELwjAMhP-KLxaEgt1g4pCx35J1x4h07UjTof_e7kEQH0LC5e4-n2zADrHPNOXLdWKZx3PrvICUd5h6C7wUVo6LoXV7HDNjI9EVUQelUFe1mb8H4sIRkG9OQeuQ4Yuwvs2PcUbmJR4NIflKTXGgkivPVk3xonxqXdO7e9M3nevc7QM1JD_P",
    "batches": 6
   },
   "ashby": {
-   "done": false,
+   "done": true,
    "slugs": 8825,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:47:13Z",
-   "resume": "eJwFwVsKgCAQAMCr9Bso6W6WfURHiV1ZeoBYmVCdvpmQoqK88rueak-c6-ajY5OrIQa0nYBuDfe6JRo0ew_aWUGkrpcgOJU7zjmVK8hIcVtSjvRUYMAZZwcDgIg_CC8eHg",
-   "batches": 14
+   "updated": "2026-12-25T03:54:08Z",
+   "resume": "",
+   "batches": 15
   },
   "smartrecruiters": {
    "done": true,
@@ -40,7 +40,7 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:47:19Z",
+   "updated": "2026-12-25T03:54:32Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTypKrErVz8pPKta3MDAxMTQytk_PiM_KTLGFchWMDIzMDEHYxNjEwAgATFgU5w",
    "batches": 6
   },
@@ -50,7 +50,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:47:46Z",
+   "updated": "2026-12-25T03:54:56Z",
    "resume": "eJwNyEEOwiAQAMCveDIxacN2CywcGp_SFCSlhrDK0ujzdY5z8LC3lGrmU9Lw5DAG3tpDbiqUTfqLj9rVv0UZsBoNAdB9z6u0uMT3t5RimE65ZpE15q3WVJb-GWmeHIHXfjaWDDpPFwS0gOjAojbTD9-QJeM",
    "batches": 5
   },
@@ -98,7 +98,7 @@
    "slugs": 0,
    "pages_hint": 133,
    "sampled": [],
-   "updated": "2026-12-25T03:48:10Z",
+   "updated": "2026-12-25T03:55:20Z",
    "resume": "eJxNyDsOwjAMANCrsCJhxc6v8YA4S-KkKKjUVZQO3B5Gljc80fft3GY_ht5Gk3H22ffn1ejIhIi6iZiXlqJ5VENLiFijhUKcwQsyMP9Ymy0sC7m6OqPHoWOee5-f2mbu2-Nver07jK7KksF6buADZkgBG9hIMcW1cIp0sWgDJiQk7yx-Ab6aMts",
    "batches": 6
   },
@@ -109,7 +109,7 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-25T03:48:49Z",
+   "updated": "2026-12-25T03:55:29Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UksyNTULzPUz8xLKy3OzM8rzk8r0c9NLcnIT9EvLcqxT08tyU9Ly0xOLbatroayamsVjAwMTQxMDIyA0MTUCAAitx1r",
    "batches": 2
   },
@@ -129,7 +129,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:49:13Z",
+   "updated": "2026-12-25T03:58:30Z",
    "resume": "eJxFx0kKgDAMAMCveBVau4iiz4kl1oJpSpL_49G5TWFyhkAG7WVxMMYc_ofCNLhjNw0mrVYUT6gKFf3NQstz6ZRjXuOZ93iktMUP7O4ccg",
    "batches": 6
   },
@@ -139,7 +139,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:49:37Z"
+   "updated": "2026-12-25T03:58:36Z"
   },
   "bamboohr": {
    "done": false,
@@ -147,9 +147,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:49:42Z",
-   "resume": "eJw1yksOgzAMRdGtdFqpFjiFBTmJVSI1ecgGIrr6fqSO7h2chHqLUiOw2HXoGksT82FBpw1k2sUyScufTXi08lI6sRtpXZ84VZ14_rOSVfyHhVbDoe2bpO6XMIaJme8ceA7TGwlxKS0",
-   "batches": 2
+   "updated": "2026-12-25T03:59:42Z",
+   "resume": "eJxLzs_VSUrMTcrPzyjSSczJTM0rzijU1E9LLMtMzs_TAxIKRgZGRgaGRhZGxgbGJhYAuScPww",
+   "batches": 3
   },
   "jazzhr": {
    "done": false,
@@ -159,7 +159,7 @@
     143
    ],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:49:48Z",
+   "updated": "2026-12-25T03:59:47Z",
    "resume": "eJwNxkEKgCAQAMCvdA0sXQ_Wb2QNlY22Fa2o3yfMYTZhhaUc3yW7BIWxSsLKbdTEWT-gb-rDHFvfhCexD9ho8-BecHOmNFhjTbcAgLPrD7rtGuI",
    "batches": 3
   },
@@ -168,19 +168,19 @@
    "slugs": 0,
    "pages_hint": 194,
    "sampled": [],
-   "updated": "2026-12-25T03:50:49Z",
+   "updated": "2026-12-25T04:00:45Z",
    "resume": "eJwFwUkOgCAMAMCveDWxYQmK36FahAShqXjA1zuTZEEh-sYSBJug5POiWbFyx64xkvMxILRaciUIDJzGk48H-tubgNDdOqnAXMZktV21MdYa5832A58AHjk",
    "batches": 2
   },
   "pinpoint": {
    "done": false,
-   "slugs": 1193,
+   "slugs": 1423,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-25T03:50:55Z",
-   "resume": "eJxLzs_VKcjMK8jPzCvJKNQpzk0sKinJyMxLL9bUT8xNLcpMTtTPKs0qrVQwMjAyBAJjI0MjCwMzAFy9EwQ",
-   "batches": 5
+   "updated": "2026-12-25T04:01:35Z",
+   "resume": "eJxLzs_VKcjMK8jPzCvJKNQpz88pS9XUVzAyMDIzMDIyMjA2MTI1AAD4pQtF",
+   "batches": 6
   },
   "trakstar": {
    "done": false,
@@ -225,6 +225,6 @@
    "updated": "2026-12-25T03:52:07Z"
   }
  },
- "updated": "2026-12-25T03:52:07Z",
- "rounds": 14
+ "updated": "2026-12-25T04:01:35Z",
+ "rounds": 15
 }
