@@ -4436,16 +4436,16 @@
    "name": "Vinted",
    "homepage": "https://www.vinted.com",
    "tier": 2,
-   "final_home": "https://www.vinted.com",
+   "homepage_http": 403,
    "careers_candidates": [
-    "https://careers.vinted.com/?gh_src=xo3s2xe2teu&utm_source=vinted&utm_medium=web",
-    "https://www.vinted.com/how_it_works"
+    "https://careers.vinted.com/",
+    "https://jobs.vinted.com/",
+    "https://www.vinted.com/careers",
+    "https://vinted.com/careers",
+    "https://www.vinted.com/en/careers"
    ],
-   "careers_url": "https://www.vinted.com/how_it_works",
-   "careers_http": 200,
-   "careers_final": "https://www.vinted.com/how_it_works",
-   "custom_links": [],
-   "status": "custom_unknown"
+   "status": "homepage_error",
+   "http": 403
   },
   "Nord Security": {
    "name": "Nord Security",
@@ -6321,7 +6321,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 403,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6330,7 +6330,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 403
+   "http": 502
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -8862,13 +8862,15 @@
    "tier": 4,
    "final_home": "https://www.souche.com",
    "careers_candidates": [
-    "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ"
+    "https://careers.souche.com/",
+    "https://jobs.souche.com/",
+    "https://www.souche.com/careers",
+    "https://souche.com/careers",
+    "https://www.souche.com/en/careers"
    ],
-   "careers_url": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
-   "careers_http": 200,
-   "careers_final": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
-   "custom_links": [],
-   "status": "custom_unknown"
+   "careers_url": "https://careers.souche.com/",
+   "careers_http": 403,
+   "status": "careers_error"
   },
   "VANCL": {
    "name": "VANCL",
@@ -9148,7 +9150,7 @@
    "name": "Infra.Market",
    "homepage": "https://www.inframarket.com",
    "tier": 4,
-   "final_home": "https://www.inframarket.com",
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.inframarket.com/",
     "https://jobs.inframarket.com/",
@@ -9156,9 +9158,8 @@
     "https://inframarket.com/careers",
     "https://www.inframarket.com/en/careers"
    ],
-   "careers_url": "https://careers.inframarket.com/",
-   "careers_http": 502,
-   "status": "careers_error"
+   "status": "homepage_error",
+   "http": 403
   },
   "Mews (company)": {
    "name": "Mews (company)",
@@ -9998,7 +9999,7 @@
    "name": "Carsome",
    "homepage": "https://www.carsome.com",
    "tier": 4,
-   "final_home": "https://www.carsome.com",
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.carsome.com/",
     "https://jobs.carsome.com/",
@@ -10006,17 +10007,14 @@
     "https://carsome.com/careers",
     "https://www.carsome.com/en/careers"
    ],
-   "careers_url": "https://www.carsome.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.carsome.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
+   "status": "homepage_error",
+   "http": 403
   },
   "Dutchie.com": {
    "name": "Dutchie.com",
    "homepage": "https://www.dutchiecom.com",
    "tier": 4,
-   "homepage_http": 502,
+   "homepage_http": 0,
    "careers_candidates": [
     "https://careers.dutchiecom.com/",
     "https://jobs.dutchiecom.com/",
@@ -10025,13 +10023,13 @@
     "https://www.dutchiecom.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 0
   },
   "GVE": {
    "name": "GVE",
    "homepage": "https://www.gve.com",
    "tier": 4,
-   "homepage_http": 502,
+   "homepage_http": 0,
    "careers_candidates": [
     "https://careers.gve.com/",
     "https://jobs.gve.com/",
@@ -10040,13 +10038,13 @@
     "https://www.gve.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 0
   },
   "Vestiaire Collective": {
    "name": "Vestiaire Collective",
    "homepage": "https://www.vestiairecollective.com",
    "tier": 4,
-   "final_home": "https://www.vestiairecollective.com",
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.vestiairecollective.com/",
     "https://jobs.vestiairecollective.com/",
@@ -10054,59 +10052,23 @@
     "https://vestiairecollective.com/careers",
     "https://www.vestiairecollective.com/en/careers"
    ],
-   "careers_url": "https://careers.vestiairecollective.com/",
-   "careers_http": 200,
-   "careers_final": "https://careers.vestiairecollective.com/",
-   "ats_candidates": [
-    {
-     "ats": "lever",
-     "slug": "vestiairecollective"
-    }
-   ],
-   "probes": [
-    {
-     "ats": "lever",
-     "slug": "vestiairecollective",
-     "status": "live",
-     "jobs": 14
-    }
-   ],
-   "custom_links": [],
-   "status": "custom_unknown"
+   "status": "homepage_error",
+   "http": 403
   },
   "Incredible Health": {
    "name": "Incredible Health",
    "homepage": "https://www.incrediblehealth.com",
    "tier": 4,
-   "final_home": "https://www.incrediblehealth.com",
+   "homepage_http": 403,
    "careers_candidates": [
+    "https://careers.incrediblehealth.com/",
+    "https://jobs.incrediblehealth.com/",
     "https://www.incrediblehealth.com/careers",
-    "https://www.incrediblehealth.com/career-resources"
+    "https://incrediblehealth.com/careers",
+    "https://www.incrediblehealth.com/en/careers"
    ],
-   "careers_url": "https://www.incrediblehealth.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.incrediblehealth.com/careers",
-   "custom_links": [
-    {
-     "title": "Nurse jobs",
-     "url": "https://www.incrediblehealth.com/jobs/nurse"
-    },
-    {
-     "title": "Healthcare tech jobs",
-     "url": "https://www.incrediblehealth.com/jobs/healthcare-technician"
-    },
-    {
-     "title": "Browse Jobs",
-     "url": "http://incrediblehealth.com/jobs/nurse"
-    }
-   ],
-   "status": "custom",
-   "fetch": {
-    "adapter": "custom:html-links",
-    "jobs": 3,
-    "file": "ingest/data/tech_directory/jobs/incredible-health.jsonl",
-    "at": "2026-12-26T05:28:21Z"
-   }
+   "status": "homepage_error",
+   "http": 403
   },
   "Solarisbank": {
    "name": "Solarisbank",
@@ -10145,16 +10107,16 @@
    "name": "Clari",
    "homepage": "https://www.clari.com",
    "tier": 4,
-   "final_home": "https://www.salesloft.com/",
+   "homepage_http": 403,
    "careers_candidates": [
-    "https://www.salesloft.com/company/careers",
-    "https://www.salesloft.com/platform-overview"
+    "https://careers.clari.com/",
+    "https://jobs.clari.com/",
+    "https://www.clari.com/careers",
+    "https://clari.com/careers",
+    "https://www.clari.com/en/careers"
    ],
-   "careers_url": "https://www.salesloft.com/company/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.salesloft.com/company/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
+   "status": "homepage_error",
+   "http": 403
   },
   "SmartHR": {
    "name": "SmartHR",
@@ -10169,7 +10131,7 @@
     "https://www.smarthr.com/en/careers"
    ],
    "careers_url": "https://careers.smarthr.com/",
-   "careers_http": 502,
+   "careers_http": 0,
    "status": "careers_error"
   },
   "CureFit": {
@@ -10191,16 +10153,16 @@
    "name": "KreditBee",
    "homepage": "https://www.kreditbee.com",
    "tier": 4,
-   "final_home": "https://www.kreditbee.in/",
+   "homepage_http": 403,
    "careers_candidates": [
-    "https://www.kreditbee.in/careers/nurture",
-    "https://www.kreditbee.in/personal-loan/upskilling-opportunity"
+    "https://careers.kreditbee.com/",
+    "https://jobs.kreditbee.com/",
+    "https://www.kreditbee.com/careers",
+    "https://kreditbee.com/careers",
+    "https://www.kreditbee.com/en/careers"
    ],
-   "careers_url": "https://www.kreditbee.in/careers/nurture",
-   "careers_http": 200,
-   "careers_final": "https://www.kreditbee.in/careers/nurture",
-   "custom_links": [],
-   "status": "custom_unknown"
+   "status": "homepage_error",
+   "http": 403
   },
   "Devo, Inc.": {
    "name": "Devo, Inc.",
@@ -10215,7 +10177,7 @@
     "https://www.devoinc.com/en/careers"
    ],
    "careers_url": "https://careers.devoinc.com/",
-   "careers_http": 502,
+   "careers_http": 0,
    "status": "careers_error"
   },
   "Molbio Diagnostics": {
@@ -10237,7 +10199,7 @@
    "name": "Mu Sigma",
    "homepage": "https://www.musigma.com",
    "tier": 4,
-   "homepage_http": 502,
+   "homepage_http": 0,
    "careers_candidates": [
     "https://careers.musigma.com/",
     "https://jobs.musigma.com/",
@@ -10246,7 +10208,7 @@
     "https://www.musigma.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 0
   },
   "NextSilicon": {
    "name": "NextSilicon",
@@ -10275,14 +10237,14 @@
     "https://www.notco.com/en/careers"
    ],
    "careers_url": "https://careers.notco.com/",
-   "careers_http": 502,
+   "careers_http": 0,
    "status": "careers_error"
   },
   "Spring Rain Software": {
    "name": "Spring Rain Software",
    "homepage": "https://www.springrainsoftware.com",
    "tier": 4,
-   "homepage_http": 502,
+   "homepage_http": 0,
    "careers_candidates": [
     "https://careers.springrainsoftware.com/",
     "https://jobs.springrainsoftware.com/",
@@ -10291,7 +10253,7 @@
     "https://www.springrainsoftware.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 0
   },
   "Starling Bank": {
    "name": "Starling Bank",
@@ -13168,997 +13130,14 @@
    ],
    "status": "homepage_error",
    "http": 0
-  },
-  "Foxconn": {
-   "name": "Foxconn",
-   "homepage": "https://www.foxconn.com",
-   "tier": 5,
-   "final_home": "https://www.foxconn.com",
-   "careers_candidates": [
-    "https://careers.foxconn.com/",
-    "https://jobs.foxconn.com/",
-    "https://www.foxconn.com/careers",
-    "https://foxconn.com/careers",
-    "https://www.foxconn.com/en/careers"
-   ],
-   "careers_url": "https://www.foxconn.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.foxconn.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Meta Platforms": {
-   "name": "Meta Platforms",
-   "homepage": "https://www.metaplatforms.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.metaplatforms.com/",
-    "https://jobs.metaplatforms.com/",
-    "https://www.metaplatforms.com/careers",
-    "https://metaplatforms.com/careers",
-    "https://www.metaplatforms.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Wistron": {
-   "name": "Wistron",
-   "homepage": "https://www.wistron.com",
-   "tier": 5,
-   "homepage_http": 403,
-   "careers_candidates": [
-    "https://careers.wistron.com/",
-    "https://jobs.wistron.com/",
-    "https://www.wistron.com/careers",
-    "https://wistron.com/careers",
-    "https://www.wistron.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 403
-  },
-  "Quanta Computer": {
-   "name": "Quanta Computer",
-   "homepage": "https://www.quantacomputer.com",
-   "tier": 5,
-   "homepage_http": 403,
-   "careers_candidates": [
-    "https://careers.quantacomputer.com/",
-    "https://jobs.quantacomputer.com/",
-    "https://www.quantacomputer.com/careers",
-    "https://quantacomputer.com/careers",
-    "https://www.quantacomputer.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 403
-  },
-  "Midea Group": {
-   "name": "Midea Group",
-   "homepage": "https://www.mideagroup.com",
-   "tier": 5,
-   "final_home": "https://www.mideagroup.com",
-   "careers_candidates": [
-    "https://careers.mideagroup.com/",
-    "https://jobs.mideagroup.com/",
-    "https://www.mideagroup.com/careers",
-    "https://mideagroup.com/careers",
-    "https://www.mideagroup.com/en/careers"
-   ],
-   "careers_url": "https://careers.mideagroup.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "Roper Technologies": {
-   "name": "Roper Technologies",
-   "homepage": "https://www.ropertechnologies.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.ropertechnologies.com/",
-    "https://jobs.ropertechnologies.com/",
-    "https://www.ropertechnologies.com/careers",
-    "https://ropertechnologies.com/careers",
-    "https://www.ropertechnologies.com/en/careers"
-   ],
-   "careers_url": "https://careers.ropertechnologies.com/",
-   "careers_http": 200,
-   "careers_final": "https://careers.ropertechnologies.com/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Dassault Syst\u00e8mes": {
-   "name": "Dassault Syst\u00e8mes",
-   "homepage": "https://www.dassaultsystmes.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.dassaultsystmes.com/",
-    "https://jobs.dassaultsystmes.com/",
-    "https://www.dassaultsystmes.com/careers",
-    "https://dassaultsystmes.com/careers",
-    "https://www.dassaultsystmes.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Splunk": {
-   "name": "Splunk",
-   "homepage": "https://www.splunk.com",
-   "tier": 5,
-   "final_home": "https://www.splunk.com",
-   "careers_candidates": [
-    "https://careers.cisco.com/global/en/splunk",
-    "https://www.splunk.com/en_us/form/maximize-network-resilience-for-communications-and-media.html"
-   ],
-   "careers_url": "https://careers.cisco.com/global/en/splunk",
-   "careers_http": 200,
-   "careers_final": "https://careers.cisco.com/global/en/splunk",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Broadridge Financial Solutions": {
-   "name": "Broadridge Financial Solutions",
-   "homepage": "https://www.broadridgefinancialsolutions.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.broadridgefinancialsolutions.com/",
-    "https://jobs.broadridgefinancialsolutions.com/",
-    "https://www.broadridgefinancialsolutions.com/careers",
-    "https://broadridgefinancialsolutions.com/careers",
-    "https://www.broadridgefinancialsolutions.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "SS&C Technologies": {
-   "name": "SS&C Technologies",
-   "homepage": "https://www.ssctechnologies.com",
-   "tier": 5,
-   "homepage_http": 403,
-   "careers_candidates": [
-    "https://careers.ssctechnologies.com/",
-    "https://jobs.ssctechnologies.com/",
-    "https://www.ssctechnologies.com/careers",
-    "https://ssctechnologies.com/careers",
-    "https://www.ssctechnologies.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 403
-  },
-  "Citrix Systems": {
-   "name": "Citrix Systems",
-   "homepage": "https://www.citrixsystems.com",
-   "tier": 5,
-   "homepage_http": 0,
-   "careers_candidates": [
-    "https://careers.citrixsystems.com/",
-    "https://jobs.citrixsystems.com/",
-    "https://www.citrixsystems.com/careers",
-    "https://citrixsystems.com/careers",
-    "https://www.citrixsystems.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 0
-  },
-  "Paycom": {
-   "name": "Paycom",
-   "homepage": "https://www.paycom.com",
-   "tier": 5,
-   "final_home": "https://www.paycom.com",
-   "careers_candidates": [
-    "https://www.paycom.com/careers/",
-    "https://www.paycom.com/software/career-succession-planning/"
-   ],
-   "careers_url": "https://www.paycom.com/careers/",
-   "careers_http": 200,
-   "careers_final": "https://www.paycom.com/careers/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Facebook": {
-   "name": "Facebook",
-   "homepage": "https://www.facebook.com",
-   "tier": 5,
-   "homepage_http": 400,
-   "careers_candidates": [
-    "https://careers.facebook.com/",
-    "https://jobs.facebook.com/",
-    "https://www.facebook.com/careers",
-    "https://facebook.com/careers",
-    "https://www.facebook.com/en/careers"
-   ],
-   "careers_url": "https://careers.facebook.com/",
-   "careers_http": 200,
-   "careers_final": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fcareers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Lufax": {
-   "name": "Lufax",
-   "homepage": "https://www.lufax.com",
-   "tier": 5,
-   "final_home": "https://www.lufax.com",
-   "careers_candidates": [
-    "https://careers.lufax.com/",
-    "https://jobs.lufax.com/",
-    "https://www.lufax.com/careers",
-    "https://lufax.com/careers",
-    "https://www.lufax.com/en/careers"
-   ],
-   "careers_url": "https://careers.lufax.com/",
-   "careers_http": 404,
-   "status": "careers_error"
-  },
-  "Meituan-Dianping": {
-   "name": "Meituan-Dianping",
-   "homepage": "https://www.meituandianping.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.meituandianping.com/",
-    "https://jobs.meituandianping.com/",
-    "https://www.meituandianping.com/careers",
-    "https://meituandianping.com/careers",
-    "https://www.meituandianping.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Kuaishou": {
-   "name": "Kuaishou",
-   "homepage": "https://www.kuaishou.com",
-   "tier": 5,
-   "final_home": "https://www.kuaishou.com",
-   "careers_candidates": [
-    "https://careers.kuaishou.com/",
-    "https://jobs.kuaishou.com/",
-    "https://www.kuaishou.com/careers",
-    "https://kuaishou.com/careers",
-    "https://www.kuaishou.com/en/careers"
-   ],
-   "careers_url": "https://www.kuaishou.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.kuaishou.com/404",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "J&T Express": {
-   "name": "J&T Express",
-   "homepage": "https://www.jtexpress.com",
-   "tier": 5,
-   "final_home": "https://www.jtexpress.com",
-   "careers_candidates": [
-    "https://www.jtexpress.com/sc/career"
-   ],
-   "careers_url": "https://www.jtexpress.com/sc/career",
-   "careers_http": 200,
-   "careers_final": "https://www.jtexpress.com/sc/career",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Tencent Music": {
-   "name": "Tencent Music",
-   "homepage": "https://www.tencentmusic.com",
-   "tier": 5,
-   "final_home": "https://www.tencentmusic.com",
-   "careers_candidates": [
-    "https://careers.tencentmusic.com/",
-    "https://jobs.tencentmusic.com/",
-    "https://www.tencentmusic.com/careers",
-    "https://tencentmusic.com/careers",
-    "https://www.tencentmusic.com/en/careers"
-   ],
-   "careers_url": "https://careers.tencentmusic.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "Flipkart": {
-   "name": "Flipkart",
-   "homepage": "https://www.flipkart.com",
-   "tier": 5,
-   "final_home": "https://www.flipkart.com",
-   "careers_candidates": [
-    "https://careers.flipkart.com/",
-    "https://jobs.flipkart.com/",
-    "https://www.flipkart.com/careers",
-    "https://flipkart.com/careers",
-    "https://www.flipkart.com/en/careers"
-   ],
-   "careers_url": "https://careers.flipkart.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "Pinduoduo": {
-   "name": "Pinduoduo",
-   "homepage": "https://www.pinduoduo.com",
-   "tier": 5,
-   "final_home": "https://www.pinduoduo.com",
-   "careers_candidates": [
-    "https://careers.pinduoduo.com/",
-    "https://jobs.pinduoduo.com/",
-    "https://www.pinduoduo.com/careers",
-    "https://pinduoduo.com/careers",
-    "https://www.pinduoduo.com/en/careers"
-   ],
-   "careers_url": "https://careers.pinduoduo.com/",
-   "careers_http": 200,
-   "careers_final": "https://careers.pddglobalhr.com/campus/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Gojek": {
-   "name": "Gojek",
-   "homepage": "https://www.gojek.com",
-   "tier": 5,
-   "final_home": "https://www.gojek.com/en-id",
-   "careers_candidates": [
-    "https://www.gojek.com/en-id/careers",
-    "https://www.gojek.com/en-id/employee"
-   ],
-   "careers_url": "https://www.gojek.com/en-id/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.gojek.com/en-id/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Skype": {
-   "name": "Skype",
-   "homepage": "https://www.skype.com",
-   "tier": 5,
-   "final_home": "https://teams.live.com/free?source=skype",
-   "careers_candidates": [
-    "https://careers.skype.com/",
-    "https://jobs.skype.com/",
-    "https://www.skype.com/careers",
-    "https://skype.com/careers",
-    "https://www.skype.com/en/careers"
-   ],
-   "careers_url": "https://www.skype.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://teams.live.com/free?source=skype",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Wolt": {
-   "name": "Wolt",
-   "homepage": "https://www.wolt.com",
-   "tier": 5,
-   "homepage_http": 404,
-   "careers_candidates": [
-    "https://careers.wolt.com/",
-    "https://jobs.wolt.com/",
-    "https://www.wolt.com/careers",
-    "https://wolt.com/careers",
-    "https://www.wolt.com/en/careers"
-   ],
-   "careers_url": "https://careers.wolt.com/",
-   "careers_http": 200,
-   "careers_final": "https://careers.wolt.com/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Twitter": {
-   "name": "Twitter",
-   "homepage": "https://www.twitter.com",
-   "tier": 5,
-   "final_home": "https://x.com/",
-   "careers_candidates": [
-    "https://careers.x.com"
-   ],
-   "careers_url": "https://careers.x.com",
-   "careers_http": 200,
-   "careers_final": "https://careers.x.com",
-   "ats_candidates": [
-    {
-     "ats": "greenhouse",
-     "slug": "spacex"
-    }
-   ],
-   "probes": [
-    {
-     "ats": "greenhouse",
-     "slug": "spacex",
-     "status": "live",
-     "jobs": 3636
-    }
-   ],
-   "ats": "greenhouse",
-   "slug": "spacex",
-   "jobs": 3636,
-   "status": "ats_live"
-  },
-  "Argo AI": {
-   "name": "Argo AI",
-   "homepage": "https://www.argoai.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.argoai.com/",
-    "https://jobs.argoai.com/",
-    "https://www.argoai.com/careers",
-    "https://argoai.com/careers",
-    "https://www.argoai.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Tokopedia": {
-   "name": "Tokopedia",
-   "homepage": "https://www.tokopedia.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.tokopedia.com/",
-    "https://jobs.tokopedia.com/",
-    "https://www.tokopedia.com/careers",
-    "https://tokopedia.com/careers",
-    "https://www.tokopedia.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Slack Technologies": {
-   "name": "Slack Technologies",
-   "homepage": "https://www.slacktechnologies.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.slacktechnologies.com/",
-    "https://jobs.slacktechnologies.com/",
-    "https://www.slacktechnologies.com/careers",
-    "https://slacktechnologies.com/careers",
-    "https://www.slacktechnologies.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Compass, Inc.": {
-   "name": "Compass, Inc.",
-   "homepage": "https://www.compassinc.com",
-   "tier": 5,
-   "final_home": "https://www.compassinc.com",
-   "careers_candidates": [
-    "https://careers.compassinc.com/",
-    "https://jobs.compassinc.com/",
-    "https://www.compassinc.com/careers",
-    "https://compassinc.com/careers",
-    "https://www.compassinc.com/en/careers"
-   ],
-   "careers_url": "https://www.compassinc.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.compassinc.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Zomato": {
-   "name": "Zomato",
-   "homepage": "https://www.zomato.com",
-   "tier": 5,
-   "final_home": "https://www.zomato.com",
-   "careers_candidates": [
-    "https://careers.zomato.com/",
-    "https://jobs.zomato.com/",
-    "https://www.zomato.com/careers",
-    "https://zomato.com/careers",
-    "https://www.zomato.com/en/careers"
-   ],
-   "careers_url": "https://www.zomato.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.eternal.com/careers/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Stemcentrx": {
-   "name": "Stemcentrx",
-   "homepage": "https://www.stemcentrx.com",
-   "tier": 5,
-   "homepage_http": 0,
-   "careers_candidates": [
-    "https://careers.stemcentrx.com/",
-    "https://jobs.stemcentrx.com/",
-    "https://www.stemcentrx.com/careers",
-    "https://stemcentrx.com/careers",
-    "https://www.stemcentrx.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 0
-  },
-  "Nowports": {
-   "name": "Nowports",
-   "homepage": "https://www.nowports.com",
-   "tier": 5,
-   "final_home": "https://www.nowports.com",
-   "careers_candidates": [
-    "https://careers.nowports.com/",
-    "https://jobs.nowports.com/",
-    "https://www.nowports.com/careers",
-    "https://nowports.com/careers",
-    "https://www.nowports.com/en/careers"
-   ],
-   "careers_url": "https://careers.nowports.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "dLocal": {
-   "name": "dLocal",
-   "homepage": "https://www.dlocal.com",
-   "tier": 5,
-   "final_home": "https://www.dlocal.com",
-   "careers_candidates": [
-    "https://www.dlocal.com/careers/"
-   ],
-   "careers_url": "https://www.dlocal.com/careers/",
-   "careers_http": 200,
-   "careers_final": "https://app.nodi.global/company/dlocal",
-   "ats_candidates": [
-    {
-     "ats": "lever",
-     "slug": "company"
-    }
-   ],
-   "probes": [
-    {
-     "ats": "lever",
-     "slug": "company",
-     "status": "dead",
-     "jobs": 0
-    }
-   ],
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Credit Karma": {
-   "name": "Credit Karma",
-   "homepage": "https://www.creditkarma.com",
-   "tier": 5,
-   "final_home": "https://www.creditkarma.com/Error_Credit_Karma.htm?referenceerror=0.d3b92117.1798273611.f2726736",
-   "careers_candidates": [
-    "https://www.creditkarma.com/careers",
-    "https://www.creditkarma.com/faq/howitworks"
-   ],
-   "careers_url": "https://www.creditkarma.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.creditkarma.com/Error_Credit_Karma.htm?referenceerror=0.d3b92117.1798273611.f272683f",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Ginkgo Bioworks": {
-   "name": "Ginkgo Bioworks",
-   "homepage": "https://www.ginkgobioworks.com",
-   "tier": 5,
-   "homepage_http": 404,
-   "careers_candidates": [
-    "https://careers.ginkgobioworks.com/",
-    "https://jobs.ginkgobioworks.com/",
-    "https://www.ginkgobioworks.com/careers",
-    "https://ginkgobioworks.com/careers",
-    "https://www.ginkgobioworks.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 404
-  },
-  "Sea Limited": {
-   "name": "Sea Limited",
-   "homepage": "https://www.sealimited.com",
-   "tier": 5,
-   "final_home": "https://sealimited.com/",
-   "careers_candidates": [
-    "https://sealimited.com/careers/",
-    "https://sealimited.com/wp-content/uploads/2025/04/E-Verify-Right-To-Work-Poster.pdf"
-   ],
-   "careers_url": "https://sealimited.com/careers/",
-   "careers_http": 200,
-   "careers_final": "https://sealimited.com/careers/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Bukalapak": {
-   "name": "Bukalapak",
-   "homepage": "https://www.bukalapak.com",
-   "tier": 5,
-   "homepage_http": 406,
-   "careers_candidates": [
-    "https://careers.bukalapak.com/",
-    "https://jobs.bukalapak.com/",
-    "https://www.bukalapak.com/careers",
-    "https://bukalapak.com/careers",
-    "https://www.bukalapak.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 406
-  },
-  "Zhihu": {
-   "name": "Zhihu",
-   "homepage": "https://www.zhihu.com",
-   "tier": 5,
-   "final_home": "https://www.zhihu.com/signin?next=%2F",
-   "careers_candidates": [
-    "https://careers.zhihu.com/",
-    "https://jobs.zhihu.com/",
-    "https://www.zhihu.com/careers",
-    "https://zhihu.com/careers",
-    "https://www.zhihu.com/en/careers"
-   ],
-   "careers_url": "https://zhihu.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.zhihu.com/signin?next=%2F",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "e-Shang Redwood": {
-   "name": "e-Shang Redwood",
-   "homepage": "https://www.eshangredwood.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.eshangredwood.com/",
-    "https://jobs.eshangredwood.com/",
-    "https://www.eshangredwood.com/careers",
-    "https://eshangredwood.com/careers",
-    "https://www.eshangredwood.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "SmileDirectClub": {
-   "name": "SmileDirectClub",
-   "homepage": "https://www.smiledirectclub.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.smiledirectclub.com/",
-    "https://jobs.smiledirectclub.com/",
-    "https://www.smiledirectclub.com/careers",
-    "https://smiledirectclub.com/careers",
-    "https://www.smiledirectclub.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Delhivery": {
-   "name": "Delhivery",
-   "homepage": "https://www.delhivery.com",
-   "tier": 5,
-   "final_home": "https://www.delhivery.com",
-   "careers_candidates": [
-    "https://careers.delhivery.com/",
-    "https://jobs.delhivery.com/",
-    "https://www.delhivery.com/careers",
-    "https://delhivery.com/careers",
-    "https://www.delhivery.com/en/careers"
-   ],
-   "careers_url": "https://www.delhivery.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.delhivery.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Pure Storage": {
-   "name": "Pure Storage",
-   "homepage": "https://www.purestorage.com",
-   "tier": 5,
-   "final_home": "https://www.everpuredata.com/",
-   "careers_candidates": [
-    "https://www.everpuredata.com/company/careers.html"
-   ],
-   "careers_url": "https://www.everpuredata.com/company/careers.html",
-   "careers_http": 200,
-   "careers_final": "https://www.everpuredata.com/company/careers.html",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Maoyan": {
-   "name": "Maoyan",
-   "homepage": "https://www.maoyan.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.maoyan.com/",
-    "https://jobs.maoyan.com/",
-    "https://www.maoyan.com/careers",
-    "https://maoyan.com/careers",
-    "https://www.maoyan.com/en/careers"
-   ],
-   "careers_url": "https://careers.maoyan.com/",
-   "careers_http": 200,
-   "careers_final": "https://careers.maoyan.com/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Jia.com": {
-   "name": "Jia.com",
-   "homepage": "https://www.jiacom.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.jiacom.com/",
-    "https://jobs.jiacom.com/",
-    "https://www.jiacom.com/careers",
-    "https://jiacom.com/careers",
-    "https://www.jiacom.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Mogu": {
-   "name": "Mogu",
-   "homepage": "https://www.mogu.com",
-   "tier": 5,
-   "final_home": "https://www.mogu.com/zh",
-   "careers_candidates": [
-    "https://job.mogu.com/"
-   ],
-   "careers_url": "https://job.mogu.com/",
-   "careers_http": 200,
-   "careers_final": "https://job.mogu.com/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Paytm Mall": {
-   "name": "Paytm Mall",
-   "homepage": "https://www.paytmmall.com",
-   "tier": 5,
-   "final_home": "https://paytmmall.com/",
-   "careers_candidates": [
-    "https://careers.paytmmall.com/",
-    "https://jobs.paytmmall.com/",
-    "https://www.paytmmall.com/careers",
-    "https://paytmmall.com/careers",
-    "https://www.paytmmall.com/en/careers"
-   ],
-   "careers_url": "https://careers.paytmmall.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "Luckin Coffee": {
-   "name": "Luckin Coffee",
-   "homepage": "https://www.luckincoffee.com",
-   "tier": 5,
-   "final_home": "https://www.luckincoffee.com",
-   "careers_candidates": [
-    "https://careers.luckincoffee.com/",
-    "https://jobs.luckincoffee.com/",
-    "https://www.luckincoffee.com/careers",
-    "https://luckincoffee.com/careers",
-    "https://www.luckincoffee.com/en/careers"
-   ],
-   "careers_url": "https://www.luckincoffee.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.luckincoffee.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Pivotal": {
-   "name": "Pivotal",
-   "homepage": "https://www.pivotal.com",
-   "tier": 5,
-   "final_home": "https://www.pivotal.com",
-   "careers_candidates": [
-    "https://www.pivotal.com/careers"
-   ],
-   "careers_url": "https://www.pivotal.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.pivotal.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Cazoo": {
-   "name": "Cazoo",
-   "homepage": "https://www.cazoo.com",
-   "tier": 5,
-   "homepage_http": 403,
-   "careers_candidates": [
-    "https://careers.cazoo.com/",
-    "https://jobs.cazoo.com/",
-    "https://www.cazoo.com/careers",
-    "https://cazoo.com/careers",
-    "https://www.cazoo.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 403
-  },
-  "Woowa Brothers": {
-   "name": "Woowa Brothers",
-   "homepage": "https://www.woowabrothers.com",
-   "tier": 5,
-   "final_home": "https://www.woowabrothers.com",
-   "careers_candidates": [
-    "https://careers.woowabrothers.com/",
-    "https://jobs.woowabrothers.com/",
-    "https://www.woowabrothers.com/careers",
-    "https://woowabrothers.com/careers",
-    "https://www.woowabrothers.com/en/careers"
-   ],
-   "careers_url": "https://careers.woowabrothers.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "Ucommune": {
-   "name": "Ucommune",
-   "homepage": "https://www.ucommune.com",
-   "tier": 5,
-   "homepage_http": 502,
-   "careers_candidates": [
-    "https://careers.ucommune.com/",
-    "https://jobs.ucommune.com/",
-    "https://www.ucommune.com/careers",
-    "https://ucommune.com/careers",
-    "https://www.ucommune.com/en/careers"
-   ],
-   "status": "homepage_error",
-   "http": 502
-  },
-  "Cambricon": {
-   "name": "Cambricon",
-   "homepage": "https://www.cambricon.com",
-   "tier": 5,
-   "final_home": "https://www.cambricon.com",
-   "careers_candidates": [
-    "https://careers.cambricon.com/",
-    "https://jobs.cambricon.com/",
-    "https://www.cambricon.com/careers",
-    "https://cambricon.com/careers",
-    "https://www.cambricon.com/en/careers"
-   ],
-   "careers_url": "https://careers.cambricon.com/",
-   "careers_http": 502,
-   "status": "careers_error"
-  },
-  "The Hut Group": {
-   "name": "The Hut Group",
-   "homepage": "https://www.thehutgroup.com",
-   "tier": 5,
-   "final_home": "https://www.thg.com/",
-   "careers_candidates": [
-    "https://www.thg.com/careers",
-    "https://www.thg.com/careers/early-careers"
-   ],
-   "careers_url": "https://www.thg.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.thg.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "Postmates": {
-   "name": "Postmates",
-   "homepage": "https://www.postmates.com",
-   "tier": 5,
-   "final_home": "https://postmates.com/",
-   "careers_candidates": [
-    "https://careers.postmates.com/",
-    "https://jobs.postmates.com/",
-    "https://www.postmates.com/careers",
-    "https://postmates.com/careers",
-    "https://www.postmates.com/en/careers"
-   ],
-   "careers_url": "https://careers.postmates.com/",
-   "careers_http": 404,
-   "status": "careers_error"
-  },
-  "Kingsoft": {
-   "name": "Kingsoft",
-   "homepage": "https://www.kingsoft.com",
-   "tier": 5,
-   "final_home": "https://www.kingsoft.com",
-   "careers_candidates": [
-    "https://careers.kingsoft.com/",
-    "https://jobs.kingsoft.com/",
-    "https://www.kingsoft.com/careers",
-    "https://kingsoft.com/careers",
-    "https://www.kingsoft.com/en/careers"
-   ],
-   "careers_url": "https://www.kingsoft.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.kingsoft.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "PolicyBazaar": {
-   "name": "PolicyBazaar",
-   "homepage": "https://www.policybazaar.com",
-   "tier": 5,
-   "final_home": "https://www.policybazaar.com",
-   "careers_candidates": [
-    "https://www.policybazaar.com/careers/",
-    "https://www.policybazaar.com/commercial-insurance/workmen-compensation-policy/"
-   ],
-   "careers_url": "https://www.policybazaar.com/careers/",
-   "careers_http": 200,
-   "careers_final": "https://www.policybazaar.com/careers/",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "GoPro": {
-   "name": "GoPro",
-   "homepage": "https://www.gopro.com",
-   "tier": 5,
-   "final_home": "https://www.gopro.com",
-   "careers_candidates": [
-    "https://careers.gopro.com/",
-    "https://jobs.gopro.com/",
-    "https://www.gopro.com/careers",
-    "https://gopro.com/careers",
-    "https://www.gopro.com/en/careers"
-   ],
-   "careers_url": "https://jobs.gopro.com/",
-   "careers_http": 200,
-   "careers_final": "https://job-boards.greenhouse.io:443/goprojobs",
-   "ats_candidates": [
-    {
-     "ats": "greenhouse",
-     "slug": "goprojobs"
-    }
-   ],
-   "probes": [
-    {
-     "ats": "greenhouse",
-     "slug": "goprojobs",
-     "status": "live",
-     "jobs": 0
-    }
-   ],
-   "ats": "greenhouse",
-   "slug": "goprojobs",
-   "jobs": 0,
-   "status": "ats_live"
-  },
-  "Babytree": {
-   "name": "Babytree",
-   "homepage": "https://www.babytree.com",
-   "tier": 5,
-   "final_home": "https://www.babytree.com",
-   "careers_candidates": [
-    "https://careers.babytree.com/",
-    "https://jobs.babytree.com/",
-    "https://www.babytree.com/careers",
-    "https://babytree.com/careers",
-    "https://www.babytree.com/en/careers"
-   ],
-   "careers_url": "https://careers.babytree.com/",
-   "careers_http": 200,
-   "status": "careers_error"
-  },
-  "Three Squirrels": {
-   "name": "Three Squirrels",
-   "homepage": "https://www.threesquirrels.com",
-   "tier": 5,
-   "final_home": "https://www.threesquirrels.com",
-   "careers_candidates": [
-    "https://careers.threesquirrels.com/",
-    "https://jobs.threesquirrels.com/",
-    "https://www.threesquirrels.com/careers",
-    "https://threesquirrels.com/careers",
-    "https://www.threesquirrels.com/en/careers"
-   ],
-   "careers_url": "https://www.threesquirrels.com/careers",
-   "careers_http": 200,
-   "careers_final": "https://www.threesquirrels.com/careers",
-   "custom_links": [],
-   "status": "custom_unknown"
-  },
-  "AppDynamics": {
-   "name": "AppDynamics",
-   "homepage": "https://www.appdynamics.com",
-   "tier": 5,
-   "final_home": "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics",
-   "careers_candidates": [
-    "https://careers.cisco.com/global/en/splunk",
-    "https://www.splunk.com/en_us/form/maximize-network-resilience-for-communications-and-media.html"
-   ],
-   "careers_url": "https://careers.cisco.com/global/en/splunk",
-   "careers_http": 200,
-   "careers_final": "https://careers.cisco.com/global/en/splunk",
-   "custom_links": [],
-   "status": "custom_unknown"
   }
  },
  "_summary": {
   "companies": 510,
   "statuses": {
-   "custom": 91,
-   "custom_unknown": 198,
-   "homepage_error": 134,
+   "custom": 90,
+   "custom_unknown": 192,
+   "homepage_error": 141,
    "ats_live": 49,
    "careers_error": 38
   },
@@ -14169,6 +13148,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T08:20:30Z"
+  "at": "2026-12-26T05:17:05Z"
  }
 }
