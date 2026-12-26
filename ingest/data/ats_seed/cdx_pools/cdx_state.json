@@ -2,24 +2,24 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 941,
+   "slugs": 1104,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-26T03:54:00Z",
-   "resume": "eJx1jdEKAiEQRX-ll4RgITVaipC-ZdQJjNGR0W1_P7egt17vufeewBPhC2V6sm-Ho08S75DrjThAT1ycBwlIXGDaW90qpKI23hGykxRRVOCcU89YunssRKPWU0YVsYJ848BSWaDjYHHYiOuWq59kBWmwbobKBCWqz_2f2c5qczXaXMx8mu35DWJwRdc",
-   "batches": 11
+   "updated": "2026-12-26T04:06:18Z",
+   "resume": "eJwNzDEOgzAMAMCvdEKqnKpOoAND1LcEY4lUwUaJW5Xfk-XGI3WFf1zdR5d2fy76L1-h7b3ykartLBYDDkUpWVaJzZKxQG4lyepAzsE47XFTA9MjE-DoZ3hAlh5wR4iB-sL1FjC8POIYgp-n6QKFJil-",
+   "batches": 13
   },
   "ashby": {
    "done": false,
-   "slugs": 8826,
+   "slugs": 8828,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-26T03:55:07Z",
-   "resume": "eJxljcsOgyAQAH-lpyaNUgVR9GD6KWbZJUITupbHoX_fx7XXSWYGObaQvX35Z3tnmy8dH-4BoSNSvRrtIjTJWWggI8DMKAxMetBycYjjbfdbTrjmksLhcvMJNJYh0bmWuEVHocZ1dyXxFTn-YOaa0P0bp-9NKjn0k1RavwEcsTKZ",
-   "batches": 9
+   "updated": "2026-12-26T04:10:38Z",
+   "resume": "eJwFwVEKgCAMANCr9Bs0nHPqOo5TQyKRsp9u33t59C3Npl-7t3PoXM37dLiSToO-ohYfwClHYKsC4o8KKuKy1UCFykJIwSLuNjI6_gHUNRY5",
+   "batches": 13
   },
   "smartrecruiters": {
    "done": true,
@@ -33,16 +33,16 @@
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 729,
+   "slugs": 1143,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-26T03:55:25Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTyzIz8nJz8zXz8pPKtY3MTM2MDM3MjAwUTAyMDIysDQ2MDQ3BfIBlFAShQ",
-   "batches": 3
+   "updated": "2026-12-26T04:13:11Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTyxLzElMKtbPygcSJmYGloZmxgYGJvZFqWm25alJxnrJiUBNRWrF-aVFyamoQkXJKPzSktx4TGUKRgZGxgaGQNLQyMzIBABj6S1A",
+   "batches": 4
   },
   "greenhouse_jobboards": {
    "done": false,
@@ -223,6 +223,6 @@
    "updated": "2026-12-26T03:38:53Z"
   }
  },
- "updated": "2026-12-26T04:01:39Z",
- "rounds": 15
+ "updated": "2026-12-26T04:13:11Z",
+ "rounds": 16
 }
