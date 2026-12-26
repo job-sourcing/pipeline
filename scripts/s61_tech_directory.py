@@ -530,10 +530,12 @@ def _jobs_smartrecruiters(slug: str) -> list[dict]:
         return []
     out = []
     for j in json.loads(body).get("content", []):
+        ref = j.get("ref")
+        ref_url = ref.get("publicUrl", "") if isinstance(ref, dict) else (
+            ref if isinstance(ref, str) else "")
         out.append({"title": j.get("name", ""),
                     "location": (j.get("location") or {}).get("city", ""),
-                    "url": j.get("url", "") or (j.get("ref") or {}).get(
-                        "publicUrl", ""),
+                    "url": j.get("url", "") or ref_url,
                     "posted": j.get("releasedDate", ""),
                     "id": j.get("id")})
     return out
@@ -666,6 +668,77 @@ CUSTOM_ADAPTERS = {
 }
 
 
+# [S64] the PLATFORM adapters — custom boards whose careers site runs a
+# KNOWN platform get the platform's adapter through the queue's platform
+# fingerprint (adapter_queue.json). Verified S64: phenom sitemap.xml
+# (snowflake 400 jobs, adobe 278) — one adapter covers every phenom site.
+QUEUE = REPO / "ingest/data/tech_directory/adapter_queue.json"
+
+
+def _jobs_phenom_sitemap(site_root: str) -> list[dict]:
+    """Phenom boards list every posting in /sitemap.xml (one /job/ URL per
+    posting, the title rides the path; a sitemapINDEX style carries the
+    postings in the child sitemaps). Verified snowflake/adobe/cisco S64."""
+    root = site_root.rstrip("/").split("/us")[0].split("/en")[0]
+    st, body, _ = _get(root + "/sitemap.xml")
+    if st != 200 or not body:
+        return []
+    locs = re.findall(r"<loc>([^<]+)</loc>", body)
+    if "<sitemapindex" in body:            # cisco style: child sitemaps
+        child_locs: list[str] = []
+        for cu in locs:
+            st2, b2, _ = _get(cu)
+            if st2 == 200 and b2:
+                child_locs += re.findall(r"<loc>([^<]+)</loc>", b2)
+            time.sleep(0.3)
+        locs = child_locs
+    out: list[dict] = []
+    for u in locs:
+        if "/job/" not in u:
+            continue
+        tail = u.rstrip("/").split("/")[-1]
+        out.append({"title": tail.replace("-", " "),
+                    "url": u, "id": tail})
+    return out
+
+
+def _jobs_teamtailor_feed(site_root: str) -> list[dict]:
+    """Teamtailor custom domains serve a JSON-feed at /jobs.json (the
+    static careersite variant; the SPA variant does not). Verified on
+    blackwall/mynt/spendesk/voi S64 — 200, jsonfeed 1.1."""
+    root = site_root.rstrip("/")
+    st, body, _ = _get(root + "/jobs.json")
+    if st != 200 or not body:
+        return []
+    try:
+        d = json.loads(body)
+    except ValueError:
+        return []
+    out = []
+    for it in d.get("items", []):
+        out.append({"title": it.get("title", ""),
+                    "url": it.get("url", ""),
+                    "posted": (it.get("date_published") or "")[:10],
+                    "id": it.get("id", "")})
+    return out
+
+
+def _queue_platform(name: str) -> str:
+    try:
+        q = json.loads(QUEUE.read_text()).get("boards", {})
+        return q.get(name, {}).get("platform", "")
+    except Exception:                                        # noqa: BLE001
+        return ""
+
+
+PLATFORM_ADAPTERS = {
+    "phenom": lambda rec: _jobs_phenom_sitemap(
+        "/".join((rec.get("careers_url") or "").split("/")[:3])),
+    "teamtailor": lambda rec: _jobs_teamtailor_feed(
+        "/".join((rec.get("careers_url") or "").split("/")[:3])),
+}
+
+
 FETCHERS = {
     "greenhouse": _jobs_greenhouse, "lever": _jobs_lever,
     "ashby": _jobs_ashby, "smartrecruiters": _jobs_smartrecruiters,
@@ -686,6 +759,11 @@ def fetch_company(rec: dict) -> dict:
     elif name in CUSTOM_ADAPTERS:
         jobs = CUSTOM_ADAPTERS[name]()
         adapter = f"custom:{_slug(name)}"
+    elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
+            "phenom", "teamtailor"):
+        plat = _queue_platform(name)
+        jobs = PLATFORM_ADAPTERS[plat](rec)
+        adapter = f"custom:{plat}-platform"
     elif rec.get("careers_url"):
         # the generic custom-site adapter
         st, body, final = _get(rec["careers_url"])

@@ -35,7 +35,7 @@ WORK=/tmp/techdir
 SITE_ID="${JSR_NETLIFY_SITE_ID:?site id missing}"
 NTOKEN="${JSR_NETLIFY_TOKEN:?netlify token missing}"
 GPAT="${JSR_GH_PAT:?gh token missing}"
-DAILY_CAP="${JSR_CHAIN_DAILY_CAP:-30}"
+DAILY_CAP="${JSR_CHAIN_DAILY_CAP:-12}"
 T0=$(date +%s)
 
 echo "[leg] boot $(date -u +%FT%TZ) env: site_id=${JSR_NETLIFY_SITE_ID:+present}" \
@@ -68,7 +68,7 @@ ch["leg"] = int(ch.get("leg", 0)) + 1
 ch["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ")
 ch["site_id"] = os.environ.get("JSR_NETLIFY_SITE_ID", "")
 json.dump(ch, open(CHAIN, "w"), indent=1)
-cap = int(os.environ.get("JSR_CHAIN_DAILY_CAP", "30"))
+cap = int(os.environ.get("JSR_CHAIN_DAILY_CAP", "12"))
 print(f"[chain] leg={ch['leg']} legs_today={ch['legs_today']} cap={cap}")
 PYEOF
 if [ "$(python3 -c "import json;print(json.load(open('ingest/data/tech_directory/netlify_chain.json'))['legs_today'])")" \
@@ -80,7 +80,11 @@ fi
 # 2) one resolve/fetch chunk (the script retries the error classes —
 #    homepage_error resolves from THIS build egress, the class the sandbox
 #    could never reach: Amazon/Meta/etc.)
-python3 scripts/s61_tech_directory.py run --budget 660 2>&1 | tail -6
+# [S64 BILLING FIX] free accounts bill the ACTUAL build time — a 660s
+# leg bills ~11 min and 30 legs/day ≈ 330 min: the account's whole month.
+# 240s keeps ~4 min/leg; the session-side proxy passes (free compute)
+# are the workhorse; the chain is the cross-session continuity lane.
+python3 scripts/s61_tech_directory.py run --budget 240 2>&1 | tail -6
 RC=${PIPESTATUS[0]}
 echo "[leg] resolver exit code: $RC"
 
