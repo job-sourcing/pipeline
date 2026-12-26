@@ -397,9 +397,11 @@ def _probe_and_seed(rec: dict, hits: list[tuple[str, str]], name: str,
             rec["ats"], rec["slug"] = ats, slug
             rec["jobs"] = int(jobs or 0)
             break
-        conn.commit()
+        if conn:
+            conn.commit()
     finally:
-        conn.close()
+        if conn:
+            conn.close()
 
 
 def resolve_company(name: str, homepage: str, tier: int,
@@ -773,9 +775,11 @@ def main() -> int:
                         "attempts=0, last_probed_at=? WHERE ats=? AND slug=?",
                         (jobs, now, ats, slug))
                     n_res += 1
-            conn.commit()
+            if conn:
+                conn.commit()
         finally:
-            conn.close()
+            if conn:
+                conn.close()
         print(f"[tech] seed: new_live={n_new} resurrected={n_res}")
         return 0
     st = _load_state()

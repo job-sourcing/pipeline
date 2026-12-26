@@ -38,7 +38,7 @@ GPAT="${JSR_GH_PAT:?gh token missing}"
 DAILY_CAP="${JSR_CHAIN_DAILY_CAP:-30}"
 T0=$(date +%s)
 
-echo "[leg] boot $(date -u +%FT%TZ) env: site_id=${JSR_NETLIFY_SITE_ID:+present} "
+echo "[leg] boot $(date -u +%FT%TZ) env: site_id=${JSR_NETLIFY_SITE_ID:+present}" \
      "token=${JSR_NETLIFY_TOKEN:+present} gpat=${JSR_GH_PAT:+present}"
 
 rm -rf "$WORK"
