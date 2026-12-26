@@ -1,11 +1,11 @@
-[leg] boot 2026-12-26T05:43:13Z env: site_id=present token=present gpat=present
-[chain] leg=19 legs_today=19 cap=30
-[tech] cursor=292 resolved=60 fetched=0 471s
-[tech] cursor=311 resolved=70 fetched=0 550s
-[tech] cursor=330 resolved=80 fetched=0 585s
-[tech] cursor=351 resolved=90 fetched=0 598s
-[tech] cursor=352 resolved=90 fetched=0 598s
-[tech] run done: resolved=91 fetched=0 statuses={'custom': 91, 'custom_unknown': 196, 'homepage_error': 135, 'ats_live': 49, 'careers_error': 39} ats_live={'greenhouse': 17, 'ashby': 27, 'lever': 3, 'personio': 1, 'recruitee': 1}
+[leg] boot 2026-12-26T05:56:02Z env: site_id=present token=present gpat=present
+[chain] leg=20 legs_today=20 cap=30
+[tech] cursor=292 resolved=60 fetched=0 484s
+[tech] cursor=311 resolved=70 fetched=0 564s
+[tech] cursor=330 resolved=80 fetched=0 603s
+[tech] cursor=351 resolved=90 fetched=0 621s
+[tech] cursor=352 resolved=90 fetched=0 621s
+[tech] run done: resolved=91 fetched=0 statuses={'custom': 91, 'custom_unknown': 197, 'homepage_error': 134, 'ats_live': 49, 'careers_error': 39} ats_live={'greenhouse': 17, 'ashby': 27, 'lever': 3, 'personio': 1, 'recruitee': 1}
 [leg] resolver exit code: 0
 [chain] self-zip: build.sh from scripts/s63_netlify_chain/build.sh
-[chain] next leg dispatched: build 6b2f56ea4562be76803da357 (leg 19)
+[chain] next leg dispatched: build 6b2f5a05e72d127575efb9da (leg 20)

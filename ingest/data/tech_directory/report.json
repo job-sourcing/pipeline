@@ -4436,16 +4436,16 @@
    "name": "Vinted",
    "homepage": "https://www.vinted.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.vinted.com",
    "careers_candidates": [
-    "https://careers.vinted.com/",
-    "https://jobs.vinted.com/",
-    "https://www.vinted.com/careers",
-    "https://vinted.com/careers",
-    "https://www.vinted.com/en/careers"
+    "https://careers.vinted.com/?gh_src=xo3s2xe2teu&utm_source=vinted&utm_medium=web",
+    "https://www.vinted.com/how_it_works"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.vinted.com/how_it_works",
+   "careers_http": 200,
+   "careers_final": "https://www.vinted.com/how_it_works",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Nord Security": {
    "name": "Nord Security",
@@ -13176,8 +13176,8 @@
   "companies": 510,
   "statuses": {
    "custom": 91,
-   "custom_unknown": 196,
-   "homepage_error": 135,
+   "custom_unknown": 197,
+   "homepage_error": 134,
    "ats_live": 49,
    "careers_error": 39
   },
@@ -13188,6 +13188,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T05:55:54Z"
+  "at": "2026-12-26T06:09:09Z"
  }
 }
