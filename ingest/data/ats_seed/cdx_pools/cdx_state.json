@@ -2,12 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 2,
+   "slugs": 231,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-24T01:46:31Z"
+   "updated": "2026-12-26T01:47:37Z",
+   "resume": "eJwdyEEOgjAQBdCruGpiSmKBoKvGswzth4xhpmQcOb_o8r3Sug0HrHu1-X29ES8frc9YmrpR8RxKE2EXqOedzKOzIIaKH_5bgX0DmbKukTg4SDJ0ZQXsvMuQhik9-nua0jj2X17nKBk",
+   "batches": 1
   },
   "ashby": {
    "done": false,
@@ -15,26 +17,32 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:46:36Z"
+   "updated": "2026-12-26T01:48:23Z",
+   "resume": "eJwFwVEKgzAMANCr-CsYTLrUph-ysyRZoQpd0e7H2-89723RUe2p13J2G_Oq43d3aMWrfg_XNXFkSyaQxB2YiCC_mCELO0rcoqK9S7Py2c8xBQwbJookIRP-AZyPG3w",
+   "batches": 1
   },
   "smartrecruiters": {
-   "done": false,
-   "slugs": 0,
+   "done": true,
+   "slugs": 3954,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:46:41Z"
+   "updated": "2026-12-26T01:48:47Z",
+   "resume": "",
+   "batches": 1
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 23,
+   "slugs": 257,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:47:36Z"
+   "updated": "2026-12-26T01:50:04Z",
+   "resume": "eJwFwVEKgCAMANCr9BsIzqXZdaaONLKFy_v3XhNzDuanylQ2SWgUXS0V6qRvpdEp8_xaplvtJUltwCO4LQLggoAOIu7gvXfxB_CrF8s",
+   "batches": 1
   },
   "greenhouse_jobboards": {
    "done": false,
@@ -42,7 +50,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:48:00Z"
+   "updated": "2026-12-26T01:52:30Z",
+   "resume": "eJxti8sKwyAQRX-lq0IxrQ8MpovQTwmJTtVQMzCj9PcrWXd14J57Mg6RAI6EjWHYcbtvuFLgm1yP0Ch_cgdXysCyW5bW6XGyVin3imlh8nN47yISfmsS_SHO_tpqWQqE3MocoRI-PJZzZGzk4W90McqMatJKO2XM8wdNaTa9",
+   "batches": 2
   },
   "greenhouse_eu": {
    "done": false,
@@ -50,7 +60,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:48:23Z"
+   "updated": "2026-12-26T01:54:43Z"
   },
   "workstream": {
    "done": false,
@@ -157,6 +167,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-24T01:56:47Z",
- "rounds": 2
+ "updated": "2026-12-26T01:54:43Z",
+ "rounds": 3
 }
