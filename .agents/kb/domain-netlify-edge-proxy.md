@@ -107,3 +107,27 @@ CDX page grinding, the wd pairs.
   account's meter through the rotating proxies and diffs against the
   census baseline; `--builds <label>` lists the per-site recent builds
   (the attribution tool: name the burners with timestamps, never guess).
+
+## 8. The S64 revision — the actual-leg-time billing + the audit practice
+
+* **The billing correction (S63's "1 min/leg" was the SHORT-leg
+  rounding):** free-account draft builds bill the FULL leg WALL-TIME —
+  a resolver leg with a 660s budget bills ~11 min. Measured: the
+  techdir chain burned 187 min on viviendagny in ONE day (28 legs) —
+  an account's whole free month at the cap-30 setting. The formula:
+  legs/day × leg-budget ≈ daily minutes. The fix that shipped:
+  240s legs + cap 12/day ≈ 48 min/day. The session-side proxy passes
+  are the free compute; the chain is continuity only.
+* **The targeted meter-audit practice:** under high proxy latency the
+  full 90-account sweep can exceed a quarter-hour — audit the KEY
+  accounts (chain host + proxy hosts + the known burners) with a
+  7-account targeted pass (s64 snapshot: /home/sync/
+  netlify_fleet2_meters_s64.json). My JSR footprint S64: 187 (chain)
+  + 0 (edge functions don't bill build minutes); the other
+  automation's loops: dennysanpablo +255 / MZ08 +266 / dollartree
+  +160 / cafesoleil +212 / ariellebridget3 +210 in ~4.5h.
+* **The workday instance variance:** wd12/wd108 CXS POSTs answer
+  through the proxies while wd1/wd5-class tenants return the "Workday
+  is currently unavailable" HTML (measured on cadence/crowdstrike/
+  devoted from BOTH proxies and direct) — the per-INSTANCE flakiness
+  class. A live DB row is the fold's fallback evidence.

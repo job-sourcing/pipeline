@@ -3056,3 +3056,59 @@ converge the blocked class. DB: **163,641 rows / 64,903 live /
    proxy is the reacher, the container is the runner).
 4. The tier-4 fetch pass once the resolve converges (jobs/*.jsonl for
    the ats_live set); the `seed` replay after every drain checkpoint.
+
+---
+
+## Round S64 — the fold, the platform adapters, and the billing correction (2026-12-26)
+
+**Charter (user):** continue the tech-directory expansion (fold new
+companies into the ATS track as slugs; custom boards → one-off adapter
+queue); keep the ATS-maxxing + collection tracks optimal; fully audit
+and refine all fronts; make progress amid compute constraints and
+escalate only if fully blocked.
+
+**The tech-directory round:** tier-5 public-tech wide-net (+130 net-new
+via Fortune-tech-2026 + Forbes-software + the former-unicorn table;
+510 → 640 companies, the 66.6k dedupe set ate the rest). THE FOLD: the
+adapter-queue fingerprint pass (294 custom boards → platform map) → 10
+custom boards hiding known-ATS slugs folded into the DB (Brave,
+Character.AI, CrowdStrike 503, Freshworks 116, Midjourney, OakNorth,
+Replit, Samsung 591, Devoted, Vestiaire). THE PLATFORM ADAPTERS:
+phenom-sitemap (cisco 1225 / snowflake 400 / adobe 278), the
+teamtailor jsonfeed (blackwall/mynt/spendesk/voi), the queue's
+`_research` section (eightfold session-gated; avature/successfactors
+queued; icims-sitemap measured on Arm). The fetch pass with the new
+adapters: 154 boards refreshed.
+
+**The billing correction (the round's audit headline):** the S63 "1
+min/leg" estimate was the short-leg rounding — free-account drafts
+bill the FULL leg wall-time; the 660s resolver legs burned 187 min on
+the chain host in one day (28 legs). Fixed: 240s legs + cap 12/day ≈
+48 min/day; the workhorse is the session-side proxy passes (free).
+The chain host (viviendagny) is near-exhausted for the period (ends
+2027-01-01); the next chain host should be a fresh account. The other
+automation's burn continues (dennysanpablo +255 / MZ08 +266 /
+dollartree +160 / cafesoleil +212 / ariellebridget3 +210 in 4.5h —
+not mine).
+
+**The engine state (all green):** ats-drain #36 self-chaining (the
+seed pass + re-seed after checkpoint conflicts per the single-writer
+law), cdx-harvest #119+, chain-grind capped for today (92/90 — resumes
+UTC midnight), slug-harvest #101, mirror-ship dispatched (archive
+residence for the S64 code), the wd proxy worker live (i=4039/10352,
+141 new live hits this session, 2,052 total hits seeded).
+
+**The S64 open queue:**
+1. The wd worker's remaining queue (the dead-triples class) + the
+   pairs ladder; then the drain's workday rows re-pointed out of GHA.
+2. The marquee adapters: eightfold (session-gated — the XHR research),
+   avature (the search-jobs form), successfactors (SAP), the icims
+   sitemap adapter, the ManoMano SPA variant. The queue: ~50 js-app
+   boards (the XHR research class).
+3. The tier-5 resolve convergence (the re-derivation pass) + the
+   tier-4/5 fetch coverage once the resolve converges.
+4. The expansion frontier: the Wikidata/DBpedia SPARQL enumeration
+   (the English list sources are saturated against the 66.6k dedupe
+   set); the fresh chain host for the Netlify chain.
+5. The fetch-error boards (15 fetch_error class) — re-fingerprint
+   through the proxies at a quieter hour.

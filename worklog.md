@@ -5525,3 +5525,76 @@ guard, the re-light-after-seeding, the CDN-POP egress class, the
 self-zip freezing, the binary-relay, the draft-observability). kb:
 domain-netlify-edge-proxy.md §7 + domain-tech-directory.md (the chain
 design + the proxy-fallback resolver + the adapter registry).
+
+---
+
+## S64 — the fold, the platform adapters, the billing correction (2026-12-26)
+
+**Charter:** the user's four directives — continue the tech-directory
+expansion (fold to ATS track as slugs / custom boards → one-off
+adapter queue), keep the ATS-maxxing + collection tracks optimal, fully
+audit all fronts, and progress amid compute constraints (escalate only
+if fully blocked — nothing was blocked; the proxies were just slow).
+
+**The round's flow:** repo restored from jsr-repo-git-s63close.tar.gz;
+all 6 lanes verified alive (chain-grind was NOT dead — it had hit its
+90/day cap after the morning spin runs; the drain self-chains #33→36;
+the techdir chain at leg 25). The wd proxy worker relaunched
+(errors,cdx,dead — 10,352-triple queue; 141+ new live this session;
+the seeder applied 1475 resurrections). The seed pass on the drain's
+checkpoint base (pools 0-fresh; wd hits 2,052; grinder +13 live).
+
+**THE EXPANSION:** tier-5 public-tech wide-net
+(s64_publictech_expansion.py): Fortune-tech-2026 + Forbes-software-50
++ the former-unicorn table → 130 net-new (510 → 640 companies). The
+66.6k-name dedupe set ate the other 160 — the English list sources
+are saturated (A28.5).
+
+**THE ADAPTER QUEUE (the user's "one-off queuing up"):**
+s64_custom_queue.py fingerprinted 294 custom/custom_unknown boards'
+careers pages through the proxies → platform map per board
+(static-html 187 / js-app 50 / icims 5 / phenom 6 / workday 6 /
+greenhouse 5 / teamtailor 5 / ashby 4 / eightfold 2 / avature 2 /
+successfactors 1 / fetch_error 15) → adapter_queue.json + the
+`_research` notes (s64_adapter_queue_notes.py).
+
+**THE FOLD:** 10 boards whose careers pages hide known-ATS slugs
+folded into the DB as newly-discovered slugs (Brave greenhouse 5,
+Character.AI ashby, CrowdStrike workday 503 via DB-evidence,
+Freshworks smartrecruiters 116, Midjourney ashby 10, OakNorth 31,
+Replit 31, Samsung workday 591, Devoted, Vestiaire lever 14) — the
+proxy-backed platform probes + the DB-evidence fallback for the
+wd-instance flakiness class (wd1/wd5 answer "Workday is currently
+unavailable" through both egresses while wd12/wd108 answer fine).
+
+**THE PLATFORM ADAPTERS:** phenom-sitemap (GET /sitemap.xml + the
+sitemapindex children; one /job/ URL per posting: cisco 1225 /
+snowflake 400 / adobe 278), teamtailor-jsonfeed (GET
+https://<domain>/jobs.json: blackwall 17 / mynt 10 / voi 84 /
+spendesk; the SPA variant manomano does not serve it), the icims
+sitemap pattern measured on Arm (382 /job/ + 141 /employment/).
+eightfold's API is session-gated (400/401) — queued. The fetch pass
+re-ran with the adapters: 154 boards refreshed. The smartrecruiters
+fetcher's ref-dict crash fixed (the ref is sometimes a string).
+
+**THE BILLING CORRECTION (the audit headline):** free-account drafts
+bill the FULL leg wall-time — the 660s resolver legs burned 187 min
+on viviendagny in one day (28 legs). Fix shipped (hot — the chain
+clones build.sh): 240s legs + cap 12/day ≈ 48 min/day. The chain host
+is near-exhausted for the period — the next host must be a fresh
+account. My other footprint: 0 build minutes (the edge proxies are
+edge-function invocations). The user's other automation's burn
+continues (~1,100 min in 4.5h across the legacy accounts) — not ours.
+
+**The conflict-resolution law exercised (A28.4):** the session-side
+resolve/fetch vs the drain checkpoint + the chain's report pushes —
+the pull+rebase conflicts resolved by taking origin's file +
+re-running the idempotent seeders/fold (the DB rows write through;
+the report records re-derive). Two full cycles done — convergent.
+
+**Skill:** §A28 (the actual-leg-time billing, fingerprint-then-fold,
+platform-adapter generality, concurrent-report-writer, dedupe
+saturation) + CONTEXT.md created (the standing context doc). kb:
+domain-tech-directory.md + domain-netlify-edge-proxy.md §8. Docs:
+PLAN S64 entry + the HANDOFF rewrite. DB: ~163.7k rows / ~65.6k live /
+~30k pending.

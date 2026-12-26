@@ -126,54 +126,23 @@ daemons. Therefore:
   7. Runner egress = Azure US: fine for public ATS APIs; NEVER point it at
      IP-allowlisted (Careerjet) or credentialed sources; keep secrets out
      unless the workflow genuinely needs them.
-  8. **Fail-loudly steps** (added 2026-09-10 after the audit found failed
-     results ran GREEN): every chain gets a workflow step gated on
-     `env.<RESULT> == 'failed'` that emits `::error::` + `exit 1` — a
-     persistent failure (renamed board, dead facet, missing DB) must
-     never look like success. Retrigger steps need `if: always() &&`
-     (a custom `if:` implies `success()` — a failed checkpoint would
-     silently skip the retrigger the comment claims saves you).
-  9. **Checkpoint rescue scope**: rescue ONLY the state files
-     (explicit patterns), never whole directories that mix state with
-     config (the watch's config.json got clobber-rescued by the first
-     version — a mid-leg human edit would be reverted by reset --hard).
- 10. **THE PUBLIC-ORG-REPO UNBLOCK (2026-09-13): when a personal account's
-     GHA spending limit is exhausted, a PUBLIC repo gets FREE UNLIMITED
-     standard-runner minutes — migrate the runtime chain there and the
-     block is structurally moot.** The working pattern (all live-verified):
-     (a) private repo stays the source-of-truth archive (secrets committed
-     by policy); (b) a PUBLIC org repo holds the scrubbed runtime (code +
-     operational data + workflows) with a FRESH git history — never share
-     history, scrubbed values remain in old commits; (c) secrets enter GHA
-     as ONE repo secret (`INGEST_ENV` = the whole .env blob) materialized
-     to a file by a workflow step; state commits use the default
-     GITHUB_TOKEN (contents: write) — no PAT secret needed at all; (d)
-     the mirror sync is BIDIRECTIONAL: pull the org repo's GHA checkpoint
-     commits first (runtime state flows BACK into the archive), then
-     rsync the scrubbed tree out (exclusions: secrets, scraped third-party
-     HTML with foreign tokens, internal docs; redact throwaway-account
-     emails), commit, push; (e) verify with a secret scanner that no .env
-     VALUE appears in the mirror — values, not var names, are the test.
- 11. **Sub-agent context-deadline failures leave DONE work uncommitted**
-     (2026-09-13, seen twice): a Task call that dies on the harness
-     context deadline reports failure while the agent's edits may be
-     complete-but-uncommitted, or even committed. ALWAYS check the tree
-     (git status + log + run the test suite) before re-dispatching a
-     "failed" agent — re-dispatching onto finished work wastes a full
-     agent run and can double-apply edits.
-- **The recipe's 3 live instances** (copy the newest, not the first):
-  drain (`ats-drain.yml` + `gha_drain.py`), name-backfill
-  (`ats-backfill.yml` + `gha_name_backfill.py` — has 3-strike + leg cap),
-  board-watch (`board-watch.yml` + `gha_board_watch.py` — the reference:
-  leg cap, backlog recovery with `needs_enrich` flags, fail-loudly,
-  own concurrency group, config-as-data watches).
-- **Local daemons remain fine for** interactive/throwaway work (double-fork
-  pattern: `scripts/ats_prober_daemon.py`) — just never for durable
-  collection.
-- **Cost model when choosing where work runs:** GHA leg = free-tier minutes
-  + state durable by construction; local daemon = "free" but progress dies
-  with the sandbox. For anything >10 minutes of irreplaceable work, GHA
-  wins every time.
+  8. **Fail-loudly + rescue-scope + retrigger `if: always()`:** a failed
+     checkpoint must never look green (an `::error::` step gated on
+     `RESULT == 'failed'`); retrigger steps need `if: always() &&`; a
+     mid-leg rescue copies ONLY the explicit state-file patterns (never
+     config-mixing dirs).
+ 10. **The public-org-repo unblock:** a PUBLIC org repo gets free
+     unlimited standard-runner minutes when a personal account's GHA
+     limit is exhausted — the runtime chain migrates there; the
+     private repo stays the source-of-truth archive; secrets enter as
+     ONE repo secret materialized to a file; the mirror is
+     BIDIRECTIONAL; verify with a secret scanner on VALUES.
+ 11. **Sub-agent context-deadline failures may leave DONE-but-uncommitted
+     work** — check the tree before re-dispatching a "failed" agent.
+- **Live recipe instances** (copy the newest): drain
+  (`ats-drain.yml`), name-backfill (`ats-backfill.yml`), board-watch
+  (`board-watch.yml` — the reference). Local daemons stay fine for
+  throwaway work; for anything >10 min of irreplaceable work, GHA wins.
 
 ## A4. Sandbox survival patterns
 
@@ -467,15 +436,51 @@ Each law's one-line form (the full session narrative lives in the kb file):
    resolves the blocked-company class from ANY egress (homepage_error
    184 → 139).
 6. **The self-zip freezing law:** a self-replicating zip chain carries
-   its kit FROZEN at launch — repo-side build.sh fixes never reach it.
-   Fix: the self-zip packs build.sh from the CLONE (the repo's current
-   kit, hot-updatable) + the toml (secrets) from the frozen workspace.
-7. **The binary-relay law:** an edge proxy reading bodies via
-   `await request.text()` corrupts binary POSTs (a zip arrives mangled →
-   400 Invalid request). Use `arrayBuffer()` + forward the caller's
-   content-type.
-8. **The draft-observability law:** draft builds never serve files
-   (URLs 404) and the build log is not API-exposed — the chain's only
-   observability is the REPO: tee the trace into a pushed file and
-   dispatch BEFORE the push so the dispatch failure line is captured
-   (a 1-second resolver crash was hiding behind three `done=True` legs).
+   its kit FROZEN at launch; the self-zip must pack build.sh from the
+   CLONE (hot-updatable) + the toml (secrets) from the workspace.
+7. **The binary-relay law:** an edge proxy reading POST bodies via
+   `request.text()` corrupts binary uploads — relay `arrayBuffer()`.
+8. **The draft-observability law:** draft builds expose NO logs — the
+   chain's only observability is the REPO (tee the trace into a pushed
+   file; dispatch BEFORE the push so failures are captured).
+
+## A28. The S64 session laws — the actual-leg-time billing + the fingerprint-then-fold pattern (2026-12-26)
+
+1. **The actual-leg-time billing law (the S63 estimate corrected):**
+   free-account draft builds bill the FULL leg wall-time, not "1 min per
+   leg": a resolver leg with a 660s budget bills ~11 min — measured 187
+   min burned on the chain host in ONE day at cap 30 (the account's
+   whole month). The burn formula: **legs/day × leg-budget ≈ daily
+   minutes**. Keep chain legs SHORT (240s) and the cap LOW (12/day ≈
+   48 min); the session-side proxy passes are the free workhorse, the
+   chain is the cross-session continuity lane only.
+2. **The fingerprint-then-fold law:** custom boards get
+   platform-fingerprinted from the careers HTML (greenhouse embed
+   `?for=`, workday tenant hosts, ashby `og:url`, phenom/icims/
+   eightfold/avature CDN+asset markers) → the queue artifact
+   (`adapter_queue.json`). Known-ATS hiders FOLD: extract the hidden
+   slug, probe the platform API THROUGH THE EDGE PROXY (the probes
+   that failed from datacenter egress at resolve time are what hid the
+   board), seed the DB row; when both egresses error on a wd instance,
+   an existing live DB row is valid evidence (the DB-evidence
+   fallback).
+3. **The platform-adapter generality law:** ONE platform adapter covers
+   EVERY board on the platform — phenom (`GET /sitemap.xml`, walk
+   sitemapindex children, one /job/ URL per posting: cisco 1225 /
+   snowflake 400 / adobe 278), teamtailor custom domains (`GET
+   /jobs.json` — jsonfeed 1.1: blackwall/mynt/spendesk/voi), icims
+   (the careers.<co> sitemap: /job/ + /employment/ pages — arm
+   measured). A marquee "custom board" is usually a known platform
+   behind a custom domain.
+4. **The concurrent-report-writer law:** session-side resolve/fetch and
+   the chain's legs both write `report.json` — a rebase conflict
+   resolves by taking ORIGIN's file then RE-RUNNING the idempotent
+   passes (the resolver re-derives the missing records; the seeders
+   re-apply; the DB rows were written through). Never merge by hand,
+   never keep the stale local copy.
+5. **The dedupe-set saturation law:** the 66.6k-name union (startup
+   layer + DB + tiers 1-3) eats most public lists — three Wikipedia
+   public-tech lists yielded 130 net-new total. Expansion yield now
+   lives in deeper sources (Wikidata/DBpedia SPARQL enumeration,
+   foreign-language lists, platform-side slug graphs), not more
+   English list pages.
