@@ -6321,7 +6321,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 502,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6330,7 +6330,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 403
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -8862,15 +8862,13 @@
    "tier": 4,
    "final_home": "https://www.souche.com",
    "careers_candidates": [
-    "https://careers.souche.com/",
-    "https://jobs.souche.com/",
-    "https://www.souche.com/careers",
-    "https://souche.com/careers",
-    "https://www.souche.com/en/careers"
+    "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ"
    ],
-   "careers_url": "https://careers.souche.com/",
-   "careers_http": 403,
-   "status": "careers_error"
+   "careers_url": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
+   "careers_http": 200,
+   "careers_final": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "VANCL": {
    "name": "VANCL",
@@ -13176,10 +13174,10 @@
   "companies": 510,
   "statuses": {
    "custom": 91,
-   "custom_unknown": 197,
+   "custom_unknown": 198,
    "homepage_error": 134,
    "ats_live": 49,
-   "careers_error": 39
+   "careers_error": 38
   },
   "ats_live": {
    "greenhouse": 17,
@@ -13188,6 +13186,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T06:22:33Z"
+  "at": "2026-12-26T06:35:01Z"
  }
 }
