@@ -648,17 +648,13 @@
      "url": "https://replit.com/careers/jobs/4b290489-9ce6-45f9-bbc8-e1baa4bd8b6f"
     }
    ],
-   "status": "ats_live",
+   "status": "custom",
    "fetch": {
     "adapter": "custom:html-links",
     "jobs": 31,
     "file": "ingest/data/tech_directory/jobs/replit.jsonl",
     "at": "2026-12-26T05:06:11Z"
-   },
-   "ats": "ashby",
-   "slug": "replit",
-   "jobs": 31,
-   "folded_at": "2026-12-26T08:19:04Z"
+   }
   },
   "Supabase": {
    "name": "Supabase",
@@ -3872,11 +3868,7 @@
     }
    ],
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "ashby",
-   "slug": "midjourney",
-   "jobs": 10,
-   "folded_at": "2026-12-26T08:19:04Z"
+   "status": "custom_unknown"
   },
   "Cohere": {
    "name": "Cohere",
@@ -4167,17 +4159,12 @@
      "url": "https://jobs.smartrecruiters.com/Freshworks/744000167289929-lead-incident-responder-soc-analyst-us-fedramp-and-commercial-"
     }
    ],
-   "status": "ats_live",
+   "status": "custom",
    "fetch": {
     "adapter": "custom:html-links",
     "jobs": 0,
     "error": "no jobs returned"
-   },
-   "ats": "smartrecruiters",
-   "slug": "Freshworks",
-   "jobs": 116,
-   "folded_at": "2026-12-26T08:19:04Z",
-   "company_on_platform": "Freshworks"
+   }
   },
   "Zoho": {
    "name": "Zoho",
@@ -5661,12 +5648,7 @@
    "careers_http": 200,
    "careers_final": "https://www.samsung.com/us/careers/",
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "workday",
-   "slug": "sec|wd3|Samsung_Careers",
-   "jobs": 591,
-   "folded_at": "2026-12-26T08:19:04Z",
-   "company_on_platform": "sec"
+   "status": "custom_unknown"
   },
   "TSMC": {
    "name": "TSMC",
@@ -6339,7 +6321,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 502,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6348,7 +6330,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 403
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -6638,11 +6620,7 @@
     }
    ],
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "ashby",
-   "slug": "character",
-   "jobs": 0,
-   "folded_at": "2026-12-26T08:19:04Z"
+   "status": "custom_unknown"
   },
   "Together AI": {
    "name": "Together AI",
@@ -7314,11 +7292,7 @@
     }
    ],
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "greenhouse",
-   "slug": "brave",
-   "jobs": 5,
-   "folded_at": "2026-12-26T08:19:04Z"
+   "status": "custom_unknown"
   },
   "DuckDuckGo": {
    "name": "DuckDuckGo",
@@ -9021,11 +8995,7 @@
     }
    ],
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "ashby",
-   "slug": "oaknorth",
-   "jobs": 31,
-   "folded_at": "2026-12-26T08:19:04Z"
+   "status": "custom_unknown"
   },
   "Dream Games": {
    "name": "Dream Games",
@@ -10102,11 +10072,7 @@
     }
    ],
    "custom_links": [],
-   "status": "ats_live",
-   "ats": "lever",
-   "slug": "vestiairecollective",
-   "jobs": 14,
-   "folded_at": "2026-12-26T08:19:04Z"
+   "status": "custom_unknown"
   },
   "Incredible Health": {
    "name": "Incredible Health",
@@ -13220,6 +13186,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T08:08:13Z"
+  "at": "2026-12-26T08:20:30Z"
  }
 }
