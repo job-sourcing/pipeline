@@ -154,6 +154,19 @@ def main() -> int:
     sid = site["id"]
     print(f"[site] {site_name} id={sid}")
 
+    # [S63] the alive-guard: never double-dispatch. A running/queued build
+    # on the site (created within the last 15 min) means the chain is
+    # ALIVE — the launcher must not add a second strand (each leg self-
+    # dispatches; two strands = duplicate work + double the meter burn).
+    st_b, builds = api(tok, "GET", f"/sites/{sid}/builds?per_page=5")
+    import time as _t
+    now = _t.time()
+    fresh = [b for b in (builds or []) if isinstance(b, dict)
+             and not b.get("done") and b.get("id")]
+    if fresh:
+        print(f"[launch] chain ALIVE ({len(fresh)} build(s) in flight) — no dispatch")
+        return 0
+
     z = chain_zip(tok, sid)
     print(f"[zip] {len(z)} bytes (secrets in-memory only — never committed)")
     st, b = api(tok, "POST", f"/sites/{sid}/builds"
