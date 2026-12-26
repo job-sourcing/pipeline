@@ -3,7 +3,10 @@
   "tech_directory/companies.json \u2014 THE TECH COMPANY DIRECTORY.",
   "tier 1-3: curated best-known employers (S61). tier 4: the",
   "Wikipedia unicorn wide-net (S62, Series-B+ by definition,",
-  "deduped against the startup layer + the DB + tiers 1-3)."
+  "deduped against the startup layer + the DB + tiers 1-3).",
+  "tier 5: the PUBLIC tech wide-net (S64 \u2014 Fortune tech-revenue",
+  "2026 + Forbes software top-50 + the former-unicorn exited",
+  "mid-caps; the same dedupe sets)."
  ],
  "companies": [
   {
@@ -3163,6 +3166,1046 @@
    "tier": 4,
    "country": "Egypt",
    "valuation_usd_b": "1"
+  },
+  {
+   "name": "Foxconn",
+   "homepage": "https://www.foxconn.com",
+   "tier": 5,
+   "source": "fortune-tech",
+   "country": "",
+   "revenue_usd_b": "260.1"
+  },
+  {
+   "name": "Meta Platforms",
+   "homepage": "https://www.metaplatforms.com",
+   "tier": 5,
+   "source": "fortune-tech",
+   "country": "",
+   "revenue_usd_b": "201.0"
+  },
+  {
+   "name": "Wistron",
+   "homepage": "https://www.wistron.com",
+   "tier": 5,
+   "source": "fortune-tech",
+   "country": "",
+   "revenue_usd_b": "70.2"
+  },
+  {
+   "name": "Quanta Computer",
+   "homepage": "https://www.quantacomputer.com",
+   "tier": 5,
+   "source": "fortune-tech",
+   "country": "",
+   "revenue_usd_b": "68.2"
+  },
+  {
+   "name": "Midea Group",
+   "homepage": "https://www.mideagroup.com",
+   "tier": 5,
+   "source": "fortune-tech",
+   "country": "",
+   "revenue_usd_b": "63.8"
+  },
+  {
+   "name": "Roper Technologies",
+   "homepage": "https://www.ropertechnologies.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": ".."
+  },
+  {
+   "name": "Dassault Syst\u00e8mes",
+   "homepage": "https://www.dassaultsystmes.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "6.75"
+  },
+  {
+   "name": "Splunk",
+   "homepage": "https://www.splunk.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "2.4"
+  },
+  {
+   "name": "Broadridge Financial Solutions",
+   "homepage": "https://www.broadridgefinancialsolutions.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "4.8"
+  },
+  {
+   "name": "SS&C Technologies",
+   "homepage": "https://www.ssctechnologies.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "5.96"
+  },
+  {
+   "name": "Citrix Systems",
+   "homepage": "https://www.citrixsystems.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "3.4"
+  },
+  {
+   "name": "Paycom",
+   "homepage": "https://www.paycom.com",
+   "tier": 5,
+   "source": "forbes-software",
+   "country": "",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Facebook",
+   "homepage": "https://www.facebook.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "50"
+  },
+  {
+   "name": "Lufax",
+   "homepage": "https://www.lufax.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "39.4"
+  },
+  {
+   "name": "Meituan-Dianping",
+   "homepage": "https://www.meituandianping.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "30"
+  },
+  {
+   "name": "Kuaishou",
+   "homepage": "https://www.kuaishou.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "28"
+  },
+  {
+   "name": "J&T Express",
+   "homepage": "https://www.jtexpress.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Indonesia",
+   "revenue_usd_b": "20"
+  },
+  {
+   "name": "Tencent Music",
+   "homepage": "https://www.tencentmusic.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "18"
+  },
+  {
+   "name": "Flipkart",
+   "homepage": "https://www.flipkart.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "15.5"
+  },
+  {
+   "name": "Pinduoduo",
+   "homepage": "https://www.pinduoduo.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "15"
+  },
+  {
+   "name": "Gojek",
+   "homepage": "https://www.gojek.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Indonesia",
+   "revenue_usd_b": "10"
+  },
+  {
+   "name": "Skype",
+   "homepage": "https://www.skype.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "8.5"
+  },
+  {
+   "name": "Wolt",
+   "homepage": "https://www.wolt.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "8.1"
+  },
+  {
+   "name": "Twitter",
+   "homepage": "https://www.twitter.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "8"
+  },
+  {
+   "name": "Argo AI",
+   "homepage": "https://www.argoai.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Defunct",
+   "revenue_usd_b": "7.25"
+  },
+  {
+   "name": "Tokopedia",
+   "homepage": "https://www.tokopedia.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Indonesia",
+   "revenue_usd_b": "7"
+  },
+  {
+   "name": "Slack Technologies",
+   "homepage": "https://www.slacktechnologies.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "7.0"
+  },
+  {
+   "name": "Compass, Inc.",
+   "homepage": "https://www.compassinc.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "6.4"
+  },
+  {
+   "name": "Zomato",
+   "homepage": "https://www.zomato.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "India",
+   "revenue_usd_b": "5.4"
+  },
+  {
+   "name": "Stemcentrx",
+   "homepage": "https://www.stemcentrx.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "5"
+  },
+  {
+   "name": "Nowports",
+   "homepage": "https://www.nowports.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "",
+   "revenue_usd_b": "1.1"
+  },
+  {
+   "name": "dLocal",
+   "homepage": "https://www.dlocal.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Uruguay",
+   "revenue_usd_b": "6.1"
+  },
+  {
+   "name": "Credit Karma",
+   "homepage": "https://www.creditkarma.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "4"
+  },
+  {
+   "name": "Ginkgo Bioworks",
+   "homepage": "https://www.ginkgobioworks.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "4"
+  },
+  {
+   "name": "Sea Limited",
+   "homepage": "https://www.sealimited.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Singapore",
+   "revenue_usd_b": "3.7"
+  },
+  {
+   "name": "Bukalapak",
+   "homepage": "https://www.bukalapak.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Indonesia",
+   "revenue_usd_b": "3.5"
+  },
+  {
+   "name": "Zhihu",
+   "homepage": "https://www.zhihu.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "3.5"
+  },
+  {
+   "name": "e-Shang Redwood",
+   "homepage": "https://www.eshangredwood.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "3.25"
+  },
+  {
+   "name": "SmileDirectClub",
+   "homepage": "https://www.smiledirectclub.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "3.2"
+  },
+  {
+   "name": "Delhivery",
+   "homepage": "https://www.delhivery.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "India",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Pure Storage",
+   "homepage": "https://www.purestorage.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Maoyan",
+   "homepage": "https://www.maoyan.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "3.0"
+  },
+  {
+   "name": "Jia.com",
+   "homepage": "https://www.jiacom.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Mogu",
+   "homepage": "https://www.mogu.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Paytm Mall",
+   "homepage": "https://www.paytmmall.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Devaluation",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Luckin Coffee",
+   "homepage": "https://www.luckincoffee.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.9"
+  },
+  {
+   "name": "Pivotal",
+   "homepage": "https://www.pivotal.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "2.8"
+  },
+  {
+   "name": "Cazoo",
+   "homepage": "https://www.cazoo.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "2.6"
+  },
+  {
+   "name": "Woowa Brothers",
+   "homepage": "https://www.woowabrothers.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "2.6"
+  },
+  {
+   "name": "Ucommune",
+   "homepage": "https://www.ucommune.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "2.6"
+  },
+  {
+   "name": "Cambricon",
+   "homepage": "https://www.cambricon.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.5"
+  },
+  {
+   "name": "The Hut Group",
+   "homepage": "https://www.thehutgroup.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United Kingdom",
+   "revenue_usd_b": "2.5"
+  },
+  {
+   "name": "Postmates",
+   "homepage": "https://www.postmates.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "2.4"
+  },
+  {
+   "name": "Kingsoft",
+   "homepage": "https://www.kingsoft.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.4"
+  },
+  {
+   "name": "PolicyBazaar",
+   "homepage": "https://www.policybazaar.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "India",
+   "revenue_usd_b": "2.4"
+  },
+  {
+   "name": "GoPro",
+   "homepage": "https://www.gopro.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "2.25"
+  },
+  {
+   "name": "Babytree",
+   "homepage": "https://www.babytree.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.19"
+  },
+  {
+   "name": "Three Squirrels",
+   "homepage": "https://www.threesquirrels.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.09"
+  },
+  {
+   "name": "AppDynamics",
+   "homepage": "https://www.appdynamics.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "2.05"
+  },
+  {
+   "name": "Uxin",
+   "homepage": "https://www.uxin.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "2.0"
+  },
+  {
+   "name": "ReNew Power",
+   "homepage": "https://www.renewpower.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "2"
+  },
+  {
+   "name": "Deliverr",
+   "homepage": "https://www.deliverr.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "2"
+  },
+  {
+   "name": "Auth0",
+   "homepage": "https://www.auth0.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.92"
+  },
+  {
+   "name": "Mobileye",
+   "homepage": "https://www.mobileye.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Israel",
+   "revenue_usd_b": "1.9"
+  },
+  {
+   "name": "WalkMe",
+   "homepage": "https://www.walkme.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "",
+   "revenue_usd_b": "1.9"
+  },
+  {
+   "name": "Avito.ru",
+   "homepage": "https://www.avitoru.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.82"
+  },
+  {
+   "name": "IronSource",
+   "homepage": "https://www.ironsource.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "1.75"
+  },
+  {
+   "name": "MedMen",
+   "homepage": "https://www.medmen.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Reverse takeover",
+   "revenue_usd_b": "1.65"
+  },
+  {
+   "name": "Better Place",
+   "homepage": "https://www.betterplace.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.6"
+  },
+  {
+   "name": "Farfetch",
+   "homepage": "https://www.farfetch.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Freshly",
+   "homepage": "https://www.freshly.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Jet.com",
+   "homepage": "https://www.jetcom.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "LivingSocial",
+   "homepage": "https://www.livingsocial.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "WhatsApp",
+   "homepage": "https://www.whatsapp.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Lakala",
+   "homepage": "https://www.lakala.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "UCloud",
+   "homepage": "https://www.ucloud.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Quikr",
+   "homepage": "https://www.quikr.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Devalued",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Letgo",
+   "homepage": "https://www.letgo.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Ninebot",
+   "homepage": "https://www.ninebot.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "DouYu",
+   "homepage": "https://www.douyu.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1.5"
+  },
+  {
+   "name": "Tuandai.com",
+   "homepage": "https://www.tuandaicom.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Bankruptcy",
+   "revenue_usd_b": "1.46"
+  },
+  {
+   "name": "HomeAway",
+   "homepage": "https://www.homeaway.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.4"
+  },
+  {
+   "name": "Hike Messenger",
+   "homepage": "https://www.hikemessenger.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Defunct",
+   "revenue_usd_b": "1.4"
+  },
+  {
+   "name": "Jasper",
+   "homepage": "https://www.jasper.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.35"
+  },
+  {
+   "name": "Paidy",
+   "homepage": "https://www.paidy.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.32"
+  },
+  {
+   "name": "eFront",
+   "homepage": "https://www.efront.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.3"
+  },
+  {
+   "name": "Sonder Corp.",
+   "homepage": "https://www.sondercorp.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "SPAC merger",
+   "revenue_usd_b": "1.3"
+  },
+  {
+   "name": "Solstice",
+   "homepage": "https://www.solstice.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.7"
+  },
+  {
+   "name": "Good Technology",
+   "homepage": "https://www.goodtechnology.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.2"
+  },
+  {
+   "name": "BigBasket",
+   "homepage": "https://www.bigbasket.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired by TATA Group",
+   "revenue_usd_b": "1.2"
+  },
+  {
+   "name": "Nykaa",
+   "homepage": "https://www.nykaa.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "India",
+   "revenue_usd_b": "1.2"
+  },
+  {
+   "name": "HeadSpin",
+   "homepage": "https://www.headspin.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Devalued",
+   "revenue_usd_b": "1.16"
+  },
+  {
+   "name": "Fab",
+   "homepage": "https://www.fab.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.15"
+  },
+  {
+   "name": "Gilt Groupe",
+   "homepage": "https://www.giltgroupe.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.15"
+  },
+  {
+   "name": "ShopClues",
+   "homepage": "https://www.shopclues.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.1"
+  },
+  {
+   "name": "Global Fashion Group",
+   "homepage": "https://www.globalfashiongroup.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Luxembourg",
+   "revenue_usd_b": "1.1"
+  },
+  {
+   "name": "TuSimple",
+   "homepage": "https://www.tusimple.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "1.1"
+  },
+  {
+   "name": "Zulily",
+   "homepage": "https://www.zulily.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.09"
+  },
+  {
+   "name": "Coupa",
+   "homepage": "https://www.coupa.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "1.08"
+  },
+  {
+   "name": "SimpliVity",
+   "homepage": "https://www.simplivity.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.03"
+  },
+  {
+   "name": "CRF Health",
+   "homepage": "https://www.crfhealth.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Finland",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "MySQL",
+   "homepage": "https://www.mysql.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Finland",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Heptagon",
+   "homepage": "https://www.heptagon.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Finland",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Kik",
+   "homepage": "https://www.kik.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "AirWatch",
+   "homepage": "https://www.airwatch.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Lynda.com",
+   "homepage": "https://www.lyndacom.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Quotient Technology",
+   "homepage": "https://www.quotienttechnology.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Shape Security",
+   "homepage": "https://www.shapesecurity.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Futu Holdings",
+   "homepage": "https://www.futuholdings.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Peak Games",
+   "homepage": "https://www.peakgames.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Blue Apron",
+   "homepage": "https://www.blueapron.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "2"
+  },
+  {
+   "name": "Shazam",
+   "homepage": "https://www.shazam.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Mobike",
+   "homepage": "https://www.mobike.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "3"
+  },
+  {
+   "name": "Ele.me",
+   "homepage": "https://www.eleme.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "6.0"
+  },
+  {
+   "name": "Duo Security",
+   "homepage": "https://www.duosecurity.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.17"
+  },
+  {
+   "name": "Moderna Therapeutics",
+   "homepage": "https://www.modernatherapeutics.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "United States",
+   "revenue_usd_b": "7.5"
+  },
+  {
+   "name": "Vlocity",
+   "homepage": "https://www.vlocity.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1.0"
+  },
+  {
+   "name": "Glovo",
+   "homepage": "https://www.glovo.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Innovent Biologics",
+   "homepage": "https://www.innoventbiologics.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "iTutorGroup",
+   "homepage": "https://www.itutorgroup.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "9F",
+   "homepage": "https://www.9f.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Fangdd.com",
+   "homepage": "https://www.fangddcom.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "36Kr",
+   "homepage": "https://www.36kr.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Fanli",
+   "homepage": "https://www.fanli.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Direct listing",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "17Zuoye",
+   "homepage": "https://www.17zuoye.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Zimi",
+   "homepage": "https://www.zimi.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Acquired",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "QingCloud",
+   "homepage": "https://www.qingcloud.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Novogene",
+   "homepage": "https://www.novogene.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "MissFresh",
+   "homepage": "https://www.missfresh.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "China",
+   "revenue_usd_b": "1"
+  },
+  {
+   "name": "Essential Products",
+   "homepage": "https://www.essentialproducts.com",
+   "tier": 5,
+   "source": "former-unicorn",
+   "country": "Defunct",
+   "revenue_usd_b": "1"
   }
  ]
 }
