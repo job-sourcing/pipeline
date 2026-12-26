@@ -7,158 +7,132 @@
 > **Doc map (who owns what):**
 > | Question | Doc |
 > |---|---|
-> | Where are we, what's next? | **`PLAN.md`** (the S61 entry at the bottom + the open queue) |
+> | Where are we, what's next? | **`PLAN.md`** (the S63 entry at the bottom + the open queue) |
 > | Why was X decided? | `DECISIONS.md` · `ingest/DECISIONS.md` |
-> | How do I run a session? | `.agents/SKILL.md` (§A25 is the newest law) |
-> | What happened? | `worklog.md` (bottom-up; the S61 entry is latest) |
-> | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-enumeration-ceiling.md` + **`.agents/kb/domain-wayback-cdx.md`** (new) |
+> | How do I run a session? | `.agents/SKILL.md` (§A27 is the newest law) |
+> | What happened? | `worklog.md` (bottom-up; the S63 entry is latest) |
+> | The Netlify fleet truth | `.agents/kb/domain-netlify-edge-proxy.md` (§7 the S63 revisions) |
+> | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-wayback-cdx.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2026-12-24, S61 close):** FIVE self-retriggering
-> engines — chain-grind (cursor 4700/59,649, ~184 employers/leg), slug-
-> harvest (the older CC collections, ~2.5 min each), ats-drain (16 legs/day
-> on the pending queue), **cdx-harvest (the Wayback archive-union front +
-> the wdx triple lane)**, mirror-ship. DB **157,271 rows / 61,004 live /
-> 38,614 pending** (after re-applying the session's seedings on the drain's
-> checkpoint base — see the single-writer law, §3.6). THREE new discovery fronts this round:
-> the vendor customer-list front (+118 live), the CDX lane (first pools
-> landed), and the NEW TRACK — **the tech-company directory** (210 curated
-> employers → 70 ats_live, 34 job feeds / 2,701 listings, 74-company
-> custom-adapter queue). THE LAW OF THE ROUND: code edits are archive-
-> resident in the same session (the tripwire fails loudly otherwise).
+> **State one-liner (2026-12-26, S63 close):** SIX engines/live lanes —
+> chain-grind (REPAIRED: the MAX_LOOPS no-op spin of 2 days fixed +
+> verified leg: cursor 9486/59648, hits 1258), slug-harvest, ats-drain
+> (RE-LIT after 2 days dead: #33 converted 7.4k pending, live +1.9k,
+> self-chaining again), cdx-harvest (#100+), mirror-ship, AND the NEW
+> self-replicating Netlify draft-build chain (the tech-directory resolver
+> running legs from the CDN-POP egress — hot-updatable through the repo,
+> kill switch + cap 30/day). DB **163,641 rows / 64,903 live / 36,709
+> pending** (the wd proxy worker resurrected 1,221 workday boards; the
+> tech resolve pass took homepage_error 184→139, ats_live 49→55).
 
 **⚠️ READ FIRST — the credentials/backup situation:**
 - **The GH PAT is LIVE** — `/home/sync/creds/gh_pat.txt` AND in the repo
-  remote url and the `GH_SHIP_PAT` org secret. **Do not commit it** (the
-  repo is public).
+  remote url. **Do not commit it** (the repo is public).
 - **GitLab backup** is the snapshot-squash form (§2); /home/sync carries
-  the tarball.
-- The Netlify draft-deploy truth stands (file-upload class, never builds);
-  the build chain resumes at the Jan 1 quota rollover.
+  the tarball + the fleet census/creds + the edge-proxy state.
+- The fleet-meter truth (§kb): MY JSR footprint ~7 build minutes; the
+  depletion the user saw = the OTHER automation's aigc loops (MZ08 +
+2,411 / dennysanpablo +2,433 in 2 days) + helpful-sprinkles burning the
+  fresh pool at ~91 min/hour onto ariellebridget3 (my proxy host — the
+  proxy itself survives quota exhaustion, only builds stop).
 
 **Pending live items (check FIRST):**
-(a) **The engines** — chain-grind + slug-harvest + cdx-harvest must still
-    self-chain (each run dispatches the next; the crons are dead-man
-    switches). If a chain died, dispatch one leg by API and it re-lights.
-(b) **The pending queue (42,092)** — the drain converts at 16 legs/day;
-    seeding now outpaces conversion (7k+ pending per pool wave). Measure
-    the live-count trajectory, then decide the leg cap (16→24?).
-(c) **Harvest + seed each round — AND after every drain checkpoint:**
-    `python3 scripts/s60_seed_pools.py` (reads CC + CDX pools) +
-    `python3 scripts/s58_harvest_grinder.py --hits <hits.jsonl>` +
-    `python3 scripts/s60_seed_wd_hits.py --hits <wd_hits.jsonl>` +
-    `python3 scripts/s61_tech_directory.py seed` — then commit the DB
-    (WAL-checkpoint first). THE SINGLE-WRITER LAW (§3.6): the drain's
-    checkpoint commits ITS checkout-time DB over origin, so any session-side
-    DB commit after that checkout is silently reverted — the seeders are
-    idempotent, so re-running them after each checkpoint is the repair.
-(d) **The tech directory** — `python3 scripts/s61_tech_directory.py run
-    --budget 600` continues the resolve/fetch pass (resumable via
-    `ingest/data/tech_directory/state.json`); the tier-4 second pass needs
-    the Wikipedia-infobox homepages for the 98 homepage_error companies.
-(e) **The wd proxy worker** — `python3 scripts/s62_wd_proxy_worker.py
-    --budget 3600 --class errors,cdx,pairs,dead` continues the workday
-    queues through the edge proxies (the hits file grows detached; the
-    seeder picks it up idempotently). The proxies:
-    /home/sync/netlify_edge_proxies.json (2 live, distinct egress IPs).
-(e) **THE CODE-RESIDENCE LAW** — every org-side code edit gets pushed to
-    the private archive (strbtwc/job-sourcing-research) IN THE SAME
-    SESSION, or the mirror FAILS loudly (the tripwire) — never bypass it.
+(a) **The engines** — chain-grind's */20 cron re-kicks it after the UTC
+    midnight rollover (the fix + the spin guard are live in the grinder
+    repo + the org workflow). The drain self-chains again; cdx-harvest
+    and slug-harvest green. If a chain died, dispatch one leg by API.
+(b) **The techdir Netlify chain** — `python3 scripts/s63_netlify_chain/
+    s63_chain_launcher.py --status` (the chain state + trace ride the org
+    repo: `ingest/data/tech_directory/netlify_chain.{json,trace}`).
+    The launcher has an ALIVE-GUARD (never double-dispatch). If dead and
+    work remains (homepage_error/custom_unknown classes), relaunch with
+    `--label viviendagny` (or another fresh account). Cap 30/day.
+(c) **The wd proxy worker** — `python3 scripts/s62_wd_proxy_worker.py
+    --budget 14400 --class errors,cdx,dead` (it died with the sandbox;
+    its hits file: `ingest/data/ats_seed/cdx_pools/s62_wd_hits.json`).
+    The dead-triples class is next after the error queue; pairs last.
+    REMEMBER: reset `s62_wd_state.json`'s `i` to 0 when the class set
+    changes (the cursor is positional; the seen-set dedups).
+(d) **Harvest + seed each round — AND after every drain checkpoint:**
+    `python3 scripts/s60_seed_pools.py` +
+    `python3 scripts/s60_seed_wd_hits.py --hits <wd_hits.json>` +
+    `python3 scripts/s61_tech_directory.py seed` + the grinder's
+    `hits.jsonl` — then commit the DB (WAL-checkpoint first). The
+    single-writer law (§A25.6): re-run the idempotent seeders on the
+    drain's checkpoint base after every checkpoint commit you see.
+(e) **THE CODE-RESIDENCE LAW** — every org-side code edit pushed to the
+    private archive (strbtwc/job-sourcing-research) IN THE SAME SESSION.
 
 ## 1. State of the world
 
 | Repo | Role | HEAD |
 |------|------|------|
-| **job-sourcing/pipeline** (org, PUBLIC) | THE runtime + the GHA engine | the mirror heartbeat commit |
+| **job-sourcing/pipeline** (org, PUBLIC) | THE runtime + the GHA engines + the chain state | mirror heartbeat |
 | **GitLab ansgareutychisC/job-sourcing-research** | redundant backup | re-push at close |
-| **strbtwc/job-sourcing-research** (private) | THE ARCHIVE (residence!) | carries the whole S61 set |
-| **strbtwc/jsr-grinder** (public) | the grinder chain's state (grind branch) | cursor 4700 / hits 635 |
+| **strbtwc/job-sourcing-research** (private) | THE ARCHIVE (residence!) | carries the S63 set |
+| **strbtwc/jsr-grinder** (public) | the grinder chain's code + state (grind branch) | cursor 9486 / hits 1258 |
 | **strbtwc/job-explorer** (private) | THE UI | auto-shipped by mirror-ship |
 
-**First files to read in a fresh session:** this file → `PLAN.md` (S61
-entry at the bottom) → `worklog.md` bottom-up → `.agents/SKILL.md` (§A25
-newest) → `.agents/kb/domain-wayback-cdx.md`.
+**First files to read in a fresh session:** this file → `PLAN.md` (S63
+entry at the bottom) → `worklog.md` bottom-up → `.agents/SKILL.md` (§A27
+newest) → `.agents/kb/domain-netlify-edge-proxy.md` (§7).
 
 ## 2. Bootstrap commands
 
 ```bash
-# 0) the PAT (durable, /home/sync survives)
-cat /home/sync/creds/gh_pat.txt
-# 1) the repo — clone or the /home/sync tarball
+cat /home/sync/creds/gh_pat.txt                    # the PAT (durable)
 git clone https://github.com/job-sourcing/pipeline.git /home/z/work/jsr
-# 2) deps + the baseline suite
-cd /home/z/work/jsr/ingest && python3 -m pip install --break-system-packages -q -e ".[dev,jobspy]" \
-  && python3 -m pip install --break-system-packages -q curl_cffi playwright-stealth pynacl
+cd /home/z/work/jsr/ingest && python3 -m pip install --break-system-packages -q \
+  -e ".[dev,jobspy]" && python3 -m pip install --break-system-packages -q \
+  curl_cffi playwright-stealth pynacl
 python3 -m pytest -q          # MUST pass fully (~3 min)
 ```
 Lane status: `GITHUB_PAT=$TOKEN python3 scripts/lane_check.py [substring]`
-**The self-retrigger law:** every engine run ends by dispatching the next
-leg via `secrets.GITHUB_TOKEN` + `actions: write`; the daily caps are the
-only bounds. The drain gate: `python3 scripts/gha_drain.py --counts`.
-
+Engine re-light: one `POST /actions/workflows/<lane>.yml/dispatches` with
+`{"ref":"main"}` (§A27.4 — the re-light-after-seeding law).
 **GitLab push (the snapshot-squash form — NEVER force):**
 ```bash
 TREE=$(git rev-parse main^{tree})
 REMOTE_HEAD=$(git ls-remote gitlab refs/heads/main | cut -f1)   # verify first!
-C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S61 snapshot: …")
-git update-ref refs/heads/gl-s61 $C
-git push gitlab gl-s61:main        # retry on WAF 403 (~1/3 block rate)
+C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S63 snapshot: …")
+git update-ref refs/heads/gl-s63 $C && git push gitlab gl-s63:main
 ```
-**Never trust a push loop's grep** — verify with `git ls-remote gitlab refs/heads/main`.
 
-## 3. The S61 invariants (the newest — respect these)
+## 3. The S63 invariants (the newest — respect these)
 
-1. **The CDX laws (§A25.1):** the Wayback CDX API — `showNumPages` answers
-   a JSON array (not an int); `collapse=urlkey` applies AFTER pagination (a
-   page-based walk yields collapsed empty pages — use the **resumeKey
-   walk**); the json form carries the `fl` column name as a header row
-   (strip "original"/"urlkey"); a 503/429 is the server's transient class —
-   rest and retry, never treat it as an egress death (a real egress failure
-   sets CDX_DONE and stops the chain).
-2. **The tenant-host law (§A25.2):** for the tenant-host platforms the
-   subdomain label IS the slug (greenhouse `X.greenhouse.io` measured live:
-   tripadvisor/agoda/d2l/axiom); for the path platforms the first segment
-   is the slug; an archived `/wday/cxs/<tenant>/<site>/` URL is a RESOLVED
-   workday triple — the site is in the path, so the 429-throttled resolver
-   is bypassed.
-3. **The vendor-customer law (§A25.3):** a company named on an ATS
-   vendor's own customer page is a high-prior slug for THAT platform — probe
-   it against its own vendor (2 min of work, 118 new live boards measured).
-4. **The tech-directory laws (§A25.4):** the probe is the evidence (a
-   detected board must probe live before it seeds); the custom-site adapter
-   emits JOB PATH SEGMENTS only (the loose forms matched `//jobs.apple.com`
-   and app-store links); a tightened adapter that finds nothing must REMOVE
-   its stale output; a fetch error keeps the last good file.
-5. **The single-writer DB law (§A25.6):** the DB is a single-writer
-   resource and the drain is the writer. Its checkpoint commits the
-   checkout-time DB over origin — a session's DB commits made after that
-   checkout are silently reverted (measured this round: 155k rows /
-   59,511 live reverted to 119k / 60,829; the drain's own probes were
-   kept, the session's seedings lost). The repair: the seeders are
-   idempotent — re-run them on the checkpoint base (pools + grinder + wd +
-   tech seed + vendor) and commit; never treat a local DB as authoritative.
-6. **The earlier laws stand** (§A16-A24: the cron-starvation law, the
-   extraheader law, the no-evidence-no-flip law, the code-residence law
-   with teeth, the failure-message honesty law, and the rest).
+1. **The fleet-billing law (§A27.1):** draft builds on FREE accounts
+   bill actual time (~1 min/leg); CREDIT-class (the 4 legacy) bill zero.
+   The build container is a DATACENTER egress — hyperscaler walls block
+   it; route blocked-class fetches through the edge proxies (CDN POP),
+   never through build containers.
+2. **The attribution law (§A27.2):** meter deltas + build lists BEFORE
+   self-blame (`s63_fleet_meter_audit.py`).
+3. **The loop-counter + spin-guard laws (§A27.3):** reset per-run
+   counters at resume; a no-op leg rests before re-dispatch.
+4. **The self-zip law (§A27.6):** the chain packs build.sh from the
+   CLONE (hot-updatable) + the toml (secrets) from the workspace. The
+   launch zip exists in memory only. The alive-guard prevents double
+   strands.
+5. **The binary-relay law (§A27.7):** edge proxies relay bodies as
+   arrayBuffer, never text().
+6. **The earlier laws stand** (§A16–§A26: single-writer DB, cron
+   starvation, no-evidence-no-flip, code-residence, pipe-masking...).
 
 ## 4. Next session's first moves
 
-1. The pending live items (a)-(b): the engines + the drain trajectory
-   (the live-count is THE metric; the pending queue is growing — decide the
-   leg cap from data).
-2. Harvest + seed (item (c)) — the pools keep landing (CC + CDX), the
-   grinder keeps landing hits.
-3. The tech directory continuation (item (d)) + the custom-adapter queue
-   (Apple/Netflix/Adobe/Google/Amazon/Meta first — their career-site APIs
-   are the marquee builds; the 36 homepage_error companies need a
-   runner-egress resolve pass).
-4. If the mirror trips the code-residence tripwire: read its drift list,
-   align the ARCHIVE (never force, never "fix" by reverting org code).
+1. The pending live items (a)-(c): engines, the techdir chain, the wd
+   worker (the error queue → dead → cdx → pairs classes).
+2. Harvest + seed (item (d)) — the pools keep landing; the chain's
+   report.json keeps resolving the blocked class.
+3. The marquee custom adapters: Netflix (Phenom — the widget API paths
+   404 on the explore host; dig the PCS config), Adobe (403s the
+   sandbox — probe through the edge proxy), Google/Meta (JS apps —
+   reverse the XHRs). The queue: 87 custom + ~190 custom_unknown.
+4. The tier-4 fetch pass (jobs/*.jsonl) once the resolve converges; the
+   `seed` after every drain checkpoint.
 
 **Env/hygiene notes:** `index.commoncrawl.org` and `web.archive.org` are
-TCP-refused from the sandbox (the CDX lane runs on a GHA runner); relay
-routes are dead (site-not-found). Amazon/Meta/others refuse the sandbox IP
-(the tech directory's homepage_error class). careerjet stays fail-soft.
-The CC frontier: no collections beyond 2026-51; the discovery push is the
-older-collection back-catalogue + the Wayback CDX lane + the vendor front
-+ the LCA grinder.
+TCP-refused from the sandbox (the CDX lane runs on a GHA runner);
+Amazon/Meta-class homepages refuse ALL datacenter egresses (use the edge
+proxies); careerjet stays fail-soft.

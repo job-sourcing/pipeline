@@ -83,3 +83,27 @@ account, region-diverse sites → different build-container IPs (the wd-eu/
 wd-ap insight). The build triggers themselves should ride the edge proxy
 (never one IP → many accounts). Workloads: the tech-directory fetch loop,
 CDX page grinding, the wd pairs.
+
+## 7. The S63 revisions — billing truth + binary-safe + credit scan
+
+* **Binary-safe relays (S63):** the S62 edge function read POST bodies
+  with `await request.text()` — a ZIP relayed through it arrives
+  corrupted (api.netlify.com answers 400 Invalid request). The fix:
+  `await request.arrayBuffer()` + forward the caller's Content-Type +
+  return `arrayBuffer()` responses. Both proxies redeployed via the
+  zip-BUILD (~1 min each — the only class that registers functions).
+* **The draft-build billing truth:** on FREE-300 accounts draft builds
+  bill the actual build time (~1 min/leg; trivial <30s builds round to
+  0). CREDIT-class accounts (credit_features.included=true) — exactly
+  dollartree1994/cafesoleil319/dennysanpablo/MZ08, all running the other
+  automation — bill drafts at zero. The compute budget: daily-cap ×
+  leg-time per account.
+* **The container egress class:** the Netlify build container is a
+  datacenter egress — the hyperscaler walls (Amazon/Meta-class) block
+  it exactly like the sandbox. The edge proxy (CDN POP) passes them:
+  route blocked-class fetches through the proxies, never through build
+  containers.
+* **The fleet-meter audit (`s63_fleet_meter_audit.py`):** refreshes every
+  account's meter through the rotating proxies and diffs against the
+  census baseline; `--builds <label>` lists the per-site recent builds
+  (the attribution tool: name the burners with timestamps, never guess).

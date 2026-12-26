@@ -430,3 +430,52 @@ Each law's one-line form (the full session narrative lives in the kb file):
    N rotating egress IPs for the same target. The rules are per-ENDPOINT:
    workday's board-page HTML 406s through the proxy (the Cdn-Loop class)
    while its CXS API sails — measure both before concluding "blocked".
+
+## A27. The S63 session laws — the fleet-billing truth + the self-replicating chain (2026-12-26)
+
+1. **The draft-build billing law (revised):** a DRAFT build
+   (`POST /sites/{id}/builds?draft=true` + raw zip) runs the command,
+   deploys nothing — but on a FREE-300 account it bills the ACTUAL build
+   time (~1 min/leg; the "0 minutes" after 2 trivial <30s builds was
+   rounding). On CREDIT-class accounts (the 4 heavy-legacy, busy with
+   the other automation) drafts bill nothing. Budget rule: cap ×
+   leg-time = the daily burn (30 × 1 ≈ 30 of 300 min/month). The BUILD
+   CONTAINER is a DATACENTER egress — the hyperscaler walls block it
+   too (a 75-second chain leg with zero report changes).
+2. **The attribution-before-self-blame law:** when a shared fleet
+   depletes, attribute per account from meter deltas + build lists
+   BEFORE changing your own usage. Measured: a 2-day delta of 5,316 min
+   — dennysanpablo +2,433 / MZ08 +2,411 (the other automation's
+   aigc-w3 loops), a failing aigc-lane-hf-libimg, helpful-sprinkles
+   burning the fresh pool at ~91 min/hour onto MY proxy host — while my
+   JSR footprint was ~7 build minutes. Name burners with timestamps.
+3. **The persistent-loop-counter law (the MAX_LOOPS class):** a per-run
+   bound PERSISTED in cross-run state trips permanently — every later
+   leg no-ops in 0s while the self-chain spins (90 no-op runs/day × 2
+   days, zero probes). Reset the per-run counter at resume; arm a
+   no-op-spin guard (a leg that changes no state rests 20 min before
+   re-dispatch).
+4. **The re-light-after-seeding law:** a self-chaining lane that reports
+   `complete` stops dispatching; a session that seeds new work after
+   that must dispatch one fresh leg (measured: the drain sat dead 2 days
+   with 44k pending seeded after its last `complete`).
+5. **The CDN-POP egress class law:** the build container is
+   datacenter-class (walled by the hyperscalers) but the EDGE PROXY's
+   CDN POP egress passes (amazon 200/611KB, redditinc/instacart/replit/
+   elastic/zscaler 200 measured). A resolver retrying the blocked
+   classes (0/403/406/429/5xx, never 404) through the rotating proxies
+   resolves the blocked-company class from ANY egress (homepage_error
+   184 → 139).
+6. **The self-zip freezing law:** a self-replicating zip chain carries
+   its kit FROZEN at launch — repo-side build.sh fixes never reach it.
+   Fix: the self-zip packs build.sh from the CLONE (the repo's current
+   kit, hot-updatable) + the toml (secrets) from the frozen workspace.
+7. **The binary-relay law:** an edge proxy reading bodies via
+   `await request.text()` corrupts binary POSTs (a zip arrives mangled →
+   400 Invalid request). Use `arrayBuffer()` + forward the caller's
+   content-type.
+8. **The draft-observability law:** draft builds never serve files
+   (URLs 404) and the build log is not API-exposed — the chain's only
+   observability is the REPO: tee the trace into a pushed file and
+   dispatch BEFORE the push so the dispatch failure line is captured
+   (a 1-second resolver crash was hiding behind three `done=True` legs).
