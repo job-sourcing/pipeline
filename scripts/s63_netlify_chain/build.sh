@@ -84,41 +84,6 @@ python3 scripts/s61_tech_directory.py run --budget 660 2>&1 | tail -6
 RC=${PIPESTATUS[0]}
 echo "[leg] resolver exit code: $RC"
 
-# 3) the race-proof state push (the drain checkpoint pattern — NEVER a
-#    pull --rebase from CI: copy state out, reset, copy back, push, retry)
-TP=$(date +%s)
-mkdir -p /tmp/stateout
-rm -rf /tmp/stateout/*
-for f in report.json state.json netlify_chain.json; do
-  cp "ingest/data/tech_directory/$f" /tmp/stateout/ 2>/dev/null || true
-done
-cp "$TRACE" /tmp/stateout/netlify_chain.trace 2>/dev/null || true
-
-rm -rf /tmp/stateout/jobs && cp -r ingest/data/tech_directory/jobs /tmp/stateout/ 2>/dev/null || true
-push_ok=0
-for i in 1 2 3; do
-  git fetch origin main >/dev/null 2>&1 || true
-  git reset --hard origin/main >/dev/null 2>&1 || true
-  for f in report.json state.json netlify_chain.json netlify_chain.trace; do
-    cp "/tmp/stateout/$f" "ingest/data/tech_directory/$f" 2>/dev/null || true
-  done
-  rm -rf ingest/data/tech_directory/jobs
-  cp -r /tmp/stateout/jobs ingest/data/tech_directory/ 2>/dev/null || true
-  git add ingest/data/tech_directory/ >/dev/null 2>&1 || true
-  if git diff --cached --quiet 2>/dev/null; then
-    echo "[leg] no state change (queue idle)"; push_ok=1; break
-  fi
-  if git -c user.email=chain@netlify -c user.name=jsr-techchain \
-       commit -m "techdir-netlify chain: leg $(date -u +%FT%TZ) [skip ci]" \
-       >/dev/null 2>&1; then
-    if git push "https://x-access-token:${GPAT}@github.com/job-sourcing/pipeline.git" \
-         HEAD:main >/dev/null 2>&1; then push_ok=1; break; fi
-    echo "[leg] push attempt $i rejected (main moved) — refetching"
-  fi
-done
-T_PUSH=$(( $(date +%s) - TP ))
-[ "$push_ok" = "1" ] || echo "[leg] WARNING: state push failed — this leg's work is NOT durable"
-
 # 4) THE SELF-CHAIN: pack THIS workspace's own kit into the next zip and
 #    POST the next DRAFT build (the free class). The secrets live in the
 #    workspace netlify.toml ([build.environment]) — the self-zip carries
@@ -155,6 +120,44 @@ try:
         print(f"[chain] next leg dispatched: build {b.get('id')} (leg {leg})")
 except urllib.error.HTTPError as e:
     print(f"[chain] DISPATCH FAILED {e.code}: {e.read().decode()[:200]}")
-    raise SystemExit(1)
+except Exception as e:
+    print(f"[chain] DISPATCH CRASHED {type(e).__name__}: {e}")
 PYEOF
+
+# 3) the race-proof state push (the drain checkpoint pattern — NEVER a
+#    pull --rebase from CI: copy state out, reset, copy back, push, retry)
+TP=$(date +%s)
+mkdir -p /tmp/stateout
+rm -rf /tmp/stateout/*
+for f in report.json state.json netlify_chain.json; do
+  cp "ingest/data/tech_directory/$f" /tmp/stateout/ 2>/dev/null || true
+done
+cp "$TRACE" /tmp/stateout/netlify_chain.trace 2>/dev/null || true
+
+rm -rf /tmp/stateout/jobs && cp -r ingest/data/tech_directory/jobs /tmp/stateout/ 2>/dev/null || true
+push_ok=0
+for i in 1 2 3; do
+  git fetch origin main >/dev/null 2>&1 || true
+  git reset --hard origin/main >/dev/null 2>&1 || true
+  for f in report.json state.json netlify_chain.json netlify_chain.trace; do
+    cp "/tmp/stateout/$f" "ingest/data/tech_directory/$f" 2>/dev/null || true
+  done
+  rm -rf ingest/data/tech_directory/jobs
+  cp -r /tmp/stateout/jobs ingest/data/tech_directory/ 2>/dev/null || true
+  git add ingest/data/tech_directory/ >/dev/null 2>&1 || true
+  if git diff --cached --quiet 2>/dev/null; then
+    echo "[leg] no state change (queue idle)"; push_ok=1; break
+  fi
+  if git -c user.email=chain@netlify -c user.name=jsr-techchain \
+       commit -m "techdir-netlify chain: leg $(date -u +%FT%TZ) [skip ci]" \
+       >/dev/null 2>&1; then
+    if git push "https://x-access-token:${GPAT}@github.com/job-sourcing/pipeline.git" \
+         HEAD:main >/dev/null 2>&1; then push_ok=1; break; fi
+    echo "[leg] push attempt $i rejected (main moved) — refetching"
+  fi
+done
+T_PUSH=$(( $(date +%s) - TP ))
+[ "$push_ok" = "1" ] || echo "[leg] WARNING: state push failed — this leg's work is NOT durable"
+
+
 echo "[leg] done push_s=${T_PUSH}s chain_s=$(( $(date +%s) - TZ0 ))s total_s=$(( $(date +%s) - T0 ))s"
