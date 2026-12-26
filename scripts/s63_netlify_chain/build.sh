@@ -16,6 +16,12 @@
 # the DB; the session seeds from these files after checkpoints).
 set -uo pipefail
 
+# [S63] OBSERVABILITY: the draft deploy's preview URL serves the publish
+# dir (measured — HTTP 200 on the deploy_preview URL), so tee the whole
+# leg's trace into dist/ — the build log the API never exposes.
+mkdir -p dist
+exec > >(tee -a dist/log.txt) 2>&1
+
 REPO_URL="https://github.com/job-sourcing/pipeline.git"
 WORK=/tmp/techdir
 SITE_ID="${JSR_NETLIFY_SITE_ID:?site id missing}"
@@ -24,7 +30,8 @@ GPAT="${JSR_GH_PAT:?gh token missing}"
 DAILY_CAP="${JSR_CHAIN_DAILY_CAP:-30}"
 T0=$(date +%s)
 
-echo "[leg] boot $(date -u +%FT%TZ)"
+echo "[leg] boot $(date -u +%FT%TZ) env: site_id=${JSR_NETLIFY_SITE_ID:+present} "
+     "token=${JSR_NETLIFY_TOKEN:+present} gpat=${JSR_GH_PAT:+present}"
 
 rm -rf "$WORK"
 if ! git clone --depth 5 "$REPO_URL" "$WORK" >/dev/null 2>&1; then
@@ -65,7 +72,9 @@ fi
 # 2) one resolve/fetch chunk (the script retries the error classes —
 #    homepage_error resolves from THIS build egress, the class the sandbox
 #    could never reach: Amazon/Meta/etc.)
-python3 scripts/s61_tech_directory.py run --budget 660 2>&1 | tail -6 || true
+python3 scripts/s61_tech_directory.py run --budget 660 2>&1 | tail -6
+RC=${PIPESTATUS[0]}
+echo "[leg] resolver exit code: $RC"
 
 # 3) the race-proof state push (the drain checkpoint pattern — NEVER a
 #    pull --rebase from CI: copy state out, reset, copy back, push, retry)

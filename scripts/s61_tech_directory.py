@@ -134,12 +134,33 @@ def _slug(name: str) -> str:
 
 
 def _probes() -> dict:
-    import build_ats_directory as batd                            # noqa: PLC0415
+    """The probe registry. PRIMARY: build_ats_directory.PROBES + the s57
+    extensions. FALLBACK (S63): a pip-free container (the Netlify draft
+    build) cannot import build_ats_directory (requests + jobsearch) — the
+    resolver then runs on the s57 stdlib probes + fetcher-derived probes
+    for the base platforms, so the tech-directory lane works from ANY
+    egress with zero dependencies."""
     import s57_new_probes as s57                                 # noqa: PLC0415
-    reg = dict(batd.PROBES)
+    reg: dict = {}
+    try:
+        import build_ats_directory as batd                        # noqa: PLC0415
+        reg = dict(batd.PROBES)
+    except ImportError:
+        reg = {}
     for nm in dir(s57):
         if nm.startswith("probe_"):
             reg.setdefault(nm[6:], getattr(s57, nm))
+    for ats, fn in FETCHERS.items():
+        if ats not in reg:
+            def _wrap(slug, _fn=fn):                             # noqa: E301
+                try:
+                    jobs = _fn(slug)
+                except Exception:                                 # noqa: BLE001
+                    return "error", 0, ""
+                if jobs:
+                    return "live", len(jobs), ""
+                return "dead", 0, ""
+            reg[ats] = _wrap
     return reg
 
 
@@ -294,9 +315,17 @@ def _probe_and_seed(rec: dict, hits: list[tuple[str, str]], name: str,
                    probes: dict) -> None:
     """The probe is the evidence: a candidate that probes live is the
     company's board → seed the directory DB (RA16: probe-supported only)."""
-    import build_ats_directory as batd                            # noqa: PLC0415
-    conn = batd._connect()
-    now = batd._now()
+    try:
+        import build_ats_directory as batd                        # noqa: PLC0415
+        conn = batd._connect()
+        now = batd._now()
+    except ImportError:
+        # [S63] a pip-free container (the Netlify chain) records the probe
+        # evidence in the report ONLY — the session-side `seed` command
+        # replays it into the DB (the single-writer law: the DB writes
+        # happen on the session side, never in the build).
+        conn = None
+        now = ""
     try:
         for ats, slug in hits:
             fn = probes.get(ats)
@@ -309,7 +338,7 @@ def _probe_and_seed(rec: dict, hits: list[tuple[str, str]], name: str,
             rec.setdefault("probes", []).append(
                 {"ats": ats, "slug": slug, "status": pstat,
                  "jobs": int(jobs or 0)})
-            if pstat != "live":
+            if pstat != "live" or conn is None:
                 continue
             row = conn.execute(
                 "SELECT status FROM directory WHERE ats=? AND slug=?",
@@ -556,6 +585,46 @@ def _jobs_workday(triple: str) -> list[dict]:
     return out
 
 
+def _jobs_amazon() -> list[dict]:
+    """Amazon's own careers API (the marquee custom board #1 — measured
+    2026-12-26: /en/search.json answers 200 keyless from the sandbox,
+    ~10k hits; POST-free; each page up to 100 jobs)."""
+    out: list[dict] = []
+    for offset in range(0, 600, 100):
+        st, body, _ = _get(
+            "https://www.amazon.jobs/en/search.json?offset=%d"
+            "&result_limit=100&sort=recent" % offset)
+        if st != 200:
+            break
+        try:
+            jobs = json.loads(body).get("jobs", [])
+        except ValueError:
+            break
+        if not jobs:
+            break
+        for j in jobs:
+            out.append({"title": j.get("title", ""),
+                        "location": ", ".join(x for x in (
+                            j.get("city"), j.get("state"),
+                            j.get("country_code")) if x),
+                        "url": "https://www.amazon.jobs" + (j.get("job_path") or ""),
+                        "posted": j.get("posted_date", ""),
+                        "id": j.get("id")})
+        if len(jobs) < 100:
+            break
+        time.sleep(0.4)
+    return out
+
+
+# [S63] the one-off custom-board adapter queue — keyed by COMPANY NAME (the
+# marquee custom sites whose APIs are measured working). Add adapters here
+# as each site's API is reverse-engineered; the generic html-links adapter
+# covers everything else.
+CUSTOM_ADAPTERS = {
+    "Amazon": _jobs_amazon,
+}
+
+
 FETCHERS = {
     "greenhouse": _jobs_greenhouse, "lever": _jobs_lever,
     "ashby": _jobs_ashby, "smartrecruiters": _jobs_smartrecruiters,
@@ -573,6 +642,9 @@ def fetch_company(rec: dict) -> dict:
     if ats in FETCHERS:
         jobs = FETCHERS[ats](slug)
         adapter = f"ats:{ats}"
+    elif name in CUSTOM_ADAPTERS:
+        jobs = CUSTOM_ADAPTERS[name]()
+        adapter = f"custom:{_slug(name)}"
     elif rec.get("careers_url"):
         # the generic custom-site adapter
         st, body, final = _get(rec["careers_url"])
