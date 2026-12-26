@@ -33,3 +33,5 @@
 {"ts": "2026-12-22T20:16:37Z", "family": "gen", "verdict": "complete", "rows": 29473, "sources_dead": ["careerjet", "muse", "gj_role"]}
 {"ts": "2026-12-22T20:36:54Z", "family": "gen", "verdict": "complete", "rows": 26695, "sources_dead": ["careerjet:California", "jooble:California"]}
 {"ts": "2026-12-24T19:21:20Z", "family": "gen", "verdict": "complete", "rows": 26773, "sources_dead": ["careerjet:Sacramento, CA", "jooble:Sacramento, CA", "careerjet:San Francisco, CA", "jooble:San Francisco, CA", "careerjet:Los Angeles, CA", "jooble:Los Angeles, CA", "careerjet:San Diego, CA", "jooble:San Diego, CA"]}
+{"ts": "2026-12-26T17:57:36Z", "family": "gen", "verdict": "complete", "rows": 26528, "sources_dead": ["careerjet:Irvine, CA", "jooble:Irvine, CA", "adzuna:Riverside, CA", "careerjet:Riverside, CA", "jooble:Riverside, CA", "careerjet:Fresno, CA", "jooble:Fresno, CA", "careerjet:Bakersfield, CA", "jooble:Bakersfield, CA"]}
+{"ts": "2026-12-26T18:06:27Z", "family": "gen", "verdict": "complete", "rows": 26485, "sources_dead": ["careerjet:remote", "jooble:remote"]}
