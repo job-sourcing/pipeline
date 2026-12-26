@@ -20,7 +20,15 @@ set -uo pipefail
 # dir (measured — HTTP 200 on the deploy_preview URL), so tee the whole
 # leg's trace into dist/ — the build log the API never exposes.
 mkdir -p dist
-exec > >(tee -a dist/log.txt) 2>&1
+# [S63] the trace rides the REPO (the draft deploy never serves files —
+# measured; the build log the API never exposes now lands as
+# ingest/data/tech_directory/netlify_chain.trace, pushed with the state).
+TRACE=/tmp/leg.trace
+exec > >(tee -a "$TRACE") 2>&1
+# [S63] the workspace root (where THIS build.sh + the toml with the env
+# secrets live — the zip's unpack dir); the clone below moves the CWD away.
+WORKSPACE="$(pwd)"
+export WORKSPACE
 
 REPO_URL="https://github.com/job-sourcing/pipeline.git"
 WORK=/tmp/techdir
@@ -84,12 +92,14 @@ rm -rf /tmp/stateout/*
 for f in report.json state.json netlify_chain.json; do
   cp "ingest/data/tech_directory/$f" /tmp/stateout/ 2>/dev/null || true
 done
+cp "$TRACE" /tmp/stateout/netlify_chain.trace 2>/dev/null || true
+
 rm -rf /tmp/stateout/jobs && cp -r ingest/data/tech_directory/jobs /tmp/stateout/ 2>/dev/null || true
 push_ok=0
 for i in 1 2 3; do
   git fetch origin main >/dev/null 2>&1 || true
   git reset --hard origin/main >/dev/null 2>&1 || true
-  for f in report.json state.json netlify_chain.json; do
+  for f in report.json state.json netlify_chain.json netlify_chain.trace; do
     cp "/tmp/stateout/$f" "ingest/data/tech_directory/$f" 2>/dev/null || true
   done
   rm -rf ingest/data/tech_directory/jobs
@@ -117,10 +127,14 @@ TZ0=$(date +%s)
 python3 - <<'PYEOF'
 import io, json, os, urllib.request, zipfile
 leg = json.load(open("ingest/data/tech_directory/netlify_chain.json"))["leg"]
+ws = os.environ.get("WORKSPACE", ".")
 buf = io.BytesIO()
 with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+    # the KIT files live in the BUILD WORKSPACE (the zip's unpack dir) —
+    # the CWD is the clone; read the toml+build.sh from $WORKSPACE or the
+    # self-zip packs nothing (the S63 leg-2/3 dispatch crash).
     for p in ("netlify.toml", "build.sh"):
-        with open(p, "rb") as f:
+        with open(os.path.join(ws, p), "rb") as f:
             z.writestr(p, f.read())
     z.writestr("dist/index.html", "chain ok\n")
 url = ("https://api.netlify.com/api/v1/sites/"
