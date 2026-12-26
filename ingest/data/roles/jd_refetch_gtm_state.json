@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-26T18:33:30Z",
+ "last_leg": "2026-12-26T18:52:20Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 821,
+ "remaining": 946,
  "targets_seen": 3670,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5948627235?utm_medium=api&utm_source=46fd1e82",
