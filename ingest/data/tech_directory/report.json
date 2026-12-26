@@ -6155,16 +6155,15 @@
    "name": "Coinbase",
    "homepage": "https://www.coinbase.com",
    "tier": 1,
-   "homepage_http": 403,
+   "final_home": "https://www.coinbase.com",
    "careers_candidates": [
-    "https://careers.coinbase.com/",
-    "https://jobs.coinbase.com/",
-    "https://www.coinbase.com/careers",
-    "https://coinbase.com/careers",
-    "https://www.coinbase.com/en/careers"
+    "https://www.coinbase.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.coinbase.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.coinbase.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Epic Games": {
    "name": "Epic Games",
