@@ -6321,7 +6321,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 403,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6330,7 +6330,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 403
+   "http": 502
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -9148,7 +9148,7 @@
    "name": "Infra.Market",
    "homepage": "https://www.inframarket.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.inframarket.com",
    "careers_candidates": [
     "https://careers.inframarket.com/",
     "https://jobs.inframarket.com/",
@@ -9156,8 +9156,9 @@
     "https://inframarket.com/careers",
     "https://www.inframarket.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.inframarket.com/",
+   "careers_http": 502,
+   "status": "careers_error"
   },
   "Mews (company)": {
    "name": "Mews (company)",
@@ -13174,9 +13175,9 @@
   "statuses": {
    "custom": 91,
    "custom_unknown": 198,
-   "homepage_error": 135,
+   "homepage_error": 134,
    "ats_live": 49,
-   "careers_error": 37
+   "careers_error": 38
   },
   "ats_live": {
    "greenhouse": 17,
@@ -13185,6 +13186,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T07:00:08Z"
+  "at": "2026-12-26T07:30:52Z"
  }
 }
