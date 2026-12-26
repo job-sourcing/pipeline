@@ -1,10 +1,9 @@
-[leg] boot 2026-12-26T05:04:07Z env: site_id=present 
-build.sh: line 42: token=present gpat=present: command not found
-[chain] leg=15 legs_today=15 cap=30
-    [31m_probe_and_seed[0m[1;31m(rec, hits, name, probes)[0m
-    [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^[0m
-  File [35m"/tmp/techdir/scripts/s61_tech_directory.py"[0m, line [35m402[0m, in [35m_probe_and_seed[0m
-    [1;31mconn.close[0m()
-    [1;31m^^^^^^^^^^[0m
-[1;35mAttributeError[0m: [35m'NoneType' object has no attribute 'close'[0m
-[leg] resolver exit code: 1
+[leg] boot 2026-12-26T05:05:15Z env: site_id=present token=present gpat=present
+[chain] leg=16 legs_today=16 cap=30
+[tech] cursor=283 resolved=87 fetched=3 445s
+[tech] cursor=299 resolved=97 fetched=3 550s
+[tech] cursor=314 resolved=107 fetched=3 615s
+[tech] cursor=315 resolved=107 fetched=3 615s
+[tech] cursor=331 resolved=117 fetched=3 655s
+[tech] run done: resolved=119 fetched=3 statuses={'custom': 90, 'custom_unknown': 192, 'homepage_error': 141, 'ats_live': 49, 'careers_error': 38} ats_live={'greenhouse': 17, 'ashby': 27, 'lever': 3, 'personio': 1, 'recruitee': 1}
+[leg] resolver exit code: 0

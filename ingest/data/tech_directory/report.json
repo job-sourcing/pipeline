@@ -545,16 +545,116 @@
    "name": "Replit",
    "homepage": "https://replit.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://replit.com",
    "careers_candidates": [
-    "https://careers.replit.com/",
-    "https://jobs.replit.com/",
-    "https://www.replit.com/careers",
-    "https://replit.com/careers",
-    "https://www.replit.com/en/careers"
+    "https://replit.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://replit.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://replit.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "replit"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "replit",
+     "status": "live",
+     "jobs": 31
+    }
+   ],
+   "custom_links": [
+    {
+     "title": "Head of Creative Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/7257790d-069f-4803-877f-d1d60f60cd5b"
+    },
+    {
+     "title": "Social Media Content Strategist - IG (Contract) Foster City, CA \u00b7 Part-time View job",
+     "url": "https://replit.com/careers/jobs/28a86e74-7c8e-48e5-971f-2aaac6a2e420"
+    },
+    {
+     "title": "Cloud Marketplace Lead Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/8dd168e2-fba0-4e59-be11-f441ede2aca3"
+    },
+    {
+     "title": "Head of Product Partnerships Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/9bae3a74-3bcb-4164-8b12-e08c67703b63"
+    },
+    {
+     "title": "Managing Director, National Security (MDNS) Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/c50edb81-0acd-40e1-85f5-2bc41fc99b26"
+    },
+    {
+     "title": "VP Federal Strategy & Partnership Remote \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/b29a67f9-3c02-4bea-9658-4cd429715e08"
+    },
+    {
+     "title": "Cohort 0 Foster City, CA \u00b7 Internship View job",
+     "url": "https://replit.com/careers/jobs/2c147ccb-2557-40f8-aab9-64422cef220c"
+    },
+    {
+     "title": "Forward Deployed Engineer (UK) London Office \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/f32821e3-8b65-4565-b12f-3a2f3e399fb9"
+    },
+    {
+     "title": "Senior Software Engineer, Compute Platform Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/659a8e1e-69ba-44c0-a632-96665051a3e8"
+    },
+    {
+     "title": "Software Engineer, Enterprise Platform Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/7b4bc2fe-5860-4f56-8746-aabb852cf0e1"
+    },
+    {
+     "title": "Staff Software Engineer, Agent Platform Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/43bd4e63-22c3-4b80-abd2-67eaf2c89790"
+    },
+    {
+     "title": "Staff Software Engineer, Enterprise Platform Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/61cfbcb7-cd1e-49ab-82a1-e93c3962e343"
+    },
+    {
+     "title": "Senior Staff Software Engineer, Connectors Platform Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/fa9ee306-7e2b-4d94-87d1-0db292102f03"
+    },
+    {
+     "title": "Staff Software Engineer, Enterprise Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/b7f12834-78d2-424d-bf83-0c942815fbf7"
+    },
+    {
+     "title": "Staff Software Engineer, Financial Infrastructure Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/298db311-7d58-46f5-a6ec-8a10edcb43c2"
+    },
+    {
+     "title": "AI Agent Security Architect Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/df7b6d30-9da1-4ace-8121-17c2aa55aa6f"
+    },
+    {
+     "title": "Cloud Security Architect Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/8027a0f4-4837-4e49-a4dd-8ad1bde23277"
+    },
+    {
+     "title": "Engineering Manager, Security (Cloud, Infrastructure & Application Security) Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/2b296184-4ef9-4587-98ec-cd20f39e003e"
+    },
+    {
+     "title": "Security Engineer - Incident Response Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/de941de4-b0f2-4de8-a018-af667c67f33e"
+    },
+    {
+     "title": "Security Engineer - Vuln Management (Infra) Foster City, CA \u00b7 Full-time View job",
+     "url": "https://replit.com/careers/jobs/4b290489-9ce6-45f9-bbc8-e1baa4bd8b6f"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 31,
+    "file": "ingest/data/tech_directory/jobs/replit.jsonl",
+    "at": "2026-12-26T05:06:11Z"
+   }
   },
   "Supabase": {
    "name": "Supabase",
@@ -662,16 +762,16 @@
    "name": "Elastic",
    "homepage": "https://www.elastic.co",
    "tier": 2,
-   "homepage_http": 406,
+   "final_home": "https://www.elastic.co",
    "careers_candidates": [
-    "https://careers.elastic.co/",
-    "https://jobs.elastic.co/",
     "https://www.elastic.co/careers",
-    "https://elastic.co/careers",
-    "https://www.elastic.co/en/careers"
+    "https://www.elastic.co/careers/how-we-hire"
    ],
-   "status": "homepage_error",
-   "http": 406
+   "careers_url": "https://www.elastic.co/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.elastic.co/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Confluent": {
    "name": "Confluent",
@@ -1098,16 +1198,16 @@
    "name": "Zscaler",
    "homepage": "https://www.zscaler.com",
    "tier": 2,
-   "homepage_http": 406,
+   "final_home": "https://www.zscaler.com",
    "careers_candidates": [
-    "https://careers.zscaler.com/",
-    "https://jobs.zscaler.com/",
     "https://www.zscaler.com/careers",
-    "https://zscaler.com/careers",
-    "https://www.zscaler.com/en/careers"
+    "https://www.zscaler.com/products-and-solutions/zero-trust-cloud"
    ],
-   "status": "homepage_error",
-   "http": 406
+   "careers_url": "https://www.zscaler.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.zscaler.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "SentinelOne": {
    "name": "SentinelOne",
@@ -1612,46 +1712,67 @@
    "name": "Instacart",
    "homepage": "https://www.instacart.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.instacart.com",
    "careers_candidates": [
-    "https://careers.instacart.com/",
-    "https://jobs.instacart.com/",
-    "https://www.instacart.com/careers",
-    "https://instacart.com/careers",
-    "https://www.instacart.com/en/careers"
+    "https://www.instacart.com/company/retailer-platform/retailer-inquiries",
+    "https://www.instacart.com/p/how-does-instacart-work"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.instacart.com/company/retailer-platform/retailer-inquiries",
+   "careers_http": 200,
+   "careers_final": "https://company.instacart.com/enterprise-platform/retailer-inquiries",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "DoorDash": {
    "name": "DoorDash",
    "homepage": "https://www.doordash.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.doordash.com",
    "careers_candidates": [
     "https://careers.doordash.com/",
-    "https://jobs.doordash.com/",
-    "https://www.doordash.com/careers",
-    "https://doordash.com/careers",
-    "https://www.doordash.com/en/careers"
+    "https://work.doordash.com/en-us"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.doordash.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.doordash.com/",
+   "custom_links": [
+    {
+     "title": "Manager, Strategic Sourcing \u2013 Marketing, Creative & Production United States \u2013 Remote",
+     "url": "https://careersatdoordash.com/jobs/manager-strategic-sourcing---marketing-creative-production/8512872"
+    },
+    {
+     "title": "Premium Resolution Partner (PRP) Phoenix, AZ; Tempe, AZ",
+     "url": "https://careersatdoordash.com/jobs/premium-resolution-partner-prp/8512050"
+    },
+    {
+     "title": "Assistant Site Manager, Wyoming, MI Wyoming, MI",
+     "url": "https://careersatdoordash.com/jobs/assistant-site-manager-wyoming-mi/8511923"
+    },
+    {
+     "title": "Site Manager, DashMart Tacoma, WA",
+     "url": "https://careersatdoordash.com/jobs/site-manager-dashmart/8511867"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Lyft": {
    "name": "Lyft",
    "homepage": "https://www.lyft.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.lyft.com",
    "careers_candidates": [
-    "https://careers.lyft.com/",
-    "https://jobs.lyft.com/",
-    "https://www.lyft.com/careers",
-    "https://lyft.com/careers",
-    "https://www.lyft.com/en/careers"
+    "https://www.lyft.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.lyft.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.lyft.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Grab": {
    "name": "Grab",
@@ -1938,16 +2059,15 @@
    "name": "Klarna",
    "homepage": "https://www.klarna.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.klarna.com/us/?grs=%2F&grr=empty",
    "careers_candidates": [
-    "https://careers.klarna.com/",
-    "https://jobs.klarna.com/",
-    "https://www.klarna.com/careers",
-    "https://klarna.com/careers",
-    "https://www.klarna.com/en/careers"
+    "https://www.klarna.com/us/klarna-apple-pay/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.klarna.com/us/klarna-apple-pay/",
+   "careers_http": 200,
+   "careers_final": "https://www.klarna.com/us/klarna-apple-pay/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Adyen": {
    "name": "Adyen",
@@ -2053,16 +2173,15 @@
    "name": "Revolut",
    "homepage": "https://www.revolut.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.revolut.com",
    "careers_candidates": [
-    "https://careers.revolut.com/",
-    "https://jobs.revolut.com/",
-    "https://www.revolut.com/careers",
-    "https://revolut.com/careers",
-    "https://www.revolut.com/en/careers"
+    "https://www.revolut.com/joint-accounts/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.revolut.com/joint-accounts/",
+   "careers_http": 200,
+   "careers_final": "https://www.revolut.com/joint-accounts/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Wise": {
    "name": "Wise",
@@ -2352,7 +2471,7 @@
    "name": "Canva",
    "homepage": "https://www.canva.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.canva.com",
    "careers_candidates": [
     "https://careers.canva.com/",
     "https://jobs.canva.com/",
@@ -2360,8 +2479,22 @@
     "https://canva.com/careers",
     "https://www.canva.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.canva.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.canva.com/careers",
+   "custom_links": [
+    {
+     "title": "0 Your jobs",
+     "url": "https://www.canva.com/en/jobs/saved-jobs/"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/canva.jsonl",
+    "at": "2026-12-26T05:06:24Z"
+   }
   },
   "Notion": {
    "name": "Notion",
@@ -2615,8 +2748,11 @@
     "https://booking.com/careers",
     "https://www.booking.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 202
+   "careers_url": "https://careers.booking.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.booking.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Expedia": {
    "name": "Expedia",
@@ -3009,7 +3145,7 @@
    "name": "Analog Devices",
    "homepage": "https://www.analog.com",
    "tier": 2,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.analog.com/",
     "https://jobs.analog.com/",
@@ -3018,7 +3154,7 @@
     "https://www.analog.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Marvell": {
    "name": "Marvell",
@@ -3349,7 +3485,7 @@
     "https://www.baidu.com/en/careers"
    ],
    "careers_url": "https://careers.baidu.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "JD.com": {
@@ -3560,7 +3696,7 @@
    "name": "Perplexity",
    "homepage": "https://www.perplexity.ai",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.perplexity.ai",
    "careers_candidates": [
     "https://careers.perplexity.ai/",
     "https://jobs.perplexity.ai/",
@@ -3568,8 +3704,11 @@
     "https://perplexity.ai/careers",
     "https://www.perplexity.ai/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.perplexity.ai/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.perplexity.ai/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Scale AI": {
    "name": "Scale AI",
@@ -3707,16 +3846,29 @@
    "name": "Midjourney",
    "homepage": "https://www.midjourney.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.midjourney.com",
    "careers_candidates": [
-    "https://careers.midjourney.com/",
-    "https://jobs.midjourney.com/",
-    "https://www.midjourney.com/careers",
-    "https://midjourney.com/careers",
-    "https://www.midjourney.com/en/careers"
+    "https://www.midjourney.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.midjourney.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.midjourney.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "midjourney"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "midjourney",
+     "status": "live",
+     "jobs": 10
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Cohere": {
    "name": "Cohere",
@@ -3899,16 +4051,16 @@
    "name": "Cadence",
    "homepage": "https://www.cadence.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.cadence.com",
    "careers_candidates": [
-    "https://careers.cadence.com/",
-    "https://jobs.cadence.com/",
-    "https://www.cadence.com/careers",
-    "https://cadence.com/careers",
-    "https://www.cadence.com/en/careers"
+    "https://www.cadence.com/en_US/home/company/careers.html",
+    "https://www.cadence.com/en_US/home/company/careers/interns-and-new-grads.html"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.cadence.com/en_US/home/company/careers.html",
+   "careers_http": 200,
+   "careers_final": "https://www.cadence.com/en_US/home/company/careers.html",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Freshworks": {
    "name": "Freshworks",
@@ -6273,8 +6425,10 @@
     "https://www.nianticlabs.com/en/careers"
    ],
    "careers_url": "https://careers.nianticlabs.com/",
-   "careers_http": 403,
-   "status": "careers_error"
+   "careers_http": 200,
+   "careers_final": "https://careers.scopely.com/us/en",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "King": {
    "name": "King",
@@ -6289,8 +6443,10 @@
     "https://www.king.com/en/careers"
    ],
    "careers_url": "https://careers.king.com/",
-   "careers_http": 403,
-   "status": "careers_error"
+   "careers_http": 200,
+   "careers_final": "https://careers.king.com/us/en",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Zynga": {
    "name": "Zynga",
@@ -6343,7 +6499,7 @@
     "https://www.anysphere.co/en/careers"
    ],
    "careers_url": "https://careers.anysphere.co/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Cognition": {
@@ -6387,16 +6543,16 @@
    "name": "Lovable",
    "homepage": "https://lovable.dev",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://lovable.dev",
    "careers_candidates": [
-    "https://careers.lovable.dev/",
-    "https://jobs.lovable.dev/",
-    "https://www.lovable.dev/careers",
     "https://lovable.dev/careers",
-    "https://www.lovable.dev/en/careers"
+    "https://lovable.dev/for-work"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://lovable.dev/careers",
+   "careers_http": 200,
+   "careers_final": "https://lovable.dev/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Suno": {
    "name": "Suno",
@@ -6438,7 +6594,7 @@
    "name": "Character.AI",
    "homepage": "https://character.ai",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://character.ai",
    "careers_candidates": [
     "https://careers.character.ai/",
     "https://jobs.character.ai/",
@@ -6446,8 +6602,25 @@
     "https://character.ai/careers",
     "https://www.character.ai/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://jobs.character.ai/",
+   "careers_http": 200,
+   "careers_final": "https://jobs.ashbyhq.com/character",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "character"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "character",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Together AI": {
    "name": "Together AI",
@@ -6505,7 +6678,7 @@
    "name": "Weights & Biases",
    "homepage": "https://wandb.ai",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://forge.coreweave.com/wandb",
    "careers_candidates": [
     "https://careers.wandb.ai/",
     "https://jobs.wandb.ai/",
@@ -6513,23 +6686,26 @@
     "https://wandb.ai/careers",
     "https://www.wandb.ai/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.wandb.ai/careers",
+   "careers_http": 200,
+   "careers_final": "https://wandb.ai/site/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Modal": {
    "name": "Modal",
    "homepage": "https://modal.com",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://modal.com",
    "careers_candidates": [
-    "https://careers.modal.com/",
-    "https://jobs.modal.com/",
-    "https://www.modal.com/careers",
     "https://modal.com/careers",
-    "https://www.modal.com/en/careers"
+    "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://modal.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://modal.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Replicate": {
    "name": "Replicate",
@@ -6602,9 +6778,11 @@
     "https://loom.com/careers",
     "https://www.loom.com/en/careers"
    ],
-   "careers_url": "https://careers.loom.com/",
-   "careers_http": 0,
-   "status": "careers_error"
+   "careers_url": "https://www.loom.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.atlassian.com/company/careers/all-jobs?team=&location=&search=Loom",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "1Password": {
    "name": "1Password",
@@ -7040,7 +7218,7 @@
    "name": "Internet Archive",
    "homepage": "https://archive.org",
    "tier": 3,
-   "homepage_http": 0,
+   "final_home": "https://archive.org",
    "careers_candidates": [
     "https://careers.archive.org/",
     "https://jobs.archive.org/",
@@ -7048,8 +7226,9 @@
     "https://archive.org/careers",
     "https://www.archive.org/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 0
+   "careers_url": "https://careers.archive.org/",
+   "careers_http": 502,
+   "status": "careers_error"
   },
   "Signal": {
    "name": "Signal",
@@ -7184,16 +7363,16 @@
    "name": "Tavily",
    "homepage": "https://tavily.com",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://www.tavily.com/",
    "careers_candidates": [
-    "https://careers.tavily.com/",
-    "https://jobs.tavily.com/",
     "https://www.tavily.com/careers",
-    "https://tavily.com/careers",
-    "https://www.tavily.com/en/careers"
+    "https://www.tavily.com/blog/tavily-is-joining-nebius"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.tavily.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.tavily.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Jina AI": {
    "name": "Jina AI",
@@ -7208,7 +7387,7 @@
     "https://www.jina.ai/en/careers"
    ],
    "careers_url": "https://careers.jina.ai/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Firecrawl": {
@@ -7340,22 +7519,21 @@
    "name": "Val Town",
    "homepage": "https://www.val.town",
    "tier": 3,
-   "homepage_http": 403,
+   "final_home": "https://www.val.town",
    "careers_candidates": [
-    "https://careers.val.town/",
-    "https://jobs.val.town/",
-    "https://www.val.town/careers",
-    "https://val.town/careers",
-    "https://www.val.town/en/careers"
+    "https://www.val.town/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.val.town/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.val.town/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "iFinex Inc.": {
    "name": "iFinex Inc.",
    "homepage": "https://www.ifinexinc.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.ifinexinc.com/",
     "https://jobs.ifinexinc.com/",
@@ -7364,7 +7542,7 @@
     "https://www.ifinexinc.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Prometheus": {
    "name": "Prometheus",
@@ -7379,7 +7557,7 @@
     "https://www.prometheus.com/en/careers"
    ],
    "careers_url": "https://careers.prometheus.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Figure AI": {
@@ -7413,7 +7591,7 @@
     "https://www.safesuperintelligence.com/en/careers"
    ],
    "careers_url": "https://careers.safesuperintelligence.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Telegram": {
@@ -7547,7 +7725,7 @@
     "https://www.yuanfudao.com/en/careers"
    ],
    "careers_url": "https://careers.yuanfudao.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "GoPuff": {
@@ -7569,7 +7747,7 @@
    "name": "Shield AI",
    "homepage": "https://www.shieldai.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.shieldai.com/",
     "https://jobs.shieldai.com/",
@@ -7578,7 +7756,7 @@
     "https://www.shieldai.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Devoted Health": {
    "name": "Devoted Health",
@@ -7623,7 +7801,7 @@
    "name": "Biosplice Therapeutics",
    "homepage": "https://www.biosplicetherapeutics.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.biosplicetherapeutics.com/",
     "https://jobs.biosplicetherapeutics.com/",
@@ -7632,7 +7810,7 @@
     "https://www.biosplicetherapeutics.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Bitmain": {
    "name": "Bitmain",
@@ -7693,7 +7871,7 @@
    "name": "ZongMu Technology",
    "homepage": "https://www.zongmutechnology.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.zongmutechnology.com/",
     "https://jobs.zongmutechnology.com/",
@@ -7702,13 +7880,13 @@
     "https://www.zongmutechnology.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Chehaoduo": {
    "name": "Chehaoduo",
    "homepage": "https://www.chehaoduo.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.chehaoduo.com/",
     "https://jobs.chehaoduo.com/",
@@ -7717,7 +7895,7 @@
     "https://www.chehaoduo.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Instinct": {
    "name": "Instinct",
@@ -7741,22 +7919,21 @@
    "name": "KuCoin",
    "homepage": "https://www.kucoin.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.kucoin.com",
    "careers_candidates": [
-    "https://careers.kucoin.com/",
-    "https://jobs.kucoin.com/",
-    "https://www.kucoin.com/careers",
-    "https://kucoin.com/careers",
-    "https://www.kucoin.com/en/careers"
+    "https://www.kucoin.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.kucoin.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.kucoin.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Oyo": {
    "name": "Oyo",
    "homepage": "https://www.oyo.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.oyo.com/",
     "https://jobs.oyo.com/",
@@ -7765,13 +7942,13 @@
     "https://www.oyo.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Kavak": {
    "name": "Kavak",
    "homepage": "https://www.kavak.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.kavak.com",
    "careers_candidates": [
     "https://careers.kavak.com/",
     "https://jobs.kavak.com/",
@@ -7779,8 +7956,9 @@
     "https://kavak.com/careers",
     "https://www.kavak.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.kavak.com/",
+   "careers_http": 502,
+   "status": "careers_error"
   },
   "Rapyd": {
    "name": "Rapyd",
@@ -7801,7 +7979,7 @@
    "name": "Dream11",
    "homepage": "https://www.dream11.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.dream11.com",
    "careers_candidates": [
     "https://careers.dream11.com/",
     "https://jobs.dream11.com/",
@@ -7809,14 +7987,17 @@
     "https://dream11.com/careers",
     "https://www.dream11.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.dream11.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.dream11.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "StarkWare Industries": {
    "name": "StarkWare Industries",
    "homepage": "https://www.starkwareindustries.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.starkwareindustries.com/",
     "https://jobs.starkwareindustries.com/",
@@ -7825,7 +8006,7 @@
     "https://www.starkwareindustries.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Dapper Labs": {
    "name": "Dapper Labs",
@@ -7881,7 +8062,7 @@
    "name": "Ola Consumer",
    "homepage": "https://www.olaconsumer.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.olaconsumer.com/",
     "https://jobs.olaconsumer.com/",
@@ -7890,7 +8071,7 @@
     "https://www.olaconsumer.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "WeDoctor": {
    "name": "WeDoctor",
@@ -7941,7 +8122,7 @@
     "https://www.cred.com/en/careers"
    ],
    "careers_url": "https://careers.cred.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Personio": {
@@ -7981,7 +8162,7 @@
    "name": "Xingsheng Youxuan",
    "homepage": "https://www.xingshengyouxuan.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.xingshengyouxuan.com/",
     "https://jobs.xingshengyouxuan.com/",
@@ -7990,7 +8171,7 @@
     "https://www.xingshengyouxuan.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 403
   },
   "The Boring Company": {
    "name": "The Boring Company",
@@ -8097,22 +8278,21 @@
    "name": "PhonePe",
    "homepage": "https://www.phonepe.com",
    "tier": 4,
-   "homepage_http": 498,
+   "final_home": "https://www.phonepe.com",
    "careers_candidates": [
-    "https://careers.phonepe.com/",
-    "https://jobs.phonepe.com/",
-    "https://www.phonepe.com/careers",
-    "https://phonepe.com/careers",
-    "https://www.phonepe.com/en/careers"
+    "https://www.phonepe.com/careers/"
    ],
-   "status": "homepage_error",
-   "http": 498
+   "careers_url": "https://www.phonepe.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.phonepe.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Viva Republica": {
    "name": "Viva Republica",
    "homepage": "https://www.vivarepublica.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.vivarepublica.com/",
     "https://jobs.vivarepublica.com/",
@@ -8121,13 +8301,13 @@
     "https://www.vivarepublica.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Oura Health": {
    "name": "Oura Health",
    "homepage": "https://www.ourahealth.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.ourahealth.com/",
     "https://jobs.ourahealth.com/",
@@ -8136,13 +8316,13 @@
     "https://www.ourahealth.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Hello TransTech": {
    "name": "Hello TransTech",
    "homepage": "https://www.hellotranstech.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.hellotranstech.com/",
     "https://jobs.hellotranstech.com/",
@@ -8151,7 +8331,7 @@
     "https://www.hellotranstech.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "OfBusiness": {
    "name": "OfBusiness",
@@ -8296,7 +8476,7 @@
    "name": "GetBlock",
    "homepage": "https://www.getblock.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.getblock.com/",
     "https://jobs.getblock.com/",
@@ -8305,7 +8485,7 @@
     "https://www.getblock.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Magic Leap": {
    "name": "Magic Leap",
@@ -8320,7 +8500,7 @@
     "https://www.magicleap.com/en/careers"
    ],
    "careers_url": "https://careers.magicleap.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Yello Mobile": {
@@ -8363,7 +8543,7 @@
    "name": "QuintoAndar",
    "homepage": "https://www.quintoandar.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.quintoandar.com.br/",
    "careers_candidates": [
     "https://careers.quintoandar.com/",
     "https://jobs.quintoandar.com/",
@@ -8371,23 +8551,25 @@
     "https://quintoandar.com/careers",
     "https://www.quintoandar.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.quintoandar.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.quintoandar.com.br/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Articulate": {
    "name": "Articulate",
    "homepage": "https://www.articulate.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.articulate.com",
    "careers_candidates": [
-    "https://careers.articulate.com/",
-    "https://jobs.articulate.com/",
-    "https://www.articulate.com/careers",
-    "https://articulate.com/careers",
-    "https://www.articulate.com/en/careers"
+    "https://www.articulate.com/about/careers/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.articulate.com/about/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.articulate.com/about/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "ShareChat": {
    "name": "ShareChat",
@@ -8411,7 +8593,7 @@
    "name": "Shouqi",
    "homepage": "https://www.shouqi.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.shouqi.com/",
     "https://jobs.shouqi.com/",
@@ -8420,13 +8602,13 @@
     "https://www.shouqi.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Coalition": {
    "name": "Coalition",
    "homepage": "https://www.coalition.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.coalition.com/",
     "https://jobs.coalition.com/",
@@ -8435,7 +8617,7 @@
     "https://www.coalition.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Preferred Networks": {
    "name": "Preferred Networks",
@@ -8456,16 +8638,15 @@
    "name": "CARS24",
    "homepage": "https://www.cars24.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.cars24.com",
    "careers_candidates": [
-    "https://careers.cars24.com/",
-    "https://jobs.cars24.com/",
-    "https://www.cars24.com/careers",
-    "https://cars24.com/careers",
-    "https://www.cars24.com/en/careers"
+    "https://careers.cars24.com/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.cars24.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.cars24.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Kurly": {
    "name": "Kurly",
@@ -8480,14 +8661,14 @@
     "https://www.kurly.com/en/careers"
    ],
    "careers_url": "https://careers.kurly.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Youxia Motors": {
    "name": "Youxia Motors",
    "homepage": "https://www.youxiamotors.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.youxiamotors.com/",
     "https://jobs.youxiamotors.com/",
@@ -8496,13 +8677,13 @@
     "https://www.youxiamotors.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Upstox": {
    "name": "Upstox",
    "homepage": "https://www.upstox.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://upstox.com:443/",
    "careers_candidates": [
     "https://careers.upstox.com/",
     "https://jobs.upstox.com/",
@@ -8510,8 +8691,11 @@
     "https://upstox.com/careers",
     "https://www.upstox.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.upstox.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://upstox.com:443/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Plus.ai": {
    "name": "Plus.ai",
@@ -8549,16 +8733,15 @@
    "name": "Flutterwave",
    "homepage": "https://www.flutterwave.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.flutterwave.com/us/",
    "careers_candidates": [
-    "https://careers.flutterwave.com/",
-    "https://jobs.flutterwave.com/",
-    "https://www.flutterwave.com/careers",
-    "https://flutterwave.com/careers",
-    "https://www.flutterwave.com/en/careers"
+    "https://www.flutterwave.com/us/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.flutterwave.com/us/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.flutterwave.com/us/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Eruditus": {
    "name": "Eruditus",
@@ -8573,7 +8756,7 @@
     "https://www.eruditus.com/en/careers"
    ],
    "careers_url": "https://careers.eruditus.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "TiendaNube": {
@@ -8589,7 +8772,7 @@
     "https://www.tiendanube.com/en/careers"
    ],
    "careers_url": "https://careers.tiendanube.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Udaan": {
@@ -8623,23 +8806,22 @@
     "https://www.wildlife.com/en/careers"
    ],
    "careers_url": "https://careers.wildlife.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "CMR Surgical": {
    "name": "CMR Surgical",
    "homepage": "https://www.cmrsurgical.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://us.cmrsurgical.com/",
    "careers_candidates": [
-    "https://careers.cmrsurgical.com/",
-    "https://jobs.cmrsurgical.com/",
-    "https://www.cmrsurgical.com/careers",
-    "https://cmrsurgical.com/careers",
-    "https://www.cmrsurgical.com/en/careers"
+    "https://us.cmrsurgical.com/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://us.cmrsurgical.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://us.cmrsurgical.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Traveloka": {
    "name": "Traveloka",
@@ -8703,7 +8885,7 @@
     "https://www.vancl.com/en/careers"
    ],
    "careers_url": "https://careers.vancl.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Veepee": {
@@ -8793,16 +8975,29 @@
    "name": "OakNorth",
    "homepage": "https://www.oaknorth.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://oaknorth.com/us",
    "careers_candidates": [
-    "https://careers.oaknorth.com/",
-    "https://jobs.oaknorth.com/",
-    "https://www.oaknorth.com/careers",
-    "https://oaknorth.com/careers",
-    "https://www.oaknorth.com/en/careers"
+    "https://oaknorth.com/us/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://oaknorth.com/us/careers",
+   "careers_http": 200,
+   "careers_final": "https://oaknorth.com/us/careers",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "oaknorth"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "oaknorth",
+     "status": "live",
+     "jobs": 31
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Dream Games": {
    "name": "Dream Games",
@@ -8837,16 +9032,15 @@
    "name": "Tridge",
    "homepage": "https://www.tridge.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.tridge.com",
    "careers_candidates": [
-    "https://careers.tridge.com/",
-    "https://jobs.tridge.com/",
-    "https://www.tridge.com/careers",
-    "https://tridge.com/careers",
-    "https://www.tridge.com/en/careers"
+    "https://careers.tridge.com"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.tridge.com",
+   "careers_http": 200,
+   "careers_final": "https://careers.tridge.com",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Odoo": {
    "name": "Odoo",
@@ -8866,7 +9060,7 @@
    "name": "AmWINS Group",
    "homepage": "https://www.amwinsgroup.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.amwinsgroup.com/",
     "https://jobs.amwinsgroup.com/",
@@ -8875,7 +9069,7 @@
     "https://www.amwinsgroup.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "ManoMano": {
    "name": "ManoMano",
@@ -8949,7 +9143,7 @@
     "https://www.easya.com/en/careers"
    ],
    "careers_url": "https://careers.easya.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Infra.Market": {
@@ -8980,14 +9174,14 @@
     "https://www.mewscompany.com/en/careers"
    ],
    "careers_url": "https://careers.mewscompany.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Ual\u00e1": {
    "name": "Ual\u00e1",
    "homepage": "https://www.ual.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.ual.com/",
     "https://jobs.ual.com/",
@@ -8996,7 +9190,7 @@
     "https://www.ual.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "HoneyBook": {
    "name": "HoneyBook",
@@ -9053,7 +9247,7 @@
    "name": "MPL",
    "homepage": "https://www.mpl.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.mpl.com/",
     "https://jobs.mpl.com/",
@@ -9062,7 +9256,7 @@
     "https://www.mpl.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Uzum": {
    "name": "Uzum",
@@ -9077,14 +9271,14 @@
     "https://www.uzum.com/en/careers"
    ],
    "careers_url": "https://careers.uzum.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Uptake": {
    "name": "Uptake",
    "homepage": "https://www.uptake.com",
    "tier": 4,
-   "homepage_http": 202,
+   "homepage_http": 520,
    "careers_candidates": [
     "https://careers.uptake.com/",
     "https://jobs.uptake.com/",
@@ -9093,22 +9287,22 @@
     "https://www.uptake.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 202
+   "http": 520
   },
   "KeepTruckin": {
    "name": "KeepTruckin",
    "homepage": "https://www.keeptruckin.com",
    "tier": 4,
-   "homepage_http": 0,
+   "final_home": "https://gomotive.com/",
    "careers_candidates": [
-    "https://careers.keeptruckin.com/",
-    "https://jobs.keeptruckin.com/",
-    "https://www.keeptruckin.com/careers",
-    "https://keeptruckin.com/careers",
-    "https://www.keeptruckin.com/en/careers"
+    "https://gomotive.com/company/careers/",
+    "https://gomotive.com/products/maintenance/"
    ],
-   "status": "homepage_error",
-   "http": 0
+   "careers_url": "https://gomotive.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://gomotive.com/company/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Blackwall": {
    "name": "Blackwall",
@@ -9179,7 +9373,7 @@
    "name": "Eightfold.ai",
    "homepage": "https://www.eightfoldai.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.eightfoldai.com/",
     "https://jobs.eightfoldai.com/",
@@ -9188,22 +9382,21 @@
     "https://www.eightfoldai.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "bKash": {
    "name": "bKash",
    "homepage": "https://www.bkash.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.bkash.com",
    "careers_candidates": [
-    "https://careers.bkash.com/",
-    "https://jobs.bkash.com/",
-    "https://www.bkash.com/careers",
-    "https://bkash.com/careers",
-    "https://www.bkash.com/en/careers"
+    "https://www.bkash.com/career"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.bkash.com/career",
+   "careers_http": 200,
+   "careers_final": "https://www.bkash.com/career",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Bought By Many": {
    "name": "Bought By Many",
@@ -9227,7 +9420,7 @@
    "name": "FlixMobility",
    "homepage": "https://www.flixmobility.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.flixmobility.com/",
     "https://jobs.flixmobility.com/",
@@ -9236,7 +9429,7 @@
     "https://www.flixmobility.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Calm": {
    "name": "Calm",
@@ -9282,7 +9475,7 @@
    "name": "Clip",
    "homepage": "https://www.clip.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://clip.com/",
    "careers_candidates": [
     "https://careers.clip.com/",
     "https://jobs.clip.com/",
@@ -9290,8 +9483,9 @@
     "https://clip.com/careers",
     "https://www.clip.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.clip.com/",
+   "careers_http": 502,
+   "status": "careers_error"
   },
   "Divvy Homes": {
    "name": "Divvy Homes",
@@ -9344,7 +9538,7 @@
    "name": "Huimin.cn",
    "homepage": "https://www.huimincn.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.huimincn.com/",
     "https://jobs.huimincn.com/",
@@ -9353,13 +9547,13 @@
     "https://www.huimincn.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Meicai.cn": {
    "name": "Meicai.cn",
    "homepage": "https://www.meicaicn.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.meicaicn.com/",
     "https://jobs.meicaicn.com/",
@@ -9368,7 +9562,7 @@
     "https://www.meicaicn.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Mynt": {
    "name": "Mynt",
@@ -9439,7 +9633,7 @@
    "name": "OPay",
    "homepage": "https://www.opay.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.opay.com/",
     "https://jobs.opay.com/",
@@ -9448,7 +9642,7 @@
     "https://www.opay.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Simile": {
    "name": "Simile",
@@ -9506,7 +9700,7 @@
    "name": "Trendy International Group",
    "homepage": "https://www.trendyinternationalgroup.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.trendyinternationalgroup.com/",
     "https://jobs.trendyinternationalgroup.com/",
@@ -9515,7 +9709,7 @@
     "https://www.trendyinternationalgroup.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Zerodha": {
    "name": "Zerodha",
@@ -9559,14 +9753,14 @@
     "https://www.akulaku.com/en/careers"
    ],
    "careers_url": "https://careers.akulaku.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Sanpower Group": {
    "name": "Sanpower Group",
    "homepage": "https://www.sanpowergroup.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.sanpowergroup.com/",
     "https://jobs.sanpowergroup.com/",
@@ -9575,7 +9769,7 @@
     "https://www.sanpowergroup.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "ZigBang": {
    "name": "ZigBang",
@@ -9650,7 +9844,7 @@
    "name": "Prosper Marketplace",
    "homepage": "https://www.prospermarketplace.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.prospermarketplace.com/",
     "https://jobs.prospermarketplace.com/",
@@ -9659,7 +9853,7 @@
     "https://www.prospermarketplace.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Musinsa": {
    "name": "Musinsa",
@@ -9674,7 +9868,7 @@
     "https://www.musinsa.com/en/careers"
    ],
    "careers_url": "https://careers.musinsa.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Apus Group": {
@@ -9696,16 +9890,15 @@
    "name": "MEGAZONE",
    "homepage": "https://www.megazone.com",
    "tier": 4,
-   "homepage_http": 404,
+   "final_home": "https://www.megazone.com/us",
    "careers_candidates": [
-    "https://careers.megazone.com/",
-    "https://jobs.megazone.com/",
-    "https://www.megazone.com/careers",
-    "https://megazone.com/careers",
-    "https://www.megazone.com/en/careers"
+    "https://www.megazone.com/us/about/careers"
    ],
-   "status": "homepage_error",
-   "http": 404
+   "careers_url": "https://www.megazone.com/us/about/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.megazone.com/us/about/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Landa Digital Printing": {
    "name": "Landa Digital Printing",
@@ -9738,14 +9931,14 @@
     "https://www.nantomics.com/en/careers"
    ],
    "careers_url": "https://careers.nantomics.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "L&P Cosmetic": {
    "name": "L&P Cosmetic",
    "homepage": "https://www.lpcosmetic.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.lpcosmetic.com/",
     "https://jobs.lpcosmetic.com/",
@@ -9754,13 +9947,13 @@
     "https://www.lpcosmetic.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Creditas": {
    "name": "Creditas",
    "homepage": "https://www.creditas.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.creditas.com",
    "careers_candidates": [
     "https://careers.creditas.com/",
     "https://jobs.creditas.com/",
@@ -9768,23 +9961,24 @@
     "https://creditas.com/careers",
     "https://www.creditas.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.creditas.com/",
+   "careers_http": 404,
+   "status": "careers_error"
   },
   "Spinny": {
    "name": "Spinny",
    "homepage": "https://www.spinny.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.spinny.com",
    "careers_candidates": [
-    "https://careers.spinny.com/",
-    "https://jobs.spinny.com/",
-    "https://www.spinny.com/careers",
-    "https://spinny.com/careers",
-    "https://www.spinny.com/en/careers"
+    "https://www.spinny.com/careers/",
+    "https://www.spinny.com/how-it-works/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.spinny.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.spinny.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "ADVASA": {
    "name": "ADVASA",
@@ -12941,11 +13135,11 @@
  "_summary": {
   "companies": 510,
   "statuses": {
-   "custom": 87,
-   "custom_unknown": 153,
-   "homepage_error": 184,
+   "custom": 90,
+   "custom_unknown": 192,
+   "homepage_error": 141,
    "ats_live": 49,
-   "careers_error": 37
+   "careers_error": 38
   },
   "ats_live": {
    "greenhouse": 17,
@@ -12954,6 +13148,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T04:31:12Z"
+  "at": "2026-12-26T05:17:05Z"
  }
 }
