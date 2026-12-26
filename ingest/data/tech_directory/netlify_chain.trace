@@ -1,6 +1,6 @@
-[leg] boot 2026-12-26T05:01:52Z env: site_id=present 
+[leg] boot 2026-12-26T05:03:02Z env: site_id=present 
 build.sh: line 42: token=present gpat=present: command not found
-[chain] leg=13 legs_today=13 cap=30
+[chain] leg=14 legs_today=14 cap=30
     [31m_probe_and_seed[0m[1;31m(rec, hits, name, probes)[0m
     [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^[0m
   File [35m"/tmp/techdir/scripts/s61_tech_directory.py"[0m, line [35m402[0m, in [35m_probe_and_seed[0m
