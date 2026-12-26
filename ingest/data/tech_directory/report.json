@@ -4436,16 +4436,16 @@
    "name": "Vinted",
    "homepage": "https://www.vinted.com",
    "tier": 2,
-   "homepage_http": 403,
+   "final_home": "https://www.vinted.com",
    "careers_candidates": [
-    "https://careers.vinted.com/",
-    "https://jobs.vinted.com/",
-    "https://www.vinted.com/careers",
-    "https://vinted.com/careers",
-    "https://www.vinted.com/en/careers"
+    "https://careers.vinted.com/?gh_src=xo3s2xe2teu&utm_source=vinted&utm_medium=web",
+    "https://www.vinted.com/how_it_works"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.vinted.com/how_it_works",
+   "careers_http": 200,
+   "careers_final": "https://www.vinted.com/how_it_works",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Nord Security": {
    "name": "Nord Security",
@@ -6321,7 +6321,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 502,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6330,7 +6330,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 403
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -8862,15 +8862,13 @@
    "tier": 4,
    "final_home": "https://www.souche.com",
    "careers_candidates": [
-    "https://careers.souche.com/",
-    "https://jobs.souche.com/",
-    "https://www.souche.com/careers",
-    "https://souche.com/careers",
-    "https://www.souche.com/en/careers"
+    "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ"
    ],
-   "careers_url": "https://careers.souche.com/",
-   "careers_http": 403,
-   "status": "careers_error"
+   "careers_url": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
+   "careers_http": 200,
+   "careers_final": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "VANCL": {
    "name": "VANCL",
@@ -9150,7 +9148,7 @@
    "name": "Infra.Market",
    "homepage": "https://www.inframarket.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.inframarket.com",
    "careers_candidates": [
     "https://careers.inframarket.com/",
     "https://jobs.inframarket.com/",
@@ -9158,8 +9156,9 @@
     "https://inframarket.com/careers",
     "https://www.inframarket.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.inframarket.com/",
+   "careers_http": 502,
+   "status": "careers_error"
   },
   "Mews (company)": {
    "name": "Mews (company)",
@@ -9999,7 +9998,7 @@
    "name": "Carsome",
    "homepage": "https://www.carsome.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.carsome.com",
    "careers_candidates": [
     "https://careers.carsome.com/",
     "https://jobs.carsome.com/",
@@ -10007,14 +10006,17 @@
     "https://carsome.com/careers",
     "https://www.carsome.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.carsome.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.carsome.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Dutchie.com": {
    "name": "Dutchie.com",
    "homepage": "https://www.dutchiecom.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.dutchiecom.com/",
     "https://jobs.dutchiecom.com/",
@@ -10023,13 +10025,13 @@
     "https://www.dutchiecom.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "GVE": {
    "name": "GVE",
    "homepage": "https://www.gve.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.gve.com/",
     "https://jobs.gve.com/",
@@ -10038,13 +10040,13 @@
     "https://www.gve.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Vestiaire Collective": {
    "name": "Vestiaire Collective",
    "homepage": "https://www.vestiairecollective.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.vestiairecollective.com",
    "careers_candidates": [
     "https://careers.vestiairecollective.com/",
     "https://jobs.vestiairecollective.com/",
@@ -10052,23 +10054,59 @@
     "https://vestiairecollective.com/careers",
     "https://www.vestiairecollective.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://careers.vestiairecollective.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.vestiairecollective.com/",
+   "ats_candidates": [
+    {
+     "ats": "lever",
+     "slug": "vestiairecollective"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "lever",
+     "slug": "vestiairecollective",
+     "status": "live",
+     "jobs": 14
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Incredible Health": {
    "name": "Incredible Health",
    "homepage": "https://www.incrediblehealth.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.incrediblehealth.com",
    "careers_candidates": [
-    "https://careers.incrediblehealth.com/",
-    "https://jobs.incrediblehealth.com/",
     "https://www.incrediblehealth.com/careers",
-    "https://incrediblehealth.com/careers",
-    "https://www.incrediblehealth.com/en/careers"
+    "https://www.incrediblehealth.com/career-resources"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.incrediblehealth.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.incrediblehealth.com/careers",
+   "custom_links": [
+    {
+     "title": "Nurse jobs",
+     "url": "https://www.incrediblehealth.com/jobs/nurse"
+    },
+    {
+     "title": "Healthcare tech jobs",
+     "url": "https://www.incrediblehealth.com/jobs/healthcare-technician"
+    },
+    {
+     "title": "Browse Jobs",
+     "url": "http://incrediblehealth.com/jobs/nurse"
+    }
+   ],
+   "status": "custom",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 3,
+    "file": "ingest/data/tech_directory/jobs/incredible-health.jsonl",
+    "at": "2026-12-26T05:28:21Z"
+   }
   },
   "Solarisbank": {
    "name": "Solarisbank",
@@ -10107,16 +10145,16 @@
    "name": "Clari",
    "homepage": "https://www.clari.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.salesloft.com/",
    "careers_candidates": [
-    "https://careers.clari.com/",
-    "https://jobs.clari.com/",
-    "https://www.clari.com/careers",
-    "https://clari.com/careers",
-    "https://www.clari.com/en/careers"
+    "https://www.salesloft.com/company/careers",
+    "https://www.salesloft.com/platform-overview"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.salesloft.com/company/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.salesloft.com/company/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "SmartHR": {
    "name": "SmartHR",
@@ -10131,7 +10169,7 @@
     "https://www.smarthr.com/en/careers"
    ],
    "careers_url": "https://careers.smarthr.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "CureFit": {
@@ -10153,16 +10191,16 @@
    "name": "KreditBee",
    "homepage": "https://www.kreditbee.com",
    "tier": 4,
-   "homepage_http": 403,
+   "final_home": "https://www.kreditbee.in/",
    "careers_candidates": [
-    "https://careers.kreditbee.com/",
-    "https://jobs.kreditbee.com/",
-    "https://www.kreditbee.com/careers",
-    "https://kreditbee.com/careers",
-    "https://www.kreditbee.com/en/careers"
+    "https://www.kreditbee.in/careers/nurture",
+    "https://www.kreditbee.in/personal-loan/upskilling-opportunity"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.kreditbee.in/careers/nurture",
+   "careers_http": 200,
+   "careers_final": "https://www.kreditbee.in/careers/nurture",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Devo, Inc.": {
    "name": "Devo, Inc.",
@@ -10177,7 +10215,7 @@
     "https://www.devoinc.com/en/careers"
    ],
    "careers_url": "https://careers.devoinc.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Molbio Diagnostics": {
@@ -10199,7 +10237,7 @@
    "name": "Mu Sigma",
    "homepage": "https://www.musigma.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.musigma.com/",
     "https://jobs.musigma.com/",
@@ -10208,7 +10246,7 @@
     "https://www.musigma.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "NextSilicon": {
    "name": "NextSilicon",
@@ -10237,14 +10275,14 @@
     "https://www.notco.com/en/careers"
    ],
    "careers_url": "https://careers.notco.com/",
-   "careers_http": 0,
+   "careers_http": 502,
    "status": "careers_error"
   },
   "Spring Rain Software": {
    "name": "Spring Rain Software",
    "homepage": "https://www.springrainsoftware.com",
    "tier": 4,
-   "homepage_http": 0,
+   "homepage_http": 502,
    "careers_candidates": [
     "https://careers.springrainsoftware.com/",
     "https://jobs.springrainsoftware.com/",
@@ -10253,7 +10291,7 @@
     "https://www.springrainsoftware.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 0
+   "http": 502
   },
   "Starling Bank": {
    "name": "Starling Bank",
@@ -13135,9 +13173,9 @@
  "_summary": {
   "companies": 510,
   "statuses": {
-   "custom": 90,
-   "custom_unknown": 192,
-   "homepage_error": 141,
+   "custom": 91,
+   "custom_unknown": 198,
+   "homepage_error": 134,
    "ats_live": 49,
    "careers_error": 38
   },
@@ -13148,6 +13186,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T05:17:05Z"
+  "at": "2026-12-26T08:32:33Z"
  }
 }
