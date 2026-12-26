@@ -142,7 +142,7 @@
    "name": "Amazon",
    "homepage": "https://www.amazon.com",
    "tier": 1,
-   "homepage_http": 202,
+   "final_home": "https://www.amazon.com",
    "careers_candidates": [
     "https://careers.amazon.com/",
     "https://jobs.amazon.com/",
@@ -150,8 +150,11 @@
     "https://amazon.com/careers",
     "https://www.amazon.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 202
+   "careers_url": "https://www.amazon.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Famazon.jobs%2F",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Meta": {
    "name": "Meta",
@@ -317,16 +320,16 @@
    "name": "Atlassian",
    "homepage": "https://www.atlassian.com",
    "tier": 2,
-   "homepage_http": 405,
+   "final_home": "https://www.atlassian.com",
    "careers_candidates": [
-    "https://careers.atlassian.com/",
-    "https://jobs.atlassian.com/",
-    "https://www.atlassian.com/careers",
-    "https://atlassian.com/careers",
-    "https://www.atlassian.com/en/careers"
+    "https://www.atlassian.com/company/careers",
+    "https://www.atlassian.com/collections/teamwork"
    ],
-   "status": "homepage_error",
-   "http": 405
+   "careers_url": "https://www.atlassian.com/company/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.atlassian.com/company/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "GitLab": {
    "name": "GitLab",
@@ -5485,16 +5488,15 @@
    "name": "Samsung",
    "homepage": "https://www.samsung.com",
    "tier": 1,
-   "homepage_http": 403,
+   "final_home": "https://www.samsung.com/us/",
    "careers_candidates": [
-    "https://careers.samsung.com/",
-    "https://jobs.samsung.com/",
-    "https://www.samsung.com/careers",
-    "https://samsung.com/careers",
-    "https://www.samsung.com/en/careers"
+    "https://www.samsung.com/us/careers/"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.samsung.com/us/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.samsung.com/us/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "TSMC": {
    "name": "TSMC",
@@ -6183,7 +6185,7 @@
    "name": "SpaceX",
    "homepage": "https://www.spacex.com",
    "tier": 1,
-   "homepage_http": 403,
+   "final_home": "https://www.spacex.com",
    "careers_candidates": [
     "https://careers.spacex.com/",
     "https://jobs.spacex.com/",
@@ -6191,8 +6193,11 @@
     "https://spacex.com/careers",
     "https://www.spacex.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "careers_url": "https://www.spacex.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.spacex.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "Alibaba": {
    "name": "Alibaba",
