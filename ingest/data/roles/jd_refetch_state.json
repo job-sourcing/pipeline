@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-26T17:50:45Z",
- "transport": "fc_relay",
+ "last_leg": "2026-12-26T18:17:42Z",
+ "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 3734,
+ "remaining": 183,
  "targets_seen": 4067,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5943688579?utm_medium=api&utm_source=46fd1e82",
