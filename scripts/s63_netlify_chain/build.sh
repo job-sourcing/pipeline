@@ -129,14 +129,19 @@ import io, json, os, urllib.request, zipfile
 leg = json.load(open("ingest/data/tech_directory/netlify_chain.json"))["leg"]
 ws = os.environ.get("WORKSPACE", ".")
 buf = io.BytesIO()
+# [S63] SELF-UPDATE: pack build.sh from the CLONE (the repo's CURRENT kit —
+# a kit fix pushed to the repo takes effect from the NEXT leg), the toml
+# (with the env secrets) from the frozen workspace copy — the only place
+# the secrets live.
+repo_sh = "scripts/s63_netlify_chain/build.sh"
+sh_src = repo_sh if os.path.exists(repo_sh) else os.path.join(ws, "build.sh")
 with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
-    # the KIT files live in the BUILD WORKSPACE (the zip's unpack dir) —
-    # the CWD is the clone; read the toml+build.sh from $WORKSPACE or the
-    # self-zip packs nothing (the S63 leg-2/3 dispatch crash).
-    for p in ("netlify.toml", "build.sh"):
-        with open(os.path.join(ws, p), "rb") as f:
-            z.writestr(p, f.read())
+    with open(os.path.join(ws, "netlify.toml"), "rb") as f:
+        z.writestr("netlify.toml", f.read())
+    with open(sh_src, "rb") as f:
+        z.writestr("build.sh", f.read())
     z.writestr("dist/index.html", "chain ok\n")
+print(f"[chain] self-zip: build.sh from {sh_src}")
 url = ("https://api.netlify.com/api/v1/sites/"
        f"{os.environ['JSR_NETLIFY_SITE_ID']}/builds"
        f"?draft=true&clear_cache=false&title=techdir-leg{leg}")
