@@ -78,6 +78,12 @@ jobs:
           git add state.json hits.jsonl wd_state.json wd_hits.jsonl chain_log.jsonl 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no state change"
+            # [S63] the no-op-spin guard: a leg that changed NO state did no
+            # work (a gate tripped, a crash before the first 60s checkpoint) —
+            # the dispatch step below rests before re-lighting so a broken
+            # chunk class cannot burn the 90-run daily cap in 23 minutes
+            # (the S63 incident: 90 x 0-second legs/day for 2 days).
+            echo "NOOP_LEG=1" >> "$GITHUB_ENV"
           else
             git commit -m "chain-grind: GHA chunk $(date -u +%H:%M) [skip ci]"
             git push "https://x-access-token:${GH_SHIP_PAT}@github.com/strbtwc/jsr-grinder.git" HEAD:grind
@@ -90,6 +96,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [ "${NOOP_LEG:-0}" = "1" ]; then
+            echo "::warning::no-op leg (no state change) — resting 20 min before re-dispatch so a broken chunk class cannot spin the daily cap"
+            sleep 1200
+          fi
           TODAY=$(date -u +%F)
           # [S60] the count query is >= midnight UTC (a plain > excludes the
           # whole of TODAY — measured: >23rd returned 0 while >=23rd returned 3)
