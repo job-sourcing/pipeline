@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-26T18:48:08Z",
+ "last_leg": "2026-12-26T19:08:42Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 5833,
+ "remaining": 5523,
  "targets_seen": 7315,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5962558525?utm_medium=api&utm_source=46fd1e82",
