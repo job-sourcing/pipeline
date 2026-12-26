@@ -7490,5 +7490,277 @@
  {
   "triple": "heartlandhomeservices|wd5|reliablecomfort",
   "jobs": 1
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|robinaire",
+  "jobs": 2
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|schaafsma",
+  "jobs": 3
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|superiordrain",
+  "jobs": 1
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|thethielmangroup",
+  "jobs": 2
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|verneellsworthhann",
+  "jobs": 1
+ },
+ {
+  "triple": "heartlandhomeservices|wd5|vredevoogd",
+  "jobs": 13
+ },
+ {
+  "triple": "heartland|wd3|external",
+  "jobs": 3
+ },
+ {
+  "triple": "hebrewseniorlife|wd501|hebrewseniorlifecareers",
+  "jobs": 186
+ },
+ {
+  "triple": "hec|wd5|harvest_midstream",
+  "jobs": 23
+ },
+ {
+  "triple": "heidelbergmaterials|wd3|alex_fraser_careers",
+  "jobs": 8
+ },
+ {
+  "triple": "heidelbergmaterials|wd3|ghacem_careers",
+  "jobs": 1
+ },
+ {
+  "triple": "heidelbergmaterials|wd3|global_hm_career_site",
+  "jobs": 680
+ },
+ {
+  "triple": "heidelbergmaterials|wd3|heidelberg_materials_uk_career_site",
+  "jobs": 51
+ },
+ {
+  "triple": "heidrick|wd1|businesstalentgroup",
+  "jobs": 5
+ },
+ {
+  "triple": "heidrick|wd1|heidrickandstruggles",
+  "jobs": 71
+ },
+ {
+  "triple": "heinz|wd1|kraftheinz_careers",
+  "jobs": 930
+ },
+ {
+  "triple": "heinz|wd1|kraftheinz_careers_bc",
+  "jobs": 281
+ },
+ {
+  "triple": "heinz|wd1|kraftheinz_careers_ur",
+  "jobs": 63
+ },
+ {
+  "triple": "hellmann|wd103|hellmannexternaljobs",
+  "jobs": 389
+ },
+ {
+  "triple": "hempel|wd3|careersnolink",
+  "jobs": 143
+ },
+ {
+  "triple": "hempel|wd3|hempelcareers",
+  "jobs": 82
+ },
+ {
+  "triple": "hendricks|wd1|hendricks_external_career_site",
+  "jobs": 121
+ },
+ {
+  "triple": "hendrick|wd5|hendrickcareers",
+  "jobs": 363
+ },
+ {
+  "triple": "hendrick|wd5|hmscareers",
+  "jobs": 40
+ },
+ {
+  "triple": "henryschein|wd1|external_careers",
+  "jobs": 218
+ },
+ {
+  "triple": "herbertsmithfreehills|wd3|external",
+  "jobs": 92
+ },
+ {
+  "triple": "hexcel|wd5|hexcelcareers",
+  "jobs": 158
+ },
+ {
+  "triple": "hhc|wd5|hhc",
+  "jobs": 102
+ },
+ {
+  "triple": "hhmi|wd1|external",
+  "jobs": 61
+ },
+ {
+  "triple": "highmarkhealth|wd1|highmark",
+  "jobs": 1801
+ },
+ {
+  "triple": "hillenbrand|wd3|global",
+  "jobs": 106
+ },
+ {
+  "triple": "hindscc|wd1|hccexternalcareerssite",
+  "jobs": 14
+ },
+ {
+  "triple": "hitachi|wd1|hitachi",
+  "jobs": 2000
+ },
+ {
+  "triple": "hkex|wd3|hkexcareerpage",
+  "jobs": 119
+ },
+ {
+  "triple": "hklaw|wd1|holland_knight",
+  "jobs": 65
+ },
+ {
+  "triple": "hlb|wd3|hlbcareers",
+  "jobs": 533
+ },
+ {
+  "triple": "hl|wd1|corporate",
+  "jobs": 19
+ },
+ {
+  "triple": "hl|wd1|lateral",
+  "jobs": 83
+ },
+ {
+  "triple": "hntb|wd5|hntb_careers",
+  "jobs": 546
+ },
+ {
+  "triple": "hntb|wd5|hntb_university_careers",
+  "jobs": 171
+ },
+ {
+  "triple": "hoganas|wd3|alvier_careers",
+  "jobs": 1
+ },
+ {
+  "triple": "hollandhospital|wd1|external",
+  "jobs": 57
+ },
+ {
+  "triple": "holmesmurphy|wd1|holmesmurphycareers",
+  "jobs": 56
+ },
+ {
+  "triple": "homedepot|wd5|careerdepot",
+  "jobs": 827
+ },
+ {
+  "triple": "honorhealth|wd12|honorhealth_careers",
+  "jobs": 556
+ },
+ {
+  "triple": "hornbeckoffshore|wd5|hornbeck",
+  "jobs": 12
+ },
+ {
+  "triple": "hospicecom|wd5|volunteer",
+  "jobs": 179
+ },
+ {
+  "triple": "hosthotels|wd5|hosthotels",
+  "jobs": 4
+ },
+ {
+  "triple": "hotelbedsgroup|wd3|hbg_careers",
+  "jobs": 90
+ },
+ {
+  "triple": "houfit|wd1|houston_fitness_partners",
+  "jobs": 160
+ },
+ {
+  "triple": "hpe|wd5|acjobsite",
+  "jobs": 1647
+ },
+ {
+  "triple": "hpe|wd5|jobsathpe",
+  "jobs": 1683
+ },
+ {
+  "triple": "hpinc|wd5|hpinc",
+  "jobs": 62
+ },
+ {
+  "triple": "hp|wd5|externalcareersite",
+  "jobs": 836
+ },
+ {
+  "triple": "hp|wd5|exteu-ac-careersite",
+  "jobs": 1132
+ },
+ {
+  "triple": "hq|wd12|securian_external",
+  "jobs": 26
+ },
+ {
+  "triple": "hrhs|wd1|careers",
+  "jobs": 84
+ },
+ {
+  "triple": "hrhub|wd3|euronext_career_page",
+  "jobs": 100
+ },
+ {
+  "triple": "hriproperties|wd12|hri_hospitality",
+  "jobs": 182
+ },
+ {
+  "triple": "hrone|wd1|ambassador_bridge_external",
+  "jobs": 9
+ },
+ {
+  "triple": "hrone|wd1|central_transport",
+  "jobs": 512
+ },
+ {
+  "triple": "hrone|wd1|data_systems_services",
+  "jobs": 2
+ },
+ {
+  "triple": "hrone|wd1|hercules_holdings_external",
+  "jobs": 2
+ },
+ {
+  "triple": "hrone|wd1|pam_transport",
+  "jobs": 48
+ },
+ {
+  "triple": "hrone|wd1|universal_logistics_holdings",
+  "jobs": 672
+ },
+ {
+  "triple": "hrsystem|wd1|careers",
+  "jobs": 49
+ },
+ {
+  "triple": "hshs|wd1|hshscareers",
+  "jobs": 460
+ },
+ {
+  "triple": "hss|wd1|hss_careers",
+  "jobs": 290
  }
 ]
