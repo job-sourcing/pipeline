@@ -29,11 +29,13 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 from pathlib import Path
 
 FLEET = Path("/home/sync/creds/netlify_fleet2.json")
@@ -41,7 +43,7 @@ STATE = Path("/home/sync/netlify_edge_proxies.json")
 API = "https://api.netlify.com/api/v1"
 UA = {"User-Agent": "jsr-fleet/1.0"}
 
-EDGE_FN = '''// jsr edge proxy — stateless fetch relay (S62)
+EDGE_FN = '''// jsr edge proxy — stateless fetch relay (S62; S63: binary-safe bodies)
 export default async (request, context) => {
   const u = new URL(request.url);
   const target = u.searchParams.get("u");
@@ -54,7 +56,9 @@ export default async (request, context) => {
                   (request.method === "POST" ? "POST" : "GET")).toUpperCase();
   let body;
   if (method === "POST" || method === "PUT" || method === "PATCH") {
-    body = await request.text();
+    // [S63] arrayBuffer, NOT text() — a zip relayed through text() arrives
+    // corrupted and the API answers 400 Invalid request (measured).
+    body = await request.arrayBuffer();
   }
   const headers = {
     accept: "text/html,application/xhtml+xml,application/json,*/*",
@@ -63,12 +67,16 @@ export default async (request, context) => {
     "accept-language": "en-US,en;q=0.9",
   };
   if (token) headers.authorization = "Bearer " + token;
-  if (body !== undefined) headers["content-type"] = "application/json";
+  if (body !== undefined) {
+    headers["content-type"] = request.headers.get("content-type") ||
+                              "application/json";
+  }
   try {
     const r = await fetch(target, { method, headers, body });
-    const txt = await r.text();
-    const out = new Response(txt, { status: r.status, headers: {
-      "content-type": r.headers.get("content-type") || "application/json",
+    const buf = await r.arrayBuffer();
+    const out = new Response(buf, { status: r.status, headers: {
+      "content-type": r.headers.get("content-type") ||
+                      "application/octet-stream",
       "x-proxy": "netlify-edge",
     }});
     return out;
@@ -89,6 +97,15 @@ TOML = """[build]
 """
 
 INDEX = "<!doctype html><title>jsr-edge-proxy</title>ok\n"
+
+
+def _zip_build_files() -> dict:
+    """The zip-BUILD file set (the function-registering deploy class)."""
+    return {
+        "netlify.toml": TOML,
+        "src/index.html": INDEX,
+        "netlify/edge-functions/proxy.mjs": EDGE_FN,
+    }
 
 
 def api(token: str, method: str, path: str, body=None,
@@ -201,9 +218,57 @@ def deploy(label: str, site_name: str) -> dict:
     return rec
 
 
+def deploy_zip_build(label: str, site_name: str) -> dict:
+    """[S63] the ZIP-BUILD deploy — the ONLY class that registers edge
+    functions (the digest deploy does not; measured in S62). Metered ~1
+    build minute per deploy: use ONCE per proxy creation/update, never in
+    any loop. The zip carries netlify.toml + the edge function source."""
+    tok = fleet_tok(label)
+    site_name = f"{site_name}-{label}"
+    st, sites = api(tok, "GET", "/sites?filter=all&per_page=100")
+    site = next((s for s in (sites or []) if s.get("name") == site_name),
+                None) if isinstance(sites, list) else None
+    if site is None:
+        st, site = api(tok, "POST", "/sites", {"name": site_name})
+        if st not in (200, 201):
+            return {"error": f"site create {st}: {str(site)[:160]}"}
+    site_id = site["id"]
+
+    files = _zip_build_files()
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        for p, c in files.items():
+            z.writestr(p, c)
+    st, b = api(tok, "POST",
+                f"/sites/{site_id}/builds?clear_cache=false"
+                f"&title=proxy-zip-build",
+                raw=buf.getvalue(), ctype="application/zip")
+    if st not in (200, 201):
+        return {"error": f"build POST {st}: {str(b)[:240]}"}
+    bid, dep = b.get("id"), b.get("deploy_id")
+    # poll to done (the build must finish before the function registers)
+    for _ in range(80):
+        time.sleep(5)
+        st2, bb = api(tok, "GET", f"/builds/{bid}")
+        if bb.get("done") or bb.get("error"):
+            break
+    url = f"https://{site_name}.netlify.app"
+    rec = {"label": label, "site": site_name, "site_id": site_id,
+           "build_id": bid, "deploy_id": dep, "url": url,
+           "proxy": f"{url}/proxy",
+           "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    state = load_state()
+    state[site_name] = rec
+    save_state(state)
+    return rec
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--deploy", default="", help="fleet label to host the proxy")
+    ap.add_argument("--zip-build", default="",
+                    help="fleet label — the metered zip-BUILD deploy "
+                         "(registers edge functions; ~1 min; ONE-time use)")
     ap.add_argument("--name", default="jsr-edge-proxy")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--test", default="")
@@ -213,6 +278,10 @@ def main() -> int:
         return 0
     if a.deploy:
         rec = deploy(a.deploy, a.name)
+        print(json.dumps(rec, indent=1))
+        return 0 if "error" not in rec else 1
+    if a.zip_build:
+        rec = deploy_zip_build(a.zip_build, a.name)
         print(json.dumps(rec, indent=1))
         return 0 if "error" not in rec else 1
     if a.test:
