@@ -14102,6 +14102,55 @@
    "slug": "goprojobs",
    "jobs": 0,
    "status": "ats_live"
+  },
+  "Babytree": {
+   "name": "Babytree",
+   "homepage": "https://www.babytree.com",
+   "tier": 5,
+   "final_home": "https://www.babytree.com",
+   "careers_candidates": [
+    "https://careers.babytree.com/",
+    "https://jobs.babytree.com/",
+    "https://www.babytree.com/careers",
+    "https://babytree.com/careers",
+    "https://www.babytree.com/en/careers"
+   ],
+   "careers_url": "https://careers.babytree.com/",
+   "careers_http": 200,
+   "status": "careers_error"
+  },
+  "Three Squirrels": {
+   "name": "Three Squirrels",
+   "homepage": "https://www.threesquirrels.com",
+   "tier": 5,
+   "final_home": "https://www.threesquirrels.com",
+   "careers_candidates": [
+    "https://careers.threesquirrels.com/",
+    "https://jobs.threesquirrels.com/",
+    "https://www.threesquirrels.com/careers",
+    "https://threesquirrels.com/careers",
+    "https://www.threesquirrels.com/en/careers"
+   ],
+   "careers_url": "https://www.threesquirrels.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.threesquirrels.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "AppDynamics": {
+   "name": "AppDynamics",
+   "homepage": "https://www.appdynamics.com",
+   "tier": 5,
+   "final_home": "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics",
+   "careers_candidates": [
+    "https://careers.cisco.com/global/en/splunk",
+    "https://www.splunk.com/en_us/form/maximize-network-resilience-for-communications-and-media.html"
+   ],
+   "careers_url": "https://careers.cisco.com/global/en/splunk",
+   "careers_http": 200,
+   "careers_final": "https://careers.cisco.com/global/en/splunk",
+   "custom_links": [],
+   "status": "custom_unknown"
   }
  },
  "_summary": {
