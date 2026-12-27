@@ -1,0 +1,9 @@
+{
+ "created_at": "2026-12-27T14:04:14",
+ "class": "hard_fail",
+ "reason": "fail_streak cap 10 days hit (verdict 'failed' on 10 consecutive days)",
+ "label": "webull_us_fulltime",
+ "board": "ats:rippling:webull",
+ "company": "Webull",
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}
