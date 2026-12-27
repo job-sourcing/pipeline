@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 231,
+   "slugs": 1104,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-27T06:43:52Z",
-   "resume": "eJwdyEEOgjAQBdCruGpiSmKBoKvGswzth4xhpmQcOb_o8r3Sug0HrHu1-X29ES8frc9YmrpR8RxKE2EXqOedzKOzIIaKH_5bgX0DmbKukTg4SDJ0ZQXsvMuQhik9-nua0jj2X17nKBk",
-   "batches": 1
+   "updated": "2026-12-27T07:02:37Z",
+   "resume": "eJwFwVEOgyAMANCr7MtkKctqXdgX2VkKNlED1EB12-19L6nLckpzm8Z-f0b95aOm5TPLzs2KVAvTOGRNbKvWULhy79wdnDyYcAmLGpjuawL0_gUPiE15_vIfCud8IySPNHp8E050AakzJS8",
+   "batches": 15
   },
   "ashby": {
    "done": false,
@@ -179,6 +179,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-27T06:52:18Z",
- "rounds": 5
+ "updated": "2026-12-27T07:02:37Z",
+ "rounds": 6
 }
