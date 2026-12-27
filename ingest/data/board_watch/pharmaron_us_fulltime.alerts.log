@@ -328,3 +328,13 @@ Pharmaron board-watch 2026-12-25: +0 new, -1 gone (29 active [pharmaron_us_fullt
 GONE Technical Operations Manager, Process Chemistry (first seen 2026-10-23)
 (2026-12-25T01:46:06)
 
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MAVWYQ9DYCY8MMM2N01RBBHZ
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2026-12-27T14:02:30)
+
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MAVX3SB50BJ75KV51RRHHWEW
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2026-12-27T14:05:16)
+
