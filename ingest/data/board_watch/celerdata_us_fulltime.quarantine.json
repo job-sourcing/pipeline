@@ -1,0 +1,9 @@
+{
+ "created_at": "2026-12-27T01:08:46",
+ "class": "hard_fail",
+ "reason": "fail_streak cap 10 days hit (verdict 'failed' on 10 consecutive days)",
+ "label": "celerdata_us_fulltime",
+ "board": "ats:rippling:celerdataopenroles",
+ "company": "CelerData",
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}
