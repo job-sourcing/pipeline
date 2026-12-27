@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 3518,
+   "slugs": 3698,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-27T12:47:29Z",
-   "resume": "eJwFwWEKgCAMBtCr9DdwqFNxHmfLTyICocLz994x3Y2Fx13T3t2fWLPrp16BJpKUauZEWTHITCtp6IMhLE2wceASCqcosUX5AZc_Fcs",
-   "batches": 40
+   "updated": "2026-12-27T12:56:42Z",
+   "resume": "eJwli9EKgzAMRX9lT4VRYZ0y5h7Eb4kx1Iy2KTEI7uvn3Nu5h3tQmkQbafOWab3eeLYRJWe2TMWGiT9cjJKbqYL-3XHxKFpFwViKS4InDFEJjNTjwghRPBzbGUE-kwr7L_cr6cZIqy9SvBEuRZLE_dKG9hH69nXvuy48vzCeN5I",
+   "batches": 41
   },
   "ashby": {
    "done": true,
@@ -40,19 +40,19 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-27T12:50:29Z",
+   "updated": "2026-12-27T12:59:01Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz0gsKqos1s_KTyrWtzQwNjE1VjAyMLQ0sDAyMTQyNjE0BwAf7BEC",
    "batches": 20
   },
   "greenhouse_jobboards": {
    "done": false,
-   "slugs": 9467,
+   "slugs": 10070,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-27T12:50:55Z",
-   "resume": "eJwNyUsOgCAMBcCruDXRUCofrwPhqRilCdX762ynyrR3oB3yKqZT8pwl9aKj0acj3VdtKNjQFOZfNc6FGHkligMTe7I2kOfFug_qyheo",
-   "batches": 28
+   "updated": "2026-12-27T12:59:46Z",
+   "resume": "eJx1i0sOwjAMBa_CCgmlEBMptCwqjlK5rpUG1TXKZ8HtibpnM4s3b6J2ITHvq9bM3Vvn66yYlnyxJVXGXQW3b9zJNpWth6fz0AP0r7BOOdGIJGwIP7HgZtrHHPm5FpmEl1hlDFyS3kjlGLPWRPwnOzlwD_CNdz_A8ANf5ja2",
+   "batches": 30
   },
   "greenhouse_eu": {
    "done": true,
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-27T12:51:00Z",
-   "resume": "eJwNwUEOgCAMBMCveDUhoYIo3ylpRTywhMb_60yDq1O133hNXQFPsdVfgAzuwtZ65YGp_kExH9MRc6IlUNh-J4U9U_4AWXAWDA",
-   "batches": 20
+   "updated": "2026-12-27T13:02:34Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT88syShN0s_KTyrWN7awNDEwMFEwMjACIkMLA0NDA2MzAC5dERA",
+   "batches": 21
   },
   "personio": {
    "done": true,
@@ -228,6 +228,6 @@
    "updated": "2026-12-27T12:43:13Z"
   }
  },
- "updated": "2026-12-27T12:52:50Z",
- "rounds": 41
+ "updated": "2026-12-27T13:02:34Z",
+ "rounds": 42
 }
