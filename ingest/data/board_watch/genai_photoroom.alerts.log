@@ -50,3 +50,17 @@ REPOSTED (1)
 REPOSTED Senior People Partner (label reset 18d→0d)
 (2026-12-22T14:44:06)
 
+board-watch genai_photoroom CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Photoroom&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-28T21:07:56)
+
+Photoroom board-watch 2026-12-28: +4 new, -4 gone (7 active [genai_photoroom])
+NEW Senior Product Manager, Growth Onboarding | Paris | Posted Today | https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b
+NEW Senior Product Manager, Self-Serve API | Paris | Posted Today | https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c
+NEW Senior Backend Engineer - (Django) | Paris | Posted Today | https://jobs.ashbyhq.com/photoroom/0b858315-5ed3-4200-a398-f3638d1c4a04
+NEW Staff Product Manager, Agentic Experience | Paris | Posted Today | https://jobs.ashbyhq.com/photoroom/73bf92ec-317c-4fb1-b964-1465958d9fc6
+GONE Staff Product Manager, Agentic Experience (first seen 2026-10-31)
+GONE Senior Product Manager, SMB e-commerce Growth (first seen 2026-10-31)
+GONE Senior Backend Engineer - (Django) (first seen 2026-10-31)
+GONE Senior Product Manager, Self-Serve API (first seen 2026-10-31)
+(2026-12-28T21:07:56)
+
