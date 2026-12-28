@@ -183,3 +183,6 @@ NEW Kitchen Prep | 43349 Boscell Rd, Fremont, CA | 2023-06-30 | https://www.work
 NEW Dishwasher | 19409 Stevens Creek Blvd, Cupertino, CA | 2026-10-17 | https://www.workstream.us/j/fcc54c54/haidilao-hot-pot/cupertino-13996/dishwasher-bb93f16f?locale=en
 (2026-12-28T01:39:39)
 
+board-watch haidilao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Haidilao&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-28T17:20:55)
+
