@@ -1878,3 +1878,12 @@ board-watch beone_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Clien
 board-watch beone_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs) — SOURCE-BLOCKED, state untouched; streak 12/14
 (2026-12-28T01:42:31)
 
+board-watch beone_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs) — SOURCE-BLOCKED, state untouched; streak 13/14
+(2026-12-28T17:18:58)
+
+board-watch beone_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://beigene.wd5.myworkdayjobs.com/wday/cxs/beigene/BeiGene/jobs) — SOURCE-BLOCKED, state untouched; streak 14/14
+(2026-12-28T17:22:43)
+
+board-watch beone_us_fulltime FAILED: SOURCE-BLOCKED STREAK CAP HIT (14 legs) — escalating to failed: the source has been walled for 14 consecutive legs; re-probe the egress (url-egress-probe) and retire or re-declare the watch if the wall is permanent
+(2026-12-28T17:22:43)
+
