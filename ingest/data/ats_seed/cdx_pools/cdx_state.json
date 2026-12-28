@@ -33,16 +33,16 @@
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 15687,
+   "slugs": 15937,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-28T05:41:39Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUL8_MzsxNTclM1M_KTyrWN7c0MTMxN1UwMjAyMzA3NjA0NTEzNAIAc-YSWg",
-   "batches": 42
+   "updated": "2026-12-28T05:46:25Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUryrNTdXPyk8q1jczMjE1MLUwMDBSMDIwMjKwMDQyNDY0MDYGADabEOI",
+   "batches": 43
   },
   "greenhouse_jobboards": {
    "done": true,
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-28T05:41:44Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy4tSExKLE5VMDIwMjIwMTAzMDQwNjAFAHajDmY",
-   "batches": 39
+   "updated": "2026-12-28T05:47:01Z",
+   "resume": "eJwFwVEKgCAMANCr9BsIm9ZGHSdppEUONiO6fe9VDYeJtKKPS8i62e4j9CJN3k_t6vUWh1Ozw8wLRyZEGhImRsYJKa6UflKIFak",
+   "batches": 40
   },
   "personio": {
    "done": true,
@@ -155,15 +155,15 @@
   },
   "jazzhr": {
    "done": false,
-   "slugs": 4654,
+   "slugs": 4838,
    "pages_hint": 400,
    "sampled": [
     143
    ],
    "hint_unknown": true,
-   "updated": "2026-12-28T05:42:08Z",
-   "resume": "eJwdykEKgCAQAMCvdA0KxVLwOWZSG7prrlL9vug2h_GUBpdzfCodtAwBPaXsmAkZamCKrcLnXvxJ3LgBnCFdKFbg7Krfx9IQQ-mUVJM0Uks7G21fEIEgVA",
-   "batches": 25
+   "updated": "2026-12-28T05:47:37Z",
+   "resume": "eJwNytsKgCAMANBf6TUQvJTk78wYrLAmc1j-fZ3ns_NloNYylE_OBpW4dVSU4wYZhFCUZvsP2wgErUDa8tv1GVNwIbrFx-D8sqYPEpkZog",
+   "batches": 26
   },
   "breezy": {
    "done": true,
@@ -223,11 +223,11 @@
    "done": false,
    "slugs": 0,
    "pages_hint": 1001,
-   "resume": "eJyN0MFuwyAMBuBX2WnSpFTBYAg5VHuUyoDZ6JIQQdoub79UO-w4fLAvnw__7_Pczfsjl69A-zW72j0CdNsnp-Lfel5Ot9rz98ZloeniqTCX2gfeKE21L_melo9TpDlN-6ne1jWX7Xm53FPN5XIt4hijtO1pXaf9fcqetpSXehYQAUMcnBoMCAEEqJnJahrk8-n1j0pACyMIQgkHPZa0LGzwHnULdUZIE7mBxohKCG6go3IxsJa-gWogPUrdEGvUDhFNCA3UICvPrqEBcpEHFyH-T72MiA5tQyyvXTCofst6kUfFIIWRUiAMP6LTqz4",
-   "batches": 13,
-   "updated": "2026-12-28T05:42:31Z"
+   "resume": "eJwtyFEOwiAMANCr-GsCKTAX42mWrnQJOkBbInJ7TebXSx7VbPLoVR4Rx72uanr05s2S9nGG_kugj8IRfxZCYRYFTZFXFIjY0ColLsT2uWPbqmSbSmMpi_DLTn4-BRdmdw03H6aLc1_SQyrc",
+   "batches": 14,
+   "updated": "2026-12-28T05:48:43Z"
   }
  },
- "updated": "2026-12-28T05:42:31Z",
- "rounds": 78
+ "updated": "2026-12-28T05:48:43Z",
+ "rounds": 79
 }
