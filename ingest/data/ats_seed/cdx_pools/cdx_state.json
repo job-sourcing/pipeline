@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 8680,
+   "slugs": 8823,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-28T04:33:05Z",
-   "resume": "eJwFwW0KgCAMANCr9DdwuC_BjrPmhCIQLKLj956PdMUbM51jv9f8kc9ox-M2W-4YUTsJcA0DJTMwVYRiylL25u6yMLKgCNFWRPQHALoXDw",
-   "batches": 66
+   "updated": "2026-12-28T04:37:30Z",
+   "resume": "eJxti8sKwyAQAH-lp0IhNpqomEPopxRdV2pxWfBRSr--oecyt2EGeCr4wjo9ObTL_GF-zw68sjEZYaO3QiujhUMIwiUV181ACDLeKqYdSibfsSM8Sm79Ckzn0elOGPOg_UiwVl9-rvGogP-W0yIXLVeppTuwX1P6Md8",
+   "batches": 67
   },
   "ashby": {
    "done": true,
@@ -40,7 +40,7 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-28T04:33:28Z",
+   "updated": "2026-12-28T04:37:35Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUL87Pq8wtLc5M1s_KTyrWNzMyNjQ2sjAwMFIwMjAyMrAwNDa0NDIwsAQAscQTEQ",
    "batches": 34
   },
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-28T04:33:52Z",
-   "resume": "eJwFwUsKgDAMBcCruBUK-fAiXsdiqBUxkNr7O9OjtHR_r5jDS40jz7FSzO_pnnRHHQQoTIzZFmUFbwoR2Rk_ffwSKg",
-   "batches": 30
+   "updated": "2026-12-28T04:40:43Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy5ITE6t0M_KTyrWt7CwMDA1NzAwMLJPz4jPykyxRYgoGBkYmRkaGBoZmptYGloCAO0gFqM",
+   "batches": 38
   },
   "personio": {
    "done": true,
@@ -145,13 +145,13 @@
   },
   "bamboohr": {
    "done": false,
-   "slugs": 17588,
+   "slugs": 21615,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-28T04:33:57Z",
-   "resume": "eJwVyzsOgCAQBcCr2Joon8cqUhjPwhISLRCz6P3VbppJtQwcC9e6yyC51UdSbr0GKTNbr-xEcGEMbgHD6dSavuQ4b_VpS7xmcCAbqYMB_QMwHuEFtOQZSw",
-   "batches": 26
+   "updated": "2026-12-28T04:44:21Z",
+   "resume": "eJxLzs_VSUrMTcrPzyjSKSnKzE2syM0vTy0q1tTPyU_PzNMryCiwL7LVz8jPTdVXMDIwMjYwNTI2NDcwMzADAKReE9U",
+   "batches": 31
   },
   "jazzhr": {
    "done": false,
@@ -228,6 +228,6 @@
    "updated": "2026-12-28T04:34:17Z"
   }
  },
- "updated": "2026-12-28T04:34:17Z",
- "rounds": 67
+ "updated": "2026-12-28T04:44:21Z",
+ "rounds": 68
 }
