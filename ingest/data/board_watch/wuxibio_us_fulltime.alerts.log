@@ -181,3 +181,6 @@ NEW Technician Co-op, Drug Product Manufacturing | United States | 2025-12-04 | 
 NEW … and 5 more (newposts.jsonl)
 (2026-12-26T16:42:34)
 
+board-watch wuxibio_us_fulltime FAILED: list fetch crashed (RuntimeError: wuxibio:www.wuxibiologics.com: server.php filterBy failed — board dead or shape changed; refusing)
+(2026-12-28T01:39:23)
+

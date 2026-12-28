@@ -1,0 +1,9 @@
+{
+ "created_at": "2026-12-28T01:41:26",
+ "class": "hard_fail",
+ "reason": "fail_streak cap 10 days hit (verdict 'failed' on 10 consecutive days)",
+ "label": "psi_us_fulltime",
+ "board": "ats:paycom:us-cent/39DCF574C16448FF09ADD3EF809F9EF2",
+ "company": "Power Solutions International",
+ "revive": "delete this file (a healthy probe re-admits the watch; a retirement deletes the config entry)"
+}
