@@ -7,19 +7,19 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-29T08:05:45Z",
+   "updated": "2026-12-29T08:13:40Z",
    "resume": "eJwFwdsOwiAMANBf8YnEiBnDS-YD8VugqZFZ2oWV4f5-54BYwg2rnSWt5yHJnxrD9w1SStaCrOHTiK6aCxoSiJqFQ2ypVbaXHk2X-lsoAuq-YBBes-LJO_9wz3Hy4-3l7gd8fyPc",
    "batches": 12
   },
   "ashby": {
    "done": false,
-   "slugs": 8822,
+   "slugs": 8824,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T08:08:20Z",
-   "resume": "eJwFwcENgCAMAMBV_JpAaCtQGKdglZggUV5u710d3chs5WuPuUaZq9P7fKV3dZm0HlrZ4o7VepZoC_hoWWPiLJsE4IWAIiIkAMLgf-s_Fmc",
-   "batches": 4
+   "updated": "2026-12-29T08:14:28Z",
+   "resume": "eJwFwdsKgCAMANBf6TVoNKeh-5y5RhcQSX3x7ztHa9mk33ne3_bW3Nf9ajKLjGENWs11PNp38pJOiwjso0IgU-DgEog3NBRldrIQ0uEQmTwRhR9Qsxrj",
+   "batches": 5
   },
   "smartrecruiters": {
    "done": true,
@@ -40,7 +40,7 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-29T08:12:13Z",
+   "updated": "2026-12-29T08:14:33Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTyzIz8nJz8zXz8pPKtY3MTM2MDM3MjAwUTAyMDIysDQ2MDQ3BfIBlFAShQ",
    "batches": 3
   },
@@ -50,9 +50,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T08:00:05Z",
-   "resume": "eJx1y0EOwiAQQNGruDIxVBkRRReNR2mATmBMccwAnt-me7cv_xMPSRDfmXvF4cXhGNjLXA_akzQfFtQrVu3uN_ewAGCeKU9V4tiy0BdV9B9qflFrpbZ131uZCs7Uy5iwCZ8ilw0rd4n4d9wZMFewZ2cu1lj4AdUaNgo",
-   "batches": 1
+   "updated": "2026-12-29T08:15:50Z",
+   "resume": "eJxti8sKwyAQRX-lq0IxrQ8MpovQTwmJTtVQMzCj9PcrWXd14J57Mg6RAI6EjWHYcbtvuFLgm1yP0Ch_cgdXysCyW5bW6XGyVin3imlh8nN47yISfmsS_SHO_tpqWQqE3MocoRI-PJZzZGzk4W90McqMatJKO2XM8wdNaTa9",
+   "batches": 2
   },
   "greenhouse_eu": {
    "done": true,
@@ -69,7 +69,7 @@
    "slugs": 0,
    "pages_hint": 29,
    "sampled": [],
-   "updated": "2026-12-29T08:01:09Z",
+   "updated": "2026-12-29T08:16:14Z",
    "resume": "eJwNzFEOwiAMANCr-GsiKSuj-mM8Cum6onNumALx-u4d4PV6-RVbazPl7QxvGGa-DTFMIK9FVpeXj2NoXWrZHWKIBBvv_FRzhEQkcXyYZjW1VEs30bsU-xbjpimrzinQCT2SP9bjJX_9A9OoJXs",
    "batches": 1
   },
@@ -79,7 +79,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:45:41Z"
+   "updated": "2026-12-29T08:18:31Z"
   },
   "rippling": {
    "done": false,
@@ -87,31 +87,35 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:46:05Z"
+   "updated": "2026-12-29T08:18:36Z"
   },
   "ultipro": {
    "done": false,
    "slugs": 0,
    "pages_hint": 133,
    "sampled": [],
-   "updated": "2026-12-29T07:46:29Z"
+   "updated": "2026-12-29T08:18:42Z"
   },
   "greenhouse_hosts": {
    "done": false,
-   "slugs": 1,
+   "slugs": 28,
    "pages_hint": 691,
    "sampled": [
     336
    ],
-   "updated": "2026-12-29T07:46:56Z"
+   "updated": "2026-12-29T08:19:40Z",
+   "resume": "eJwFwWEKgCAMBtCr9DcQ9m1GeB3FUStwManz9555OkJ1nP5OTfWxlT6m5jX6JGt30OVtUuEikgUQstFV-yKQHYwM3hj8A2MkFZU",
+   "batches": 1
   },
   "personio": {
    "done": false,
-   "slugs": 0,
+   "slugs": 3053,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:47:12Z"
+   "updated": "2026-12-29T08:20:10Z",
+   "resume": "eJxLzs_VKUgtKs7Py8zXycpPKtZJTU4r0tRPS01NUTAyMDI1MAZiS2MzI1MATlINWQ",
+   "batches": 1
   },
   "teamtailor": {
    "done": false,
@@ -119,7 +123,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:47:37Z"
+   "updated": "2026-12-29T08:20:34Z"
   },
   "recruitee": {
    "done": false,
@@ -127,7 +131,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:47:53Z"
+   "updated": "2026-12-29T08:20:58Z"
   },
   "bamboohr": {
    "done": false,
@@ -135,7 +139,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:51:05Z"
+   "updated": "2026-12-29T08:21:22Z"
   },
   "jazzhr": {
    "done": false,
@@ -145,7 +149,7 @@
     143
    ],
    "hint_unknown": true,
-   "updated": "2026-12-24T01:56:01Z"
+   "updated": "2026-12-29T08:21:47Z"
   },
   "breezy": {
    "done": false,
@@ -171,6 +175,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-29T08:12:13Z",
- "rounds": 5
+ "updated": "2026-12-29T08:21:47Z",
+ "rounds": 6
 }
