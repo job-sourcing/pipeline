@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-29T00:12:05Z",
+ "last_leg": "2026-12-29T00:33:38Z",
  "transport": "direct",
  "mode": "pending",
- "fetched": 150,
- "remaining": 37,
+ "fetched": 37,
+ "remaining": 0,
  "targets_seen": 4020,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5945420618?utm_medium=api&utm_source=46fd1e82",
