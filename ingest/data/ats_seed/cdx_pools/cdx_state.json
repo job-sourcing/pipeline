@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 941,
+   "slugs": 1104,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-29T07:57:39Z",
-   "resume": "eJxVjMEKwjAQRH_FiwGhYBLxIFL8lm26bVc2m5Jsiv69bUHBwzAwvDchNYwL5uaZunI6d5T7B8T5voVTAKUkbai8IkdvA-m72RqYhpSFwHxhRYgt4whs_twCogRj2rWJGE2PM2SNKNouOFFYpx8NtSjJxiq-oJj9NYLUAYLWTDIevHU35-3VO2ft5QOGgUSP",
-   "batches": 9
+   "updated": "2026-12-29T08:05:45Z",
+   "resume": "eJwFwdsOwiAMANBf8YnEiBnDS-YD8VugqZFZ2oWV4f5-54BYwg2rnSWt5yHJnxrD9w1SStaCrOHTiK6aCxoSiJqFQ2ypVbaXHk2X-lsoAuq-YBBes-LJO_9wz3Hy4-3l7gd8fyPc",
+   "batches": 12
   },
   "ashby": {
    "done": false,
@@ -17,30 +17,32 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:59:14Z",
-   "resume": "eJwFwUkKwCAMAMCv9FowmLjmO4k2SKGV4snfd6bNx8kausfn7qnr9F3evj1aK-2yCkK9QDJVYOMKSjUL5hxY8AgYChIxFYox_ZulFYc",
-   "batches": 3
+   "updated": "2026-12-29T08:08:20Z",
+   "resume": "eJwFwcENgCAMAMBV_JpAaCtQGKdglZggUV5u710d3chs5WuPuUaZq9P7fKV3dZm0HlrZ4o7VepZoC_hoWWPiLJsE4IWAIiIkAMLgf-s_Fmc",
+   "batches": 4
   },
   "smartrecruiters": {
-   "done": false,
-   "slugs": 0,
+   "done": true,
+   "slugs": 3954,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-29T07:59:19Z"
+   "updated": "2026-12-29T08:09:27Z",
+   "resume": "",
+   "batches": 1
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 257,
+   "slugs": 729,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-29T08:00:00Z",
-   "resume": "eJwFwVEKgCAMANCr9BsIzqXZdaaONLKFy_v3XhNzDuanylQ2SWgUXS0V6qRvpdEp8_xaplvtJUltwCO4LQLggoAOIu7gvXfxB_CrF8s",
-   "batches": 1
+   "updated": "2026-12-29T08:12:13Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTyzIz8nJz8zXz8pPKtY3MTM2MDM3MjAwUTAyMDIysDQ2MDQ3BfIBlFAShQ",
+   "batches": 3
   },
   "greenhouse_jobboards": {
    "done": false,
@@ -169,6 +171,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-29T08:01:09Z",
- "rounds": 4
+ "updated": "2026-12-29T08:12:13Z",
+ "rounds": 5
 }
