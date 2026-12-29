@@ -35,3 +35,6 @@
 {"ts": "2026-12-24T19:21:20Z", "family": "gen", "verdict": "complete", "rows": 26773, "sources_dead": ["careerjet:Sacramento, CA", "jooble:Sacramento, CA", "careerjet:San Francisco, CA", "jooble:San Francisco, CA", "careerjet:Los Angeles, CA", "jooble:Los Angeles, CA", "careerjet:San Diego, CA", "jooble:San Diego, CA"]}
 {"ts": "2026-12-26T17:57:36Z", "family": "gen", "verdict": "complete", "rows": 26528, "sources_dead": ["careerjet:Irvine, CA", "jooble:Irvine, CA", "adzuna:Riverside, CA", "careerjet:Riverside, CA", "jooble:Riverside, CA", "careerjet:Fresno, CA", "jooble:Fresno, CA", "careerjet:Bakersfield, CA", "jooble:Bakersfield, CA"]}
 {"ts": "2026-12-26T18:06:27Z", "family": "gen", "verdict": "complete", "rows": 26485, "sources_dead": ["careerjet:remote", "jooble:remote"]}
+{"ts": "2026-12-29T20:43:26Z", "family": "gen", "verdict": "complete", "rows": 29266, "sources_dead": ["careerjet", "muse", "builtin", "gj_role"]}
+{"ts": "2026-12-29T20:59:31Z", "family": "gen", "verdict": "complete", "rows": 27153, "sources_dead": ["careerjet", "muse", "builtin", "gj_role"]}
+{"ts": "2026-12-29T21:12:43Z", "family": "gen", "verdict": "complete", "rows": 26897, "sources_dead": ["careerjet:California", "jooble:California"]}
