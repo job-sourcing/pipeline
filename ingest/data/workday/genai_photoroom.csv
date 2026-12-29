@@ -1,353 +1,4 @@
 ﻿reqId,title,company,hiringOrg,timeType,postedOn,startDate,postingAgeDays,primaryLocation,nLocations,locations,remoteFlag,stateCodes,country,questionnaireId,similarJobsCount,description,descriptionLength,url,detailError,linkedinUrl,linkedinPostedDate,numApplicants,applicantLabel,dateDeltaDays,corroborationStatus,matchMethod,firstSeenDate,corroboratedOn,dumpDate,endDate,daysOnMarket,daysOnMarketBasis,censored,repostCount,lastResetDate,applicationDeadline,daysLeftToApply,workerSubType,jobFamilyGroup,earliestEvidenceDate,crossSourceRepostEvidence,applicantCensored,h1bFilings,h1bWageP25,h1bWageP50,h1bWageP75,h1bMatchBasis,h1bMatchTitle
-5dc9a4e6-f56d-40f7-a659-b57e1ea5d97d,Senior Backend Engineer - (Django),Photoroom,photoroom,Full time,Posted 5 Days Ago,,,Paris,1,Paris,false,,France,,0,"About us
-
-Founded in 2019 and part of Y Combinator's 2020 cohort, Photoroom is the leading visual solution for e-commerce.
-
-We've raised Series B funding and reached 300+ million users worldwide, processing over 5 billion images annually and serving both small businesses and major enterprises like Amazon, DoorDash, and Decathlon through our mobile app, web platform, and API.
-
-We're a team of 100+ passionate builders giving e-commerce businesses superpowers to create visuals that help them grow, making the hardest parts of selling online disappear. We focus on craft, innovation, and collaboration to create exceptional impact for e-commerce businesses worldwide.
-
-Role Summary
-
-We're looking for a Senior backend engineer to own the pricing system for all apps at Photoroom. You'll help deliver Product Growth initiatives and pricing architecture while collaborating closely with other engineers (both frontend and backend) and product owners.
-
-Compensation: 95k to 105k + Stock-Options/BSPCE
-
-Location: Paris (hybrid)
-
-About the Role
-
-•
-You will own your work from A to Z: it goes from working on the architecture & coding features to monitoring releases' performance (we use Datadog for monitoring).
-
-•
-You will own the delivery and the architecture of the pricing system used by all our products (iOS, Android, Web, API) and millions of users.
-
-•
-You will get fast feedback from our users and will iterate quickly (we update the backend multiple times a week). You will follow the usage of the product and make decisions based on that.
-
-•
-Collaborate with cross-functional teams (e.g., product, front-end) to actively help design and deliver seamless user experiences.
-
-•
-You will optimise existing endpoints, driving down latency and ensuring we can continue to scale to ever greater usages
-
-About You
-
-•
-You have 5+ years of experience in backend development with Django and Django Rest Framework
-
-•
-You have experience working with a relational database at scale, designing schemas, optimising Django queries, and running migrations with minimal downtime
-
-•
-You have experience with scaling SaaS and subscription management (Stripe, RevenueCat)
-
-•
-You have a hands-on experience with a PostgreSQL/MySQL database larger than 100 GB
-
-•
-You have experience designing endpoints in direct collaboration with frontend engineers, delivering both Open API and developer manuals/supporting documentation
-
-•
-You are always the most pragmatic person in the room. You favour speed of iteration over perfect, always leverage frameworks and libraries to avoid reinventing the wheel
-
-•
-You have a strong sense of ownership. You take initiative and you are at ease to make product & technical decisions.
-
-•
-You are fluent in English (French is not required!).
-
-If you think you have what it takes but don't meet every single point above, please still apply. We'd love to chat and see if you could be a great fit.
-
-Benefits
-
-•
-Office in Paris (Hybrid, from the 9th)
-
-•
-Regular team gatherings including in-person onboarding, yearly company offsite, and team retreats
-
-•
-Competitive equity package with stock options/BSPCE
-
-•
-€1,000 annual L&D budget
-
-•
-Private health insurance
-
-•
-Access to personalised mental health support via MokaCare
-
-•
-Sports and cultural activities reimbursement
-
-•
-Relocation support (up to €10k) for roles based in France
-
-Hiring Process
-
-•
-Screening call with Talent Manager (30min)
-
-•
-Technical interview with Hiring Manager (45min)
-
-•
-Take-home assignment (duration varies by role) and live review with the team (45min)
-
-•
-Culture fit interviews and meet the team (~3h in total)
-
-•
-Reference check and offer
-
-Diversity, Equity, Inclusion, and Belonging
-
-We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
-
-That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
-
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",4265,https://jobs.ashbyhq.com/photoroom/5dc9a4e6-f56d-40f7-a659-b57e1ea5d97d,,,,,,,not_checked,,2026-10-31,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
-9bf0b49f-b54c-40fb-90d4-b568b7482c64,"Staff Product Manager, Agentic & AI Platform",Photoroom,photoroom,Full time,Posted 5 Days Ago,,,Paris,1,Paris,false,,France,,0,"About us
-
-Founded in 2019 and part of Y Combinator's 2020 cohort, Photoroom is the leading visual solution for e-commerce.
-
-We've raised Series B funding and reached 300+ million users worldwide, processing over 5 billion images annually and serving both small businesses and major enterprises like Amazon, DoorDash, and Decathlon through our mobile app, web platform, and API.
-
-We're a team of 100+ passionate builders giving e-commerce businesses superpowers to create visuals that help them grow, making the hardest parts of selling online disappear. We focus on craft, innovation, and collaboration to create exceptional impact for e-commerce businesses worldwide.
-
-Role Summary
-
-We're looking for a Staff Product Manager to own the AI platform every Photoroom product is built on. Our mission is that any team ships best-in-class GenAI visuals without needing a backend engineer: the primitives, the gateway and the no-code tooling turn adding an AI capability into a configuration step rather than an engineering project. On top of that sits the agentic layer — multi-step visual workflows that generate, check, reason, route and publish on their own. Working closely with engineers, ML researchers, and the product teams who ship on your platform, you'll decide what gets built, why, and how it ships.
-
-Location: Paris, (Hybrid)
-
-About the role
-
-•
-Own the platform every AI feature runs through. Expand and improve our AI gateway, including safeguards, evals, cost and observability, giving teams the ability to ship with little to no code and build skills that we can ship directly to users.
-
-•
-Build the agentic layer and Photoroom’s MCP. Visual agents that run multi-step flows: generate, QA, route, retry, publish, all unattended and at catalog scale.
-
-•
-Define the problem before the solution. Sharpen the problem, then partner with engineering and research to ship work that feels effortless — for the developers and PMs using the platform as much as for end users.
-
-•
-Treat other teams as your customers. Every team's roadmap contains AI features gated on platform work. You'll prioritise across them, hold a strategy rather than a request queue, and say no with reasons.
-
-•
-Turn AI capabilities into products people want. Work hand-in-hand with our researchers and engineers to convert new model capabilities into shipped features that move usage and revenue, and turn them into primitives other teams can reuse.
-
-•
-Use data to decide, not to justify. Pull and interpret data yourself, such as adoption, latency, inference cost per successful generation, eval results. Form hypotheses, measure what shipped, and call what's next. You won't need to wait around for someone else to run the query.
-
-About You
-
-•
-You've shipped products users love. 10+ years as a PM, with multiple launches where you have solved a user’s problem and delivered business outcomes.
-
-•
-You've built platform, infrastructure or developer-facing products. APIs, SDKs, internal platforms, ML infrastructure — products whose users are engineers.
-
-•
-You've shipped something agentic or model-backed into production. You understand evals, guardrails, non-deterministic output, cost per call, and what breaks when a multi-step flow runs unattended a million times.
-
-•
-AI has reshaped how you work. You use Claude or equivalent every day, for prototyping, testing with users, or automating the parts of the job that used to fill your calendar. The value you bring sits in strategy and direction, not in writing tickets.
-
-•
-You have demonstrable product taste. You can show specific work where the details matter and explain the calls you made, including the ones you'd make differently now. On a platform, taste shows up in the interface you make other people build against.
-
-•
-You create clarity from ambiguity. Given a fuzzy problem, you take action rather than waiting for direction: you structure it, decide what matters, and move.
-
-•
-You're data-fluent. You pull, interpret, and challenge data yourself, and use it to form a point of view rather than confirm one.
-
-•
-You thrive in small teams with high autonomy. You can ship without being managed, and can operate in a remote, async-first environment that offers no scaffolding around you.
-
-Benefits
-
-•
-25 days + 8–10 RTT
-
-•
-Competitive equity package with stock options/BSPCE, giving you ownership in our growing company
-
-•
-€1000 one-time home office grant OR €400 per month co-working space stipend
-
-•
-€1,000 annual learning and development budget for training, courses, books, and skill development
-
-•
-Private health insurance
-
-•
-Access to personalised mental health support, including 1:1 sessions with therapists or coaches, self-care tools, and well-being resources via MokaCare
-
-•
-Sports and cultural activities reimbursement
-
-•
-Relocation support (up to 10k) available for those choosing to move to France, including apartment finding and visa assistance
-
-Note: Visa sponsorship and relocation support are only available for positions based in France.
-
-Hiring Process
-
-•
-Screening call with Talent Manager (30min)
-
-•
-Technical interview with Hiring Manager (60min)
-
-•
-Take-home assignment (duration varies by role) and live review with the team (90min)
-
-•
-Culture fit interviews and meet the team (~3h in total)
-
-•
-Reference check and offer
-
-Support: We value diversity and aim to create an inclusive experience for all applicants. Please let us know if there's anything we can do to make the process more accessible for you.
-
-Diversity, Equity, Inclusion, and Belonging
-
-We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
-
-That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
-
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",6106,https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64,,,,,,,not_checked,,2026-10-31,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
-a7dbe175-07fc-43c7-8061-4e7e9bfc1d2a,"Senior Product Manager, Core Product",Photoroom,photoroom,Full time,Posted 5 Days Ago,,,Paris,1,Paris,false,,France,,0,"About us
-
-Founded in 2019 and part of Y Combinator's 2020 cohort, Photoroom is the leading visual solution for e-commerce.
-
-We've raised Series B funding and reached 300+ million users worldwide, processing over 5 billion images annually and serving both small businesses and major enterprises like Amazon, DoorDash, and Decathlon through our mobile app, web platform, and API.
-
-We're a team of 100+ passionate builders giving e-commerce businesses superpowers to create visuals that help them grow, making the hardest parts of selling online disappear. We focus on craft, innovation, and collaboration to create exceptional impact for e-commerce businesses worldwide.
-
-We're looking for a Senior Product Manager to own the self-serve product experience for our SMB customers: small to medium brands selling on Shopify and beyond. The proposition for this segment is unbuilt, the squad is yours to shape, and you'll own the slice of ARR that comes with it. Working closely with engineers, designers, and AI researchers, you'll decide what gets built, why, and how it ships
-
-Location: Paris, hybrid 3 days in the office. We offer relocation support
-
-About the role
-
-•
-Own a real slice of the self-serve product. From idea to shipped feature, you will build and execute the roadmap that solves problems for our users.
-
-•
-Define the problem before the solution. Sharpen the user problem, then partner with design and engineering to ship work that feels effortless.
-
-•
-Turn AI capabilities into products people want. Work hand-in-hand with our researchers and engineers to convert new model capabilities into shipped features that move usage and revenue.
-
-•
-Stay close to the user. Talk to e-commerce sellers every week, and feed what you hear directly into roadmap decisions.
-
-•
-Use data to decide, not to justify. Pull and interpret data yourself, form hypotheses, measure what shipped, and call what's next. You won’t need to wait around for someone else to run the query.
-
-About You
-
-•
-You've shipped products you can defend in detail. Five+ years as a PM, with multiple launches where you can name the user problem, what you owned personally vs. the team, and the measured outcome.
-
-•
-You've built B2B SaaS for self-serve customers. You know the mechanics of self-serve growth, retention, and pricing, not just enterprise sales cycles.
-
-•
-AI has reshaped how you work. You use Claude or equivalent every day, for prototyping, testing with users, or automating the parts of the job that used to fill your calendar. The value you bring sits in strategy and direction, not in writing tickets.
-
-•
-You have demonstrable product taste. You can show specific work where the details matter and explain the calls you made, including the ones you'd make differently now.
-
-•
-You create clarity from ambiguity. Given a fuzzy problem, you take action rather than waiting for direction: you structure it, decide what matters, and move.
-
-•
-You're data-fluent. You pull, interpret, and challenge data yourself, and use it to form a point of view rather than confirm one.
-
-•
-You thrive in small teams with high autonomy. You can ship without being managed, and can operate in a fully remote, async-first environment that offers no scaffolding around you.
-
-Nice to have: experience building creative tools or any product where craft and visual quality matter; an understanding of photography or videography; entrepreneurial experience (you've started, built, or run something).
-
-Diversity, Equity, Inclusion, and Belonging
-
-We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
-
-That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
-
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",4094,https://jobs.ashbyhq.com/photoroom/a7dbe175-07fc-43c7-8061-4e7e9bfc1d2a,,,,,,,not_checked,,2026-10-31,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
-f3934b79-3cde-450d-b8bb-548aa7bfd43f,"Senior Product Manager, SMB e-commerce Growth",Photoroom,photoroom,Full time,Posted 5 Days Ago,,,Paris,1,Paris,false,,France,,0,"About us
-
-Founded in 2019 and part of Y Combinator's 2020 cohort, Photoroom is the leading visual solution for e-commerce.
-
-We've raised Series B funding and reached 300+ million users worldwide, processing over 5 billion images annually and serving both small businesses and major enterprises like Amazon, DoorDash, and Decathlon through our mobile app, web platform, and API.
-
-We're a team of 100+ passionate builders giving e-commerce businesses superpowers to create visuals that help them grow, making the hardest parts of selling online disappear. We focus on craft, innovation, and collaboration to create exceptional impact for e-commerce businesses worldwide.
-
-We're looking for a Senior Product Manager, SMB E-commerce Growth to own activation, monetization, and retention for our SMB e-commerce segment across the Photoroom mobile and web apps. This is a growth role: you'll own the levers that turn sign-ups into retained subscribers, and the growth-led features that move them. From paywalls to pricing experiments and onboarding and discovery flows, you'll partner closely with User Acquisition on the handoff from paid to product, and with the core SMB product team on what gets built next.
-
-Location: Paris, we offer relocation support (Hybrid
-
-About the role
-
-•
-Own a real slice of the growth funnel. Activation, paywall, pricing, or retention: you'll lead a squad and own a specific number end-to-end, deciding what gets tested, what gets built, and what gets killed.
-
-•
-Move the metric, not just the backlog. Run a high-velocity experimentation program across web and mobile funnels. Ship A/B tests weekly, and bigger feature bets when the data calls for them.
-
-•
-Find the insight, then build the feature. The best growth work is spotting why users drop off and shipping the change that fixes it. You'll do both.
-
-•
-Work across web and mobile. Mobile and web funnels behave differently (App Store vs. card-on-file, push vs. email). You'll own both, and partner closely with the User Acquisition team on the handoff from paid to product.
-
-•
-Use data to decide, not to justify. Pull and interpret data yourself, form hypotheses, measure what shipped, and call what's next. You won't need to wait around for someone else to run the query.
-
-About You
-
-•
-You've moved real numbers on a subscription product. Five to eight years as a PM, with concrete activation, monetization, or retention wins you can name with the KPI, the change, and the percentage impact, owned by you, not by a team you sat on.
-
-•
-You've worked on something with recurring revenue. Whether B2B SaaS, B2C subscription, or B2B2C, as long as your work was tied directly to revenue your experience will give you a leg up. Pure marketplace or pure free-product backgrounds will struggle here.
-
-•
-You know how SMB sellers buy. You understand how SMB e-commerce sellers discover, evaluate, and adopt utility SaaS, the kind of motion behind Shopify, Canva, Klaviyo, Stripe, Klarna, Gorgias, Recharge, Loop, Wix, or Squarespace.
-
-•
-You think in funnels. You understand activation curves, paywall psychology, trial design, and the difference between credit-based, feature-gated, and seat-based pricing, and you have opinions on which works where.
-
-•
-You build with AI. You use Claude or equivalent to automate recurring tasks, and can explain how you set it up to help you ship faster.
-
-•
-You're data-fluent. Comfortable with SQL and an analytics platform like Amplitude or Mixpanel; you build and interpret your own funnel without waiting for a data scientist, and you've shipped a high volume of A/B tests personally in the last 12 months.
-
-•
-You thrive in small teams with high autonomy. You can ship without being managed, and can operate in a fully remote, async-first environment that offers no scaffolding around you.
-
-Nice to have: experience on both web and mobile funnels; familiarity with the Shopify ecosystem (app store, connect flows, merchant personas) or a comparable e-commerce platform; entrepreneurial experience (you've started, built, or run something).
-
-If you think you have what it takes but don't meet every single point above, please still apply. We'd love to chat and see if you could be a great fit.
-
-Diversity, Equity, Inclusion, and Belonging
-
-We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
-
-That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
-
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",4838,https://jobs.ashbyhq.com/photoroom/f3934b79-3cde-450d-b8bb-548aa7bfd43f,,,,,,,not_checked,,2026-10-31,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
 866bdfdb-a1d8-4d68-b9d1-66219f5f2d59,Product ML Engineer,Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
 
 Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
@@ -474,7 +125,7 @@ We're committed to enabling everyone to feel included and valued at work. We bel
 
 That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
 
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",6057,https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59,,,,,,,not_checked,,2026-11-15,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",6057,https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59,,,,,,,not_checked,,2026-11-15,,2026-12-29,,,,true,0,,,,,,,,,,,,,,
 7bd6681c-d26a-4f8d-837c-2b3d66b04333,Open Application,Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
 
 Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
@@ -512,7 +163,7 @@ We're committed to enabling everyone to feel included and valued at work. We bel
 
 That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
 
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",2335,https://jobs.ashbyhq.com/photoroom/7bd6681c-d26a-4f8d-837c-2b3d66b04333,,,,,,,not_checked,,2026-12-03,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",2335,https://jobs.ashbyhq.com/photoroom/7bd6681c-d26a-4f8d-837c-2b3d66b04333,,,,,,,not_checked,,2026-12-03,,2026-12-29,,,,true,0,,,,,,,,,,,,,,
 a7046db2-b629-4fbf-a1fd-7f72777e4c08,Senior People Partner,Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
 
 Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
@@ -707,4 +358,349 @@ We're committed to enabling everyone to feel included and valued at work. We bel
 
 That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
 
-All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",6443,https://jobs.ashbyhq.com/photoroom/a7046db2-b629-4fbf-a1fd-7f72777e4c08,,,,,,,not_checked,,2026-12-04,,2026-12-28,,,,true,0,,,,,,,,,,,,,,
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",6443,https://jobs.ashbyhq.com/photoroom/a7046db2-b629-4fbf-a1fd-7f72777e4c08,,,,,,,not_checked,,2026-12-04,,2026-12-29,,,,true,0,,,,,,,,,,,,,,
+0b858315-5ed3-4200-a398-f3638d1c4a04,Senior Backend Engineer - (Django),Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
+
+Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
+
+Backed by Series B funding, we’ve reached 300M+ downloads and now process around 7 billion images a year for businesses of every size, from solo sellers to global brands and marketplaces like Amazon, Decathlon, and Depop. We serve them through our mobile app, web platform, and API, with tailored solutions for enterprise catalogs.
+
+We’re an international team of 130+, with offices in Paris and New York. We take ownership of what we build, move quickly to learn what works, and speak candidly, united by our ambition to create exceptional impact for e-commerce businesses worldwide.
+
+Role Summary
+
+We're looking for a Senior backend engineer to own the pricing system for all apps at Photoroom. You'll help deliver Product Growth initiatives and pricing architecture while collaborating closely with other engineers (both frontend and backend) and product owners.
+
+Compensation: 95k to 105k + Stock-Options/BSPCE
+
+Location: Paris (hybrid)
+
+About the Role
+
+•
+You will own your work from A to Z: it goes from working on the architecture & coding features to monitoring releases' performance (we use Datadog for monitoring).
+
+•
+You will own the delivery and the architecture of the pricing system used by all our products (iOS, Android, Web, API) and millions of users.
+
+•
+You will get fast feedback from our users and will iterate quickly (we update the backend multiple times a week). You will follow the usage of the product and make decisions based on that.
+
+•
+Collaborate with cross-functional teams (e.g., product, front-end) to actively help design and deliver seamless user experiences.
+
+•
+You will optimise existing endpoints, driving down latency and ensuring we can continue to scale to ever greater usages
+
+About You
+
+•
+You have 5+ years of experience in backend development with Django and Django Rest Framework
+
+•
+You have experience working with a relational database at scale, designing schemas, optimising Django queries, and running migrations with minimal downtime
+
+•
+You have experience with scaling SaaS and subscription management (Stripe, RevenueCat)
+
+•
+You have a hands-on experience with a PostgreSQL/MySQL database larger than 100 GB
+
+•
+You have experience designing endpoints in direct collaboration with frontend engineers, delivering both Open API and developer manuals/supporting documentation
+
+•
+You are always the most pragmatic person in the room. You favour speed of iteration over perfect, always leverage frameworks and libraries to avoid reinventing the wheel
+
+•
+You have a strong sense of ownership. You take initiative and you are at ease to make product & technical decisions.
+
+•
+You are fluent in English (French is not required!).
+
+If you think you have what it takes but don't meet every single point above, please still apply. We'd love to chat and see if you could be a great fit.
+
+Benefits
+
+•
+Office in Paris (Hybrid, from the 9th)
+
+•
+Regular team gatherings including in-person onboarding, yearly company offsite, and team retreats
+
+•
+Competitive equity package with stock options/BSPCE
+
+•
+€1,000 annual L&D budget
+
+•
+Private health insurance
+
+•
+Access to personalised mental health support via MokaCare
+
+•
+Sports and cultural activities reimbursement
+
+•
+Relocation support (up to €10k) for roles based in France
+
+Hiring Process
+
+•
+Screening call with Talent Manager (30min)
+
+•
+Technical interview with Hiring Manager (45min)
+
+•
+Take-home assignment (duration varies by role) and live review with the team (45min)
+
+•
+Culture fit interviews and meet the team (~3h in total)
+
+•
+Reference check and offer
+
+Diversity, Equity, Inclusion, and Belonging
+
+We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
+
+That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
+
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",4364,https://jobs.ashbyhq.com/photoroom/0b858315-5ed3-4200-a398-f3638d1c4a04,,,,,,,not_checked,,2026-12-28,,2026-12-29,,,,true,0,,,,,,,,,,,,,,
+73bf92ec-317c-4fb1-b964-1465958d9fc6,"Staff Product Manager, Agentic Experience",Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
+
+Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
+
+Backed by Series B funding, we’ve reached 300M+ downloads and now process around 7 billion images a year for businesses of every size, from solo sellers to global brands and marketplaces like Amazon, Decathlon, and Depop. We serve them through our mobile app, web platform, and API, with tailored solutions for enterprise catalogs.
+
+We’re an international team of 130+, with offices in Paris and New York. We take ownership of what we build, move quickly to learn what works, and speak candidly, united by our ambition to create exceptional impact for e-commerce businesses worldwide.
+
+Role Summary
+
+You’ll own Photoroom’s agent on web, iOS and Android. A seller tells it what they need, like listing photos for 30 new products, and it makes the images, checks them and gets them ready to publish. You’ll also own our MCP, so people can do the same from other agents like Claude.
+
+You’ll work with engineers, designers and ML researchers, and with the other product teams who build on the agent. You decide what we build and why, and you see it through to launch.
+
+Compensation: €120,000 – €150,000 + Stock-Options/BSPCE
+
+Location: Hybrid, 3 days/week in our Paris office. This role is open only to candidates based in, or willing to relocate to, Paris.
+
+About the Role
+
+•
+You’ll build agents that can work through a whole catalog unattended, check their own output and retry when something fails. You’ll also decide which tools our MCP exposes and how other product teams plug into it.
+
+•
+You’ll decide when the agent should ask a question, when it should get on with the job, and when a slider or button works better than chat. We’ll know it’s working when sellers come back every week and give it more to do.
+
+•
+You’ll talk to sellers every week. What you hear should shape what you build with engineering, design and research.
+
+•
+When a new model can do something useful, you’ll turn it into a skill the agent can use. Other teams should be able to reuse it, and you’ll check whether it moves usage and revenue.
+
+•
+You’ll track how many jobs the agent finishes, how often sellers come back and what each job costs us. You should be comfortable pulling those numbers and reading eval results yourself, then deciding what to do next.
+
+About You
+
+•
+You’ve shipped an agent or another model-backed product to real users. You know how to work with evals, guardrails and non-deterministic output, what a call costs, and what breaks when a multi-step flow runs unattended a million times.
+
+•
+You have 10+ years as a PM, or equivalent experience as a founder or builder. You’ve launched several products that people kept using and that made a difference to the business.
+
+•
+You use Claude or something like it every day. You prototype with it, put those prototypes in front of users, and hand it the admin that used to fill your calendar so you can spend more time on strategy.
+
+•
+You care about the details and can show us work that proves it. You can talk us through the calls you made, including the ones you’d make differently now.
+
+•
+You can take a vague problem, work out what matters and get started without waiting for a brief.
+
+Nice to have: experience building APIs, SDKs, MCP servers or other platform products; experience in e-commerce or creative tools.
+
+If you think you have what it takes but don't meet every single point above, please still apply. We'd love to chat and see if you could be a great fit.
+
+Benefits & Perks
+
+•
+Competitive compensation package: competitive base salary + BSPCE, giving you ownership in our growing company
+
+•
+25 days paid leave + RTT days (around 10, set each year), plus French public holidays
+
+•
+Private health insurance with Alan Premium
+
+•
+Mental health support: allowance for sessions with therapists or coaches
+
+•
+€1,000 annual learning & development budget, including French and English classes
+
+•
+Sports & cultural activities: 70% reimbursed, up to €350/year
+
+•
+Family: enhanced parental leaves and backup childcare seats via Babilou
+
+•
+Commute: 50% of your Navigo pass, or the €41/month sustainable mobility package
+
+•
+Catered team lunch at the Paris office a few times a week
+
+•
+Regular team gatherings, including in-person onboarding in Paris (1–2 weeks), company offsite and team retreat, quarterly in-person meetings, and social events like hackathons
+
+•
+Relocation support to Paris, including visa and apartment-finding help via SmartRelocation for eligible roles
+
+Hiring Process
+
+•
+Screening call with Talent Manager (30min)
+
+•
+Technical interview with Hiring Manager (60min)
+
+•
+Take-home assignment (duration varies by role) and live review with the team (60min)
+
+•
+Culture fit interviews and meet the team (around 3h in total)
+
+•
+Reference check and offer
+
+Support: We value diversity and aim to create an inclusive experience for all applicants. Please let us know if there’s anything we can do to make the process more accessible for you.
+
+Diversity, Equity, Inclusion, and Belonging
+
+We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
+
+That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
+
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",5716,https://jobs.ashbyhq.com/photoroom/73bf92ec-317c-4fb1-b964-1465958d9fc6,,,,,,,not_checked,,2026-12-28,,2026-12-29,,,,true,0,,,,,,,,,,,,,,
+8ed0f597-bbc4-49ed-be93-8793e36b132c,"Senior Product Manager, Self-Serve API",Photoroom,photoroom,Full time,Posted Today,,,Paris,1,Paris,false,,France,,0,"About us
+
+Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight.
+
+Backed by Series B funding, we’ve reached 300M+ downloads and now process around 7 billion images a year for businesses of every size, from solo sellers to global brands and marketplaces like Amazon, Decathlon, and Depop. We serve them through our mobile app, web platform, and API, with tailored solutions for enterprise catalogs.
+
+We’re an international team of 130+, with offices in Paris and New York. We take ownership of what we build, move quickly to learn what works, and speak candidly, united by our ambition to create exceptional impact for e-commerce businesses worldwide.
+
+Role Summary
+
+Developers and businesses use our API to build Photoroom into their own products. You’ll own the self-serve side of it, from the moment someone finds the API to the day they’re running it in production, and your job is to grow it.
+
+You’ll work with API engineers, design and marketing, and with the team who look after our enterprise customers.
+
+Compensation: €90,000 – €120,000 + Stock-Options/BSPCE
+
+Location: Hybrid, 3 days/week in our Paris office. This role is open only to candidates based in, or willing to relocate to, Paris.
+
+About the Role
+
+•
+You’ll be responsible for self-serve API revenue. You’ll set the strategy and roadmap, along with our targets for growth, activation and retention.
+
+•
+You’ll find out who our API customers are and what they’re building by talking to them. Then you’ll decide which use cases and segments we focus on.
+
+•
+You’ll make it quicker to sign up, make a first successful call and move to production. That includes the docs, which need to work for developers and for the AI agents writing code for them.
+
+•
+You’ll improve pricing and billing. Customers should be able to see what they’ve used and what it costs, and upgrade without talking to sales.
+
+•
+You’ll agree with the teams who own our MCP and enterprise API what we should share, so we only build each capability once.
+
+About You
+
+•
+You’ve owned an API, SDK or developer product. You can tell us what you shipped, who used it and what changed as a result.
+
+•
+You have 5+ years of product management experience, including time on a self-serve product with usage-based or subscription revenue.
+
+•
+You’re technical enough to read the API docs, make the calls yourself and notice where a developer would get stuck.
+
+•
+You do your own analysis of usage, activation and revenue, and use it to decide what to work on next.
+
+•
+You build with AI every day, and you have a view on how AI agents are changing the way people find and use APIs.
+
+Nice to have: experience with image, media or AI APIs; experience with e-commerce platforms or integrations.
+
+If you think you have what it takes but don't meet every single point above, please still apply. We'd love to chat and see if you could be a great fit.
+
+Benefits & Perks
+
+•
+Competitive compensation package: competitive base salary + BSPCE, giving you ownership in our growing company
+
+•
+25 days paid leave + RTT days (around 10, set each year), plus French public holidays
+
+•
+Private health insurance with Alan Premium
+
+•
+Mental health support: allowance for sessions with therapists or coaches
+
+•
+€1,000 annual learning & development budget, including French and English classes
+
+•
+Sports & cultural activities: 70% reimbursed, up to €350/year
+
+•
+Family: enhanced parental leaves and backup childcare seats via Babilou
+
+•
+Commute: 50% of your Navigo pass, or the €41/month sustainable mobility package
+
+•
+Catered team lunch at the Paris office a few times a week
+
+•
+Regular team gatherings, including in-person onboarding in Paris (1–2 weeks), company offsite and team retreat, quarterly in-person meetings, and social events like hackathons
+
+•
+Relocation support to Paris, including visa and apartment-finding help via SmartRelocation for eligible roles
+
+Hiring Process
+
+•
+Screening call with Talent Manager (30min)
+
+•
+Technical interview with Hiring Manager (60min)
+
+•
+Take-home assignment (duration varies by role) and live review with the team (60min)
+
+•
+Culture fit interviews and meet the team (around 3h in total)
+
+•
+Reference check and offer
+
+Support: We value diversity and aim to create an inclusive experience for all applicants. Please let us know if there’s anything we can do to make the process more accessible for you.
+
+Diversity, Equity, Inclusion, and Belonging
+
+We're committed to enabling everyone to feel included and valued at work. We believe our company and culture are strongest when composed of diverse experiences and backgrounds.
+
+That's also why we have flexible working hours, trust people to work in a hybrid environment, and extended parental leave.
+
+All qualified applicants receive consideration for employment without regard to age, color, family, gender identity, marital status, national origin, physical or mental disability, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws.",5096,https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c,,,,,,,not_checked,,2026-12-28,,2026-12-29,,,,true,0,,,,,,,,,,,,,,

@@ -1,18 +1,18 @@
 {
  "label": "airwallex_us_fulltime",
- "rows": 137,
- "kept": 137,
+ "rows": 135,
+ "kept": 135,
  "new": 0,
- "ghosts_dropped": 0,
+ "ghosts_dropped": 2,
  "ghosts_in_state": 0,
  "pending": 0,
  "terminal_err": 0,
- "gate_dropped": 367,
+ "gate_dropped": 360,
  "gate_dropped_survivors": 0,
- "gate_dropped_new": 367,
+ "gate_dropped_new": 360,
  "feed_excluded_state": 0,
- "state_rows": 504,
+ "state_rows": 495,
  "banded": 2,
  "lca_pools": 16,
- "snapshot": "2026-12-28"
+ "snapshot": "2026-12-29"
 }

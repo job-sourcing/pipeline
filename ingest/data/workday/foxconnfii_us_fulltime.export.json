@@ -1,8 +1,8 @@
 {
  "label": "foxconnfii_us_fulltime",
- "rows": 187,
+ "rows": 188,
  "kept": 187,
- "new": 0,
+ "new": 1,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 0,
- "state_rows": 187,
+ "state_rows": 188,
  "banded": 9,
  "lca_pools": 25,
- "snapshot": "2026-12-28"
+ "snapshot": "2026-12-29"
 }
