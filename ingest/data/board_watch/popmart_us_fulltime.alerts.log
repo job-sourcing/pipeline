@@ -1033,3 +1033,12 @@ NEW Sales Associate | Manila | 2026-12-28 | https://popmart.wd102.myworkdayjobs.
 GONE Growth Manager (E-Commerce), Europe (first seen 2026-09-30)
 (2026-12-28T17:20:45)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-29T04:02:11)
+
+Pop Mart board-watch 2026-12-29: +1 new, -2 gone (163 active [popmart_us_fulltime])
+NEW Retail Area Manager - Southern California | Remote- California | 2026-12-28 — 178 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Remote--California/Retail-Area-Manager---Southern-California_JR102523
+GONE Retail Store Manager - Natick Mall (first seen 2026-12-23)
+GONE Retail Store Manager - Bridgewater Commons (first seen 2026-12-03)
+(2026-12-29T04:02:11)
+
