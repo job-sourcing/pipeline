@@ -1763,3 +1763,11 @@ REPOSTED (1)
 REPOSTED Senior Manager, Operations Strategy (Customer Experience) (label reset 21d→0d)
 (2026-12-30T14:45:53)
 
+board-watch airwallex_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Airwallex&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T17:57:53)
+
+Airwallex board-watch 2026-12-30: +1 new, -1 gone (496 active [airwallex_us_fulltime])
+NEW Senior Manager, Economic Research & Insights | US - San Francisco; {'location': 'US - New York', 'address': {'postalAddress': {'postalCode': '10003', 'addressRegion': 'New York', 'addressCountry': 'United States', 'addressLocality': 'New York'}}} | Posted Today | https://jobs.ashbyhq.com/airwallex/efef9714-4f6f-494c-afd5-ccbc701d964e
+GONE Head of Sales, SME & Growth, Brazil (first seen 2026-10-07)
+(2026-12-30T17:57:53)
+
