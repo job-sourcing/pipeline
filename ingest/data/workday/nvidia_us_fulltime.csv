@@ -110046,3 +110046,645 @@ This posting is for an existing vacancy.
 NVIDIA uses AI tools in its recruiting processes.
 
 NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4054,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Director--NVentures_JR2032527,,,,,,,not_checked,,2026-12-29,,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2030093,"Software R&D Engineer, Logic Synthesis",NVIDIA,2100 NVIDIA USA,Full time,Posted Yesterday,2026-12-29,1,"US, CA, Santa Clara",2,"US, CA, Santa Clara; US, TX, Austin",false,CA;TX,United States,,0,"NVIDIA develops internal EDA technology to help engineers build better hardware. Our team combines specialized algorithms, high-performance software, parallel computing and AI to solve challenging chip-design problems. We are seeking a Software R&D Engineer to develop fast, scalable logic synthesis and optimization technology. Working with experienced EDA developers and chip-design engineers, you will take ideas through implementation, evaluation and deployment on advanced NVIDIA designs. We welcome engineers early in their careers who have strong foundations and substantial hands-on accomplishments in synthesis, EDA algorithms or related research.
+
+What you’ll be doing:
+
+• Develop C++ algorithms for RTL analysis, logic transformations, optimization and technology mapping.
+
+• Investigate efficient techniques for graph traversal, logic rewriting, clustering and arithmetic/datapath optimization.
+
+• Improve synthesis runtime, memory efficiency and capacity while evaluating tradeoffs in power, performance and area.
+
+• Develop incremental techniques that quickly assess and implement the effects of RTL or netlist changes.
+
+• Develop physically aware synthesis techniques using early placement, timing, routability and congestion estimates to guide optimization decisions and improve downstream PPA.
+
+• Build tests and experiments to validate functional equivalence, software performance and optimization results.
+
+• Work with RTL, methodology and physical-design engineers to understand problems, debug results and deploy improvements.
+
+• Explore parallel algorithms, GPU acceleration and AI/ML techniques where they provide a measurable benefit.
+
+What we need to see:
+
+• BS, MS or PhD in Electrical Engineering, Computer Engineering, Computer Science, or equivalent experience.
+
+• 10+ years in VLSI algorithms development using C++
+
+• Strong algorithms and data-structures knowledge, including reasoning about correctness, computational complexity and practical tradeoffs.
+
+• Hands-on C++ development experience, with the ability to implement, test, debug and improve substantial software.
+
+• Sound digital-design fundamentals, including Verilog/SystemVerilog semantics, combinational and sequential logic, and the synthesis flow.
+
+• Development or substantial research experience in logic synthesis, digital optimization, or a closely related EDA area.
+
+• Understanding of timing, clocking and how synthesis decisions affect physical implementation.
+
+• Ability to investigate unfamiliar problems, explain technical reasoning and collaborate effectively.
+
+• Experience using AI-assisted development tools while independently understanding and validating the resulting software.
+
+Ways to stand out from the crowd:
+
+• Experience developing synthesis or optimization algorithms within commercial EDA synthesis tools or substantial contributions to synthesis research or tools such as ABC or Yosys.
+
+• Depth in Boolean optimization, graph transformations, technology mapping, arithmetic/datapath optimization, timing-driven synthesis, RTL elaboration, intermediate representations, logic minimization, SAT-based methods or equivalence checking.
+
+• Understanding of how synthesis interacts with DFT, clock gating, power intent and physical-design constraints.
+
+• Experience with early physical-design and place-and-route flows, including physically aware cost models for timing, routability and congestion.
+
+Join us to develop synthesis technology that helps engineers explore designs faster and create the next generation of NVIDIA hardware.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+172,500 USD – 325,000 USD for Level 4; and 217,500 USD – 416,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 2, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4476,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-R-D-Engineer--Logic-Synthesis_JR2030093-1,,,,,,,not_checked,,2026-12-04,,2026-12-30,,1,startDate,true,1,,2027-01-02,3,,,2026-12-29,,,553,173229,201467,226158,subset+state,Software Engineer
+JR2030111,"Software R&D Engineer, Static Timing Analysis",NVIDIA,2100 NVIDIA USA,Full time,Posted Yesterday,2026-12-29,1,"US, CA, Santa Clara",2,"US, CA, Santa Clara; US, TX, Austin",false,CA;TX,United States,,0,"NVIDIA develops internal EDA technology that helps engineers explore new design possibilities and build better hardware. Our team combines algorithms, high-performance software and parallel computing to solve challenging problems across the chip-design lifecycle. We are seeking a Software R&D Engineer to develop accurate, scalable static timing analysis technology. You will build algorithms and software that help engineers understand design performance, evaluate changes quickly and guide optimization decisions. Working with experienced EDA developers and chip-design engineers, you will take problems from technical investigation through implementation, validation and deployment.
+
+What you’ll be doing:
+
+• Develop C++ algorithms and data structures for timing-graph construction, analysis and reporting.
+
+• Implement and improve capabilities such as delay calculation, timing propagation, clock analysis and constraint handling.
+
+• Develop incremental analysis techniques that efficiently update results after design changes.
+
+• Improve runtime, memory efficiency and capacity through profiling, algorithm improvements and parallel execution.
+
+• Build tests and correlation frameworks to evaluate correctness, numerical accuracy, analysis coverage and performance against trusted references.
+
+• Investigate discrepancies on real designs, identify their causes and develop robust solutions.
+
+• Integrate timing-analysis capabilities with synthesis and physical-design optimization tools.
+
+• Work with design and methodology teams to understand requirements and bring successful capabilities into practical use.
+
+What we need to see:
+
+• BS, MS or PhD in Electrical Engineering, Computer Engineering, Computer Science, or equivalent experience.
+
+• 6+ years in VLSI algorithms development using C++
+
+• Strong C++ programming skills and hands-on experience implementing, testing and debugging substantial software.
+
+• Solid algorithms and data-structures knowledge, including graph algorithms, complexity analysis and performance tradeoffs.
+
+• Sound static timing analysis fundamentals, including setup and hold checks, clock relationships, timing constraints, and arrival and required times.
+
+• Understanding of cell-delay models, interconnect effects and their role in timing analysis.
+
+• Development or substantial research experience in timing analysis, timing-driven optimization, or a closely related EDA area.
+
+Ways to stand out from the crowd:
+
+• Experience developing static timing analysis algorithms or engine components in commercial or open-source timing systems.
+
+• Depth in incremental timing, graph-based or path-based analysis, clock analysis, or common-path pessimism removal.
+
+• Experience with multi-mode/multi-corner analysis, variation models, signal integrity, advanced delay modeling, liberty libraries, SDC constraints and extracted parasitic data.
+
+• Demonstrated improvements in timing accuracy, runtime, memory use or design capacity and experience with multithreading, distributed algorithms, GPU acceleration or CUDA.
+
+• Strong correlation and regression experience, including reducing complex discrepancies to understandable testcases.
+
+Our team works from problem discovery through software development and deployment. Join us to develop timing technology that helps engineers make better decisions and create the next generation of NVIDIA hardware.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+172,500 USD – 325,000 USD for Level 4; and 217,500 USD – 416,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 2, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4309,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-R-D-Engineer--Static-Timing-Analysis_JR2030111,,,,,,,not_checked,,2026-12-03,,2026-12-30,,1,startDate,true,0,,2027-01-02,3,,,2026-12-29,,,553,173229,201467,226158,subset+state,Software Engineer
+JR2030112,"Software R&D Engineer, Timing and Physical Optimization",NVIDIA,2100 NVIDIA USA,Full time,Posted Yesterday,2026-12-29,1,"US, CA, Santa Clara",2,"US, CA, Santa Clara; US, TX, Austin",false,CA;TX,United States,,0,"NVIDIA develops internal EDA technology to help engineers build better hardware. Our team combines specialized algorithms, high-performance software, parallel computing and AI to solve challenging chip-design problems. We are seeking a Software R&D Engineer to develop algorithms for gate-level timing and physical optimization. Working with experienced EDA developers and chip-design engineers, you will build tools that improve performance, power and implementation quality on advanced NVIDIA designs.
+
+What you’ll be doing:
+
+• Develop C++ algorithms for gate sizing, buffering, useful clock skew and power optimization.
+
+• Develop and integrate physical optimization capabilities such as cell legalization, incremental placement and ECO routing.
+
+• Combine timing, electrical and physical information to identify optimization opportunities and select effective design changes.
+
+• Investigate interactions among logic, clocks, placement, routing, parasitics and power integrity to improve optimization decisions.
+
+• Integrate incremental timing analysis and parasitic estimation or extraction into efficient optimization loops.
+
+• Improve runtime, memory efficiency and design capacity through algorithm development, profiling and parallel execution.
+
+• Build tests and experiments to validate design correctness, physical feasibility and PPA improvements across representative designs.
+
+• Work directly with design and methodology teams to diagnose difficult closure problems, evaluate solutions and deploy improvements.
+
+• Explore GPU acceleration and AI/ML techniques where they improve optimization quality or engineering efficiency.
+
+What we need to see:
+
+• BS, MS or PhD in Electrical Engineering, Computer Engineering, Computer Science, or equivalent experience.
+
+• 10+ years in VLSI algorithms development using C++
+
+• Strong C++ programming skills and hands-on experience implementing, testing and debugging substantial software.
+
+• Solid algorithms and data-structures knowledge, including graph algorithms, optimization techniques and computational complexity.
+
+• Sound understanding of digital design and timing optimization, including cell libraries, interconnect delay, timing constraints and clocking.
+
+• Development or substantial research experience in EDA optimization, physical design, timing analysis, or a closely related area.
+
+• Understanding of how timing and power objectives interact with placement, routing, congestion and electrical constraints.
+
+• Ability to investigate unfamiliar problems, explain technical reasoning and collaborate effectively.
+
+• Experience using AI-assisted development tools while independently understanding and validating the resulting software.
+
+Ways to stand out from the crowd:
+
+• Experience developing optimization algorithms in commercial or internal synthesis, place-and-route, timing-closure or ECO tools.
+
+• Depth in gate sizing, buffer insertion, useful skew, cell legalization, incremental placement or routing.
+
+• Knowledge of cell and interconnect modeling, including CCS models, moment-matching techniques and incremental parasitic extraction.
+
+• Experience with power optimization, IR-drop modeling, signal integrity or advanced-node implementation challenges.
+
+• Experience with multithreading, distributed computing, efficient memory use, GPU acceleration or CUDA.
+
+Join us to develop optimization technology that helps engineers solve difficult design problems and create the next generation of NVIDIA hardware.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+172,500 USD – 325,000 USD for Level 4; and 217,500 USD – 416,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 2, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4411,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-R-D-Engineer--Timing-and-Physical-Optimization_JR2030112,,,,,,,not_checked,,2026-12-04,,2026-12-30,,1,startDate,true,0,,2027-01-02,3,,,2026-12-29,,,553,173229,201467,226158,subset+state,Software Engineer
+JR2030470,"Senior HPC Architect, Storage Management at Scale",NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Santa Clara",6,"US, CA, Santa Clara; US, NY, Remote; US, OR, Remote; US, WA, Remote; US, CA, Remote; US, MA, Remote",true,CA;NY;OR;WA;MA,United States,,0,"NVIDIA is looking for a hands-on storage architect to build and run the parallel file systems behind our newest GPU clusters. You will own Lustre services from design through retirement, resolve difficult I/O problems, and build automation that keeps storage reliable as clusters and workloads grow.
+
+What you’ll be doing:
+
+• Evaluate, design, deploy and expand Lustre and other parallel file systems across GPU clusters, balancing metadata performance, bandwidth, capacity, availability and cost.
+
+• Own upgrades, failover testing, recovery and data migrations, with validated procedures that protect data and limit disruption to users.
+
+• Trace I/O bottlenecks across applications, Linux clients, LNet/RDMA, storage servers and media; drive fixes with vendors and upstream developers.
+
+• Build repeatable IOR, mdtest and fio tests, then validate improvements against AI data loading, checkpointing and HPC workloads.
+
+• Automate stateless provisioning, node images, configuration and change validation with Python, Bash, Ansible and CI; manage health checks, quotas, capacity and data lifecycle policies.
+
+• Work with researchers and cluster teams on storage choices and I/O patterns; document designs, incident findings and operating procedures.
+
+What we need to see:
+
+• 8+ years building and operating Linux HPC infrastructure, including direct ownership of production parallel file systems across multiple clusters or thousands of clients.
+
+• Deep Lustre administration: metadata and object storage services, striping, LNet, client/server compatibility, failover and recovery.
+
+• Hands-on experience with another parallel or distributed file system, such as IBM Spectrum Scale/GPFS, Weka, VAST or Ceph.
+
+• Evidence of isolating performance limits through controlled tests of client concurrency, metadata operations, networking and storage hardware.
+
+• Strong Linux, Python/Bash and infrastructure automation skills, with working knowledge of InfiniBand, Ethernet and Slurm-based environments.
+
+• BS, MS or PhD in Engineering, Mathematics, Physics or Computer Science, or equivalent experience.
+
+Ways to stand out from the crowd:
+
+• Experience with Lustre on ZFS, NVMe storage, GPUDirect Storage or tuning AI checkpoint and small-file workloads.
+
+• Data migration, tiering or archival experience using Lustre HSM, Robinhood or comparable tools.
+
+• Contributions to storage or cluster administration tools, upstream fixes, or technical talks that share lessons from production.
+
+NVIDIA is considered one of the world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+187,500 USD – 364,000 USD for Level 4; and 232,500 USD – 442,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",3628,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-HPC-Architect--Storage-Management-at-Scale_JR2030470,,,,,,,not_checked,,2026-11-24,,2026-12-30,,2,startDate,true,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2031001,Senior Technical Program Manager,NVIDIA,2100 NVIDIA USA,Full time,Posted Today,2026-12-30,0,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,"NVIDIA is the industry leader in high performance computing, gaming and AI. Our GPUs and SOCs give outstanding performance and efficiency, revolutionizing myriad fields like cell research, robotics, crypto mining and so many more. We revolutionized the AI world by inventing CUDA. And we are just getting started.
+
+Silicon Codesign Group (SCG) is a wide-ranging, multi-functional team at NVIDIA. We sit at the crossroads of design, architecture, marketing and productization. Our involvement begins at the arch stage and extends to defining final products. We architect and deliver innovative solutions for various markets like Gaming, Datacenters, Servers, Automotive and Embedded. We are fast-paced, multifaceted, share a sense of humor and collaborate extensively to push the boundaries of what is possible. We do all of this with an eye on making ground-breaking impacts in the markets we serve. If this sounds like something you want to do, read on.
+
+What you’ll be doing:
+
+In this role, you will work closely with development managers, engineers, and multi-functional partners in system, software, operations, and marketing to lead key programs and process initiatives.
+
+• Development and management of project schedules and work, along with managing the associated tasks and dependencies to ensure we are on track for the program achievements
+
+• Participate in key scope reviews and handle scope changes efficiently
+
+• Represent the team in broader multi-functional project breakthrough alignment and go-to-market meetings
+
+• Identify project dependencies, risks and bring up to leadership in a timely manner
+
+• Provide status updates and communicate issues internally providing recommendations as a key part of the team to help with tough trade-offs
+
+• Apply findings and document standard methodologies from one program to another as a continuous process improvement
+
+• Influence and lead required quality and program process initiatives
+
+What we need to see:
+
+• BS (Masters preferred) in Applied Science or Engineering (or equivalent experience)
+
+• 10+ years of technical program management experience in SOC/processor development, bringup and productization
+
+• Technical knowledge of datacenter and/or consumer electronics design and key interfaces.
+
+• Able to understand the system integration challenges at the intersection of Silicon/System/Software
+
+• Understands and deals well with rapid development cycles and constant change; remains flexible and calm in the face of uncertainty
+
+• Self-motivated and proactive with demonstrated critical thinking capabilities
+
+• Exceptional communication and organizational skills
+
+NVIDIA is widely considered to be one of the world’s most desirable employers in the technology field. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!As one of the technology industry's most desirable employers, NVIDIA has been redefining accelerated computing and computer graphics and leading the Artificial Intelligence revolution. Its innovation is driven by its phenomenal technology and outstanding people.
+
+#LI-Hybrid
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+172,500 USD – 325,000 USD for Level 4; and 210,000 USD – 403,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 3, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4092,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Program-Manager_JR2031001,,,,,,,not_checked,,2026-12-13,,2026-12-30,,0,startDate,true,0,,2027-01-03,4,,,2026-12-30,,,23,192428,201323,223142,subset+state,Technical Program Manager
+JR2031874,Policy Marketing Manager,NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, DC, Washington",1,"US, DC, Washington",false,DC,United States,,0,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.
+
+NVIDIA is seeking a Policy Marketing Manager to support the execution of marketing programs that communicate the value of NVIDIA's accelerated computing platform to policymakers. This role is positioned at the crossroads of technology, public affairs, and marketing, helping translate NVIDIA's policy priorities into compelling content, campaigns, and experiences! Does this sound like an exciting challenge? If so, come show us what you've got!
+
+What you'll be doing:
+
+• Content Development: Create and manage owned content including policy briefs, blog posts, social media content, executive presentations, and one-pagers tailored.
+
+• Campaign Execution: Support the planning and execution of paid and organic marketing campaigns.
+
+• Event Support: Coordinate NVIDIA's participation at policy forums, government affairs events, and industry conferences, helping manage logistics, materials, and on-site presence.
+
+• Social Media: Manage day-to-day social media activations across LinkedIn and other platforms, building audience engagement within the policy and government affairs community.
+
+• Cross-Functional Collaboration: Work closely with Government Affairs, Communications, Legal, and broader Marketing teams to ensure consistent messaging across all channels.
+
+• Market Monitoring: Track policy developments, regulatory activity, and the geopolitical landscape to help inform timely and relevant marketing content.
+
+• Partner & Ecosystem Marketing: Support programs that highlight how NVIDIA's partner ecosystem, including OEMs, cloud providers, and system integrators, aligns with government and policy priorities.
+
+What we need to see:
+
+• 4+ years of experience in marketing, communications, or public affairs, ideally at the intersection of technology and government or policy.
+
+• Bachelor's degree or equivalent experience.
+
+• Strong writing and storytelling skills, with the ability to translate complex technical and policy topics for non-technical audiences.
+
+• Experience managing social media accounts and paid amplification campaigns in a professional or advocacy context.
+
+• Familiarity with the U.S. policy landscape and an understanding of how technology intersects with regulatory, legislative, and geopolitical issues.
+
+• Ability to manage multiple workstreams simultaneously in a fast-paced environment with shifting priorities.
+
+• Strong organizational skills and attention to detail, with experience coordinating events or cross-functional projects.
+
+Ways to stand out from the crowd:
+
+• Experience working in or with government, think tanks, trade associations, and advocacy organizations.
+
+• Understanding of AI policy and technology governance debates.
+
+• Experience with content management systems, marketing automation tools, or analytics platforms.
+
+Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 108,750 USD – 208,000 USD.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4601,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-DC-Washington/Policy-Marketing-Manager_JR2031874,,https://www.linkedin.com/jobs/view/4505837819,2026-12-29,76,76 applicants,1,matched,,2026-12-29,2026-12-30T14:54:48,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,false,,,,,,
+JR2031959,"Senior Event Manager, Third-Party Events",NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.
+
+We are seeking a Senior Event Manager to own NVIDIA’s presence at the third-party events that matter most to our business, from industry conferences and trade shows to partner-hosted flagship events, across the globe. You will set the strategy, shape the investment, and deliver an unforgettable NVIDIA experience from first planning call through post-event results.
+
+What you’ll be doing
+
+• Guide the strategy, investment, and end-to-end delivery of assigned third-party events worldwide, including industry conferences, trade shows, and flagship events hosted by partners and ecosystem organizations.
+
+• Research, assess, and evaluate event opportunities, setting clear objectives, priority audiences, and measures of success, and giving leadership guidance on which events to prioritize, consolidate, or exit.
+
+• Resolve right mix of sponsorship, exhibits, speaking opportunities, demos, customer and executive engagement, and hospitality for each event, based on business priorities and audience opportunity.
+
+• Build and maintain strong relationships with event organizers and partner event teams, negotiating sponsorship packages and identifying opportunities to strengthen NVIDIA’s positioning, speaking presence, and overall value.
+
+• Partner with partner marketing and other business unit teams to align event participation with joint business plans and co-marketing commitments, including co-funded programs and market development funds.
+
+• Coordinate keynote appearances, co-presented sessions, shared demos, and executive engagement with partner and organizer teams, balancing NVIDIA visibility with partner brand, messaging, and approval requirements.
+
+• Lead cross-functional teams across business units, marketing, sales, communications, creative, developer relations, and regional teams, aligning everyone around a unified event plan and clear workstream ownership.
+
+• Own event budgets and forecasts, handling scope and investment trade-offs, tracking spend, and providing clear financial reporting.
+
+What we need to see
+
+• Bachelor’s degree in Business, Marketing, Communications, Event Management, or a related field (or equivalent experience).
+
+• 8+ years of experience running corporate events at a technology company or agency, including large-scale conferences, trade shows, and sponsored or partner-hosted events.
+
+• Consistent track record to own strategy and end-to-end delivery for multiple global events at once, from planning and experience design through onsite execution and measurement, without sacrificing quality or detail.
+
+• Strong understanding of third-party event platforms, sponsorship packages, and partner activations, with experience negotiating with event organizers, partners, agencies, and venues.
+
+• Experience handling six- to seven-figure event budgets and making complex scope and investment trade-offs, with a track record of financial accountability.
+
+• Excellent project management and organizational skills; you can build a plan, hold others to it, and adapt quickly when priorities change.
+
+• Comfortable working with significant autonomy in a fast-paced, matrixed environment, and leading cross-functional teams without direct authority.
+
+• Proficiency with event management software and tools, and an interest in using AI-enabled tools to improve efficiency, insights, and attendee experience.
+
+• Ability to travel globally for event planning and execution, up to 25% of the time, with flexibility for extended hours and weekends during peak planning and onsite periods.
+
+Ways to stand out from the crowd
+
+• Experience leading industry and partner events at a major technology, semiconductor, AI, or enterprise company across multiple regions and formats.
+
+• Experience working with partner marketing teams to turn joint business plans into event strategy, including co-marketing structures, market development funds, and shared approvals across brands.
+
+• Experience building scalable event programs, such as roadshows or multi-market series, that combine central ownership with local execution.
+
+• Familiarity with B2B marketing and sales processes, and with developer, enterprise, and industry audiences.
+
+• A reputation for bringing fresh creative thinking to event participation while keeping operational rigor front and center.
+
+NVIDIA is widely considered to be one of the technology world’s most desirable employers! We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 116,250 USD – 227,500 USD.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",6101,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Event-Manager--Third-Party-Events_JR2031959,,,,,,,not_checked,,2026-12-29,,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2032165,"Supply Chain Manager, Memory",NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,"NVIDIA is leading the way in groundbreaking developments in Artificial Intelligence, High-Performance Computing and Visualization. The GPU, our invention, serves as the visual cortex of modern computers and is at the heart of our products and services. Our work opens up new universes to explore, enables amazing creativity and discovery, and powers what were once science fiction inventions from artificial intelligence to autonomous cars. NVIDIA is looking for excellent talents like you to help us accelerate the next wave of artificial intelligence. NVIDIA has an exciting position for a Senior Supply Chain Manager role in our Memory Organization. The position requires applying advanced supply chain techniques and memory industry expertise. It encourages memory partners to commit supplies to NVIDIA's sharply growing business plans. The role also ensures non-critical-path material availability and supports operational excellence.
+
+This position is a full-time in office opportunity based in HQ office (Santa Clara, California).
+
+What you'll be doing:
+
+• Own supply commitments for multiple memory product families, and partner with Supply Planners.
+
+• Drive resolution of Memory supply issues working across Operations, Category leaders, and Demand Planning
+
+• Work closely with Memory partners to remove obstacles or provide resources to meet build plan and align on favorable supply plan
+
+• Identify build requirements in comparison to suppliers capacity (e.g. fixed install capacity, realistic capacity) and consider supplier elements or other considerations.
+
+• Use quarterly business engagement and supplier syncs to drive improvements in engagement and provide feedback on operational matters.
+
+• Partner with Capacity Planning to drive accurate capacity requirements to suppliers and problem-solve constraints
+
+• Work with BU and Demand Planning on priority tradeoffs, and present summaries on supply shortages and changes in supply to leadership
+
+• Oversee production schedules considering memory die availability, priorities, materials availability and constraints for NVIDIA's execution teams
+
+• Oversee transition plan of product revisions based on customer qualification schedules and supply availability
+
+What we need to see:
+
+• 10+ overall years of Memory Supply Planning experience or related field
+
+• BA / BS degree (Masters preferred), or equivalent experience
+
+• Proficiency in Excel and Advanced Planning Software (preferably SAP IBP or APO)
+
+• Strong collaboration and interpersonal skills with ability to communicate with senior executive staff
+
+• Willing to roll up your sleeves and do detailed work, sometimes without planner involvement
+
+• Excels working in ambiguity – organizational, situational, in system and off system planning
+
+• Build positive relationships across Ops, Engineering, BU, DP; advocate for supply and push when needed, but still maintain healthy relationships
+
+• A proven ability to influence supplier selection and allocation
+
+Ways to stand out from the crowd:
+
+• Experience in multiple supply chain roles and understanding interdependencies (Memory planning, capacity planning, production planning, manufacturing operations, etc.)
+
+• Experience and proficiency in Analytical tools like Power BI, Tableau, Excel
+
+• Previous experience working with memory suppliers and supplier management
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 131,250 USD – 253,500 USD.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4212,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Supply-Chain-Manager--Memory_JR2032165,,,,,,,not_checked,,2026-12-29,,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2032195,Senior Technical Writer,NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Remote",1,"US, CA, Remote",true,CA,United States,,0,"We are looking for a US-based technical writer interested in learning ground breaking technology. Technical Writers on the Hardware Infrastructure Documentation Team partner with tool and infrastructure teams to design, write, and maintain clear, scalable documentation for internal engineering customers across NVIDIA’s chip and infrastructure workflows.  The team focuses on building user-friendly, AI‑ready content in Confluence and as Docs as Code to reduce support burden, improve user experience, and reduce content maintenance overhead to enable engineers to spend more time innovating.
+
+What you'll do:
+
+• Collaborate with engineers and infrastructure teams to plan, write, review, and maintain user documentation for internal tools, hardware workflows, and team processes.
+
+• Build information architecture and content strategy making content easy to navigate, reuse, and maintain.
+
+• Build task-based guides, runbooks, onboarding materials, support pages, and landing pages that turn complex systems into practical steps.
+
+• Develop and implement templates, frameworks, and style standards that help contributors produce consistent, high-quality content.
+
+• Improve discoverability with clear titles, summaries, metadata, and cross-links, so engineers and support chatbots can find accurate answers.
+
+• Use Confluence features such as macros and single sourcing to enable content reuse and reduce upkeep; contribute to Docs as Code workflows.
+
+• Establish documentation governance and lifecycle practices, and help content owners apply them successfully.
+
+• Gather feedback from engineers and informal collaboration channels, prioritize work with partner teams, and explore AI tools for crafting, reviewing, and maintaining content.
+
+What we need to see:
+
+• A bachelor’s degree in Technical Communication or a related field, or equivalent experience.
+
+• At least three years of experience in technical writing, information development, or content strategy for engineering, infrastructure, or developer-tool audiences.
+
+• Strong writing and editing skills, with a proven ability to develop concise, technically accurate, task-based documentation.
+
+• Experience crafting information architecture and documentation spaces that can scale across teams, products, or workflows.
+
+• Experience with Confluence or a similar documentation platform, including page hierarchies, templates, and content reuse.
+
+• The ability to work closely with engineers, technical program managers, and other subject-matter experts to explain complex systems clearly.
+
+• Experience guiding teams through changes to processes, standards, or tools, and managing multiple documentation projects successfully.
+
+• An understanding of how people find and use technical information, plus interest in and hands-on experience with AI tools for documentation
+
+Ways to stand out from the crowd:
+
+• Experience documenting hardware infrastructure, developer tools, compute or cluster environments, or chip workflows.
+
+• Familiarity with AI-enabled documentation, such as chatbots, agentic workflows, retrieval quality, or automated content checks.
+
+• Experience with Confluence Cloud, Docs as Code, content governance, or information architecture across an organization.
+
+• A track record of crafting style guides and training engineers or other contributors in documentation practices.
+
+We strive to make innovative tools and processes easier for engineering teams to understand and use. Come help our team build exceptionally useful documentation that supports NVIDIA's world-class tools and workflows—and gives our engineers more room to innovate!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+123,750 USD – 234,000 USD for Level 3; and 142,500 USD – 279,500 USD for Level 4.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",4546,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Technical-Writer_JR2032195,,,,,,,not_checked,,2026-12-29,,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2032261,"Principal Technical Marketing Manager, Memory",NVIDIA,,,Posted 3 Days Ago,,,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,,0,https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Principal-Technical-Marketing-Manager--Memory_JR2032261,detail_unreachable,,,,,,not_checked,,2026-12-29,,2026-12-30,,,,true,0,,,,,,,,,,,,,,
+JR2032405,AI Research Scientist - New College Grad 2027,NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,"Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team!
+
+What you'll be doing:
+
+• Develop post-training, reinforcement learning, and proof-search methods for neural theorem provers and reasoning LLMs.
+
+• Build auto-formalization pipelines that translate informal mathematical statements and proofs into formal representations (and vice versa).
+
+• Integrate LLMs with LEAN theorem provers
+
+• Create new benchmarks and datasets for AI assisted theorem proving
+
+• scale verifiable RL environments
+
+• Collaborate with mathematician and formal methods specialists to define rubrics, debug failed proof trajectories.
+
+What we need to see:
+
+• Pursuing or recently completed a PhD in Deep Learning or Formal theorem proving or related field (or equivalent experience)
+
+• Strong theoretical foundations in deep learning and formal verification.
+
+• Hands-on experience with Lean-4 (Mathlib) proof assistant
+
+• Practical ML engineering skills (Python, PyTorch, distributed training, evaluation harnesses, or agentic tooling).
+
+Ways to stand out from the crowd:
+
+• Hands-on experience with verified code generation, program synthesis, or formal hardware/software specs.
+
+• Track record contributing to Mathlib or maintaining reproducible formalization environments.
+
+• Strong publication record
+
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 165,000 USD – 312,000 USD.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",3023,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405,,,,,,,not_checked,,2026-12-29,,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,,,,,,,
+JR2032530,Senior Commercial Litigation Counsel,NVIDIA,,,Posted 2 Days Ago,,,"US, CA, Santa Clara",1,"US, CA, Santa Clara",false,CA,United States,,0,,0,https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Commercial-Litigation-Counsel_JR2032530,detail_unreachable,,,,,,not_checked,,2026-12-29,,2026-12-30,,,,true,0,,,,,,,,,,,,,,
+JR2032531,Senior Competition Counsel,NVIDIA,2100 NVIDIA USA,Full time,Posted 2 Days Ago,2026-12-28,2,"US, CA, Santa Clara",2,"US, CA, Santa Clara; US, DC, Washington",false,CA;DC,United States,,0,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.
+
+The NVIDIA Legal team is seeking in-house Senior Competition Counsel to join a dynamic and growing company and legal team. NVIDIA’s Legal Department provides motivated attorneys with the opportunity to address artificial intelligence and high-performance computing across nearly all industries and legal fields. Our team works at the intersection of law and technology by collaborating with our colleagues across the world!
+
+What you'll be doing:
+
+• Partnering with the legal team and management on our global competition matters.
+
+• Interfacing with U.S. regulators (both federal and state) and regulators from around the world.
+
+• Working with cross-functional, global NVIDIA teams, such as NVIDIA’s contract and investment teams, on ways to help promote competition.
+
+• Finding creative solutions to resolving matters.
+
+What we need to see:
+
+• A J.D. degree and license to practice law in California and/or Washington, D.C.
+
+• 8+ years of experience at a law firm, regulatory agency, or company.
+
+• Strong written and verbal advocacy skills.
+
+• Excellent legal judgment and case leadership skills.
+
+Ways to stand out from the crowd:
+
+• Experience in high-tech industry.
+
+• Demonstrate a proactive, hardworking, and team-focused approach to your work.
+
+• Passion for learning new areas of law.
+
+• Judicial clerkship and trial experience.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+232,500 USD – 455,000 USD for Level 5; and 285,000 USD – 546,000 USD for Level 6.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 1, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",2965,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Competition-Counsel_JR2032531,,https://www.linkedin.com/jobs/view/4505856129,2026-12-29,25,among first 25,1,matched,,2026-12-29,2026-12-30T14:54:31,2026-12-30,,2,startDate,false,0,,2027-01-01,2,,,2026-12-28,,true,,,,,,

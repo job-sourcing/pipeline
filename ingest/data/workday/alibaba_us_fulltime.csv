@@ -223,26 +223,6 @@ SRE Practices: Familiar with core SRE practices (incident review, error budgetin
 The pay range for this position at commencement of employment is expected to be between $104,400 and $171,000/year. However, base pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience.
 
 If hired, employee will be in an “at-will position” and the Company reserves the right to modify base salary (as well as any other discretionary payment or compensation program) at any time, including for reasons related to individual performance, Company or individual department/team performance, and market factors.",2726,https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100009663007&track_id=SSP1790393753802EWTkphnmvr3307,,,,,,,no_match,,2026-09-24,,2026-12-30,,105,startDate,false,0,2026-11-02,,,,,2026-09-16,,false,20,136838,153962,168522,subset,Site Reliability Engineer
-GP100037360001,Alibaba Cloud-Site Reliability Engineer - Product & Data Security-Sunnyvale,alibaba,Alibaba Group,,Posted 10 Days Ago,2026-09-16,105,Sunnyvale,1,Sunnyvale,false,,United States,,0,"The Alibaba International Cloud Product Security Team is entrusted with the core mission of safeguarding the secure operation of the cloud platform and protecting the business and data security of our customers. We are committed to building a trusted cloud security environment for customers worldwide, enabling their businesses to operate securely and grow sustainably on Alibaba Cloud.
-
-Responsibilities
-1. Responsible for Alibaba Cloud's data compliance operations, including cross-border data transfer and privacy data compliance; handle third-party data compliance certifications and audits, and provide data compliance consulting to customers.
-2. Responsible for data security policy management, risk operations, early-warning operations, emergency response, and incident handling across Alibaba Cloud's production and office environments.
-3. Be sensitive to risk: conduct risk analysis and assessment around scenarios such as accounts, transactions, and marketing campaigns; use data analytics to map out clue relationships and pinpoint business pain points; and build a risk governance strategy system for on-cloud business security.
-4. Leverage techniques such as feature engineering, machine learning, and natural language processing to produce risk-control strategies, models, and intelligent agents, and continuously optimize their effectiveness; distill methodologies, refine product requirements, and work with product and engineering teams to drive the implementation and upgrade of an intelligent risk-control system.
-
-Qualifications
-1. Bachelor's degree or above, majoring in Computer Science, Information Security, or a related field, with 3+ years of experience in cloud computing or distributed systems operations / SRE.
-2. Solid TCP/IP troubleshooting skills, with the ability to independently scope online issues such as network unreachability, timeouts, and authentication failures.
-3. Familiar with the operations and troubleshooting of common middleware such as MySQL, Redis, and Kafka; proficient in writing operations scripts in at least one of Python, Go, or Shell, and able to locate problems through logs and SQL.
-4. Understand principles such as least privilege, key and certificate management, and security baseline hardening; possess a high degree of security awareness and confidentiality mindset.
-5. Strong service orientation and communication skills, adept at leveraging intelligent (intelligent systems) tools to improve efficiency, and able to adapt to on-call rotations and cross-time-zone collaboration.
-
-Preferred Qualifications: Alibaba Cloud ACP / ACE certification; hands-on experience implementing SDL or vulnerability management processes.
-
-The pay range for this position at commencement of employment is expected to be between $104,400 and $171,000/year. However, base pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience.
-
-If hired, employee will be in an “at-will position” and the Company reserves the right to modify base salary (as well as any other discretionary payment or compensation program) at any time, including for reasons related to individual performance, Company or individual department/team performance, and market factors.",3278,https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100037360001&track_id=SSP1790393753802axxYYxfErd1713,,,,,,,no_match,,2026-09-24,,2026-12-30,,105,startDate,false,0,2026-11-20,,,,,2026-09-16,,false,20,136838,153962,168522,subset,Site Reliability Engineer
 GP100037380002,Alibaba Cloud-Infra Operations SRE-Sunnyvale,alibaba,Alibaba Group,,Posted 10 Days Ago,2026-09-16,105,Sunnyvale,1,Sunnyvale,false,,United States,,0,"We are looking for a Infrastructure Operations SRE to own Infra infrastructure operations and stability platform engineering. The role covers day-to-day operations of Kubernetes clusters, databases and middleware, and application releases and changes, as well as data onboarding and operations for Infra stability platforms, ensuring business platforms run stably in an independent cloud environment.
 
 Responsibilities
