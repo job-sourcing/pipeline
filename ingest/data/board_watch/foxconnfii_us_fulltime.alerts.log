@@ -402,3 +402,6 @@ NEW ICT Test Engineer - IB4 | Houston, TX | 2026-12-29 | https://foxconnassembly
 GONE Facilities Engineer (FE) (EPDII) (first seen 2026-09-27)
 (2026-12-30T14:47:49)
 
+board-watch foxconnfii_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Foxconn+Industrial+Internet&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T17:59:12)
+
