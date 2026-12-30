@@ -7,9 +7,9 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-30T01:28:17Z",
-   "resume": "eJxVjMEKwjAQRH_FiwGhYBLxIFL8lm26bVc2m5Jsiv69bUHBwzAwvDchNYwL5uaZunI6d5T7B8T5voVTAKUkbai8IkdvA-m72RqYhpSFwHxhRYgt4whs_twCogRj2rWJGE2PM2SNKNouOFFYpx8NtSjJxiq-oJj9NYLUAYLWTDIevHU35-3VO2ft5QOGgUSP",
-   "batches": 9
+   "updated": "2026-12-30T01:42:03Z",
+   "resume": "eJx1jdEKAiEQRX-ll4RgITVaipC-ZdQJjNGR0W1_P7egt17vufeewBPhC2V6sm-Ho08S75DrjThAT1ycBwlIXGDaW90qpKI23hGykxRRVOCcU89YunssRKPWU0YVsYJ848BSWaDjYHHYiOuWq59kBWmwbobKBCWqz_2f2c5qczXaXMx8mu35DWJwRdc",
+   "batches": 11
   },
   "ashby": {
    "done": false,
@@ -17,7 +17,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-30T01:28:23Z",
+   "updated": "2026-12-30T01:42:27Z",
    "resume": "eJwFwcENgCAMAMBV_JpAaCtQGKdglZggUV5u710d3chs5WuPuUaZq9P7fKV3dZm0HlrZ4o7VepZoC_hoWWPiLJsE4IWAIiIkAMLgf-s_Fmc",
    "batches": 4
   },
@@ -33,16 +33,16 @@
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 1996,
+   "slugs": 2250,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-30T01:29:11Z",
-   "resume": "eJx1y0EKgzAQQNGrdCUUtMlEg3ZRPIrEcbQRkpGMub-4Vrf_8T2XSyKKf85C5cguTfJW6DZktfIoyjbQ1a3pE80_H2cWwuqED3IohHNCuva8hwFd2Jxf4r0-nC-jTQ2gAb620fYA4W44BQ",
-   "batches": 7
+   "updated": "2026-12-30T01:45:56Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT85ILCpJys8vLtHPyk8q1jc2NTIwMDRVMDIwMgQCMyMjEwNjUwCMHRK8",
+   "batches": 8
   },
   "greenhouse_jobboards": {
    "done": false,
@@ -50,9 +50,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-30T01:29:34Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1E_OLyhILcpJTUzTBwoX65uamJqZmFsYGBgpGBkYmRhYGJoYmplYGhoAACOHFME",
-   "batches": 8
+   "updated": "2026-12-30T01:47:18Z",
+   "resume": "eJwNylEKgCAMANCr9BsYboa1jmM5yhgunN2_3vcr6s7GXC99jd2t-7RratlGz1I6Z649yZNar9xM5PB_MR-RiCAArEOAsAAhBpwxbh-GnBnS",
+   "batches": 10
   },
   "greenhouse_eu": {
    "done": true,
@@ -74,12 +74,14 @@
    "batches": 5
   },
   "mokahr": {
-   "done": false,
+   "done": true,
    "slugs": 0,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-30T01:29:58Z"
+   "updated": "2026-12-30T01:48:41Z",
+   "resume": "",
+   "batches": 1
   },
   "rippling": {
    "done": false,
@@ -181,6 +183,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-30T01:37:09Z",
- "rounds": 12
+ "updated": "2026-12-30T01:48:41Z",
+ "rounds": 13
 }
