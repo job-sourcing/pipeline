@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 1832,
+   "slugs": 2064,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2026-12-30T04:36:20Z",
-   "resume": "eJwFwVEKgCAMANCr9BWEQmbgX3SWtUatbAudnb_3UH2mj4q_dKvDiNpeWHd6odhDYssD5SZjOfqsCMYqC56McKh3nDOLcvWuCRvtrhoY1S6GGEOaQkhzitMPIUgimw",
-   "batches": 33
+   "updated": "2026-12-30T04:45:11Z",
+   "resume": "eJxlyEsKg0AQRdGtOBIEO1b_DA6CSxGrfAHFpqBts_44FLyze0TbHT_kdlM-mm7Bvl4HKd07ClEvMHHu2QQb2bAPZJz1C3vADt6OGd9PRtKCl2iqDz2z4C5nSdNDK0cu0uCIKFz9AU85KvU",
+   "batches": 34
   },
   "ashby": {
    "done": true,
@@ -33,16 +33,16 @@
   },
   "greenhouse_boards": {
    "done": false,
-   "slugs": 11051,
+   "slugs": 11388,
    "pages_hint": 400,
    "sampled": [
     133,
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-30T04:37:24Z",
-   "resume": "eJwFwVsKgCAQAMCr9BsIrrab9REdJdR8RbTg4v2baaxKT-mrPCSpwL7fMuv2Nq8fDqKRiNbNAOBZ6iU9HjHv2SNEHDJZsBacQQBarPsB4a8Xaw",
-   "batches": 21
+   "updated": "2026-12-30T04:45:40Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUzyotLinPL8ou1s_KTyrWNzY2MDCyMFIwMjAyNDQwMjU0NzUxtQQAerASjw",
+   "batches": 22
   },
   "greenhouse_jobboards": {
    "done": false,
@@ -50,9 +50,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-30T04:40:04Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1E9PzMnMSc3XB4oV65ubWVoYG5gaGBgpGBkYmRgaAdnGBkaGFgDTahNw",
-   "batches": 13
+   "updated": "2026-12-30T04:48:40Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1E8vSkxLzEvMSUwq1geKF-ubmpiamplaGhiYKBgZGJkaGBmZGBkCSWMAOnAVBQ",
+   "batches": 14
   },
   "greenhouse_eu": {
    "done": true,
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-30T04:42:16Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUT0vMLErVz8pPKtY3tTCysDC0NDAwUjAyMDIyMDS0MDQxNjO2BABJ1BFB",
-   "batches": 19
+   "updated": "2026-12-30T04:52:14Z",
+   "resume": "eJxty0EKgzAQQNGrdFUokSaO1qykR5EYhyTFdGQmAz1-i-tuP_8V6hIjvjOpYLdS4E1uNhcm-6JV7Ai9n_zknH-mvAjHedePieEoLezmt5jTXLXVpeJWtM4JG9M9Uj2jkHLE_-oCDkY3wANg8L3_AstYMJ8",
+   "batches": 23
   },
   "personio": {
    "done": true,
@@ -197,6 +197,6 @@
    "updated": "2026-12-30T02:28:29Z"
   }
  },
- "updated": "2026-12-30T04:43:20Z",
- "rounds": 30
+ "updated": "2026-12-30T04:52:14Z",
+ "rounds": 31
 }
