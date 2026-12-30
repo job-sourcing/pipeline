@@ -1042,3 +1042,15 @@ GONE Retail Store Manager - Natick Mall (first seen 2026-12-23)
 GONE Retail Store Manager - Bridgewater Commons (first seen 2026-12-03)
 (2026-12-29T04:02:11)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T14:47:11)
+
+Pop Mart board-watch 2026-12-30: +5 new, -1 gone (167 active [popmart_us_fulltime])
+NEW Sales Associate | Singapore city | 2026-12-30 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Singapore-city/Sales-Associate_JR102547
+NEW Store Manager | Singapore city | 2026-12-30 — 25 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Singapore-city/Store-Manager_JR102546
+NEW Store Manager - West County Center | Des Peres, MO | 2026-12-29 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Des-Peres-MO/Store-Manager---West-County-Center_JR102561
+NEW District Manager, Retail Operations - Mountain West | Remote- Nevada | 2026-12-29 — 200 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Remote--Nevada/District-Manager--Retail-Operations---Mountain-West_JR102560
+NEW Retail Store Manager - Danbury Mall | Danbury, CT | 2026-12-29 — 44 applicants | https://popmart.wd102.myworkdayjobs.com/popmart/job/Danbury-CT/Retail-Store-Manager---Danbury-Mall_JR102552
+GONE Sales Associate (first seen 2026-10-02)
+(2026-12-30T14:47:11)
+

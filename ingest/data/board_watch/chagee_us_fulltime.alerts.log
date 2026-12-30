@@ -149,3 +149,6 @@ Chagee board-watch 2026-12-28: +1 new, -0 gone (62 active [chagee_us_fulltime])
 NEW APAC Growth Manager, App & Delivery | Singapore - APAC | 2026-12-28 | https://chagee.wd102.myworkdayjobs.com/External/job/Singapore---APAC/APAC-Growth-Manager--App---Delivery_JR707
 (2026-12-28T17:19:04)
 
+board-watch chagee_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Chagee&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T14:45:53)
+
