@@ -1433,3 +1433,20 @@ REPOSTED Tax Reporting Senior Manager (label reset 110d→102d)
 REPOSTED Team Lead, Financial Crime Compliance QA (label reset 49d→0d)
 (2026-12-29T15:31:56)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T14:48:22)
+
+OKX board-watch 2026-12-30: +1 new, -3 gone (292 active [okx_us_fulltime])
+NEW Total Rewards Senior Manager | Hong Kong, Hong Kong SAR; Singapore, Singapore; Singapore  | Posted Today | https://job-boards.greenhouse.io/okx/jobs/8245103003
+GONE Associate General Counsel (first seen 2026-10-24)
+GONE Engineering Director, Frontend (first seen 2026-10-07)
+GONE Head of Total Rewards, Global (first seen 2026-10-07)
+REPOSTED (6)
+REPOSTED Compliance Analyst, Market Surveillance (label reset 70d→20d)
+REPOSTED Director, Global Treasury Services (label reset 229d→89d)
+REPOSTED Fraud Risk Strategy Expert, Anti-Scam (label reset 46d→9d)
+REPOSTED Senior Product Designer, Core (label reset 118d→110d)
+REPOSTED Senior Product Manager, Advanced Trading (Onshore) (label reset 173d→63d)
+REPOSTED (Senior) Product Manager, Web3 Security and Risk Control (label reset 49d→16d)
+(2026-12-30T14:48:22)
+
