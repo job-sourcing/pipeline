@@ -1530,3 +1530,11 @@ Lenovo board-watch 2026-12-30: +1 new, -0 gone (257 active [lenovo_us_fulltime])
 NEW Sr. Manager, Digital Commerce Strategy | Morrisville, North Carolina, United States of America | 2026-12-28 | https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Manager-Digital-Commerce-Strategy/85247
 (2026-12-30T14:47:18)
 
+board-watch lenovo_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Lenovo&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-30T17:58:59)
+
+Lenovo board-watch 2026-12-30: +2 new, -0 gone (259 active [lenovo_us_fulltime])
+NEW Senior Product Marketing Manager – AI Solutions | Morrisville, North Carolina, United States of America | 2026-12-30 | https://jobs.lenovo.com/en_US/careers/JobDetail/Senior-Product-Marketing-Manager-AI-Solutions/85107
+NEW AI Solution Architect - Global Future Leaders Program (2027) | Morrisville, North Carolina, United States of America | 2026-12-30 — 30 applicants | https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616
+(2026-12-30T17:58:59)
+
