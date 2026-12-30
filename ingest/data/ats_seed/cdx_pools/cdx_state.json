@@ -7,19 +7,19 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-30T02:00:04Z",
-   "resume": "eJwNzDEOgzAMAMCvdEKqnKpOoAND1LcEY4lUwUaJW5Xfk-XGI3WFf1zdR5d2fy76L1-h7b3ykartLBYDDkUpWVaJzZKxQG4lyepAzsE47XFTA9MjE-DoZ3hAlh5wR4iB-sL1FjC8POIYgp-n6QKFJil-",
-   "batches": 13
+   "updated": "2026-12-30T02:13:44Z",
+   "resume": "eJw1y8EKwjAMANBf8TSQVMxKcXgofkvWBq20iXRx07_Xy07v9JK6yit399R5OZ5n_dS3pMct84u6NRaLAcNQNZEVldhKzpVNN3Eg38GYWtwThGnycIK1JNNeCO7UM8ty8Ogv6EfE6_jnB4JqJ2Q",
+   "batches": 17
   },
   "ashby": {
    "done": false,
-   "slugs": 8822,
+   "slugs": 8826,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-30T02:00:27Z",
-   "resume": "eJwFwcENgCAMAMBV_JpAaCtQGKdglZggUV5u710d3chs5WuPuUaZq9P7fKV3dZm0HlrZ4o7VepZoC_hoWWPiLJsE4IWAIiIkAMLgf-s_Fmc",
-   "batches": 4
+   "updated": "2026-12-30T02:18:35Z",
+   "resume": "eJwNy0kOwjAMAMCvcEWqVcdxtgPiLU7sKixtgebC72Hu0_Z1kqPXb39P970e53mzxw7d5Dn6rDnSQkXAmxkwuQRSG4MoZvIO1Te9qr3kM1bbxk0vMaUYRBoo-wi8lP_g6gDRctFQydhOhBQxY3CeEscfylAmuQ",
+   "batches": 8
   },
   "smartrecruiters": {
    "done": true,
@@ -183,6 +183,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-30T02:07:16Z",
- "rounds": 15
+ "updated": "2026-12-30T02:18:35Z",
+ "rounds": 16
 }
