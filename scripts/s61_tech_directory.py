@@ -702,6 +702,45 @@ def _jobs_phenom_sitemap(site_root: str) -> list[dict]:
     return out
 
 
+def _jobs_icims_sitemap(rec: dict) -> list[dict]:
+    """iCIMS boards list every posting in the careers-host /sitemap.xml
+    (both /job/ and /employment/ URL shapes — Arm measured: 382 + 141).
+    The careers host is usually careers.<co>; boards whose careers_url
+    lives on the corp domain get candidate hosts derived from it."""
+    from urllib.parse import urlparse                      # noqa: PLC0415
+    cu = rec.get("careers_url") or ""
+    host = (urlparse(cu).hostname or "").lower()
+    base = host[host.find(".") + 1:] if host.count(".") >= 1 else host
+    cands = [f"https://{h}" for h in dict.fromkeys([
+        host, f"careers.{base}", f"jobs.{base}"]) if h]
+    out: list[dict] = []
+    for root in cands:
+        try:
+            st, body, _ = _get(root + "/sitemap.xml")
+        except Exception:                                    # noqa: BLE001
+            continue
+        if st != 200 or not body:
+            continue
+        locs = re.findall(r"<loc>([^<]+)</loc>", body)
+        if "<sitemapindex" in body:            # walk child sitemaps
+            child: list[str] = []
+            for cu2 in locs:
+                st2, b2, _ = _get(cu2)
+                if st2 == 200 and b2:
+                    child += re.findall(r"<loc>([^<]+)</loc>", b2)
+                time.sleep(0.3)
+            locs = child
+        for u in locs:
+            if "/job/" not in u and "/employment/" not in u:
+                continue
+            tail = u.rstrip("/").split("/")[-1]
+            out.append({"title": tail.replace("-", " "),
+                        "url": u, "id": tail})
+        if out:                                # first host with postings wins
+            return out
+    return out
+
+
 def _jobs_teamtailor_feed(site_root: str) -> list[dict]:
     """Teamtailor custom domains serve a JSON-feed at /jobs.json (the
     static careersite variant; the SPA variant does not). Verified on
@@ -736,6 +775,7 @@ PLATFORM_ADAPTERS = {
         "/".join((rec.get("careers_url") or "").split("/")[:3])),
     "teamtailor": lambda rec: _jobs_teamtailor_feed(
         "/".join((rec.get("careers_url") or "").split("/")[:3])),
+    "icims": _jobs_icims_sitemap,
 }
 
 
@@ -760,7 +800,7 @@ def fetch_company(rec: dict) -> dict:
         jobs = CUSTOM_ADAPTERS[name]()
         adapter = f"custom:{_slug(name)}"
     elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
-            "phenom", "teamtailor"):
+            "phenom", "teamtailor", "icims"):
         plat = _queue_platform(name)
         jobs = PLATFORM_ADAPTERS[plat](rec)
         adapter = f"custom:{plat}-platform"

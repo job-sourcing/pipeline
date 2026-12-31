@@ -1,0 +1,2669 @@
+{
+ "boards": {
+  "AMD": {
+   "name": "AMD",
+   "url": "https://www.amd.com/en/corporate/careers.html",
+   "http": 200,
+   "platform": "icims",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:42Z",
+   "queue_note": "[S64] platform=icims: icims-sitemap (pattern measured on Arm \u2014 implement the same sitemap walk as a fetcher)"
+  },
+  "ASML": {
+   "name": "ASML",
+   "url": "https://www.asml.com/en/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:43Z"
+  },
+  "Acko": {
+   "name": "Acko",
+   "url": "https://www.acko.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:43Z"
+  },
+  "Adobe": {
+   "name": "Adobe",
+   "url": "https://careers.adobe.com/",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:44Z",
+   "queue_note": "[S64] platform=phenom: phenom-sitemap (IMPLEMENTED in s61_tech_directory.py)"
+  },
+  "Adyen": {
+   "name": "Adyen",
+   "url": "https://careers.adyen.com",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:45Z"
+  },
+  "Airbnb": {
+   "name": "Airbnb",
+   "url": "https://careers.airbnb.com/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:46Z"
+  },
+  "Airbyte": {
+   "name": "Airbyte",
+   "url": "https://airbyte.com/company/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:46Z"
+  },
+  "Airtable": {
+   "name": "Airtable",
+   "url": "https://www.airtable.com/platform/ai-agents",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:47Z"
+  },
+  "Aiways": {
+   "name": "Aiways",
+   "url": "https://www.aiways.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:48Z"
+  },
+  "Alibaba": {
+   "name": "Alibaba",
+   "url": "https://careers.alibaba.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:49Z"
+  },
+  "Alphabet": {
+   "name": "Alphabet",
+   "url": "http://www.calicolabs.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:51Z"
+  },
+  "Amazon": {
+   "name": "Amazon",
+   "url": "https://www.amazon.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:53Z"
+  },
+  "Amber Group": {
+   "name": "Amber Group",
+   "url": "https://www.ambermedia.de/promotionaktionen",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:54Z"
+  },
+  "Animoca Brands": {
+   "name": "Animoca Brands",
+   "url": "https://www.animocabrands.com/our-projects/consumer-business",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:54Z"
+  },
+  "Anthropic": {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/responsible-scaling-policy",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:55Z"
+  },
+  "Apple": {
+   "name": "Apple",
+   "url": "https://www.apple.com/careers/us/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:55Z"
+  },
+  "Arm": {
+   "name": "Arm",
+   "url": "https://careers.arm.com/",
+   "http": 200,
+   "platform": "icims",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:56Z",
+   "queue_note": "[S64] platform=icims: icims-sitemap (pattern measured on Arm \u2014 implement the same sitemap walk as a fetcher)"
+  },
+  "Articulate": {
+   "name": "Articulate",
+   "url": "https://www.articulate.com/about/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:56Z"
+  },
+  "Asana": {
+   "name": "Asana",
+   "url": "https://asana.com/product/ai",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:57Z"
+  },
+  "Atlassian": {
+   "name": "Atlassian",
+   "url": "https://www.atlassian.com/company/careers",
+   "http": 200,
+   "platform": "icims",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:58Z",
+   "queue_note": "[S64] platform=icims: icims-sitemap (pattern measured on Arm \u2014 implement the same sitemap walk as a fetcher)"
+  },
+  "Aurora": {
+   "name": "Aurora",
+   "url": "https://aurora.tech/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:58Z"
+  },
+  "BharatPe": {
+   "name": "BharatPe",
+   "url": "https://www.bharatpe.com/career",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:59Z"
+  },
+  "Bitmain": {
+   "name": "Bitmain",
+   "url": "https://jobs.bitmain.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:59Z"
+  },
+  "Bitwarden": {
+   "name": "Bitwarden",
+   "url": "https://bitwarden.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:44:59Z"
+  },
+  "Blackwall": {
+   "name": "Blackwall",
+   "url": "https://careers.blackwall.com",
+   "http": 200,
+   "platform": "teamtailor",
+   "status": "custom",
+   "adapter": "FETCHERS:teamtailor",
+   "fetched_at": "2026-12-26T07:45:01Z",
+   "queue_note": "[S64] platform=teamtailor-custom: teamtailor JSON-feed (IMPLEMENTED pattern: GET https://<custom-domain>/jobs.json \u2014 jsonfeed 1.1)"
+  },
+  "Bluecore": {
+   "name": "Bluecore",
+   "url": "https://www.bluecore.com/careers/",
+   "http": 200,
+   "platform": "greenhouse",
+   "status": "custom_unknown",
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:02Z"
+  },
+  "Bolt": {
+   "name": "Bolt",
+   "url": "https://bolt.eu/en/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:02Z"
+  },
+  "Booking.com": {
+   "name": "Booking.com",
+   "url": "https://careers.booking.com/",
+   "http": 200,
+   "platform": "icims",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:03Z",
+   "queue_note": "[S64] platform=icims: icims-sitemap (pattern measured on Arm \u2014 implement the same sitemap walk as a fetcher)"
+  },
+  "Bought By Many": {
+   "name": "Bought By Many",
+   "url": "https://www.boughtbymany.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:04Z"
+  },
+  "Brave": {
+   "name": "Brave",
+   "url": "https://www.brave.com/careers",
+   "http": 200,
+   "platform": "greenhouse",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:greenhouse",
+   "fetched_at": "2026-12-26T07:45:05Z"
+  },
+  "Brex": {
+   "name": "Brex",
+   "url": "https://www.brex.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:05Z"
+  },
+  "Broadcom": {
+   "name": "Broadcom",
+   "url": "https://www.broadcom.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:06Z"
+  },
+  "Bucketplace": {
+   "name": "Bucketplace",
+   "url": "https://www.bucketplace.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:07Z"
+  },
+  "ByteDance": {
+   "name": "ByteDance",
+   "url": "https://jobs.bytedance.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:08Z"
+  },
+  "CARS24": {
+   "name": "CARS24",
+   "url": "https://careers.cars24.com/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:09Z"
+  },
+  "CMR Surgical": {
+   "name": "CMR Surgical",
+   "url": "https://us.cmrsurgical.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:10Z"
+  },
+  "Cadence": {
+   "name": "Cadence",
+   "url": "https://www.cadence.com/en_US/home/company/careers.html",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:workday",
+   "fetched_at": "2026-12-26T07:45:13Z"
+  },
+  "Calendly": {
+   "name": "Calendly",
+   "url": "https://calendly.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:14Z"
+  },
+  "Canva": {
+   "name": "Canva",
+   "url": "https://www.canva.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:17Z"
+  },
+  "Carsome": {
+   "name": "Carsome",
+   "url": "https://www.carsome.com/careers",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:17Z"
+  },
+  "Cart.com": {
+   "name": "Cart.com",
+   "url": "https://www.cartcom.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:17Z"
+  },
+  "Cerebras": {
+   "name": "Cerebras",
+   "url": "https://www.cerebras.ai/join-us",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:18Z"
+  },
+  "Character.AI": {
+   "name": "Character.AI",
+   "url": "https://jobs.character.ai/",
+   "http": 200,
+   "platform": "ashby",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:ashby",
+   "fetched_at": "2026-12-26T07:45:18Z"
+  },
+  "Chargebee": {
+   "name": "Chargebee",
+   "url": "https://www.chargebee.com/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:19Z"
+  },
+  "Check Point": {
+   "name": "Check Point",
+   "url": "https://www.checkpoint.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:20Z"
+  },
+  "Chobani": {
+   "name": "Chobani",
+   "url": "https://chobani.com/pages/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:21Z"
+  },
+  "Cisco": {
+   "name": "Cisco",
+   "url": "https://careers.cisco.com/",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:22Z",
+   "queue_note": "[S64] platform=phenom: phenom-sitemap (IMPLEMENTED in s61_tech_directory.py)"
+  },
+  "Clari": {
+   "name": "Clari",
+   "url": "https://www.salesloft.com/company/careers",
+   "http": 200,
+   "platform": "greenhouse",
+   "status": "custom_unknown",
+   "adapter": "RESEARCH:greenhouse",
+   "fetched_at": "2026-12-26T07:45:22Z"
+  },
+  "ClickHouse": {
+   "name": "ClickHouse",
+   "url": "https://clickhouse.com/company/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:22Z"
+  },
+  "Cockroach Labs": {
+   "name": "Cockroach Labs",
+   "url": "https://www.cockroachlabs.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:23Z"
+  },
+  "CoinSwitch Kuber": {
+   "name": "CoinSwitch Kuber",
+   "url": "https://www.coinswitchkuber.com/careers",
+   "http": 502,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:24Z"
+  },
+  "Coinbase": {
+   "name": "Coinbase",
+   "url": "https://www.coinbase.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:25Z"
+  },
+  "Confluent": {
+   "name": "Confluent",
+   "url": "https://careers.confluent.io",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:25Z"
+  },
+  "Corgi": {
+   "name": "Corgi",
+   "url": "https://corgi.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:26Z"
+  },
+  "CrowdStrike": {
+   "name": "CrowdStrike",
+   "url": "https://www.crowdstrike.com/en-us/careers/",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom",
+   "adapter": "FOLDED:workday",
+   "fetched_at": "2026-12-26T07:45:27Z"
+  },
+  "CureFit": {
+   "name": "CureFit",
+   "url": "https://www.cult.fit/workouts",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:28Z"
+  },
+  "DJI": {
+   "name": "DJI",
+   "url": "https://careers.dji.com/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:28Z"
+  },
+  "DXY": {
+   "name": "DXY",
+   "url": "https://www.dxy.com/global/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:29Z"
+  },
+  "Dagster": {
+   "name": "Dagster",
+   "url": "https://www.dagster.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:30Z"
+  },
+  "Dapper Labs": {
+   "name": "Dapper Labs",
+   "url": "https://www.dapperlabs.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:30Z"
+  },
+  "Databricks": {
+   "name": "Databricks",
+   "url": "https://www.databricks.com/company/careers",
+   "http": 200,
+   "platform": "greenhouse",
+   "status": "custom",
+   "adapter": "RESEARCH:greenhouse",
+   "fetched_at": "2026-12-26T07:45:31Z"
+  },
+  "Datadog": {
+   "name": "Datadog",
+   "url": "https://careers.datadoghq.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:31Z"
+  },
+  "Daytona": {
+   "name": "Daytona",
+   "url": "https://www.daytona.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:32Z"
+  },
+  "Deepnote": {
+   "name": "Deepnote",
+   "url": "https://deepnote.com/docs/integrations",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:35Z"
+  },
+  "Deliverect": {
+   "name": "Deliverect",
+   "url": "https://www.deliverect.com/en/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:36Z"
+  },
+  "Delivery Hero": {
+   "name": "Delivery Hero",
+   "url": "https://careers.deliveryhero.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:37Z"
+  },
+  "Dental Monitoring": {
+   "name": "Dental Monitoring",
+   "url": "https://dentalmonitoring.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:39Z"
+  },
+  "Deputy": {
+   "name": "Deputy",
+   "url": "https://www.deputy.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:39Z"
+  },
+  "Deutsche Health": {
+   "name": "Deutsche Health",
+   "url": "https://www.deutschehealth.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:39Z"
+  },
+  "Devoted Health": {
+   "name": "Devoted Health",
+   "url": "https://careers.devoted.com",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:workday",
+   "fetched_at": "2026-12-26T07:45:42Z"
+  },
+  "DigitalOcean": {
+   "name": "DigitalOcean",
+   "url": "https://www.digitalocean.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:43Z"
+  },
+  "Discord": {
+   "name": "Discord",
+   "url": "https://discord.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:43Z"
+  },
+  "Divvy Homes": {
+   "name": "Divvy Homes",
+   "url": "https://www.divvyhomes.com/careers",
+   "http": 200,
+   "platform": "greenhouse",
+   "status": "custom_unknown",
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:44Z"
+  },
+  "Docker": {
+   "name": "Docker",
+   "url": "https://www.docker.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:44Z"
+  },
+  "DoorDash": {
+   "name": "DoorDash",
+   "url": "https://careers.doordash.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:47Z"
+  },
+  "Dream Games": {
+   "name": "Dream Games",
+   "url": "https://www.dreamgames.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:48Z"
+  },
+  "Dream11": {
+   "name": "Dream11",
+   "url": "https://www.dream11.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:48Z"
+  },
+  "Dropbox": {
+   "name": "Dropbox",
+   "url": "https://jobs.dropbox.com",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:51Z"
+  },
+  "DuckDuckGo": {
+   "name": "DuckDuckGo",
+   "url": "https://www.duckduckgo.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:51Z"
+  },
+  "Earnix": {
+   "name": "Earnix",
+   "url": "https://earnix.com/our-story/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:52Z"
+  },
+  "Elastic": {
+   "name": "Elastic",
+   "url": "https://www.elastic.co/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:53Z"
+  },
+  "ElevenLabs": {
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:53Z"
+  },
+  "Epassi": {
+   "name": "Epassi",
+   "url": "https://www.epassi.com/careers",
+   "http": 200,
+   "platform": "jobylon",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:54Z"
+  },
+  "Etsy": {
+   "name": "Etsy",
+   "url": "https://careers.etsy.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:55Z"
+  },
+  "Eucalyptus Health": {
+   "name": "Eucalyptus Health",
+   "url": "https://www.eucalyptushealth.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:55Z"
+  },
+  "FXiaoKe": {
+   "name": "FXiaoKe",
+   "url": "https://www.fxiaoke.com/ap/product-workorder/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:56Z"
+  },
+  "Fal": {
+   "name": "Fal",
+   "url": "https://fal.ai/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:57Z"
+  },
+  "Fastly": {
+   "name": "Fastly",
+   "url": "https://www.fastly.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:57Z"
+  },
+  "Figure AI": {
+   "name": "Figure AI",
+   "url": "https://www.figureai.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:57Z"
+  },
+  "Five Star Finance": {
+   "name": "Five Star Finance",
+   "url": "https://www.fivestarfinance.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:58Z"
+  },
+  "Flapping Airplanes": {
+   "name": "Flapping Airplanes",
+   "url": "https://www.flappingairplanes.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:58Z"
+  },
+  "Flash Express": {
+   "name": "Flash Express",
+   "url": "https://jobs.flashexpress.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:58Z"
+  },
+  "Flutterwave": {
+   "name": "Flutterwave",
+   "url": "https://www.flutterwave.com/us/careers",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:58Z"
+  },
+  "Fly.io": {
+   "name": "Fly.io",
+   "url": "https://fly.io/networking/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:45:59Z"
+  },
+  "Fortinet": {
+   "name": "Fortinet",
+   "url": "https://www.fortinet.com/corporate/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:00Z"
+  },
+  "Forto": {
+   "name": "Forto",
+   "url": "https://careers.forto.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:01Z"
+  },
+  "Foxconn": {
+   "name": "Foxconn",
+   "url": "https://www.foxconn.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:01Z"
+  },
+  "Freshworks": {
+   "name": "Freshworks",
+   "url": "https://careers.freshworks.com/",
+   "http": 200,
+   "platform": "smartrecruiters",
+   "status": "custom",
+   "adapter": "FOLDED:smartrecruiters",
+   "fetched_at": "2026-12-26T07:46:02Z"
+  },
+  "GitHub": {
+   "name": "GitHub",
+   "url": "https://github.com/features/copilot",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:03Z"
+  },
+  "GitLab": {
+   "name": "GitLab",
+   "url": "https://about.gitlab.com/jobs/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:03Z"
+  },
+  "Glean": {
+   "name": "Glean",
+   "url": "https://www.glean.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:04Z"
+  },
+  "GlobalBees": {
+   "name": "GlobalBees",
+   "url": "https://www.globalbees.com/career.html",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:04Z"
+  },
+  "Go1": {
+   "name": "Go1",
+   "url": "https://www.go1.com/company/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:05Z"
+  },
+  "Grab": {
+   "name": "Grab",
+   "url": "https://www.grab.com/sg/driver/drive",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:05Z"
+  },
+  "Groq": {
+   "name": "Groq",
+   "url": "https://jobs.gem.com/groq",
+   "http": 503,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:06Z"
+  },
+  "HMD Global": {
+   "name": "HMD Global",
+   "url": "https://www.hmd.com/zh_hk",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:07Z"
+  },
+  "Hailo": {
+   "name": "Hailo",
+   "url": "https://www.hailo.de/en/career",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:08Z"
+  },
+  "Hellobike": {
+   "name": "Hellobike",
+   "url": "https://careers.hellobike.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:09Z"
+  },
+  "Hex": {
+   "name": "Hex",
+   "url": "https://hex.tech/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:10Z"
+  },
+  "Highspot": {
+   "name": "Highspot",
+   "url": "https://careers.highspot.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:14Z"
+  },
+  "HoneyBook": {
+   "name": "HoneyBook",
+   "url": "https://www.honeybook.com/company/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:14Z"
+  },
+  "Hostaway": {
+   "name": "Hostaway",
+   "url": "https://careers.hostaway.com/",
+   "http": 200,
+   "platform": "recruitee",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:16Z"
+  },
+  "Huawei": {
+   "name": "Huawei",
+   "url": "https://career.huawei.com/en",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:18Z"
+  },
+  "Hugging Face": {
+   "name": "Hugging Face",
+   "url": "https://huggingface.co/docs/safetensors",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:19Z"
+  },
+  "IBM": {
+   "name": "IBM",
+   "url": "https://www.ibm.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:19Z"
+  },
+  "IGAWorks": {
+   "name": "IGAWorks",
+   "url": "https://www.igaworks.com/blog",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:19Z"
+  },
+  "Incredible Health": {
+   "name": "Incredible Health",
+   "url": "https://www.incrediblehealth.com/careers",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:20Z"
+  },
+  "Insider": {
+   "name": "Insider",
+   "url": "https://www.businessinsider.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:20Z"
+  },
+  "Instacart": {
+   "name": "Instacart",
+   "url": "https://www.instacart.com/company/retailer-platform/retailer-inquiries",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:21Z"
+  },
+  "Instinct": {
+   "name": "Instinct",
+   "url": "https://www.instinct.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:21Z"
+  },
+  "JD.com": {
+   "name": "JD.com",
+   "url": "https://careers.jd.com/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:22Z"
+  },
+  "Kagi": {
+   "name": "Kagi",
+   "url": "https://help.kagi.com/kagi/company/hiring-kagi.html",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:23Z"
+  },
+  "KeepTruckin": {
+   "name": "KeepTruckin",
+   "url": "https://gomotive.com/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:24Z"
+  },
+  "King": {
+   "name": "King",
+   "url": "https://careers.king.com/",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:26Z",
+   "queue_note": "[S64] platform=phenom: phenom-sitemap (IMPLEMENTED in s61_tech_directory.py)"
+  },
+  "Kitopi": {
+   "name": "Kitopi",
+   "url": "https://www.kitopi.com/careers",
+   "http": 200,
+   "platform": "lever",
+   "status": "custom_unknown",
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:46:28Z"
+  },
+  "Klarna": {
+   "name": "Klarna",
+   "url": "https://www.klarna.com/us/klarna-apple-pay/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:29Z"
+  },
+  "Kr Space": {
+   "name": "Kr Space",
+   "url": "https://www.krspace.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:30Z"
+  },
+  "KreditBee": {
+   "name": "KreditBee",
+   "url": "https://www.kreditbee.in/careers/nurture",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:30Z"
+  },
+  "KuCoin": {
+   "name": "KuCoin",
+   "url": "https://www.kucoin.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:31Z"
+  },
+  "LG Electronics": {
+   "name": "LG Electronics",
+   "url": "https://careers.lg.com/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:31Z"
+  },
+  "Labs Companies": {
+   "name": "Labs Companies",
+   "url": "https://labscompanies.ai/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:32Z"
+  },
+  "Landa Digital Printing": {
+   "name": "Landa Digital Printing",
+   "url": "https://www.landadigitalprinting.com/careers",
+   "http": 502,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:32Z"
+  },
+  "Lenovo": {
+   "name": "Lenovo",
+   "url": "https://jobs.lenovo.com/en_US/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:34Z"
+  },
+  "Looker": {
+   "name": "Looker",
+   "url": "https://cloud.google.com/contact",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:35Z"
+  },
+  "Loom": {
+   "name": "Loom",
+   "url": "https://www.loom.com/careers",
+   "http": 200,
+   "platform": "icims",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:36Z",
+   "queue_note": "[S64] platform=icims: icims-sitemap (pattern measured on Arm \u2014 implement the same sitemap walk as a fetcher)"
+  },
+  "Lovable": {
+   "name": "Lovable",
+   "url": "https://lovable.dev/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:37Z"
+  },
+  "Lucid Motors": {
+   "name": "Lucid Motors",
+   "url": "https://lucidmotors.com:443/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:38Z"
+  },
+  "Luoji Siwei": {
+   "name": "Luoji Siwei",
+   "url": "https://www.luojisiwei.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:38Z"
+  },
+  "Lydia": {
+   "name": "Lydia",
+   "url": "https://lydia.com/post-detail/if-you-never-had-to-work-again-what-would-you-do-on-monday-morning",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:40Z"
+  },
+  "Lyft": {
+   "name": "Lyft",
+   "url": "https://www.lyft.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:41Z"
+  },
+  "Facebook": {
+   "name": "Facebook",
+   "url": "https://careers.facebook.com/",
+   "http": 400,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:50Z"
+  },
+  "MEGAZONE": {
+   "name": "MEGAZONE",
+   "url": "https://www.megazone.com/us/about/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:50Z"
+  },
+  "ManoMano": {
+   "name": "ManoMano",
+   "url": "https://jobs.manomano.com/",
+   "http": 200,
+   "platform": "teamtailor",
+   "status": "custom",
+   "adapter": "FETCHERS:teamtailor",
+   "fetched_at": "2026-12-26T07:46:52Z",
+   "queue_note": "[S64] platform=teamtailor-custom: teamtailor JSON-feed (IMPLEMENTED pattern: GET https://<custom-domain>/jobs.json \u2014 jsonfeed 1.1)"
+  },
+  "Matrixport": {
+   "name": "Matrixport",
+   "url": "https://www.bit.com/hk/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:53Z"
+  },
+  "MediaTek": {
+   "name": "MediaTek",
+   "url": "https://www.mediatek.com/products/networking-and-connectivity",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:53Z"
+  },
+  "Megvii": {
+   "name": "Megvii",
+   "url": "https://www.megvii.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:54Z"
+  },
+  "Meituan": {
+   "name": "Meituan",
+   "url": "https://career.meituan.com?source=mtgw",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:54Z"
+  },
+  "MessageBird": {
+   "name": "MessageBird",
+   "url": "https://bird.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:55Z"
+  },
+  "Metabase": {
+   "name": "Metabase",
+   "url": "https://www.metabase.com/jobs",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:55Z"
+  },
+  "Micron": {
+   "name": "Micron",
+   "url": "https://www.micron.com/about/careers",
+   "http": 200,
+   "platform": "eightfold",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:56Z",
+   "queue_note": "[S64] platform=eightfold: QUEUED \u2014 the API is session-gated"
+  },
+  "Microsoft": {
+   "name": "Microsoft",
+   "url": "https://careers.microsoft.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:56Z"
+  },
+  "Midjourney": {
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com/careers",
+   "http": 200,
+   "platform": "ashby",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:ashby",
+   "fetched_at": "2026-12-26T07:46:56Z"
+  },
+  "MobileCoin": {
+   "name": "MobileCoin",
+   "url": "https://www.sentz.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:57Z"
+  },
+  "Modal": {
+   "name": "Modal",
+   "url": "https://modal.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:58Z"
+  },
+  "Moglix": {
+   "name": "Moglix",
+   "url": "https://www.moglix.com/career",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:58Z"
+  },
+  "Molbio Diagnostics": {
+   "name": "Molbio Diagnostics",
+   "url": "https://www.molbiodiagnostics.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:46:59Z"
+  },
+  "MongoDB": {
+   "name": "MongoDB",
+   "url": "https://www.mongodb.com/company/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:01Z"
+  },
+  "Mozido": {
+   "name": "Mozido",
+   "url": "https://www.mozido.com/careers",
+   "http": 502,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:02Z"
+  },
+  "Mozilla": {
+   "name": "Mozilla",
+   "url": "https://www.mozilla.org/en-US/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:02Z"
+  },
+  "MuleSoft": {
+   "name": "MuleSoft",
+   "url": "https://www.mulesoft.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:04Z"
+  },
+  "MyGlamm": {
+   "name": "MyGlamm",
+   "url": "https://www.myglamm.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:04Z"
+  },
+  "Mynt": {
+   "name": "Mynt",
+   "url": "https://career.mynt.com/",
+   "http": 200,
+   "platform": "teamtailor",
+   "status": "custom",
+   "adapter": "FETCHERS:teamtailor",
+   "fetched_at": "2026-12-26T07:47:06Z",
+   "queue_note": "[S64] platform=teamtailor-custom: teamtailor JSON-feed (IMPLEMENTED pattern: GET https://<custom-domain>/jobs.json \u2014 jsonfeed 1.1)"
+  },
+  "NVIDIA": {
+   "name": "NVIDIA",
+   "url": "https://www.nvidia.cn/about-nvidia/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:06Z"
+  },
+  "Neon": {
+   "name": "Neon",
+   "url": "https://neon.com/docs/introduction/architecture-overview",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:07Z"
+  },
+  "Netflix": {
+   "name": "Netflix",
+   "url": "https://jobs.netflix.com/jobs",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:08Z"
+  },
+  "NextSilicon": {
+   "name": "NextSilicon",
+   "url": "https://www.nextsilicon.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:09Z"
+  },
+  "Niantic": {
+   "name": "Niantic",
+   "url": "https://careers.nianticlabs.com/",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:16Z",
+   "queue_note": "[S64] platform=phenom: phenom-sitemap (IMPLEMENTED in s61_tech_directory.py)"
+  },
+  "NoBroker": {
+   "name": "NoBroker",
+   "url": "https://www.nobroker.in/rental-agreement",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:16Z"
+  },
+  "Nord Security": {
+   "name": "Nord Security",
+   "url": "https://nordsecurity.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:17Z"
+  },
+  "OCSiAl": {
+   "name": "OCSiAl",
+   "url": "https://ocsial.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:19Z"
+  },
+  "OakNorth": {
+   "name": "OakNorth",
+   "url": "https://oaknorth.com/us/careers",
+   "http": 200,
+   "platform": "ashby",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:ashby",
+   "fetched_at": "2026-12-26T07:47:20Z"
+  },
+  "Octopus Energy": {
+   "name": "Octopus Energy",
+   "url": "https://www.octopusenergy.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:21Z"
+  },
+  "Odoo": {
+   "name": "Odoo",
+   "url": "https://www.odoo.com/jobs",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:23Z"
+  },
+  "OfBusiness": {
+   "name": "OfBusiness",
+   "url": "https://www.ofbusiness.com/financial-services",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:24Z"
+  },
+  "Okta": {
+   "name": "Okta",
+   "url": "https://www.okta.com/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:25Z"
+  },
+  "OneCard": {
+   "name": "OneCard",
+   "url": "https://www.onecard.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:26Z"
+  },
+  "OpenAI": {
+   "name": "OpenAI",
+   "url": "https://openai.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:27Z"
+  },
+  "OrCam": {
+   "name": "OrCam",
+   "url": "https://www.orcam.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:29Z"
+  },
+  "Oracle": {
+   "name": "Oracle",
+   "url": "https://careers.oracle.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:32Z"
+  },
+  "Palo Alto Networks": {
+   "name": "Palo Alto Networks",
+   "url": "https://www.paloaltonetworks.com/secure-claude",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:33Z"
+  },
+  "PatSnap": {
+   "name": "PatSnap",
+   "url": "https://www.patsnap.com/careers/",
+   "http": 200,
+   "platform": "recruitee",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:36Z"
+  },
+  "Paycom": {
+   "name": "Paycom",
+   "url": "https://www.paycom.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:38Z"
+  },
+  "Pentera": {
+   "name": "Pentera",
+   "url": "https://www.pentera.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:39Z"
+  },
+  "Perplexity": {
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai/careers",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:39Z"
+  },
+  "PhonePe": {
+   "name": "PhonePe",
+   "url": "https://www.phonepe.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:39Z"
+  },
+  "Pinterest": {
+   "name": "Pinterest",
+   "url": "https://careers.pinterest.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:41Z"
+  },
+  "Plaid": {
+   "name": "Plaid",
+   "url": "https://plaid.com/careers/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:43Z"
+  },
+  "Plus.ai": {
+   "name": "Plus.ai",
+   "url": "https://plusai.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:44Z"
+  },
+  "Postman": {
+   "name": "Postman",
+   "url": "https://www.postman.com/company/careers/",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom",
+   "adapter": "RESEARCH:workday",
+   "fetched_at": "2026-12-26T07:47:45Z"
+  },
+  "Prefect": {
+   "name": "Prefect",
+   "url": "https://www.prefect.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:46Z"
+  },
+  "Pristyn Care": {
+   "name": "Pristyn Care",
+   "url": "https://www.pristyncare.com/careers",
+   "http": 404,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:46Z"
+  },
+  "Proton": {
+   "name": "Proton",
+   "url": "https://careers.proton.me/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:49Z"
+  },
+  "Qualcomm": {
+   "name": "Qualcomm",
+   "url": "https://careers.qualcomm.com/",
+   "http": 200,
+   "platform": "eightfold",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:50Z",
+   "queue_note": "[S64] platform=eightfold: QUEUED \u2014 the API is session-gated"
+  },
+  "QuintoAndar": {
+   "name": "QuintoAndar",
+   "url": "https://careers.quintoandar.com/",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:50Z"
+  },
+  "Railway": {
+   "name": "Railway",
+   "url": "https://railway.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:51Z"
+  },
+  "Rapyd": {
+   "name": "Rapyd",
+   "url": "https://www.rapyd.net/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:51Z"
+  },
+  "Rebel Foods": {
+   "name": "Rebel Foods",
+   "url": "https://www.rebelfoods.com/working-at-rebel",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:53Z"
+  },
+  "Rec Room": {
+   "name": "Rec Room",
+   "url": "https://www.recroom.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:53Z"
+  },
+  "Redis Labs": {
+   "name": "Redis Labs",
+   "url": "https://redis.io/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:54Z"
+  },
+  "Replicate": {
+   "name": "Replicate",
+   "url": "https://replicate.com/recraft-ai/recraft-v4-pro",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:55Z"
+  },
+  "Replit": {
+   "name": "Replit",
+   "url": "https://replit.com/careers",
+   "http": 200,
+   "platform": "ashby",
+   "status": "custom",
+   "adapter": "FOLDED:ashby",
+   "fetched_at": "2026-12-26T07:47:56Z"
+  },
+  "Revolut": {
+   "name": "Revolut",
+   "url": "https://www.revolut.com/joint-accounts/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:57Z"
+  },
+  "Riot Games": {
+   "name": "Riot Games",
+   "url": "https://www.riotgames.com/en/work-with-us",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:58Z"
+  },
+  "Rivian": {
+   "name": "Rivian",
+   "url": "https://rivian.com/support/article/where-does-rivian-offer-leasing?utm_source=google&utm_medium=cpc&utm_campaign=M:Rivian_CT:PMax_FS:TOF_RG:US_TG:Prospecting_CD:store-visit&adgroup_id=&utm_term=&network=x&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE&gad_source=1&gad_campaignid=23675791358&gbraid=0AAAAApvMSYUufcDFYMiX51xCrKyMAlFXv&gclid=CjwKCAjw_9bWBhBGEiwAomyTIm6Yl5IHj37yy5g1WAL7dLmRgzhSsiiwl10LJiNDo9QDSVQDbXqxqxoCqxoQAvD_BwE",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:59Z"
+  },
+  "Robinhood": {
+   "name": "Robinhood",
+   "url": "https://careers.robinhood.com",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:47:59Z"
+  },
+  "Roblox": {
+   "name": "Roblox",
+   "url": "https://careers.roblox.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:00Z"
+  },
+  "Rocket Lab": {
+   "name": "Rocket Lab",
+   "url": "https://rocketlabcorp.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:00Z"
+  },
+  "Roper Technologies": {
+   "name": "Roper Technologies",
+   "url": "https://careers.ropertechnologies.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:02Z"
+  },
+  "SAP": {
+   "name": "SAP",
+   "url": "https://careers.sap.com/",
+   "http": 200,
+   "platform": "successfactors",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:04Z"
+  },
+  "Salesforce": {
+   "name": "Salesforce",
+   "url": "https://trailhead.salesforce.com/career-path/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:06Z"
+  },
+  "Samsung": {
+   "name": "Samsung",
+   "url": "https://www.samsung.com/us/careers/",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:workday",
+   "fetched_at": "2026-12-26T07:48:06Z"
+  },
+  "Scale AI": {
+   "name": "Scale AI",
+   "url": "https://scale.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:07Z"
+  },
+  "Sennder": {
+   "name": "Sennder",
+   "url": "https://www.sennder.com/career",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:08Z"
+  },
+  "Sentry": {
+   "name": "Sentry",
+   "url": "https://sentry.io/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:09Z"
+  },
+  "ServiceNow": {
+   "name": "ServiceNow",
+   "url": "https://careers.servicenow.com/",
+   "http": 200,
+   "platform": "avature",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:11Z",
+   "queue_note": "[S64] platform=avature: QUEUED \u2014 the /search-jobs form API"
+  },
+  "ShareChat": {
+   "name": "ShareChat",
+   "url": "https://www.sharechat.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:11Z"
+  },
+  "Shopify": {
+   "name": "Shopify",
+   "url": "https://www.shopify.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:12Z"
+  },
+  "Signal": {
+   "name": "Signal",
+   "url": "https://signal.org/workworkwork/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:12Z"
+  },
+  "Slack": {
+   "name": "Slack",
+   "url": "https://slack.com/careers",
+   "http": 200,
+   "platform": "workday",
+   "status": "custom",
+   "adapter": "RESEARCH:workday",
+   "fetched_at": "2026-12-26T07:48:13Z"
+  },
+  "SmartMore": {
+   "name": "SmartMore",
+   "url": "https://www.smartmore.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:13Z"
+  },
+  "Snap": {
+   "name": "Snap",
+   "url": "https://careers.snap.com/?lang=en-US",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:14Z"
+  },
+  "Snowflake": {
+   "name": "Snowflake",
+   "url": "https://careers.snowflake.com/",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:15Z",
+   "queue_note": "[S64] platform=phenom: phenom-sitemap (IMPLEMENTED in s61_tech_directory.py)"
+  },
+  "Snyk": {
+   "name": "Snyk",
+   "url": "https://snyk.io/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:16Z"
+  },
+  "Solarisbank": {
+   "name": "Solarisbank",
+   "url": "https://www.solarisgroup.com/en/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:17Z"
+  },
+  "Souche": {
+   "name": "Souche",
+   "url": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:18Z"
+  },
+  "SpaceX": {
+   "name": "SpaceX",
+   "url": "https://www.spacex.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:18Z"
+  },
+  "Spendesk": {
+   "name": "Spendesk",
+   "url": "https://career.spendesk.com",
+   "http": 200,
+   "platform": "teamtailor",
+   "status": "custom",
+   "adapter": "FETCHERS:teamtailor",
+   "fetched_at": "2026-12-26T07:48:19Z",
+   "queue_note": "[S64] platform=teamtailor-custom: teamtailor JSON-feed (IMPLEMENTED pattern: GET https://<custom-domain>/jobs.json \u2014 jsonfeed 1.1)"
+  },
+  "Spinny": {
+   "name": "Spinny",
+   "url": "https://www.spinny.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:20Z"
+  },
+  "Splashtop": {
+   "name": "Splashtop",
+   "url": "https://www.splashtop.com/about/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:20Z"
+  },
+  "Splunk": {
+   "name": "Splunk",
+   "url": "https://careers.cisco.com/global/en/splunk",
+   "http": 200,
+   "platform": "phenom",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:21Z"
+  },
+  "Spotify": {
+   "name": "Spotify",
+   "url": "https://www.spotify.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:21Z"
+  },
+  "Starburst Data": {
+   "name": "Starburst Data",
+   "url": "https://www.starburstdata.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:22Z"
+  },
+  "Starling Bank": {
+   "name": "Starling Bank",
+   "url": "https://www.starlingbank.com/careers/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:23Z"
+  },
+  "Stripe": {
+   "name": "Stripe",
+   "url": "https://stripe.com/en-hk/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:23Z"
+  },
+  "Supercell": {
+   "name": "Supercell",
+   "url": "https://supercell.com/en/careers/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:23Z"
+  },
+  "Symphony": {
+   "name": "Symphony",
+   "url": "https://symphony.com/company/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:24Z"
+  },
+  "Synopsys": {
+   "name": "Synopsys",
+   "url": "https://careers.synopsys.com/",
+   "http": 200,
+   "platform": "avature",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:24Z",
+   "queue_note": "[S64] platform=avature: QUEUED \u2014 the /search-jobs form API"
+  },
+  "Tailscale": {
+   "name": "Tailscale",
+   "url": "https://tailscale.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:25Z"
+  },
+  "Tavily": {
+   "name": "Tavily",
+   "url": "https://www.tavily.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:26Z"
+  },
+  "Temporal": {
+   "name": "Temporal",
+   "url": "https://temporal.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:27Z"
+  },
+  "Tencent": {
+   "name": "Tencent",
+   "url": "https://careers.tencent.com/en-us/home.html",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:27Z"
+  },
+  "Texas Instruments": {
+   "name": "Texas Instruments",
+   "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:28Z"
+  },
+  "Tezign": {
+   "name": "Tezign",
+   "url": "https://www.tezign.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:29Z"
+  },
+  "The Boring Company": {
+   "name": "The Boring Company",
+   "url": "http://www.boringcompany.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:29Z"
+  },
+  "Timescale": {
+   "name": "Timescale",
+   "url": "https://www.tigerdata.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:29Z"
+  },
+  "Together AI": {
+   "name": "Together AI",
+   "url": "https://www.together.ai/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:30Z"
+  },
+  "Traveloka": {
+   "name": "Traveloka",
+   "url": "https://careers.traveloka.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:30Z"
+  },
+  "Tresata": {
+   "name": "Tresata",
+   "url": "https://www.tresata.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:31Z"
+  },
+  "Tridge": {
+   "name": "Tridge",
+   "url": "https://careers.tridge.com",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:32Z"
+  },
+  "Triple-1": {
+   "name": "Triple-1",
+   "url": "https://www.triple1.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:32Z"
+  },
+  "Uber": {
+   "name": "Uber",
+   "url": "https://www.uber.com/hk/en/about/how-does-uber-work/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:33Z"
+  },
+  "Udaan": {
+   "name": "Udaan",
+   "url": "https://www.udaan.com/en/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:33Z"
+  },
+  "Upstox": {
+   "name": "Upstox",
+   "url": "https://www.upstox.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:34Z"
+  },
+  "VALD": {
+   "name": "VALD",
+   "url": "https://www.vald.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:34Z"
+  },
+  "VIPKID": {
+   "name": "VIPKID",
+   "url": "https://www.vipkid.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:35Z"
+  },
+  "Vagaro": {
+   "name": "Vagaro",
+   "url": "https://careers.vagaro.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:37Z"
+  },
+  "Val Town": {
+   "name": "Val Town",
+   "url": "https://www.val.town/careers",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:37Z"
+  },
+  "Veepee": {
+   "name": "Veepee",
+   "url": "https://careers.veepee.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:40Z"
+  },
+  "Vestiaire Collective": {
+   "name": "Vestiaire Collective",
+   "url": "https://careers.vestiairecollective.com/",
+   "http": 200,
+   "platform": "lever",
+   "status": "custom_unknown",
+   "adapter": "FOLDED:lever",
+   "fetched_at": "2026-12-26T07:48:41Z"
+  },
+  "Vinted": {
+   "name": "Vinted",
+   "url": "https://www.vinted.com/how_it_works",
+   "http": 403,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:41Z"
+  },
+  "Voi": {
+   "name": "Voi",
+   "url": "https://careers.voi.com/",
+   "http": 200,
+   "platform": "teamtailor",
+   "status": "custom",
+   "adapter": "FETCHERS:teamtailor",
+   "fetched_at": "2026-12-26T07:48:42Z",
+   "queue_note": "[S64] platform=teamtailor-custom: teamtailor JSON-feed (IMPLEMENTED pattern: GET https://<custom-domain>/jobs.json \u2014 jsonfeed 1.1)"
+  },
+  "Waymo": {
+   "name": "Waymo",
+   "url": "https://careers.withwaymo.com",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:43Z"
+  },
+  "WeDoctor": {
+   "name": "WeDoctor",
+   "url": "https://careers.wedoctor.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:44Z"
+  },
+  "Wefox": {
+   "name": "Wefox",
+   "url": "https://www.wefox.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:44Z"
+  },
+  "Weights & Biases": {
+   "name": "Weights & Biases",
+   "url": "https://www.wandb.ai/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:46Z"
+  },
+  "Wikimedia": {
+   "name": "Wikimedia",
+   "url": "https://wikimediafoundation.org/jobs/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:46Z"
+  },
+  "Wise": {
+   "name": "Wise",
+   "url": "https://wise.com/platform/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:47Z"
+  },
+  "Wix": {
+   "name": "Wix",
+   "url": "https://careers.wix.com",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:48Z"
+  },
+  "Wiz": {
+   "name": "Wiz",
+   "url": "https://www.wiz.io/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:49Z"
+  },
+  "Wonderful": {
+   "name": "Wonderful",
+   "url": "https://careers.wonderful.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:49Z"
+  },
+  "Workrise": {
+   "name": "Workrise",
+   "url": "https://www.rigup.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:50Z"
+  },
+  "Xiaomi": {
+   "name": "Xiaomi",
+   "url": "https://www.mi.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:51Z"
+  },
+  "Yello Mobile": {
+   "name": "Yello Mobile",
+   "url": "https://www.yellomobile.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:51Z"
+  },
+  "Yidian Zixun": {
+   "name": "Yidian Zixun",
+   "url": "https://www.yidianzixun.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:52Z"
+  },
+  "YunQuNa": {
+   "name": "YunQuNa",
+   "url": "https://www.yqn.com/nav/workbench",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:53Z"
+  },
+  "ZBJ.com": {
+   "name": "ZBJ.com",
+   "url": "https://careers.zbjcom.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:53Z"
+  },
+  "Zalando": {
+   "name": "Zalando",
+   "url": "https://careers.zalando.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:56Z"
+  },
+  "Zego": {
+   "name": "Zego",
+   "url": "https://www.zego.com/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:56Z"
+  },
+  "Zerodha": {
+   "name": "Zerodha",
+   "url": "https://careers.zerodha.com/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:56Z"
+  },
+  "ZigBang": {
+   "name": "ZigBang",
+   "url": "https://career.zigbang.com/?utm_source=zigbang_home&utm_medium=homepage&utm_campaign=usual",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:48:58Z"
+  },
+  "Zilch": {
+   "name": "Zilch",
+   "url": "https://www.zilch.com/uk/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:00Z"
+  },
+  "Ziroom": {
+   "name": "Ziroom",
+   "url": "https://www.ziroom.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:00Z"
+  },
+  "Zoho": {
+   "name": "Zoho",
+   "url": "https://www.zoho.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:00Z"
+  },
+  "Zoom": {
+   "name": "Zoom",
+   "url": "https://careers.zoom.us/",
+   "http": 502,
+   "platform": "fetch_error",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:01Z"
+  },
+  "Zscaler": {
+   "name": "Zscaler",
+   "url": "https://www.zscaler.com/careers",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:02Z"
+  },
+  "Zuoyebang": {
+   "name": "Zuoyebang",
+   "url": "https://base-vue.zuoyebang.com/static/hy/base-vue/treaty.html?treaty=homework-service",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:03Z"
+  },
+  "Zynga": {
+   "name": "Zynga",
+   "url": "https://www.zynga.com/jobs/careers/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:04Z"
+  },
+  "bKash": {
+   "name": "bKash",
+   "url": "https://www.bkash.com/career",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:05Z"
+  },
+  "dbt Labs": {
+   "name": "dbt Labs",
+   "url": "https://www.getdbt.com/product/cost-optimization",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:06Z"
+  },
+  "eSentire": {
+   "name": "eSentire",
+   "url": "https://www.esentire.com/company/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:08Z"
+  },
+  "iCarbonX": {
+   "name": "iCarbonX",
+   "url": "https://www.icarbonx.com/careers",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:08Z"
+  },
+  "monday.com": {
+   "name": "monday.com",
+   "url": "https://monday.com/careers/",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:11Z"
+  },
+  "upGrad": {
+   "name": "upGrad",
+   "url": "https://www.upgrad.com/hk/about/",
+   "http": 200,
+   "platform": "static-html",
+   "status": "custom_unknown",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:11Z"
+  },
+  "volocopter": {
+   "name": "volocopter",
+   "url": "https://www.volocopter.com/en/career",
+   "http": 200,
+   "platform": "js-app",
+   "status": "custom",
+   "adapter": "",
+   "fetched_at": "2026-12-26T07:49:12Z"
+  }
+ }
+}

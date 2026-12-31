@@ -84,6 +84,19 @@ rsync -a --exclude=config.json "$DEST/ingest/data/board_watch/" "$SRC/ingest/dat
 (cd "$SRC" && git add ingest/data/board_watch 2>/dev/null && \
   git diff --cached --quiet || git commit -q -m "watch state back-sync from org runtime")
 
+echo "== back-sync the tech-directory state into the private archive (S65) =="
+# S65: the adapter queue + report/state/jobs lived ONLY on the org side
+# (S64 fingerprinted 294 boards into adapter_queue.json); the forward
+# rsync --delete WIPED it on the very next mirror round (the same class
+# as CONTEXT.md's S64 deletion — an org-only file the archive never
+# carried). Copy-back-before-forward so the rsync carries the superset.
+if [ -d "$DEST/ingest/data/tech_directory" ]; then
+  mkdir -p "$SRC/ingest/data/tech_directory"
+  rsync -a "$DEST/ingest/data/tech_directory/" "$SRC/ingest/data/tech_directory/"
+  (cd "$SRC" && git add ingest/data/tech_directory 2>/dev/null && \
+    git diff --cached --quiet || git commit -q -m "tech-directory state back-sync from org runtime (S65)")
+fi
+
 echo "== back-sync GHA-produced H-1B LCA extracts into the private archive =="
 # The h1b-extract workflow commits {label}.h1b_lca.jsonl on the ORG repo
 # (US egress downloads the DOL xlsx; the HK sandbox + Netlify are
