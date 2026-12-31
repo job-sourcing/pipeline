@@ -234,3 +234,12 @@ GONE Software Engineer, Business Engineering (first seen 2026-12-16)
 board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-30T17:59:25)
 
+board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-31T14:59:06)
+
+Higgsfield board-watch 2026-12-31: +3 new, -0 gone (98 active [genai_higgsfield])
+NEW Strategic Account Director, New Business | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/1a6fa0a2-22e1-4f50-b1cb-f713c2dc92b3
+NEW Manager, Treasury Operations | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/196e2912-c761-48a8-a5fa-bd57d901d29f
+NEW Manager, Global Indirect Tax | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/3d6ecf52-387c-47fc-bfd2-9df89a5061b6
+(2026-12-31T14:59:06)
+
