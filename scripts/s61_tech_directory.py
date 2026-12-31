@@ -829,6 +829,46 @@ def _jobs_successfactors_rss(rec: dict) -> list[dict]:
     return out
 
 
+def _jobs_eightfold_sitemap(rec: dict) -> list[dict]:
+    """Eightfold boards (the session-gated API class — 401 'Please try
+    again later' on /api/v4/internal/jobs) still serve a full job sitemap
+    at /sitemap.xml OR /careers/sitemap.xml: qualcomm 2229, micron 2977
+    (the S65 unlock — the sitemap beats the session wall). URL shape:
+    /careers/job/<id>-<title-slug>?domain=…"""
+    from urllib.parse import urlparse                      # noqa: PLC0415
+    cu = rec.get("careers_url") or ""
+    host = (urlparse(cu).hostname or "").lower()
+    base = host[host.find(".") + 1:] if host.count(".") >= 1 else host
+    name = _slug(rec.get("name", ""))
+    hosts = []
+    for h in [host, f"careers.{base}", f"{name}.eightfold.ai"]:
+        if h and h not in hosts:
+            hosts.append(h)
+    out: list[dict] = []
+    for h in hosts:
+        for path in ("/sitemap.xml", "/careers/sitemap.xml"):
+            try:
+                st, body, _ = _get(f"https://{h}{path}")
+            except Exception:                                # noqa: BLE001
+                continue
+            if st != 200 or not body:
+                continue
+            locs = re.findall(r"<loc>([^<]+)</loc>", body)
+            for u in locs:
+                low = u.lower()
+                if "/job/" not in low:
+                    continue
+                u = u.split("?")[0]                 # drop ?domain=…
+                tail = u.rstrip("/").split("/")[-1]
+                title = re.sub(r"^\d+-", "", tail)
+                out.append({"title": urllib.parse.unquote(
+                                title).replace("-", " ").strip(),
+                            "url": u, "id": tail.split("-")[0]})
+            if out:
+                return out
+    return out
+
+
 def _jobs_teamtailor_feed(site_root: str) -> list[dict]:
     """Teamtailor custom domains serve a JSON-feed at /jobs.json (the
     static careersite variant; the SPA variant does not). Verified on
@@ -866,6 +906,7 @@ PLATFORM_ADAPTERS = {
     "icims": _jobs_icims_sitemap,
     "avature": _jobs_avature_sitemap,
     "successfactors": _jobs_successfactors_rss,
+    "eightfold": _jobs_eightfold_sitemap,
 }
 
 
@@ -891,7 +932,7 @@ def fetch_company(rec: dict) -> dict:
         adapter = f"custom:{_slug(name)}"
     elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
             "phenom", "teamtailor", "icims", "avature",
-            "successfactors"):
+            "successfactors", "eightfold"):
         plat = _queue_platform(name)
         jobs = PLATFORM_ADAPTERS[plat](rec)
         adapter = f"custom:{plat}-platform"
