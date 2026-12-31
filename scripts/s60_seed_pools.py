@@ -47,10 +47,16 @@ def main() -> int:
     union: dict[str, set[str]] = {}
     files = sorted(glob.glob(str(POOLS / "seek_*.json")))
     # [S61] the Wayback CDX pools ride the same seeder (the archive-union
-    # front; the same {ats: [slugs]} shape)
+    # front; the same {ats: [slugs]} shape) — [S65 FIX] the CDX lane writes
+    # to ats_seed/cdx_pools/ (NOT cc_pools/), so glob that dir too or 37k
+    # landed slugs silently never seed (the 10-day gap this closed)
     files += sorted(glob.glob(str(POOLS / "cdx_*.json")))
+    files += sorted(glob.glob(
+        str(REPO / "ingest/data/ats_seed/cdx_pools/cdx_*.json")))
     for p in files:
         for ats, slugs in json.load(open(p)).items():
+            if not isinstance(slugs, (list, set)):
+                continue          # cdx_state.json's cursor/updated fields
             union.setdefault(ats, set()).update(slugs)
     # the workday SHAPE rule (RA16): only a resolved triple
     # (tenant|wdN|site) may seed — the CDX lane emits exactly that shape;
