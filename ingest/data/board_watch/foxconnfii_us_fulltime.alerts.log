@@ -405,3 +405,8 @@ GONE Facilities Engineer (FE) (EPDII) (first seen 2026-09-27)
 board-watch foxconnfii_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Foxconn+Industrial+Internet&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
 (2026-12-30T17:59:12)
 
+Foxconn Industrial Internet board-watch 2026-12-31: +1 new, -1 gone (189 active [foxconnfii_us_fulltime])
+NEW Program Manager (NVD) | San Jose, CA | 2026-12-31 | https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD
+GONE HR Specialist - HRIS &amp; HR Data (first seen 2026-10-16)
+(2026-12-31T14:59:13)
+
