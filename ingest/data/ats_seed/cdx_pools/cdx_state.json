@@ -7,7 +7,7 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-31T10:56:37Z",
+   "updated": "2026-12-31T11:08:04Z",
    "resume": "eJxLztfJSS1LLdLJyk8q1tRPKsrPzy4uKs3Ly8xLty_PL8ouyElMTi2pLEi1zc8rzixJVTAyMDI2MDM0MTI0MjAxBgAVRxZW",
    "batches": 27
   },
@@ -46,13 +46,13 @@
   },
   "greenhouse_jobboards": {
    "done": false,
-   "slugs": 10070,
+   "slugs": 10330,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T10:57:32Z",
-   "resume": "eJx1i0sOwjAMBa_CCgmlEBMptCwqjlK5rpUG1TXKZ8HtibpnM4s3b6J2ITHvq9bM3Vvn66yYlnyxJVXGXQW3b9zJNpWth6fz0AP0r7BOOdGIJGwIP7HgZtrHHPm5FpmEl1hlDFyS3kjlGLPWRPwnOzlwD_CNdz_A8ANf5ja2",
-   "batches": 30
+   "updated": "2026-12-31T11:10:38Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1C9LzUvRBwoU6xuamhubmxvZl9impSQZGRibJBoqGBkYmRkA2QaGJkASAFGjFRo",
+   "batches": 31
   },
   "greenhouse_eu": {
    "done": true,
@@ -109,7 +109,7 @@
    "sampled": [
     336
    ],
-   "updated": "2026-12-31T10:57:56Z",
+   "updated": "2026-12-31T11:10:44Z",
    "resume": "eJwFwUEKgCAQAMCvdAoCQV3R8hA9JdzcyiJXtP7fTGJxVKJ88tdIIIca2yDpQYryYlxDKcvOdd44ZQyN-pdvyrOzoLyfOlBg1aiN0sYB_EOzGSQ",
    "batches": 17
   },
@@ -129,9 +129,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T10:58:20Z",
-   "resume": "eJxFy0EKwyAQAMCv9FqINW60xteEVRfZEqOoCfT3LfTQ8zCh5GkQ5oG8lzaFeEyZIuNdcsZEXfZF_l3UVuIZBpdDUq57eRNtlcM4G4lr-Z3t_ALGLq2N5glBCeWVFxpQC2cXEAa083YFH42WpXHiA_fHq1K6wQwwO9Cz1auCD2mrNBE",
-   "batches": 9
+   "updated": "2026-12-31T11:15:22Z",
+   "resume": "eJxFy0EKwyAQAMCv9FqI1aiRzWuCWbfpQnTFaN9fSg89D4OSp04x98intAlTmTIljnfNOR506cvpv6vaJA3sLEW_qMlWGftotH3PyOrtf20b9ZSYLg0IYaYAyqHflXcEan8uqDwGCOtiAKzX0vjgEs9HLcfNGmsMWGdn45b1A_4oNSY",
+   "batches": 12
   },
   "recruitee": {
    "done": false,
@@ -139,9 +139,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T10:58:37Z",
-   "resume": "eJxLzs_VKUpNLirNLElN1UnOSSzKLKnU1E9LLMtMzs_TAxIKRgZGhoZGBuYGlkbmJqYAvqMP6Q",
-   "batches": 4
+   "updated": "2026-12-31T11:17:22Z",
+   "resume": "eJwFwUkOgCAMAMCveDVBqKx-p9Q2LkEJiu93hu6iGlPr-8uspF8nj-YzWOv0blxYA8KKUSQlkJCFNGFI2TvRxzNYsA7iDBD9EtIP7jAXlQ",
+   "batches": 6
   },
   "bamboohr": {
    "done": false,
@@ -209,6 +209,6 @@
    "updated": "2026-12-31T11:06:37Z"
   }
  },
- "updated": "2026-12-31T11:06:37Z",
- "rounds": 26
+ "updated": "2026-12-31T11:17:22Z",
+ "rounds": 27
 }
