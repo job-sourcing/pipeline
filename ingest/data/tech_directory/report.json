@@ -7046,16 +7046,16 @@
    "name": "Fivetran",
    "homepage": "https://fivetran.com",
    "tier": 3,
-   "homepage_http": 406,
+   "final_home": "https://www.fivetran.com/",
    "careers_candidates": [
-    "https://careers.fivetran.com/",
-    "https://jobs.fivetran.com/",
     "https://www.fivetran.com/careers",
-    "https://fivetran.com/careers",
-    "https://www.fivetran.com/en/careers"
+    "https://www.fivetran.com/extensibility-management"
    ],
-   "status": "homepage_error",
-   "http": 406
+   "careers_url": "https://www.fivetran.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.fivetran.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
   },
   "dbt Labs": {
    "name": "dbt Labs",
@@ -14154,21 +14154,21 @@
   }
  },
  "_summary": {
-  "companies": 510,
+  "companies": 569,
   "statuses": {
    "custom": 91,
-   "custom_unknown": 198,
-   "homepage_error": 134,
-   "ats_live": 49,
-   "careers_error": 38
+   "custom_unknown": 229,
+   "homepage_error": 152,
+   "ats_live": 51,
+   "careers_error": 46
   },
   "ats_live": {
-   "greenhouse": 17,
+   "greenhouse": 19,
    "ashby": 27,
    "lever": 3,
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2026-12-26T08:20:30Z"
+  "at": "2026-12-31T21:59:47Z"
  }
 }
