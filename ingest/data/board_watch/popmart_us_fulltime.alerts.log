@@ -1054,3 +1054,12 @@ NEW Retail Store Manager - Danbury Mall | Danbury, CT | 2026-12-29 — 44 applic
 GONE Sales Associate (first seen 2026-10-02)
 (2026-12-30T14:47:11)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-31T14:59:16)
+
+Pop Mart board-watch 2026-12-31: +3 new, -0 gone (170 active [popmart_us_fulltime])
+NEW Retail Assistant Manager - Pheasant Lane Mall | Nashua, NH | 2026-12-30 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Nashua-NH/Retail-Assistant-Manager---Pheasant-Lane-Mall_JR102566
+NEW Sales Associate | Central Ladprao | Bangkok | 2026-12-31 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Bangkok/Sales-Associate---Central-Ladprao_JR102298
+NEW Sales Associate | Terminal 21 Asok | Bangkok | 2026-12-31 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Bangkok/Sales-Associate---Terminal-21-Asok_JR102297-1
+(2026-12-31T14:59:16)
+
