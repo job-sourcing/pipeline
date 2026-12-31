@@ -82,3 +82,11 @@ PingCAP board-watch 2026-12-21: +1 new, -0 gone (15 active [pingcap_us_fulltime]
 NEW ゲームセールスアカウントマネージャー（Game Sales Account Manager） | Hybrid - Tokyo | Posted 145 Days Ago | https://job-boards.greenhouse.io/pingcap/jobs/4337325009
 (2026-12-21T16:20:01)
 
+board-watch pingcap_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=PingCAP&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-31T14:58:04)
+
+PingCAP board-watch 2026-12-31: +2 new, -0 gone (17 active [pingcap_us_fulltime])
+NEW North America Cloud & Partner Alliances Manager | Remote - Bay Area, Seattle, or Pacific Time Zone | Posted 1 Days Ago | https://job-boards.greenhouse.io/pingcap/jobs/4566775009
+NEW Professional Services Engineer | Remote - Bay Area, Seattle, or Pacific Time Zone | Posted 1 Days Ago | https://job-boards.greenhouse.io/pingcap/jobs/4566772009
+(2026-12-31T14:58:04)
+
