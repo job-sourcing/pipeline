@@ -3112,3 +3112,64 @@ residence for the S64 code), the wd proxy worker live (i=4039/10352,
    set); the fresh chain host for the Netlify chain.
 5. The fetch-error boards (15 fetch_error class) — re-fingerprint
    through the proxies at a quieter hour.
+
+---
+
+## Round S65 — the seeder gap, four platform adapters, and the SPARQL frontier (2026-12-31)
+
+**Charter (user):** continue all fronts amid compute constraints
+(escalate only if fully blocked); the tech-directory expansion (fold
+new companies into the ATS track or the adapter queue); the prior
+track (ATS-maxxing + collection) optimal; fully examine/audit/refine.
+
+**The audit's three finds (the round's headlines):**
+1. **THE SEEDER PATH BUG:** the cdx-harvest lane wrote pools to
+   `ats_seed/cdx_pools/` since S61 while the pool seeder globbed only
+   `ats_seed/cc_pools/` — 10 days / ~37k landed slugs silently never
+   seeded. Fixed (both globs + the non-list guard) → seeded 40,651
+   pending rows; the drain (#48+) grinding them.
+2. **THE MIRROR SILENT-REVERT (6th recurrence of the family):** the
+   mirror's whole-tree forward rsync --delete had NO tech_directory
+   rule — the archive's stale copy silently reverted the S64 tier-5
+   (640→510 companies), the report's tier-5 records, and DELETED the
+   adapter queue. Recovered from git history (companies@26c551e6,
+   report@pre-clobber, queue@92b7c220) + the tech_directory
+   back-sync rule in build_public_mirror.sh (copy-back-before-forward).
+3. **Two dead engines found+re-lit on arrival:** cdx-harvest (a
+   transient egress timeout hard-failed the leg; the dispatch step is
+   success-only) → #331+ self-chaining again; ats-drain (queue
+   legitimately drained to pending=0 — it RESTS until the weekly cron
+   or a post-seed re-light per A27.4 — the #46 no-op confirmed
+   needs-work=0, then the 40.6k seed re-lit it).
+
+**The prior track (5.5 days unsupervised, all survived):** the drain
+self-chained #36→#45 and drained everything (live 68,471→74,479);
+cdx #119→#330; slug-harvest #101→#119; mirror-ship #49; the grinder
+queue exhausted (resting by design). Session work: the grinder
+harvest (+533 live / 111 res), the wd worker relaunched (i=3212+,
+live_new 415+), the pool seed (40,651), the chain relaunch on
+srbuhiartur73 (the viviendagny-exhausted law honored; the account's
+expiring-period minutes burn free).
+
+**The tech-directory round:** FOUR platform adapters (the
+sitemap-is-the-feed law): icims (Arm 523), avature (synopsys 719 /
+servicenow 1025), successfactors-RSS (SAP 304), eightfold (qualcomm
+2229 / micron 2977 — the session-gated class cracked by sitemap).
+The tier-6 SPARQL frontier: qlever.dev's full-Wikidata replica
+(rate-budget paged+resumed) → 10.3k software-company entities →
+the 265 company wave (website+emp≥50) → **905 companies total**.
+The resolve pass converging the tier-5/6 records; the Netlify chain
+(grinding homepage_error/custom_unknown across sessions).
+
+**The S65 open queue:**
+1. The tier-6 resolve convergence (265 new companies + the remaining
+   homepage_error/custom_unknown classes — the chain + the next
+   session's resolve).
+2. The js-app class (~50 boards) — the XHR-research class; the
+   fetch_error re-fingerprint at a quieter hour.
+3. The tier-6b waves from wikidata_raw.json (emp>0 with website —
+   the enumerator resumes from the cache file).
+4. The wd worker's dead-triples class + the drain's workday-row
+   re-point (the GHA 429 wall class).
+5. The eightfold session-gated API research (the sitemap covers it —
+   the API would add posted-dates/salary detail, low priority).

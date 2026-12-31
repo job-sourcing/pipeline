@@ -14,7 +14,10 @@
    resolve each company's careers page to an ATS slug (fold into the
    ATS track) or a CUSTOM board (one-off adapter queue). Sources:
    tiers 1-3 curated, tier 4 Wikipedia unicorns, tier 5 public-tech
-   wide-net (S64). Expand every round.
+   wide-net (S64), tier 6 the Wikidata SPARQL enumeration (S65:
+   905 companies). The six platform adapters (phenom/icims/avature/
+   successfactors/eightfold/teamtailor — the sitemap-is-the-feed law)
+   cover the custom boards. Expand every round.
 3. **Collect the jobs** (the fetch passes → `jobs/*.jsonl`); keep the
    engines (5 GHA chains + the Netlify chain) running OPTIMALLY.
 4. **The Netlify fleet (90 accounts)** is shared with the user's OTHER
@@ -58,7 +61,10 @@
   Netlify chain. Cron = keep-alive only; GITHUB_TOKEN dispatch = the
   engine. A lane that reports `complete` needs a re-light after new
   seeding (A27.4).
-- **Concurrency law**: one local resolver/fetch/wd-worker at a time
-  (they share report.json / the DB); pull+rebase before pushes; the
-  conflict resolution = take origin's data file then re-run the
-  idempotent seeders (the single-writer law).
+- **The mirror is a whole-tree rsync --delete**: ANY org-side data
+  family the archive doesn't carry gets silently reverted/deleted on
+  the next mirror round (the S64 tier-5 + adapter-queue + CONTEXT.md
+  losses). After adding a new data family, add its back-sync rule to
+  build_public_mirror.sh the SAME session, and re-count after every
+  mirror round. Code must be archive-resident (the tripwire fires
+  otherwise; s65_residence_push.py is the pusher).

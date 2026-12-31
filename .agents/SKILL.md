@@ -402,85 +402,82 @@ Each law's one-line form (the full session narrative lives in the kb file):
 
 ## A27. The S63 session laws — the fleet-billing truth + the self-replicating chain (2026-12-26)
 
-1. **The draft-build billing law (revised):** a DRAFT build
-   (`POST /sites/{id}/builds?draft=true` + raw zip) runs the command,
-   deploys nothing — but on a FREE-300 account it bills the ACTUAL build
-   time (~1 min/leg; the "0 minutes" after 2 trivial <30s builds was
-   rounding). On CREDIT-class accounts (the 4 heavy-legacy, busy with
-   the other automation) drafts bill nothing. Budget rule: cap ×
-   leg-time = the daily burn (30 × 1 ≈ 30 of 300 min/month). The BUILD
-   CONTAINER is a DATACENTER egress — the hyperscaler walls block it
-   too (a 75-second chain leg with zero report changes).
-2. **The attribution-before-self-blame law:** when a shared fleet
-   depletes, attribute per account from meter deltas + build lists
-   BEFORE changing your own usage. Measured: a 2-day delta of 5,316 min
-   — dennysanpablo +2,433 / MZ08 +2,411 (the other automation's
-   aigc-w3 loops), a failing aigc-lane-hf-libimg, helpful-sprinkles
-   burning the fresh pool at ~91 min/hour onto MY proxy host — while my
-   JSR footprint was ~7 build minutes. Name burners with timestamps.
-3. **The persistent-loop-counter law (the MAX_LOOPS class):** a per-run
-   bound PERSISTED in cross-run state trips permanently — every later
-   leg no-ops in 0s while the self-chain spins (90 no-op runs/day × 2
-   days, zero probes). Reset the per-run counter at resume; arm a
-   no-op-spin guard (a leg that changes no state rests 20 min before
-   re-dispatch).
-4. **The re-light-after-seeding law:** a self-chaining lane that reports
-   `complete` stops dispatching; a session that seeds new work after
-   that must dispatch one fresh leg (measured: the drain sat dead 2 days
-   with 44k pending seeded after its last `complete`).
-5. **The CDN-POP egress class law:** the build container is
-   datacenter-class (walled by the hyperscalers) but the EDGE PROXY's
-   CDN POP egress passes (amazon 200/611KB, redditinc/instacart/replit/
-   elastic/zscaler 200 measured). A resolver retrying the blocked
-   classes (0/403/406/429/5xx, never 404) through the rotating proxies
-   resolves the blocked-company class from ANY egress (homepage_error
-   184 → 139).
-6. **The self-zip freezing law:** a self-replicating zip chain carries
-   its kit FROZEN at launch; the self-zip must pack build.sh from the
-   CLONE (hot-updatable) + the toml (secrets) from the workspace.
-7. **The binary-relay law:** an edge proxy reading POST bodies via
-   `request.text()` corrupts binary uploads — relay `arrayBuffer()`.
-8. **The draft-observability law:** draft builds expose NO logs — the
-   chain's only observability is the REPO (tee the trace into a pushed
-   file; dispatch BEFORE the push so failures are captured).
+1. **The draft-build fleet truth:** the 5,316-minute 2-day burn was
+   ALL the user's other automation (never touch their sites); the
+   JSR footprint was ~7 build minutes. Attribution BEFORE self-blame
+   — meter-diff every account before concluding anything is yours.
+2. **The re-light law (A27.4):** a lane that reports `complete` after
+   a seeding pass needs a fresh dispatch — the self-chain only
+   continues on `pending` (the #32 two-day silent death class).
+3. **The self-replicating draft-build chain:** the launcher posts a
+   zip (secrets in-memory only); each leg clones, runs one chunk,
+   race-proof-pushes state, and POSTs the next leg re-packed from the
+   CLONE (hot-updatable). Kill switch: NETLIFY_STOP in the repo;
+   caps bound the burn. Details: kb/domain-netlify-edge-proxy.md.
+4. **The CDN-POP unlock:** the Netlify BUILD container is a
+   datacenter egress (walled by hyperscalers); the EDGE proxy's CDN
+   POP egress PASSES them — the resolver's `_get` retries the blocked
+   classes through the rotating proxies (binary-safe relay).
 
 ## A28. The S64 session laws — the actual-leg-time billing + the fingerprint-then-fold pattern (2026-12-26)
 
-1. **The actual-leg-time billing law (the S63 estimate corrected):**
-   free-account draft builds bill the FULL leg wall-time, not "1 min per
-   leg": a resolver leg with a 660s budget bills ~11 min — measured 187
-   min burned on the chain host in ONE day at cap 30 (the account's
-   whole month). The burn formula: **legs/day × leg-budget ≈ daily
-   minutes**. Keep chain legs SHORT (240s) and the cap LOW (12/day ≈
-   48 min); the session-side proxy passes are the free workhorse, the
-   chain is the cross-session continuity lane only.
-2. **The fingerprint-then-fold law:** custom boards get
-   platform-fingerprinted from the careers HTML (greenhouse embed
-   `?for=`, workday tenant hosts, ashby `og:url`, phenom/icims/
-   eightfold/avature CDN+asset markers) → the queue artifact
-   (`adapter_queue.json`). Known-ATS hiders FOLD: extract the hidden
-   slug, probe the platform API THROUGH THE EDGE PROXY (the probes
-   that failed from datacenter egress at resolve time are what hid the
-   board), seed the DB row; when both egresses error on a wd instance,
-   an existing live DB row is valid evidence (the DB-evidence
-   fallback).
-3. **The platform-adapter generality law:** ONE platform adapter covers
-   EVERY board on the platform — phenom (`GET /sitemap.xml`, walk
-   sitemapindex children, one /job/ URL per posting: cisco 1225 /
-   snowflake 400 / adobe 278), teamtailor custom domains (`GET
-   /jobs.json` — jsonfeed 1.1: blackwall/mynt/spendesk/voi), icims
-   (the careers.<co> sitemap: /job/ + /employment/ pages — arm
-   measured). A marquee "custom board" is usually a known platform
-   behind a custom domain.
-4. **The concurrent-report-writer law:** session-side resolve/fetch and
-   the chain's legs both write `report.json` — a rebase conflict
-   resolves by taking ORIGIN's file then RE-RUNNING the idempotent
-   passes (the resolver re-derives the missing records; the seeders
-   re-apply; the DB rows were written through). Never merge by hand,
-   never keep the stale local copy.
-5. **The dedupe-set saturation law:** the 66.6k-name union (startup
-   layer + DB + tiers 1-3) eats most public lists — three Wikipedia
-   public-tech lists yielded 130 net-new total. Expansion yield now
-   lives in deeper sources (Wikidata/DBpedia SPARQL enumeration,
-   foreign-language lists, platform-side slug graphs), not more
-   English list pages.
+1. **The actual-leg-time billing law:** free-account draft builds bill
+   the FULL leg wall-time (a 660s leg ≈ 11 min; 187 min burned in one
+   day on the chain host). Keep legs SHORT (240s) + the cap LOW
+   (12/day ≈ 48 min); the session-side proxy passes are the free
+   workhorse. Detail: kb/domain-netlify-edge-proxy.md §8.
+2. **The fingerprint-then-fold law:** custom boards → platform-
+   fingerprint from the careers HTML → the queue artifact → fold the
+   known-ATS hiders via proxy-backed probes (+ the DB-evidence
+   fallback for the wd instance-flakiness class).
+3. **The platform-adapter generality law:** one adapter per platform
+   covers every board on it (see A29.1 — the sitemap cheat code).
+4. **The concurrent-report-writer law:** take origin's report.json +
+   re-run the idempotent passes — that IS the merge.
+5. **The dedupe-set saturation law:** the 66.6k-name union eats most
+   English lists; the yield lives in structured/foreign/platform-side
+   sources (the A29.4 SPARQL frontier).
+
+## A29. The S65 session laws — the sitemap-is-the-feed + the silent-revert family (2026-12-31)
+
+1. **The sitemap-is-the-feed law (the platform-adapter cheat code):**
+   a careers board's `/sitemap.xml` (or `/careers/sitemap.xml`) is a
+   FULL job feed on essentially every major ATS platform — the session
+   walls (401s, CSRF gating, JS SPAs, XHR pagination) do NOT gate the
+   sitemap. Six platform adapters now ride it: phenom, icims, avature,
+   successfactors (SAP's is literally an RSS `<item>` feed AT
+   /sitemap.xml), eightfold (the session-gated class cracked BY
+   sitemap: qualcomm 2229 / micron 2977), teamtailor (jsonfeed).
+   Before researching any board's XHR/API, CHECK THE SITEMAP FIRST.
+2. **The silent-revert family (6th+ recurrence):** a whole-tree
+   forward `rsync --delete` (mirror archive→org) reverts or deletes
+   EVERY org-side path the archive doesn't carry — no error, no
+   signal, only git history knows. S64's tier-5 (640→510) + the
+   adapter queue + CONTEXT.md all fell to it. The two-part fix:
+   (a) a family back-sync rule (org→archive BEFORE the forward rsync —
+   the copy-back-before-forward pattern), (b) after ANY mirror round
+   that touched a data family, `git diff` that family's counts (the
+   S64 close lost the tier-5 silently because nobody re-counted).
+3. **The seeder read-path verification law:** when a harvest lane
+   moves its WRITE directory (cc_pools → cdx_pools), every consumer's
+   READ glob must be re-verified the same session — the S61 cdx
+   harvest wrote cdx_pools/ for 10 days while the pool seeder globbed
+   only cc_pools/ (~37k slugs silently never seeded). Symptom to
+   audit for: a lane that keeps committing "+N" while its consumer
+   shows zero fresh input.
+4. **The rate-budgeted enumeration pattern:** qlever.dev (the full
+   Wikidata SPARQL replica; query.wikidata.org walls both the sandbox
+   and the CDN POP) enforces 30s-per-60s — page in ≤2.5k-row pages,
+   checkpoint after every page, resume from the cache file. The
+   SPARQL class enumeration (software-company Q1058914 + subclasses,
+   ~10.8k entities) is the tier-6 expansion source the A28.5
+   saturation law prescribed.
+5. **The large-thin-pack catch-up path:** a sandbox restoring a repo
+   tarball behind N days of engine commits hits "unresolved deltas"
+   on `git fetch` (the thin pack's bases outlive the connection) —
+   retry loops don't fix it. The working path: `git fetch --filter
+   blob:none origin main` (tiny commit/tree pack) then merge (lazy
+   per-blob fetches, each retryable). Also: `git stash` on a tree
+   with live detached writers (the wd worker, a running resolver)
+   is a trap — extract files surgically with `git checkout stash@{0}
+   -- <paths>` instead of popping.

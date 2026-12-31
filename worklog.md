@@ -5598,3 +5598,53 @@ saturation) + CONTEXT.md created (the standing context doc). kb:
 domain-tech-directory.md + domain-netlify-edge-proxy.md §8. Docs:
 PLAN S64 entry + the HANDOFF rewrite. DB: ~163.7k rows / ~65.6k live /
 ~30k pending.
+
+---
+
+## Session S65 — the seeder gap, the mirror silent-revert recovery, four platform adapters, the SPARQL tier-6 (2026-12-31)
+
+**The arrival audit (after a 5.5-day unsupervised gap):** the engines
+survived — drain self-chained #36→#45 (queue fully drained: pending=0,
+live 68,471→74,479, 2.05M jobs on live boards), cdx #119→#330, slug
+#101→#119, mirror-ship #49. Two anomalies re-lit on arrival: cdx #330
+(a transient runner egress timeout hard-failed the leg; the dispatch
+step is success-only → the chain died 3h) → dispatched #331, now
+self-chaining again; ats-drain's re-trigger skip was a LEGITIMATE
+`complete` (needs-work=0 at #46 — resting until the weekly cron or a
+post-seed re-light per A27.4). chain-grind resting (grinder queue
+exhausted). The wd proxy worker relaunched (10,248-triple queue).
+
+**The repo restore:** the s64close tarball + the partial-clone path
+(the large thin-pack fetch kept failing "unresolved deltas" — the fix:
+`git fetch --filter=blob:none` then merge; lazy per-blob fetches are
+retryable). 387-commit catch-up.
+
+**The three audit finds:**
+1. THE SEEDER PATH BUG — cdx_pools/ vs cc_pools/ glob mismatch; 10
+   days of harvest unread; the fix seeded 40,651 pending; drain #48+
+   grinding.
+2. THE MIRROR SILENT-REVERT — tech_directory had NO mirror rule; the
+   archive's stale copy reverted the S64 tier-5 (640→510) + deleted
+   the adapter queue; recovered from git history + the back-sync
+   rule added (the copy-back-before-forward law, 6th recurrence).
+3. Two dead engines (above).
+
+**The tech-directory round:** FOUR platform adapters (the
+sitemap-is-the-feed law): icims (Arm 523), avature (synopsys 719 /
+servicenow 1025), successfactors-RSS (SAP 304 — the sitemap IS an
+RSS feed), eightfold (qualcomm 2229 / micron 2977 — the session-gated
+class cracked BY sitemap). The tier-6 SPARQL frontier: qlever.dev
+paged+resumed through the 30s/60s budget → 10,354 software-company
+entities → the 265-company wave → 905 total. The Netlify chain
+relaunched on srbuhiartur73 (fresh account, the viviendagny law
+honored; the expiring-period minutes burn free before the Jan-1
+reset). The residence pusher (s65_residence_push.py) + the code
+made archive-resident the same session.
+
+**The session's DB arc:** 74,479 live (arrival, the unsupervised
+gain) → +533 grinder harvest / +415 wd-worker live-in-flight → the
+seeds → drain grinding the 40.6k pending. Docs: SKILL §A29 (the
+sitemap law, the silent-revert family, the seeder read-path law, the
+rate-budgeted enumeration pattern, the thin-pack catch-up path);
+kb/domain-tech-directory.md S65 section; PLAN S65 entry; the
+GitLab snapshot + the s65close tarball at close.
