@@ -165,3 +165,4 @@
 {"ts": "2026-12-30T02:09:32Z", "mode": "morning", "last_success": "2026-12-29T04:10:01Z", "runs_today": 0, "decision": "covered", "reason": ""}
 {"ts": "2026-12-30T17:55:35Z", "mode": "evening", "last_success": "2026-12-29T04:10:01Z", "runs_today": 0, "decision": "dispatched", "reason": "no SUCCESSFUL/active watch run today (2026-12-30, last_ok=2026-12-29T04:10:01Z)"}
 {"ts": "2026-12-31T01:55:07Z", "mode": "morning", "last_success": "2026-12-30T17:55:35Z", "runs_today": 0, "decision": "covered", "reason": ""}
+{"ts": "2026-12-31T18:02:44Z", "mode": "evening", "last_success": "2026-12-31T14:54:43Z", "runs_today": 1, "decision": "covered", "reason": ""}
