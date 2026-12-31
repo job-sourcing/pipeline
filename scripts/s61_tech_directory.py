@@ -734,10 +734,98 @@ def _jobs_icims_sitemap(rec: dict) -> list[dict]:
             if "/job/" not in u and "/employment/" not in u:
                 continue
             tail = u.rstrip("/").split("/")[-1]
-            out.append({"title": tail.replace("-", " "),
+            # [S65] employment URLs stack numeric segments at the end
+            # (…/bengaluru-hardware-engineering-jobs/33099/…/4): the title
+            # is the deepest NON-numeric segment, not the last one.
+            title = tail
+            if title.replace("-", "").replace("_", "").isdigit():
+                for seg in reversed(u.rstrip("/").split("/")):
+                    if (not seg.replace("-", "").replace("_", "").isdigit()
+                            and len(seg) > 3):
+                        title = seg
+                        break
+            out.append({"title": title.replace("-", " "),
                         "url": u, "id": tail})
         if out:                                # first host with postings wins
             return out
+    return out
+
+
+def _jobs_avature_sitemap(rec: dict) -> list[dict]:
+    """Avature boards (Radancy-fronted) list every posting in the
+    careers-host /sitemap.xml: synopsys /job/<loc>/<title>/<org>/<id>,
+    servicenow /jobs/<jbrid>/<title>/. Verified S65: synopsys 719,
+    servicenow 1026. The title = the deepest segment that carries a
+    dash (the id/org/jbrid segments never do)."""
+    from urllib.parse import urlparse                      # noqa: PLC0415
+    cu = rec.get("careers_url") or ""
+    host = (urlparse(cu).hostname or "").lower()
+    if not host:
+        return []
+    root = f"https://{host}"
+    st, body, _ = _get(root + "/sitemap.xml")
+    if st != 200 or not body:
+        return []
+    locs = re.findall(r"<loc>([^<]+)</loc>", body)
+    if "<sitemapindex" in body:
+        child: list[str] = []
+        for cu2 in locs:
+            st2, b2, _ = _get(cu2)
+            if st2 == 200 and b2:
+                child += re.findall(r"<loc>([^<]+)</loc>", b2)
+            time.sleep(0.3)
+        locs = child
+    out: list[dict] = []
+    seen: set[str] = set()
+    for u in locs:
+        low = u.lower()
+        if ("/job/" not in low and "/jobs/" not in low) or low.endswith("/jobs/"):
+            continue
+        segs = [s for s in u.rstrip("/").split("/") if s]
+        if len(segs) < 3:                    # /job/ alone is the index page
+            continue
+        title = ""
+        for seg in reversed(segs[1:]):      # skip the literal job/jobs seg
+            if "-" in seg and len(seg) > 10:
+                title = seg
+                break
+        if not title:
+            for seg in reversed(segs):
+                if not seg.replace("-", "").isdigit() and len(seg) > 3:
+                    title = seg
+                    break
+        if u in seen:
+            continue
+        seen.add(u)
+        out.append({"title": title.replace("-", " "),
+                    "url": u, "id": segs[-1]})
+    return out
+
+
+def _jobs_successfactors_rss(rec: dict) -> list[dict]:
+    """SuccessFactors boards serve an RSS job feed AT /sitemap.xml (the
+    'Jobs at SAP' channel, ~5MB): one <item> per posting with title +
+    link. Verified S65: SAP 304. (The platform's careersitemap is the
+    feed itself — no sitemap walking needed.)"""
+    from urllib.parse import urlparse                      # noqa: PLC0415
+    cu = rec.get("careers_url") or ""
+    host = (urlparse(cu).hostname or "").lower()
+    if not host:
+        return []
+    st, body, _ = _get(f"https://{host}/sitemap.xml")
+    if st != 200 or not body or "<item>" not in body:
+        return []
+    items = re.findall(r"<item>(.*?)</item>", body, re.S)
+    out: list[dict] = []
+    for it in items:
+        t = re.search(r"<title>([^<]+)</title>", it)
+        l = re.search(r"<link>([^<]+)</link>", it)
+        if not (t and l):
+            continue
+        url = l.group(1).strip()
+        tail = url.rstrip("/").split("/")[-1]
+        out.append({"title": t.group(1).strip(),
+                    "url": url, "id": tail})
     return out
 
 
@@ -776,6 +864,8 @@ PLATFORM_ADAPTERS = {
     "teamtailor": lambda rec: _jobs_teamtailor_feed(
         "/".join((rec.get("careers_url") or "").split("/")[:3])),
     "icims": _jobs_icims_sitemap,
+    "avature": _jobs_avature_sitemap,
+    "successfactors": _jobs_successfactors_rss,
 }
 
 
@@ -800,7 +890,8 @@ def fetch_company(rec: dict) -> dict:
         jobs = CUSTOM_ADAPTERS[name]()
         adapter = f"custom:{_slug(name)}"
     elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
-            "phenom", "teamtailor", "icims"):
+            "phenom", "teamtailor", "icims", "avature",
+            "successfactors"):
         plat = _queue_platform(name)
         jobs = PLATFORM_ADAPTERS[plat](rec)
         adapter = f"custom:{plat}-platform"
