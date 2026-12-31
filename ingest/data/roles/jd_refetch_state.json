@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-31T21:22:18Z",
+ "last_leg": "2026-12-31T21:41:53Z",
  "transport": "direct",
  "mode": "pending",
- "fetched": 150,
- "remaining": 98,
+ "fetched": 98,
+ "remaining": 0,
  "targets_seen": 4340,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5948643668?utm_medium=api&utm_source=46fd1e82",
