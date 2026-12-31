@@ -38,3 +38,4 @@
 {"ts": "2026-12-29T20:43:26Z", "family": "gen", "verdict": "complete", "rows": 29266, "sources_dead": ["careerjet", "muse", "builtin", "gj_role"]}
 {"ts": "2026-12-29T20:59:31Z", "family": "gen", "verdict": "complete", "rows": 27153, "sources_dead": ["careerjet", "muse", "builtin", "gj_role"]}
 {"ts": "2026-12-29T21:12:43Z", "family": "gen", "verdict": "complete", "rows": 26897, "sources_dead": ["careerjet:California", "jooble:California"]}
+{"ts": "2026-12-31T20:22:08Z", "family": "gen", "verdict": "complete", "rows": 26854, "sources_dead": ["careerjet:Sacramento, CA", "jooble:Sacramento, CA", "careerjet:San Francisco, CA", "jooble:San Francisco, CA", "careerjet:Los Angeles, CA", "jooble:Los Angeles, CA", "careerjet:San Diego, CA", "jooble:San Diego, CA"]}
