@@ -50,25 +50,38 @@ jobs:
           t = time.time()
           url = ("https://web.archive.org/cdx/search/cdx?url=jobs.lever.co"
                  "&matchType=domain&output=json&showNumPages=true")
-          try:
+          # [S65] the runner's egress BLIPS (connection refused / timeouts)
+          # killed the chain twice in one day (the dispatch step is
+          # success-only) — retry 3x with backoff; only a PERSISTENT
+          # failure is an egress death.
+          def check():
               with urllib.request.urlopen(url, timeout=60) as r:
                   print("egress check: web.archive.org OK",
                         r.read()[:40], "%.1fs" % (time.time() - t))
-          except urllib.error.HTTPError as e:
-              if e.code in (429, 500, 502, 503, 504):
-                  # the CDX server's TRANSIENT class: rest and let the
-                  # self-chain retry — never treat a 503 as an egress death
-                  print("cdx transient http", e.code,
-                        "— resting 90s, the chain retries")
-                  time.sleep(90)
-                  raise SystemExit(0)
-              print("egress check FAILED: http", e.code)
-              with open(os.environ["GITHUB_ENV"], "a") as f:
-                  f.write("CDX_DONE=1\n")
-              raise SystemExit(1)
-          except Exception as e:
-              print("egress check FAILED:", type(e).__name__, str(e)[:120])
-              # stop the self-chain on an egress failure (never loop a
+          last = None
+          for attempt in range(3):
+              try:
+                  check()
+                  last = None
+                  break
+              except urllib.error.HTTPError as e:
+                  if e.code in (429, 500, 502, 503, 504):
+                      # the CDX server's TRANSIENT class: rest and let the
+                      # self-chain retry — never treat a 503 as an egress death
+                      print("cdx transient http", e.code,
+                            "— resting 90s, the chain retries")
+                      time.sleep(90)
+                      raise SystemExit(0)
+                  last = e
+              except Exception as e:                          # noqa: BLE001
+                  last = e
+                  print(f"egress blip {attempt+1}/3:",
+                        type(e).__name__, str(e)[:100], "— retrying in 45s")
+                  time.sleep(45)
+          if last is not None:
+              print("egress check FAILED (persistent):",
+                    type(last).__name__, str(last)[:120])
+              # stop the self-chain on a REAL egress death (never loop a
               # dead source; the */3h cron re-kicks when egress returns)
               with open(os.environ["GITHUB_ENV"], "a") as f:
                   f.write("CDX_DONE=1\n")
