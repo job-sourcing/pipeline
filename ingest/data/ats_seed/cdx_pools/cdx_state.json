@@ -7,9 +7,9 @@
    "sampled": [
     389
    ],
-   "updated": "2026-12-31T07:44:31Z",
-   "resume": "eJxdjssKAjEMRX_FjQWhYO0sVGTwW9I21EhftJn5flNwIS7yIPdcbnzVCXfs-l3dOJ0d9fA8WuM7AtOOSvaOvm_EVKKC3B6zAjbonLHwypBkCKb-BLcNKjiGSEESUm3zrH6IgINimdZUvcTVsg4oTBCrnj-8KKFihPwlD9Zc7uYq3ZpluX0A8S1B_A",
-   "batches": 6
+   "updated": "2026-12-31T07:52:41Z",
+   "resume": "eJw9jNEKwjAMRX_FFwtC0baIIDL2LV0XZqRtRpoO_Xu7DfYQLrn3cALpCAuw_tBQLrcBeezPzjAEriiYJ-XT_FovUvCClLsEXwzUoIDy0y334gAFfOoWeGOI0FbIE2YAXl0jzJ4lQZZOfGzRdnWIi1zbH6li2bRYClVGtQl3_uSMfVrjrHN34x5_jMRCVQ",
+   "batches": 7
   },
   "ashby": {
    "done": false,
@@ -17,7 +17,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T07:47:45Z",
+   "updated": "2026-12-31T07:53:05Z",
    "resume": "eJwFwcENgCAMAMBV_JpAaCtQGKdglZggUV5u710d3chs5WuPuUaZq9P7fKV3dZm0HlrZ4o7VepZoC_hoWWPiLJsE4IWAIiIkAMLgf-s_Fmc",
    "batches": 4
   },
@@ -40,7 +40,7 @@
     141
    ],
    "hint_unknown": true,
-   "updated": "2026-12-31T07:50:26Z",
+   "updated": "2026-12-31T07:53:45Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUTyzIz8nJz8zXz8pPKtY3MTM2MDM3MjAwUTAyMDIysDQ2MDQ3BfIBlFAShQ",
    "batches": 3
   },
@@ -50,9 +50,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T07:35:14Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1E_MK8koyi_ITNYHihbrm5oYmhpZmBsYWMQoGBkYmRkaGhgbmJlaGlgAACHzFMQ",
-   "batches": 3
+   "updated": "2026-12-31T07:57:47Z",
+   "resume": "eJwNyEEOgCAMBMCveDXBsAWM_U4JDeKBJiD_1zlOM1eHar9tTXWP5SObjDJ3L-u1ql2a_3f6xEhMDPAWEE5ckUARwAcJWhRL",
+   "batches": 4
   },
   "greenhouse_eu": {
    "done": false,
@@ -60,16 +60,16 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2026-12-31T07:35:38Z"
+   "updated": "2026-12-31T07:58:47Z"
   },
   "workstream": {
    "done": false,
    "slugs": 0,
    "pages_hint": 29,
    "sampled": [],
-   "updated": "2026-12-31T07:36:02Z",
-   "resume": "eJwNzFEOwiAMANCr-GsiKSuj-mM8Cum6onNumALx-u4d4PV6-RVbazPl7QxvGGa-DTFMIK9FVpeXj2NoXWrZHWKIBBvv_FRzhEQkcXyYZjW1VEs30bsU-xbjpimrzinQCT2SP9bjJX_9A9OoJXs",
-   "batches": 1
+   "updated": "2026-12-31T08:00:11Z",
+   "resume": "eJwFwUsOgCAMBcCruDWRFBAUFsazQPNcKGhS_FzfmacN3yVHuwWp9rRTSB4jbyB-ygtpxEkqipptjJ5Y8KmKmiEqsEEOMa_l4lSw4OystpO2RpvgnXY_z0kdtg",
+   "batches": 2
   },
   "mokahr": {
    "done": true,
@@ -177,6 +177,6 @@
    "updated": "2026-12-24T01:56:47Z"
   }
  },
- "updated": "2026-12-31T07:50:26Z",
- "rounds": 7
+ "updated": "2026-12-31T08:00:11Z",
+ "rounds": 8
 }
