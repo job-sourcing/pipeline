@@ -922,3 +922,13 @@ NEW Manufacturing Engineer - Semi-Temp Lamination Dept | Moraine, OH, US | 2026-
 NEW Manufacturing Engineer - Tempering Assembly Dept | Moraine, OH, US | 2026-12-30 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201353663780_497&lang=en_US
 (2026-12-30T17:57:55)
 
+board-watch fuyao_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Fuyao+Glass+America&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2026-12-31T14:57:45)
+
+Fuyao Glass America board-watch 2026-12-31: +1 new, -1 gone (180 active [fuyao_us_fulltime])
+NEW Packaging Box Assembler 8am to 5pm | Dayton, Moraine, OH, US | 2026-12-31 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201358934874_20&lang=en_US
+GONE Logistics Operator 1st Shift  (first seen 2026-12-23)
+REPOSTED (1)
+REPOSTED Product Engineer (label reset 27d→0d, startDate +28d)
+(2026-12-31T14:57:45)
+
