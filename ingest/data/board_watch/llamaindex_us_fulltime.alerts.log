@@ -38,3 +38,9 @@ board-watch llamaindex_us_fulltime SOURCE-BLOCKED: LinkedIn guest feed walled (l
 board-watch llamaindex_us_fulltime SOURCE-BLOCKED: LinkedIn guest feed walled (licompany:llamaindex: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 2/14
 (2026-12-13T23:24:49)
 
+board-watch llamaindex_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:llamaindex: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2026-12-31T16:06:43)
+
+board-watch llamaindex_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:llamaindex: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 2/14
+(2026-12-31T16:30:08)
+
