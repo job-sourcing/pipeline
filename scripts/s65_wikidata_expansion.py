@@ -65,7 +65,13 @@ def normalize(name: str) -> str:
 
 def main() -> int:
     rows: list[dict] = []
-    offset = 0
+    if OUT.exists():                 # resume: keep already-fetched rows
+        try:
+            rows = json.loads(OUT.read_text())
+            print(f"[wiki] resuming with {len(rows)} cached rows")
+        except Exception:                                # noqa: BLE001
+            rows = []
+    offset = (len(rows) // PAGE) * PAGE if rows else 0
     while True:
         q = (PREFIXES +
              "SELECT DISTINCT ?item ?itemLabel ?emp ?site WHERE { "
