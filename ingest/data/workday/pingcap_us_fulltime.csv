@@ -250,3 +250,92 @@
 </div>
 </div>
 <div> </div><div class=""content-conclusion""><p><em>We encourage people from underrepresented groups to apply. Come advance with us! In keeping with our values, no employee or applicant will face discrimination/harassment based on: race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. TiDB also strives to prevent other, subtler forms of inappropriate behavior (e.g., stereotyping) from ever gaining a foothold in our organization. Whether blatant or hidden, barriers to success have no place at TiDB.</em></p></div>",8859,https://job-boards.greenhouse.io/pingcap/jobs/4559659009,,,,,,,not_checked,,2026-12-18,,2026-12-31,,,,true,0,,,,,,,,,,,,,,
+153,Professional Services Engineer,PingCAP,TiDB,,Posted 1 Days Ago,,,"Remote - Bay Area, Seattle, or Pacific Time Zone",1,"Remote - Bay Area, Seattle, or Pacific Time Zone",true,,Remote,,0,"<div class=""content-intro""><div data-lark-html-role=""root""><span class=""text-only"" data-eleid=""5""><span class=""text-only"">Join us as we scale our business by building on our tremendous success around the world. The massive database market is going to double over the next few years and </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">TiDB</span><span class=""text-only""> is a global player positioned as a major disruptor with TiDB Database and </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">Database as a Service</span><span class=""text-only""> offering. TiDB is the proven enterprise database foundation for the AI era. We help companies solve today’s database problems. Cost, scale, downtime, and complexity. With a distributed </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">SQL</span><span class=""text-only""> architecture that is already battle-tested at enterprise scale. And now we help those same companies future-proof for innovating with AI, by giving them one unified foundation for transactional state, vector context, real-time analytics, and safe agent operations. In a world where AI agents need to work on fresh data, act safely, and scale economically, TiDB is not another database add-on. It is the highway system for agentic workloads. Large and high-growth organizations in markets as varied as financial services, logistics, gaming, e-commerce and software as a service have successfully deployed and expanded their TiDB footprint on mission-critical applications. Our strong open-source community roots (40,000+ stars on GitHub), innovative products and inclusive culture draw passionate and dedicated people to our company. Learn more about TiDB careers and join our team to be at the forefront of innovation and growth.</span></span></div></div><h3>About the Role: </h3>
+<p>We’re looking for a Professional Services Engineer (PSE) to help enterprise customers successfully deploy, migrate to, and optimize TiDB for their mission-critical workloads. In this hands-on, customer-facing role, you’ll lead end-to-end technical engagements, solve complex database challenges, and serve as a trusted technical advisor to customers across North America. You’ll work closely with our global Engineering, Product, and customer-facing teams to ensure successful implementations, drive long-term customer adoption, and help shape the future of TiDB.</p>
+<h3>Responsibilities:</h3>
+<ul>
+<li>Lead customer engagements end to end (scoping, planning, delivery and handover) and keep them on schedule.</li>
+<li>Design and deploy TiDB on-premises, on Kubernetes or in the cloud, covering capacity planning, high availability, backup and restore, disaster recovery and monitoring.</li>
+<li>Plan and run migrations to TiDB from MySQL, Amazon Aurora and other databases with minimal downtime, and upgrade production clusters safely.</li>
+<li>Diagnose and tune performance at the SQL, schema and cluster levels, and run health checks that turn findings into clear recommendations.</li>
+<li>Act as an escalation point for the Technical Support team on complex or critical production issues, joining incident calls and driving root-cause analysis. </li>
+<li>Build reusable runbooks, scripts and best-practice guides, and transfer knowledge to customer teams.</li>
+<li>Share field insights with Product Management and Engineering to shape the roadmap, and work closely with Sales, Solutions Engineers and global R&D teams across time zones.</li>
+</ul>
+<h3>Qualifications:</h3>
+<ul>
+<li>8+ years in database engineering, database administration, consulting or support, ideally in customer-facing roles.</li>
+<li>Deep hands-on experience running MySQL or Amazon Aurora in production, including SQL tuning, execution plans, indexing, replication and high availability.</li>
+<li>Solid understanding of distributed systems concepts such as replication, consensus, sharding and distributed transactions.</li>
+<li>Strong Linux and scripting skills (Shell, Python or Go), and experience running databases on AWS, Google Cloud or Azure.</li>
+<li>Strong troubleshooting skills and a calm, structured approach during production incidents.</li>
+<li>Excellent written and spoken English, with the ability to lead technical discussions with engineers and explain risks and trade-offs to customer leadership.</li>
+<li>Bachelor's degree in Computer Science or a related field, or equivalent practical experience.</li>
+<li>Willingness to travel up to about 20% within North America.</li>
+</ul>
+<h3>Salary:</h3>
+<p>The annual anticipated base salary range for U.S. candidates for this role is USD $150,000 to $186,000. Four zones are applied with different levels of the pay range. More details of the Geo Differential Pay Policy will be discussed during the HR conversation. The actual individual base pay will depend on various factors such as the complexity and responsibility of the role, work locations, job levels, and relevant experience and skills. This role is also eligible to participate in TiDB's Bonus and Equity Plan, as well as our Sales Compensation Plan if it is a sales role. In order to comply with local legislation and provide greater transparency to candidates, we share base salary ranges on all US job postings regardless of desired hiring location. Please note that actual salaries may vary and fall outside of this range depending on factors such as a candidate's qualifications, geographic location, skills, experience, and competencies. Other benefits include health insurance, flexible vacation time, paid holidays, and parental leave. Salaries for candidates outside the U.S. will vary based on local compensation structures.</p><div class=""content-conclusion""><p><em>We encourage people from underrepresented groups to apply. Come advance with us! In keeping with our values, no employee or applicant will face discrimination/harassment based on: race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. TiDB also strives to prevent other, subtler forms of inappropriate behavior (e.g., stereotyping) from ever gaining a foothold in our organization. Whether blatant or hidden, barriers to success have no place at TiDB.</em></p></div>",6380,https://job-boards.greenhouse.io/pingcap/jobs/4566772009,,,,,,,not_checked,,2026-12-31,,2026-12-31,,,,true,0,,,,,,,,,,,,,,
+154,North America Cloud & Partner Alliances Manager,PingCAP,TiDB,,Posted 1 Days Ago,,,"Remote - Bay Area, Seattle, or Pacific Time Zone",1,"Remote - Bay Area, Seattle, or Pacific Time Zone",true,,Remote,,0,"<div class=""content-intro""><div data-lark-html-role=""root""><span class=""text-only"" data-eleid=""5""><span class=""text-only"">Join us as we scale our business by building on our tremendous success around the world. The massive database market is going to double over the next few years and </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">TiDB</span><span class=""text-only""> is a global player positioned as a major disruptor with TiDB Database and </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">Database as a Service</span><span class=""text-only""> offering. TiDB is the proven enterprise database foundation for the AI era. We help companies solve today’s database problems. Cost, scale, downtime, and complexity. With a distributed </span><span class=""text-only text-with-abbreviation text-with-abbreviation-bottomline"">SQL</span><span class=""text-only""> architecture that is already battle-tested at enterprise scale. And now we help those same companies future-proof for innovating with AI, by giving them one unified foundation for transactional state, vector context, real-time analytics, and safe agent operations. In a world where AI agents need to work on fresh data, act safely, and scale economically, TiDB is not another database add-on. It is the highway system for agentic workloads. Large and high-growth organizations in markets as varied as financial services, logistics, gaming, e-commerce and software as a service have successfully deployed and expanded their TiDB footprint on mission-critical applications. Our strong open-source community roots (40,000+ stars on GitHub), innovative products and inclusive culture draw passionate and dedicated people to our company. Learn more about TiDB careers and join our team to be at the forefront of innovation and growth.</span></span></div></div><div data-page-id=""Jalid0d8zoObo4xjqSRcroTsnOd"" data-lark-html-role=""root"" data-docx-has-block-data=""false"">
+<div class=""ace-line ace-line old-record-id-K7IIdZw8aov41axR709ci3YKn7d"">
+<h3><strong>***Please note that we're currently considering candidates based on the West Coast only.***</strong></h3>
+<h3 class=""heading-2 ace-line old-record-id-Ck4Odx235oGQJ8xPPeicz2C0nsh"">Role Overview:</h3>
+<div data-page-id=""Jalid0d8zoObo4xjqSRcroTsnOd"" data-lark-html-role=""root"" data-docx-has-block-data=""false"">
+<div class=""ace-line ace-line old-record-id-K7IIdZw8aov41axR709ci3YKn7d"">
+<p>We are seeking a North America Cloud & Partner Alliances Manager to lead and grow our partner ecosystem across North America. This role will focus primarily on driving strategic alliances and co-sell initiatives with AWS, while expanding partnerships across other major cloud providers, technology alliances, and AI platforms in North America. The manager will execute joint go-to-market strategies, marketplace acceleration, and technical/commercial integrations to expand market reach and accelerate customer adoption. The ideal candidate combines strong cloud ecosystem experience, with deep expertise in AWS and other major cloud providers co-sell programs and marketplace motions, a proven track record of partner-led revenue growth, and the ability to turn strategic relationships into measurable business results.</p>
+</div>
+</div>
+</div>
+<h3 class=""heading-2 ace-line old-record-id-Ck4Odx235oGQJ8xPPeicz2C0nsh"">Responsibilities:</h3>
+<h4 class=""heading-2 ace-line old-record-id-Ck4Odx235oGQJ8xPPeicz2C0nsh""><strong>Strategic Partnership & Alliance Management</strong></h4>
+<div class=""ace-line ace-line old-record-id-YPWbdkgypoTySlx4WIicDZKSnad"">
+<ul>
+<li>Own and deepen strategic relationships across North America, with key global cloud providers, AI platforms, and technology partners.</li>
+<li>Develop and execute comprehensive joint business plans, establishing target accounts, pipeline goals, and shared revenue objectives.</li>
+<li>Align our solutions and value propositions with key partner priorities and enterprise AI requirements to maximize customer relevance.</li>
+</ul>
+<h4><strong>Cloud Partner Co-sell & Revenue Growth</strong></h4>
+<ul>
+<li>Build and execute a repeatable co-sell motion on cloud partners and AI partner channels, covering joint account mapping, deal progression, and closing.</li>
+<li>Work directly with internal sales teams and partner field reps to generate qualified opportunities and drive partner-sourced/influenced revenue.</li>
+<li>Manage cloud marketplace operations and private offer transactions to streamline procurement and accelerate deal execution.</li>
+<li>Equip partner sellers with tailored messaging, use cases, and enablement materials to accelerate joint pipeline growth.</li>
+</ul>
+<h4><strong>AI Platform Partnerships</strong></h4>
+<ul>
+<li>Develop strategic relationships with AI platforms, model providers, and enterprise AI ecosystems in North America.</li>
+<li>Collaborate with Product and Engineering to identify integration opportunities and differentiate joint AI solution capabilities.</li>
+<li>Establish joint value propositions, technical integrations, and commercial models for co-selling and distribution.</li>
+<li>Establish commercial collaboration models, including joint customer acquisition, co-selling, referrals, and ecosystem distribution.</li>
+<li>Evaluate and prioritize AI platform partnerships based on product relevance, customer adoption potential, and measurable business value.</li>
+</ul>
+<h4><strong>Joint Go-to-Market & Partner Enablement</strong></h4>
+<ul>
+<li>Lead joint go-to-market planning and execution with priority partners, including target segments, account selection, campaigns, events, and customer engagement.</li>
+<li>Collaborate with Marketing to create joint messaging, solution collateral, customer stories, and demand-generation programs.</li>
+<li>Enable internal sales teams and partner sellers with the knowledge and materials needed to position and sell joint solutions.</li>
+<li>Coordinate with Product, Engineering, and Customer Success to support joint solution readiness and successful customer outcomes.</li>
+</ul>
+<h4><strong>Partnership Performance & Execution</strong></h4>
+<ul>
+<li>Own partnership performance reporting, including partner-sourced and partner-influenced pipeline, revenue, opportunity conversion, and joint initiative outcomes.</li>
+<li>Conduct regular business reviews with key partners and internal leadership to assess progress, resolve issues, and adjust priorities.</li>
+<li>Maintain clear partnership plans, opportunity tracking, and accountability across internal and partner teams.</li>
+<li>Monitor the North American cloud and AI ecosystem to identify emerging opportunities and inform partnership investment decisions.</li>
+</ul>
+</div>
+<h3 class=""heading-2 ace-line old-record-id-Y125dfhSvoBbOdxJwA3cwjiLn4g"">Qualifications:</h3>
+<ul class=""list-bullet1"">
+<li>5+ years of experience in cloud alliances, strategic partnerships, or partner sales within enterprise software, managing an annual co-sell pipeline of $80M–$100M+.</li>
+<li><strong>Deep, hands-on experience with AWS partner programs and tools, including AWS ISV Accelerate, Partner Central, and Marketplace Private Offers / CPPO.</strong></li>
+<li><strong>Demonstrated success generating pipeline and closing business through cloud partnerships</strong>, with clear examples of measurable commercial results.</li>
+<li>Strong understanding of the North American cloud ecosystem, enterprise sales cycles, and partner go-to-market models.</li>
+<li>Experience building joint business plans, conducting account mapping, enabling partner sellers, and coordinating joint sales opportunities.</li>
+<li>Proven track record of driving deep technical and commercial AI integration, leveraging AI platforms to build joint enterprise solutions.</li>
+<li>Strong relationship-building, negotiation, and communication skills, including the ability to engage senior stakeholders.</li>
+<li>Ability to work across Sales, Marketing, Product, Engineering, and Customer Success to move initiatives from strategy to execution.</li>
+<li>Ability to operate independently, prioritize effectively, and travel within North America as needed.</li>
+<li>Bachelor’s degree in Business, Computer Science, or a related field, or equivalent practical experience.</li>
+</ul>
+<h3>Salary:</h3>
+<p>The annual anticipated base salary range for U.S. candidates for this role is USD $132,000 to $180,000. Four zones are applied with different levels of the pay range. More details of the Geo Differential Pay Policy will be discussed during the HR conversation. The actual individual base pay will depend on various factors such as the complexity and responsibility of the role, work locations, job levels, and relevant experience and skills. This role is also eligible to participate in TiDB's Bonus and Equity Plan, as well as our Sales Compensation Plan if it is a sales role. In order to comply with local legislation and provide greater transparency to candidates, we share base salary ranges on all US job postings regardless of desired hiring location. Please note that actual salaries may vary and fall outside of this range depending on factors such as a candidate's qualifications, geographic location, skills, experience, and competencies. Other benefits include health insurance, flexible vacation time, paid holidays, and parental leave. Salaries for candidates outside the U.S. will vary based on local compensation structures.</p>
+</div><div class=""content-conclusion""><p><em>We encourage people from underrepresented groups to apply. Come advance with us! In keeping with our values, no employee or applicant will face discrimination/harassment based on: race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. TiDB also strives to prevent other, subtler forms of inappropriate behavior (e.g., stereotyping) from ever gaining a foothold in our organization. Whether blatant or hidden, barriers to success have no place at TiDB.</em></p></div>",10110,https://job-boards.greenhouse.io/pingcap/jobs/4566775009,,,,,,,not_checked,,2026-12-31,,2026-12-31,,,,true,0,,,,,,,,,,,,,,

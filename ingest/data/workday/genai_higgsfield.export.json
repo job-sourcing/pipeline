@@ -1,8 +1,8 @@
 {
  "label": "genai_higgsfield",
- "rows": 49,
+ "rows": 52,
  "kept": 49,
- "new": 0,
+ "new": 3,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -11,7 +11,7 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 46,
  "feed_excluded_state": 0,
- "state_rows": 95,
+ "state_rows": 98,
  "banded": 0,
  "lca_pools": 0,
  "snapshot": "2026-12-31"
