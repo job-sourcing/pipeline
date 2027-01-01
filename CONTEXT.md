@@ -14,14 +14,22 @@
    resolve each company's careers page to an ATS slug (fold into the
    ATS track) or a CUSTOM board (one-off adapter queue). Sources:
    tiers 1-3 curated, tier 4 Wikipedia unicorns, tier 5 public-tech
-   wide-net (S64). Expand every round.
+   wide-net (S64), tier 6 the Wikidata SPARQL enumeration (S65,
+   905) + tier-6b small employers (S66, 1,060). Expand every round.
+   The adapter stack (S66 fixed + flowing end-to-end): phenom / icims
+   / avature / successfactors / eightfold / teamtailor + the GENERIC
+   sitemap-jobs (31 boards) — 15.5k jobs.
 3. **Collect the jobs** (the fetch passes → `jobs/*.jsonl`); keep the
    engines (5 GHA chains + the Netlify chain) running OPTIMALLY.
-4. **The Netlify fleet (90 accounts)** is shared with the user's OTHER
-   automation (aigc/fq/cndrama lanes — MZ08/dennysanpablo/dollartree/
-   cafesoleil + the helpful-sprinkles loop). NEVER touch their sites.
-   My compute: the edge proxies (free, CDN POP egress) + capped draft
-   builds (billed at ACTUAL leg time on free accounts — see §3).
+4. **The Netlify fleet (91 tokens / ~87 accounts)** is shared with the
+   user's OTHER automation (aigc/fq/cndrama lanes — MZ08/dennysanpablo/
+   dollartree/cafesoleil + the helpful-sprinkles loop). NEVER touch
+   their sites. My compute: the edge proxies (free, CDN POP egress) +
+   capped draft builds (billed at ACTUAL leg time on free accounts —
+   see §3; the chain cap is a CODE hard ceiling at 12/day — the
+   frozen zip env can no longer raise it). The S66-added PAT
+   (starbucktowncenter-2) is the TWC account spare (wd-ap/wd-eu/
+   jsr-grinder host).
 5. **Audit everything**: meter deltas before self-blame; engine
    liveness; the attribution law (name burners with numbers).
 
