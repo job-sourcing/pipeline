@@ -79,4 +79,4 @@
 {"ts": "2026-12-29T19:21:29Z", "family": "pm", "verdict": "complete", "rows": 13662, "sources_dead": ["careerjet", "muse"]}
 {"ts": "2026-12-30T19:22:32Z", "family": "pm", "verdict": "complete", "rows": 13625, "sources_dead": ["careerjet", "muse", "builtin"]}
 {"ts": "2026-12-31T19:14:07Z", "family": "pm", "verdict": "complete", "rows": 13744, "sources_dead": ["careerjet", "muse"]}
-{"ts": "2027-01-01T19:13:43Z", "family": "pm", "verdict": "complete", "rows": 13881, "sources_dead": ["careerjet", "muse"]}
+{"ts": "2027-01-01T19:38:25Z", "family": "pm", "verdict": "complete", "rows": 15152, "sources_dead": ["careerjet", "muse", "builtin", "gj_role"]}
