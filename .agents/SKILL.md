@@ -419,24 +419,18 @@ Each law's one-line form (the full session narrative lives in the kb file):
    POP egress PASSES them — the resolver's `_get` retries the blocked
    classes through the rotating proxies (binary-safe relay).
 
-## A28. The S64 session laws — the actual-leg-time billing + the fingerprint-then-fold pattern (2026-12-26)
+## A28. The S64 laws — compressed (detail: kb/domain-netlify-edge-proxy.md §8 + kb/domain-tech-directory.md)
 
-1. **The actual-leg-time billing law:** free-account draft builds bill
-   the FULL leg wall-time (a 660s leg ≈ 11 min; 187 min burned in one
-   day on the chain host). Keep legs SHORT (240s) + the cap LOW
-   (12/day ≈ 48 min); the session-side proxy passes are the free
-   workhorse. Detail: kb/domain-netlify-edge-proxy.md §8.
-2. **The fingerprint-then-fold law:** custom boards → platform-
-   fingerprint from the careers HTML → the queue artifact → fold the
-   known-ATS hiders via proxy-backed probes (+ the DB-evidence
-   fallback for the wd instance-flakiness class).
-3. **The platform-adapter generality law:** one adapter per platform
-   covers every board on it (see A29.1 — the sitemap cheat code).
-4. **The concurrent-report-writer law:** take origin's report.json +
-   re-run the idempotent passes — that IS the merge.
-5. **The dedupe-set saturation law:** the 66.6k-name union eats most
-   English lists; the yield lives in structured/foreign/platform-side
-   sources (the A29.4 SPARQL frontier).
+1. **Actual-leg-time billing:** free Netlify accounts bill the FULL
+   leg wall-time — keep legs short (240s) + caps low (12/day).
+2. **Fingerprint-then-fold:** custom boards → platform fingerprint →
+   fold known-ATS hiders via proxy probes (+ the DB-evidence fallback).
+3. **Platform-adapter generality:** one adapter per platform covers
+   every board on it (see A29.1 — the sitemap cheat code).
+4. **Concurrent-report-writer:** take origin's report + re-run the
+   idempotent passes (superseded for report.json by A30.3's union).
+5. **Dedupe-set saturation:** English lists are eaten — the yield
+   lives in structured/foreign/platform-side sources (A29.4).
 
 ## A29. The S65 laws — compressed (detail: kb/domain-tech-directory.md)
 
@@ -453,27 +447,48 @@ Each law's one-line form (the full session narrative lives in the kb file):
    + merge; stash on live-writer trees is a trap — extract via
    `git checkout stash@{0} -- <paths>`.
 
-## A30. The S66 session laws — the dispatch-key + the strict sitemap filter (2027-01-01)
+## A30. The S66 laws — compressed (detail: kb/domain-tech-directory.md)
 
-1. **The dispatch-key law:** an adapter registry keyed by K must
-   dispatch BY K. `name in PLATFORM_ADAPTERS` (keyed by platform) never
-   fired — every platform board fell to html-links for a full day
-   (Arm 523→3, SAP 304→0) while direct-call "validations" read green.
-   A fetch pass is only proven END-TO-END: the record's
-   `fetch.adapter` must read the platform adapter.
-2. **The strict-sitemap-filter law:** a sitemap's job-URL heuristic
-   over-matches (docs /sdk/, blog /role-, /careers/benefits info
-   pages). Exclude blog/docs/support/apply-info paths and require a
-   slug-like tail before queueing. 31 of 43 loose cracks survived.
-3. **The union-merge protocol:** two report writers merge by
-   per-company union with status-rank preference + FIELD-level merge
-   (a tie must not drop the other side's fetch metadata); cursor=max.
-   Cheaper and exact vs the A28.4 re-run (which stays for the DB).
-4. **The frozen-env cap law:** caps live in the code-resident script,
-   never in the zip's frozen toml env (a stale cap=30 burned 15 legs
-   on a fresh account in one evening; build.sh now min()s the env).
-5. **The COUNT-budget trap (qlever):** class-instance COUNTs blow the
-   30s-per-60s budget → multi-hour 429 blocks (Retry-After 211→2050s).
-   Paged SELECT only (the s65/s66 enumerators).
-6. **The rendered-bracket mirage:** tool output can drop `[` — verify
-   suspicious "broken" code at byte level before editing it.
+1. **Dispatch-key law:** adapter registries dispatch BY THEIR KEY;
+   a fetch pass is proven end-to-end by the record's
+   `fetch.adapter` — never by direct-call validation.
+2. **Strict-sitemap filter:** job-URL heuristics over-match docs/blog/
+   info pages — exclude + require slug-like tails (31/43 survived).
+3. **Union-merge protocol:** two report writers = per-company union +
+   status-rank + FIELD-level merge (cursor=max) — cheaper than the
+   A28.4 re-run, which stays for the DB.
+4. **Frozen-env cap law:** caps live in code-resident scripts, never
+   in the zip's frozen toml env.
+5. **COUNT-budget trap:** qlever class COUNTs blow the budget into
+   multi-hour 429 blocks — paged SELECT only.
+6. **Rendered-bracket mirage:** tool output can drop `[` — verify
+   suspicious code at byte level before editing.
+
+## A31. The S67 session laws — the slug-probe fold + the tripwire protocol (2027-01-01)
+
+1. **The fold-by-slug-probe law:** before researching a custom SPA,
+   probe the company-name slug against the KNOWN board APIs
+   (greenhouse/lever/ashby/smartrecruiters/rippling) — 11 of 41
+   js-app boards folded that way (Airbnb 197, Brex 283, Coinbase
+   211, MongoDB 426...). The fold needs NO HTML detection — the
+   board API's 200+jobs IS the evidence (RA16 seeds it).
+2. **The fetch-condition law:** an adapter queue entry must make its
+   board fetchable EVEN when the resolver classified it
+   custom_unknown — the S67 gap: 27 boards with queued adapters sat
+   unfetched because the loop only took ats_live/custom.
+3. **The tripwire protocol (3 strikes, refined):** the mirror's
+   code-residence tripwire fires on ANY org≠archive code difference
+   — including a residence push AHEAD of org (the inverted
+   direction). The rule: push origin AND residence-push in the SAME
+   step, BEFORE any mirror round; re-dispatch the mirror after each
+   fix and read its drift line (`FAIL: ... :$DRIFT` names the files).
+4. **The mirror-cron starvation class:** the 03:23/15:37 UTC mirror
+   crons can silently not fire (GitHub cron under load) — after any
+   session with org-side changes, check the mirror lane and dispatch
+   manually if the round is missing.
+5. **The chain cap in production:** the 12/day ceiling held — the
+   chain is a continuity lane; a capped chain needs the next day's
+   re-light (no self-wake).
+6. **QID-age notability proxy:** low Wikidata QID tracks notability
+   (the tier-8 slice surfaced Google MISSING from the curated tier-1
+   set — probe the basics before trusting a curated list).

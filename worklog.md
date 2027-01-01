@@ -5722,3 +5722,62 @@ fit the 30k cap; kb/domain-tech-directory.md S66 section; PLAN S66
 entry; the HANDOFF rewrite. Residence: all session code
 archive-resident (s61_tech_directory.py + 6 s66 tools + build.sh +
 launcher). The GitLab snapshot + the s66close tarball at close.
+
+---
+
+## Session S67 — the slug-probe fold, the Amazon one-off, tier-8, the tripwire protocol (2027-01-01, midday)
+
+**The arrival audit (6.5h after S66 close):** the drain had
+LEGITIMATELY completed overnight — live 81.2k→91.4k (+10.2k), 2.47M
+jobs on live boards, pending=0, err_reclaim exhausted. Fed it
++18,394 pending (the overnight cdx-harvest slugs) → re-lit (#57
+grinding). The techdir Netlify chain hit its 12/day cap at 01:13 —
+**the S66 cap fix verified in production** (the S65 relaunch would
+have run 30/day). cdx #374 self-chaining; slug #121; jd-refetch
+complete (resting by design); chain-grind resting (queue exhausted;
+a 4-leg fast-spin at 02:25 cost ~2 min — noted).
+
+**THE MIRROR SAGA (the tripwire protocol, 3 strikes):** the 03:23
+mirror cron never fired (GitHub cron starvation) → dispatched
+manually → #53/#54/#55 all FAILED on the code-residence tripwire —
+MY OWN session code drifted 3× (the s61 fetch-condition patch never
+pushed to origin; s67_tier8_class_merge.py org-only; gl_retry_s66.sh
+org-only). The tripwire fires on ANY org≠archive difference —
+including a residence push AHEAD of org (the inverted direction).
+Mirror #56 SUCCESS after full sync; **the A29.2 post-mirror re-count
+passed (1,760/584/294 intact)**. The law: push origin AND
+residence-push in the SAME step, before any mirror round.
+
+**The tech-directory round:**
+- **THE FOLD-BY-SLUG-PROBE (the new fold class):** probing each
+  js-app board's company-name slug across greenhouse/lever/ashby/
+  smartrecruiters/rippling board APIs → **11 of 41 folded into the
+  ATS track**: Airbnb greenhouse 197, Brex 283, Coinbase 211,
+  MongoDB 426, Lyft 155, Instacart 69, LG 100, Tailscale 103, Wise
+  greenhouse 18 + smartrecruiters 100, CARS24 1, Upstox 1. The
+  variant-slug probes (klarna-bank etc.) all missed — the rest are
+  genuinely custom SPAs.
+- **The Amazon one-off adapter:** jobs.amazon.com 502s even via the
+  CDN POP, but www.amazon.jobs/en/search.json is the SPA's own JSON
+  feed (base_query + result_limit + result_offset; 9,764 hits) —
+  600 jobs collected (the paging broke at 6 pages — the proxy
+  repetition class; re-fetch next round for the rest).
+- **The fetch-dispatch gap fixed:** the fetch loop only took
+  ats_live/custom — the 27 custom_unknown boards WITH queued
+  adapters sat unfetched. Patched (custom_unknown + queue platform
+  → fetchable); 195 boards fetched in the sweep.
+- **Tier-8: the technology-company class** — 11,150 entities
+  enumerated (the patient enumerator, qlever Retry-After loop) →
+  +800 notable (the QID-age slice: Google — a curation gap in the
+  tier-1 set found+fixed — ASUSTek, Opera, Casio, ATI...) →
+  **2,560 companies total**.
+- **The session-side resolve:** 214 records (tier-7/8 + error
+  retries via proxy); report 604 records / ats_live 75.
+- **Jobs total: 21,797** (+6,304 since S66): greenhouse 6,649,
+  eightfold 5,117, phenom 3,129, ashby 1,886, avature 1,742,
+  sitemap-jobs 1,003, amazon 600, icims 523, successfactors 301...
+
+**Prior track:** DB 222,707 rows / 91,383 live / 18,394 pending
+(drain #57 grinding; the techdir seed's 4 rows re-apply after its
+checkpoint per RA16). wd worker relaunched (9,688 triples; the
+cdx/dead classes yield 0 live — the queue is nearly exhausted).

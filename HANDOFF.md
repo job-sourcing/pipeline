@@ -16,37 +16,34 @@
 > | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-wayback-cdx.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2027-01-01, S66 close):** all engines green — drain
-> #50+ grinding 28,437 pending (live 81,200), cdx #339 self-chaining,
-> slug #120, mirror #52, jd-refetch #413, the wd proxy worker LIVE
-> (i=5.2k+/9.4k), the techdir Netlify chain at leg 39+ on srbuhiartur73
-> **now under the 12/day hard ceiling** (the S65 relaunch rode the frozen
-> 30/day — 15 legs burned one evening; build.sh now min()s the env).
-> The tech-directory: **1,060 companies, the adapter stack FINALLY
-> flowing end-to-end — 15,493 jobs** (S65's dispatch-key bug found+fixed:
-> every platform board had fallen to html-links; now eightfold 2,984,
-> phenom 1,888, avature 1,742, icims 523, sitemap-jobs 301,
-> successfactors 301, teamtailor 125 + ATS 7,422). The tier-6b merge
-> (+155 small employers) landed; the tier-7 class enumeration is built
-> but qlever-rate-blocked (the COUNT storm — resume when the window
-> clears). The fleet at 91 tokens (the new TWC PAT added — the
-> wd/grinder account's spare).
+> **State one-liner (2027-01-01 midday, S67 close):** all engines
+> green — drain #57 grinding 18,394 pending (live 91,383 after the
+> overnight +10.2k), cdx #374 self-chaining, slug #121, mirror #56
+> GREEN (after a 3-strike tripwire saga), jd-refetch complete, the wd
+> proxy worker live (9,688 triples; the cdx/dead queue nearly
+> exhausted — 0 live yield). The techdir Netlify chain RESTING at its
+> 12/day cap (verified in production — the S66 fix held). The
+> tech-directory: **2,560 companies, 21,797 jobs, ats_live 75** —
+> the S67 slug-probe fold (11 js-app boards: Airbnb/Brex/Coinbase/
+> MongoDB/Lyft greenhouse...), the Amazon one-off (600), tier-8
+> (+800: Google — a tier-1 curation gap fixed), the fetch-condition
+> gap closed (custom_unknown + queued adapter = fetchable).
 
-**⚠️ READ FIRST — the S66 audit finds:**
-1. **THE DISPATCH-KEY BUG (S65's silent failure):** the platform
-   adapters were validated by DIRECT calls but the fetch dispatch
-   (`name in PLATFORM_ADAPTERS`) never fired — a full day of
-   html-links junk (Arm 523→3, SAP 304→0). FIXED + re-fetched.
-   **Audit law: a fetch pass is proven END-TO-END only when the
-   record's `fetch.adapter` reads the platform adapter.**
-2. **The frozen-env cap law:** the chain zip's toml carries launch-time
-   env FOREVER; a stale cap burned 15 legs on a fresh account.
-   Caps live in code-resident build.sh (now hard-ceiling 12).
-3. **The union-merge protocol:** two report writers (session resolve +
-   chain legs) merge via `s66_report_union_merge.py` — per-company
-   union + status-rank + FIELD-level merge (a tie must not drop the
-   other side's fetch metadata). Use it on every report.json rebase
-   conflict (cheaper + exact vs the A28.4 re-run, which stays for the DB).
+**⚠️ READ FIRST — the S67 audit finds:**
+1. **THE TRIPWIRE PROTOCOL (3 strikes):** the mirror's code-residence
+   tripwire fires on ANY org≠archive code difference — including a
+   residence push AHEAD of org. Push origin AND residence-push in the
+   SAME step, before any mirror round; read the drift line
+   (`FAIL: ...:$DRIFT` names the files); re-dispatch + re-count (A29.2).
+2. **The mirror-cron starvation class:** the 03:23/15:37 UTC crons can
+   silently not fire — check the mirror lane each session and dispatch
+   manually when a round is missing.
+3. **The fold-by-slug-probe law:** probe company-name slugs against
+   greenhouse/lever/ashby/smartrecruiters/rippling board APIs BEFORE
+   researching any custom SPA — 11/41 js-app boards folded (the
+   variant slugs all missed: the rest are genuinely custom).
+4. **The fetch-condition gap:** custom_unknown boards with a queued
+   platform adapter were unfetchable (27 sat unfetched) — fixed.
 
 **Pending live items (check FIRST):**
 (a) **The engines** — drain (self-chains while pending>0; re-light
@@ -115,46 +112,44 @@ C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S66 snapshot: …")
 git update-ref refs/heads/gl-s66 $C && git push gitlab gl-s66:main
 ```
 
-## 3. The S66 invariants (the newest — respect these)
+## 3. The S67 invariants (the newest — respect these)
 
-1. **The dispatch-key law (§A30.1):** adapter registries dispatch BY
-   THEIR KEY; a fetch pass is proven end-to-end by the record's
-   `fetch.adapter` field, never by direct-call validation.
-2. **The strict-sitemap-filter law (§A30.2):** sitemap job-URL
-   heuristics over-match docs/blog/info pages — exclude + require
-   slug-like tails (31 of 43 loose cracks survived).
-3. **The union-merge protocol (§A30.3):** report.json conflicts =
-   per-company union + field merge (s66_report_union_merge.py).
-4. **The frozen-env cap law (§A30.4):** caps live in code-resident
-   scripts, not the zip's frozen toml env.
-5. **The COUNT-budget trap (§A30.5):** qlever class-instance COUNTs
-   blow the 30s-per-60s budget into multi-hour 429 blocks — paged
-   SELECT only (the s65/s66 enumerators; Retry-After-compliant).
-6. **The earlier laws stand** (§A16–§A29: single-writer DB,
-   cron-starvation, no-evidence-no-flip, code-residence,
-   binary-relay, attribution-before-self-blame,
-   actual-leg-time billing, fingerprint-then-fold, sitemap-is-the-feed,
-   silent-revert family, seeder read-path...).
+1. **The tripwire protocol (§A31.3):** org==archive on every code
+   file BEFORE a mirror round; the drift line names the files; fix
+   both directions in the same step.
+2. **The fold-by-slug-probe (§A31.1):** direct board-API probes by
+   company-name slug — the cheapest fold class (11/41 js-app).
+3. **The fetch-condition law (§A31.2):** a queued adapter must make
+   its board fetchable even when classified custom_unknown.
+4. **The mirror-cron starvation class (§A31.4):** dispatch manually
+   when the 03:23/15:37 rounds go missing.
+5. **The chain cap in production (§A31.5):** 12/day held; the chain
+   needs a next-day re-light (no self-wake) — relaunch the launcher
+   in a new session (state rides the repo).
+6. **The earlier laws stand** (§A16–§A30: single-writer DB,
+   code-residence, actual-leg-time billing, dispatch-key,
+   strict-sitemap-filter, union-merge, frozen-env cap, sitemap-is-
+   the-feed, silent-revert family, seeder read-path...).
 
 ## 4. Next session's first moves
 
-1. The pending live items (a)-(e) — engines, the wd worker, the chain,
-   the harvest+seed.
-2. **The tier-7 class enumeration** — the patient enumerator
-   (s66_wikidata_expansion2.py, qlever Retry-After-compliant) is
-   built; resume the videogame class + the candidates (developer,
-   publisher, semiconductor, aerospace, technology-company,
-   internet, dot-com) when the rate window clears.
-3. **The 25 remaining fetch records** (Plaid, NextSilicon, ElevenLabs,
-   Temporal, Aurora, Lovable, Corgi... — sitemap-jobs queued, fetch
-   records cleared) — one `fetch --budget 1500` pass converges them.
-4. **The js-app deep-research class** (~19 of 50 the sitemap doesn't
-   crack: Amazon, Airbnb, Brex, Broadcom, Coinbase — the session-gated
-   SPAs).
-5. **The fetch_error class (15)** re-fingerprint at a quieter hour;
-   AMD's icims variant (jobs.amd.com sitemap path, the 502 class).
-6. **The drain's workday rows** → the proxy worker's lane (the GHA
-   429 wall class).
+1. The pending live items (a)-(e) — engines, the wd worker, the chain
+   (re-light for the new day: `s63_chain_launcher.py` — the state
+   rides the repo), the harvest+seed.
+2. **The tier-8 remaining waves** — semiconductor (Q136675070),
+   aerospace (Q936518), internet (Q3800506), dot-com (Q1194970),
+   videogame developer (Q210167), publisher (Q1137109): the patient
+   enumerator (`s66_wikidata_expansion2.py <QID> <tag>`) + the merge
+   (`s67_tier8_class_merge.py <tag> <slice> <tier>`).
+3. **The Amazon deep re-fetch** (paging past 600 — the proxy
+   repetition break; alternate proxies per page).
+4. **The js-app genuinely-custom class** (~30 boards: Broadcom,
+   Confluent, Klarna, DuckDuckGo — per-board XHR research or accept
+   loss); **the static-html class** (156 boards — per-site parsers,
+   low ROI).
+5. **The wd worker retarget** — the cdx/dead classes yield ~0 live;
+   retarget or rest it (its 9.7k queue is nearly exhausted).
+6. **The drain's workday rows** → the proxy lane (the GHA 429 wall).
 
 **Env/hygiene notes:** `index.commoncrawl.org` and `web.archive.org`
 are TCP-refused from the sandbox (CDX runs on GHA); query.wikidata.org

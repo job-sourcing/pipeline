@@ -3228,3 +3228,59 @@ tokens (the new TWC PAT added — the wd/grinder account spare).
 5. The drain's workday rows → the proxy worker's lane (GHA 429 wall).
 6. AMD's icims variant (jobs.amd.com sitemap path — the S65 502
    class; probe again via proxy).
+
+---
+
+## Session S67 (2027-01-01 midday) — the slug-probe fold, tier-8, the tripwire protocol
+
+**The arrival audit:** the drain legitimately completed overnight
+(live 81.2k→91.4k, +10.2k) — fed +18,394 pending + re-lit (#57).
+The 12/day chain cap HELD in production (the S66 fix verified: the
+chain rested at legs_today=12 by 01:13). cdx #374 self-chaining;
+slug #121; jd-refetch complete; chain-grind resting (queue
+exhausted; the 4-leg fast-spin at 02:25 cost ~2 min — noted as a
+minor waste class).
+
+**THE MIRROR SAGA:** the 03:23 cron never fired (GitHub cron
+starvation) → 3 manual dispatches all tripped the code-residence
+tripwire on MY OWN session drift (the fetch patch never pushed to
+origin; two scripts org-only) → #56 SUCCESS after full sync; the
+A29.2 re-count passed (1,760/584/294 intact). Law: push origin AND
+residence-push in the SAME step before any mirror round.
+
+**The tech-directory round:**
+- **The fold-by-slug-probe (the new fold class):** 11 of 41 js-app
+  boards folded into the ATS track via direct board-API probes
+  (Airbnb greenhouse 197, Brex 283, Coinbase 211, MongoDB 426,
+  Lyft 155, Instacart 69, LG 100, Tailscale 103, Wise 18+100...) —
+  ~10× cheaper than HTML fingerprinting.
+- **The Amazon one-off adapter:** the SPA's own search.json feed
+  (9,764 hits) — 600 jobs collected (paging break at 6 pages; the
+  re-fetch resumes).
+- **The fetch-condition gap fixed** (27 custom_unknown boards with
+  queued adapters were unfetchable).
+- **Tier-8:** the technology-company class (11,150 entities) → +800
+  notable (Google — a tier-1 curation gap found+fixed) →
+  **2,560 companies**.
+- **Jobs: 21,797** (+6,304): greenhouse 6,649, eightfold 5,117,
+  phenom 3,129, ashby 1,886, avature 1,742, sitemap-jobs 1,003,
+  amazon 600, icims 523.
+
+**State at close:** report 604 / ats_live 75; DB 222,707 rows /
+91,383 live / 18,394 pending (drain #57 grinding; the techdir seed's
+4 rows re-apply after its checkpoint per RA16); wd worker relaunched
+(the cdx/dead queue nearly exhausted — 0 live yield); all engines
+green; the mirror round green.
+
+**The S67 open queue:**
+1. The tier-8 remaining waves (semiconductor/aerospace/internet/
+   dot-com classes — the enumerator is resumable; rate windows
+   pending).
+2. The Amazon deep re-fetch (paging past 600 — the proxy-repetition
+   break; try the second proxy alternation or direct pages).
+3. The js-app genuinely-custom class (~30 boards: Broadcom, Confluent,
+   Klarna, DuckDuckGo...) — per-board XHR research or accept loss.
+4. The static-html class (156 boards) — per-site parsers, low ROI.
+5. The wd worker's live yield is ~0 (the queue classes exhausted) —
+   consider retargeting its classes or resting it.
+6. The drain's workday rows → the proxy lane (the GHA 429 wall).
