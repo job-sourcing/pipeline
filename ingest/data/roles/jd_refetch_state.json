@@ -1,9 +1,9 @@
 {
- "last_leg": "2027-01-01T22:15:49Z",
+ "last_leg": "2027-01-01T22:32:28Z",
  "transport": "direct",
  "mode": "pending",
  "fetched": 150,
- "remaining": 501,
+ "remaining": 351,
  "targets_seen": 4857,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5951030051?utm_medium=api&utm_source=46fd1e82",
