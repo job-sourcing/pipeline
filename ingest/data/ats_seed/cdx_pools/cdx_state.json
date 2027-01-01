@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 7865,
+   "slugs": 8295,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2027-01-01T02:25:14Z",
-   "resume": "eJwdyEEKgCAQAMCvdBKiIBOEOkhvUVtoS91Yl6LfR81xIvUJLuB-p1DbQeiAkkEYY10SRS9IxSkBn51fMxaswn9236mb-DiTjyDPCW57AuPaGG2snowep3G25gU7DSNa",
-   "batches": 61
+   "updated": "2027-01-01T02:33:25Z",
+   "resume": "eJwly0EKAjEMQNGruLEgFGyzUFwUzxLbMNRpEslk9PoW3X0e_Kpx0JssPvWxnc6zVmx4r8rcnUm8VBU3rB4avdD-xmgreZclDK3oXaUIfY6Q1AahbHHm0L1vHQWDE3JpxCht-kJC9nsOkCCnG-R8hUuGL1nGMaA",
+   "batches": 63
   },
   "ashby": {
    "done": true,
@@ -109,7 +109,7 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-01T02:25:38Z",
+   "updated": "2027-01-01T02:33:48Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy4tSExKLE5VMDIwMjIwMTAzMDQwNjAFAHajDmY",
    "batches": 39
   },
@@ -145,25 +145,25 @@
   },
   "bamboohr": {
    "done": false,
-   "slugs": 9904,
+   "slugs": 10411,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-01T02:26:02Z",
-   "resume": "eJxLzs_VSUrMTcrPzyjSycjPyUnMSynIL08tKk4tKstMTi3W1C_OLEnNTSzQq8jNUTAyMDI2MDYyNbQ0MjYxBQDP4RUI",
-   "batches": 14
+   "updated": "2027-01-01T02:37:08Z",
+   "resume": "eJxLzs_VSUrMTcrPzyjSycxNTE8tNtHUNzEzMjay0M_JT88v1k8uyi8oSE3RyypIty-zNTZTMDIwMjYwMTIyNDY0NzEHAOZmFDw",
+   "batches": 15
   },
   "jazzhr": {
    "done": false,
-   "slugs": 2260,
+   "slugs": 3132,
    "pages_hint": 400,
    "sampled": [
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-01T02:26:08Z",
-   "resume": "eJxLzs_VSSwoyKksyc_KT9JJyk8sSsnMK0ktykssyczPS8wpTtTUTy4u1i8zAlOZuelAIjk_T68gL13ByMDI1MDSyMLA0tjU0BwAVbEaPw",
-   "batches": 11
+   "updated": "2027-01-01T02:40:09Z",
+   "resume": "eJw1x0sKgCAQANCrtA00f0R0HD9JRs2IDpm3jxbt3vN4MZvz2QkPdMwn6hhbglCxjMLXKm4tIgJV4YqFgMBpe-jPZ057gqlhjIOWepaLUdqYVakXZSIgxQ",
+   "batches": 17
   },
   "breezy": {
    "done": false,
@@ -230,6 +230,6 @@
    "updated": "2027-01-01T02:30:45Z"
   }
  },
- "updated": "2027-01-01T02:30:45Z",
- "rounds": 55
+ "updated": "2027-01-01T02:40:09Z",
+ "rounds": 56
 }
