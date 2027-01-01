@@ -4422,3 +4422,36 @@ board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Clie
 board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs) — SOURCE-BLOCKED, state untouched; streak 6/14
 (2027-01-01T15:31:26)
 
+board-watch nvidia_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NVIDIA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T18:33:16)
+
+NVIDIA board-watch 2027-01-01: +15 new, -0 gone (120 active [nvidia_us_fulltime])
+NEW Senior Software Development Engineer in Test - Datacenter Server OS | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test---Datacenter-Server-OS_JR2023908
+NEW Senior Account Manager – Healthcare ISV | 3 Locations | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Account-Manager---Healthcare-ISV_JR2032365
+NEW Senior Software Development Engineer in Test, Confidential Computing - SDET | US, CA, Santa Clara | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test--Confidential-Computing---SDET_JR2032461
+NEW Senior Technical Marketing Engineer, Quantum Computing | US, CA, Remote | Posted Yesterday | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/Senior-Technical-Marketing-Engineer--Quantum-Computing_JR2032634
+NEW Senior Technical Marketing Engineer, Quantum Computing Applications | US, CA, Remote | 2026-12-31 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Technical-Marketing-Engineer--Quantum-Computing-Applications_JR2032635
+NEW Senior Product Manager - Data Center GPU | US, CA, Santa Clara | Posted Yesterday — 25 applicants | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Product-Manager---Data-Center-GPU_JR2032499
+NEW Global Account Manager, Developer Relations - Amazon | US, CA, Santa Clara; US, Remote; US, WA, Seattle | 2026-12-31 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Account-Manager--Developer-Relations---Amazon_JR2022585
+NEW Global Commodity Manager | US, CA, Santa Clara | 2026-12-30 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Commodity-Manager_JR2032483
+NEW NPI PCB Material Program Manager | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NPI-PCB-Material-Program-Manager_JR2030634-1
+NEW Senior Materials Planner | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Materials-Planner_JR2031575
+NEW Senior Performance Engineer - DGX Cloud | 5 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Performance-Engineer---DGX-Cloud_JR2032242
+NEW Manager, Hardware Product Engineering | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Manager--Hardware-Product-Engineering_JR2001290
+NEW Senior Infrastructure Engineer, Kubernetes Platform – EDA | 6 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/Senior-Infrastructure-Engineer--Kubernetes-Platform---EDA_JR2032596
+NEW Senior Silicon Validation Methodology Engineer - Low Power | US, CA, Santa Clara | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Silicon-Validation-Methodology-Engineer---Low-Power_JR2032572-1
+NEW Cybersecurity AI Product Engineer, Software Enterprise Products | 2 Locations | Posted 2 Days Ago | https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Cybersecurity-AI-Product-Engineer--Software-Enterprise-Products_JR2032392
+REPOSTED (23)
+REPOSTED Senior Software Engineer, CUDA UMD - Graphs and GPU Sharing (label reset 8d→1d)
+REPOSTED Facilities Services Manager (label reset 7d→1d)
+REPOSTED Senior Distributed Software Engineer, Golang - DGX Cloud (label reset 4d→1d)
+REPOSTED Senior DFT Engineer (label reset 1d→1d)
+REPOSTED Principal Block and File Storage Software Engineer, Linux - DGX Cloud (label reset 5d→1d, startDate +20d)
+REPOSTED Principal Chip Lead, Silicon Co-Design Group (label reset 16d→2d)
+REPOSTED Senior System Integration and Validation Engineer (label reset 16d→2d)
+REPOSTED Senior Manager, System Co-Design Manager - SCG Team (label reset 16d→2d)
+REPOSTED Senior Power and Thermal Architect (label reset 7d→2d)
+REPOSTED System Verification Co-Design Engineer - Speed and Rel (label reset 16d→2d)
+REPOSTED … and 13 more (reposts.jsonl)
+(2027-01-01T18:33:16)
+
