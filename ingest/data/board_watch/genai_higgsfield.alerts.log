@@ -243,3 +243,6 @@ NEW Manager, Treasury Operations | San Francisco Bay Area, USA | Posted 1 Days A
 NEW Manager, Global Indirect Tax | San Francisco Bay Area, USA | Posted 1 Days Ago | https://jobs.ashbyhq.com/higgsfieldai/3d6ecf52-387c-47fc-bfd2-9df89a5061b6
 (2026-12-31T14:59:06)
 
+board-watch genai_higgsfield CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Higgsfield&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T15:28:43)
+
