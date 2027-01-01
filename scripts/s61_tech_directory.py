@@ -890,6 +890,111 @@ def _jobs_teamtailor_feed(site_root: str) -> list[dict]:
     return out
 
 
+JOB_URL_RE = re.compile(
+    r"/(job|jobs|careers?/|position|role|vacanc|opening)", re.I)
+
+
+def _jobish_url(u: str) -> bool:
+    """A sitemap URL that is a job page (not the jobs index)."""
+    low = u.lower()
+    if low.rstrip("/").endswith(("/jobs", "/careers")):
+        return False                                   # index pages
+    return bool(JOB_URL_RE.search(low))
+
+
+def _jsonld_loc(it: dict) -> str:
+    loc = it.get("jobLocation")
+    if isinstance(loc, list):
+        loc = loc[0] if loc else None
+    if isinstance(loc, dict):
+        a = loc.get("address") or loc
+        parts = [str(a.get(k, "")).strip() for k in
+                 ("addressLocality", "addressRegion", "addressCountry")]
+        return ", ".join(x for x in parts if x)[:80]
+    if isinstance(loc, str):
+        return loc[:80]
+    return ""
+
+
+def _job_from_page(html: str, url: str) -> dict:
+    """Extract one job record from a job page: JSON-LD JobPosting (the
+    Google standard — most career pages embed it), fallback og:title /
+    <title>."""
+    for m in re.finditer(
+            r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',
+            html, re.S):
+        try:
+            d = json.loads(m.group(1))
+        except ValueError:
+            continue
+        for it in (d if isinstance(d, list) else [d]):
+            if isinstance(it, dict) and it.get("@type") in (
+                    "JobPosting", ["JobPosting"]):
+                t = str(it.get("title") or "").strip()
+                if t:
+                    desc = re.sub(r"<[^>]+>", " ",
+                                  str(it.get("description") or ""))
+                    return {"title": t[:150], "url": url,
+                            "location": _jsonld_loc(it),
+                            "desc": " ".join(desc.split())[:200],
+                            "source": "sitemap-jsonld"}
+    t = ""
+    m = (re.search(r'property="og:title"\s+content="([^"]+)"', html)
+         or re.search(r'content="([^"]+)"[^>]*property="og:title"', html))
+    if m:
+        t = m.group(1)
+    if not t:
+        m = re.search(r"<title[^>]*>([^<]+)</title>", html, re.S)
+        if m:
+            t = m.group(1)
+    if not t:
+        return {}
+    return {"title": " ".join(t.split())[:150], "url": url,
+            "source": "sitemap-title"}
+
+
+def _jobs_sitemap_generic(rec: dict) -> list[dict]:
+    """THE GENERIC sitemap-jobs adapter (S66): any board whose sitemap
+    carries job URLs — discovered by the queue probe ('sitemap_path' on
+    the queue record). Cracks the js-app/static-html queue classes
+    platform-agnostically (the A29.1 sitemap law, generalized). Fetches
+    up to 60 job pages; JSON-LD JobPosting extraction with a title
+    fallback. Verified S66 on the probe set (~20% of 237 boards)."""
+    from urllib.parse import urlparse                      # noqa: PLC0415
+    name = rec.get("name", "")
+    try:
+        qb = json.loads(QUEUE.read_text()).get("boards", {}).get(name, {})
+    except Exception:                                        # noqa: BLE001
+        qb = {}
+    path = qb.get("sitemap_path") or ""
+    if not path:
+        return []
+    cu = rec.get("careers_url") or qb.get("url") or ""
+    host = (urlparse(cu).hostname or "").lower()
+    if not host:
+        return []
+    st, body, _ = _get(f"https://{host}{path}")
+    if st != 200 or not body:
+        return []
+    locs = re.findall(r"<loc>\s*([^<]+)</loc>", body)
+    if "<sitemapindex" in body and not any(_jobish_url(u) for u in locs):
+        for ch in [u for u in locs if u.endswith(".xml")][:3]:
+            st2, b2, _ = _get(ch)
+            if st2 == 200 and b2:
+                locs += re.findall(r"<loc>\s*([^<]+)</loc>", b2)
+            time.sleep(0.3)
+    job_urls = [u for u in locs if _jobish_url(u)][:60]
+    out: list[dict] = []
+    for u in job_urls:
+        st2, b2, _ = _get(u)
+        if st2 == 200 and b2:
+            j = _job_from_page(b2, u)
+            if j.get("title"):
+                out.append(j)
+        time.sleep(0.15)
+    return out
+
+
 def _queue_platform(name: str) -> str:
     try:
         q = json.loads(QUEUE.read_text()).get("boards", {})
@@ -907,6 +1012,7 @@ PLATFORM_ADAPTERS = {
     "avature": _jobs_avature_sitemap,
     "successfactors": _jobs_successfactors_rss,
     "eightfold": _jobs_eightfold_sitemap,
+    "sitemap-jobs": _jobs_sitemap_generic,
 }
 
 
@@ -932,7 +1038,7 @@ def fetch_company(rec: dict) -> dict:
         adapter = f"custom:{_slug(name)}"
     elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
             "phenom", "teamtailor", "icims", "avature",
-            "successfactors", "eightfold"):
+            "successfactors", "eightfold", "sitemap-jobs"):
         plat = _queue_platform(name)
         jobs = PLATFORM_ADAPTERS[plat](rec)
         adapter = f"custom:{plat}-platform"

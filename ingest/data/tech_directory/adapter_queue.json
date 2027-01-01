@@ -14,19 +14,23 @@
    "name": "ASML",
    "url": "https://www.asml.com/en/careers",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:43Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:43Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 57 strict job urls (of 331)"
   },
   "Acko": {
    "name": "Acko",
    "url": "https://www.acko.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:43Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:43Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 8 strict job urls (of 4616)"
   },
   "Adobe": {
    "name": "Adobe",
@@ -69,10 +73,12 @@
    "name": "Airtable",
    "url": "https://www.airtable.com/platform/ai-agents",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:47Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:47Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 14 strict job urls (of 3351)"
   },
   "Aiways": {
    "name": "Aiways",
@@ -141,10 +147,12 @@
    "name": "Apple",
    "url": "https://www.apple.com/careers/us/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:55Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:55Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 12 strict job urls (of 1006)"
   },
   "Arm": {
    "name": "Arm",
@@ -169,10 +177,12 @@
    "name": "Asana",
    "url": "https://asana.com/product/ai",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:57Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:57Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 2930)"
   },
   "Atlassian": {
    "name": "Atlassian",
@@ -188,10 +198,12 @@
    "name": "Aurora",
    "url": "https://aurora.tech/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:58Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:58Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 77 strict job urls (of 391)"
   },
   "BharatPe": {
    "name": "BharatPe",
@@ -215,10 +227,12 @@
    "name": "Bitwarden",
    "url": "https://bitwarden.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:59Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:44:59Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 19 strict job urls (of 1395)"
   },
   "Blackwall": {
    "name": "Blackwall",
@@ -397,10 +411,12 @@
    "name": "Chargebee",
    "url": "https://www.chargebee.com/company/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:19Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:19Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 618)"
   },
   "Check Point": {
    "name": "Check Point",
@@ -488,10 +504,12 @@
    "name": "Corgi",
    "url": "https://corgi.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:26Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:26Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 63 strict job urls (of 184)"
   },
   "CrowdStrike": {
    "name": "CrowdStrike",
@@ -614,10 +632,12 @@
    "name": "Deputy",
    "url": "https://www.deputy.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:39Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:39Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 15 strict job urls (of 2434)"
   },
   "Deutsche Health": {
    "name": "Deutsche Health",
@@ -722,28 +742,34 @@
    "name": "Earnix",
    "url": "https://earnix.com/our-story/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:52Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:52Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 29 strict job urls (of 630)"
   },
   "Elastic": {
    "name": "Elastic",
    "url": "https://www.elastic.co/careers",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:53Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:53Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 23 strict job urls (of 14242)"
   },
   "ElevenLabs": {
    "name": "ElevenLabs",
    "url": "https://elevenlabs.io/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:53Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:45:53Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 101 strict job urls (of 403)"
   },
   "Epassi": {
    "name": "Epassi",
@@ -983,10 +1009,12 @@
    "name": "Hex",
    "url": "https://hex.tech/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:10Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:46:10Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 41 strict job urls (of 736)"
   },
   "Highspot": {
    "name": "Highspot",
@@ -1182,10 +1210,12 @@
    "name": "Labs Companies",
    "url": "https://labscompanies.ai/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:32Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:46:32Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 19 strict job urls (of 54)"
   },
   "Landa Digital Printing": {
    "name": "Landa Digital Printing",
@@ -1228,10 +1258,12 @@
    "name": "Lovable",
    "url": "https://lovable.dev/careers",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:37Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:46:37Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 72 strict job urls (of 1701)"
   },
   "Lucid Motors": {
    "name": "Lucid Motors",
@@ -1337,10 +1369,12 @@
    "name": "MessageBird",
    "url": "https://bird.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:55Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:46:55Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 28241)"
   },
   "Metabase": {
    "name": "Metabase",
@@ -1501,10 +1535,12 @@
    "name": "NextSilicon",
    "url": "https://www.nextsilicon.com/careers",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:09Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:09Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 181 strict job urls (of 231)"
   },
   "Niantic": {
    "name": "Niantic",
@@ -1538,10 +1574,12 @@
    "name": "OCSiAl",
    "url": "https://ocsial.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:19Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:19Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 488)"
   },
   "OakNorth": {
    "name": "OakNorth",
@@ -1565,10 +1603,12 @@
    "name": "Odoo",
    "url": "https://www.odoo.com/jobs",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:23Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:23Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 373 strict job urls (of 126601)"
   },
   "OfBusiness": {
    "name": "OfBusiness",
@@ -1583,10 +1623,12 @@
    "name": "Okta",
    "url": "https://www.okta.com/company/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:25Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:25Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 344 strict job urls (of 1150)"
   },
   "OneCard": {
    "name": "OneCard",
@@ -1646,10 +1688,12 @@
    "name": "Paycom",
    "url": "https://www.paycom.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:38Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:38Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 11 strict job urls (of 1591)"
   },
   "Pentera": {
    "name": "Pentera",
@@ -1691,10 +1735,12 @@
    "name": "Plaid",
    "url": "https://plaid.com/careers/",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:43Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:47:43Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 129 strict job urls (of 1842)"
   },
   "Plus.ai": {
    "name": "Plus.ai",
@@ -1899,10 +1945,12 @@
    "name": "Salesforce",
    "url": "https://trailhead.salesforce.com/career-path/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:06Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:06Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 10 strict job urls (of 9254)"
   },
   "Samsung": {
    "name": "Samsung",
@@ -2018,10 +2066,12 @@
    "name": "Snyk",
    "url": "https://snyk.io/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:16Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:16Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 6 strict job urls (of 3350)"
   },
   "Solarisbank": {
    "name": "Solarisbank",
@@ -2073,10 +2123,12 @@
    "name": "Splashtop",
    "url": "https://www.splashtop.com/about/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:20Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:20Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 60 strict job urls (of 22401)"
   },
   "Splunk": {
    "name": "Splunk",
@@ -2127,10 +2179,12 @@
    "name": "Supercell",
    "url": "https://supercell.com/en/careers/",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:23Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:23Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 32 strict job urls (of 15004)"
   },
   "Symphony": {
    "name": "Symphony",
@@ -2173,10 +2227,12 @@
    "name": "Temporal",
    "url": "https://temporal.io/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:27Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:27Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 99 strict job urls (of 1204)"
   },
   "Tencent": {
    "name": "Tencent",
@@ -2218,10 +2274,12 @@
    "name": "Timescale",
    "url": "https://www.tigerdata.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:29Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:48:29Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 328)"
   },
   "Together AI": {
    "name": "Together AI",
@@ -2579,10 +2637,12 @@
    "name": "Zscaler",
    "url": "https://www.zscaler.com/careers",
    "http": 200,
-   "platform": "js-app",
+   "platform": "sitemap-jobs",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:49:02Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:49:02Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 19 strict job urls (of 6410)"
   },
   "Zuoyebang": {
    "name": "Zuoyebang",
@@ -2597,10 +2657,12 @@
    "name": "Zynga",
    "url": "https://www.zynga.com/jobs/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "sitemap-jobs",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:49:04Z"
+   "adapter": "FETCHERS:sitemap-jobs",
+   "fetched_at": "2026-12-26T07:49:04Z",
+   "sitemap_path": "/sitemap.xml",
+   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 6 strict job urls (of 50)"
   },
   "bKash": {
    "name": "bKash",
