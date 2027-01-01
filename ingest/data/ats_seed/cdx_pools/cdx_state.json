@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 5292,
+   "slugs": 5935,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2027-01-01T00:42:40Z",
-   "resume": "eJwFwWEKgCAMBtCr9DdwuG9TbMdJHVFUQkHn7702wumfP-EY9Z3jPa5121tEKWsRZHI2UIJ2quoL5d7NDZqstklYMguEoZr0B07GFFI",
-   "batches": 50
+   "updated": "2027-01-01T00:55:18Z",
+   "resume": "eJxLztfJSS1LLdLJyk8q1tQvyC9IyU9XMDIwtDQwMbIwMDMxNTIFAOHSCsg",
+   "batches": 53
   },
   "ashby": {
    "done": true,
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-01T00:43:03Z",
-   "resume": "eJwFwUkKgDAMAMCveBUK2bT1O20NWg8NJOj7nRmWLledt72hqVn1M1YYc9pXe1eHx1pAERIqGZEXRt5w50yHiOAPxQwTUg",
-   "batches": 24
+   "updated": "2027-01-01T00:57:21Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz8ksSy1KzC3Qz8pPKtY3MjUxMrYwUjAyMDI0MDeyNDA2NTQ2BwBdbxH5",
+   "batches": 26
   },
   "personio": {
    "done": true,
@@ -149,7 +149,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-01T00:43:27Z",
+   "updated": "2027-01-01T00:59:36Z",
    "resume": "eJxLzs_VSUrMTcrPzyjSSc7PLUlNzigpykzM0dTPyk8q1i_LTC3XK8gosM9MsTWyUDAyMDI0NDAyMTAyNjI1AACxXBPS",
    "batches": 9
   },
@@ -230,6 +230,6 @@
    "updated": "2027-01-01T00:48:59Z"
   }
  },
- "updated": "2027-01-01T00:48:59Z",
- "rounds": 45
+ "updated": "2027-01-01T00:59:36Z",
+ "rounds": 46
 }
