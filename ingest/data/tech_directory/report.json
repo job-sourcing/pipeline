@@ -6320,7 +6320,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 502,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6329,7 +6329,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 403
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -9277,7 +9277,7 @@
    "name": "Uptake",
    "homepage": "https://www.uptake.com",
    "tier": 4,
-   "homepage_http": 202,
+   "homepage_http": 520,
    "careers_candidates": [
     "https://careers.uptake.com/",
     "https://jobs.uptake.com/",
@@ -9286,7 +9286,7 @@
     "https://www.uptake.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 202
+   "http": 520
   },
   "KeepTruckin": {
    "name": "KeepTruckin",
@@ -9474,7 +9474,7 @@
    "name": "Clip",
    "homepage": "https://www.clip.com",
    "tier": 4,
-   "final_home": "https://www.clip.com",
+   "final_home": "https://clip.com/",
    "careers_candidates": [
     "https://careers.clip.com/",
     "https://jobs.clip.com/",
@@ -14169,6 +14169,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2027-01-01T00:27:00Z"
+  "at": "2027-01-01T00:33:17Z"
  }
 }
