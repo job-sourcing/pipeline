@@ -1162,8 +1162,14 @@ def main() -> int:
             resolved += 1
             counts[rec["status"]] = counts.get(rec["status"], 0) + 1
             _save_report(rep)
-        if a.cmd in ("fetch", "run") and rec.get("status") in (
-                "ats_live", "custom") and (a.refresh or not rec.get("fetch")):
+        # [S67] custom_unknown boards WITH a queued platform adapter are
+        # fetchable — the adapter is the whole point of queueing them (27
+        # boards sat unfetched because the loop only took ats_live/custom).
+        can_adapt = rec.get("status") in ("ats_live", "custom") or (
+            rec.get("status") == "custom_unknown"
+            and bool(_queue_platform(name)))
+        if a.cmd in ("fetch", "run") and can_adapt and (
+                a.refresh or not rec.get("fetch")):
             rec = fetch_company(rec)
             report[name] = rec
             fetched += 1
