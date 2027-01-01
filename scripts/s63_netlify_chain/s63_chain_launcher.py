@@ -87,7 +87,7 @@ def chain_zip(tok: str, site_id: str) -> bytes:
   JSR_NETLIFY_SITE_ID = "{site_id}"
   JSR_NETLIFY_TOKEN = "{tok}"
   JSR_GH_PAT = "{GH_PAT}"
-  JSR_CHAIN_DAILY_CAP = "30"
+  JSR_CHAIN_DAILY_CAP = "12"
 """
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:

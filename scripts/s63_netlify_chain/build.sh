@@ -68,11 +68,17 @@ ch["leg"] = int(ch.get("leg", 0)) + 1
 ch["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ")
 ch["site_id"] = os.environ.get("JSR_NETLIFY_SITE_ID", "")
 json.dump(ch, open(CHAIN, "w"), indent=1)
-cap = int(os.environ.get("JSR_CHAIN_DAILY_CAP", "12"))
+# [S66] HARD CEILING at 12: the frozen zip toml can carry a stale
+# JSR_CHAIN_DAILY_CAP (the S65 relaunch rode 30/day — 15 legs burned on a
+# fresh account in one evening). The billing law (S64): legs bill at
+# ACTUAL wall time (~4-5 min/leg) -> 12/day ~= 48-54 min/day is the
+# accepted fresh-account burn (hop before enforced).
+cap = min(int(os.environ.get("JSR_CHAIN_DAILY_CAP", "12")), 12)
 print(f"[chain] leg={ch['leg']} legs_today={ch['legs_today']} cap={cap}")
 PYEOF
+EFFECTIVE_CAP=$(python3 -c "import os;print(min(int(os.environ.get('JSR_CHAIN_DAILY_CAP','12')),12))")
 if [ "$(python3 -c "import json;print(json.load(open('ingest/data/tech_directory/netlify_chain.json'))['legs_today'])")" \
-     -gt "$DAILY_CAP" ]; then
+     -gt "$EFFECTIVE_CAP" ]; then
   echo "[chain] daily cap reached — resting"
   exit 0
 fi
