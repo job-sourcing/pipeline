@@ -1,11 +1,11 @@
-[leg] boot 2027-01-01T00:40:07Z env: site_id=present token=present gpat=present
-[chain] leg=42 legs_today=7 cap=12
-[tech] cursor=248 resolved=40 fetched=0 135s
-[tech] cursor=249 resolved=40 fetched=0 135s
-[tech] cursor=250 resolved=40 fetched=0 135s
-[tech] cursor=251 resolved=40 fetched=0 135s
-[tech] cursor=252 resolved=40 fetched=0 135s
+[leg] boot 2027-01-01T00:46:52Z env: site_id=present token=present gpat=present
+[chain] leg=43 legs_today=8 cap=12
+[tech] cursor=248 resolved=40 fetched=0 134s
+[tech] cursor=249 resolved=40 fetched=0 134s
+[tech] cursor=250 resolved=40 fetched=0 134s
+[tech] cursor=251 resolved=40 fetched=0 134s
+[tech] cursor=252 resolved=40 fetched=0 134s
 [tech] run done: resolved=48 fetched=0 statuses={'custom': 91, 'custom_unknown': 229, 'homepage_error': 152, 'ats_live': 51, 'careers_error': 46} ats_live={'greenhouse': 19, 'ashby': 27, 'lever': 3, 'personio': 1, 'recruitee': 1}
 [leg] resolver exit code: 0
 [chain] self-zip: build.sh from scripts/s63_netlify_chain/build.sh
-[chain] next leg dispatched: build 6b36f773c6047c3c0341ad6b (leg 42)
+[chain] next leg dispatched: build 6b36f8e976e10451cc609543 (leg 43)
