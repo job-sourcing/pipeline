@@ -59,7 +59,10 @@ jobs:
                   print("egress check: web.archive.org OK",
                         r.read()[:40], "%.1fs" % (time.time() - t))
           last = None
-          for attempt in range(3):
+          # [S66] 3x45s (135s) misjudged a real transient outage (01:25Z:
+          # egress dark >2min, back by 01:32) — widen to 6x60s so only
+          # a SUSTAINED death (6+ min) stops the self-chain.
+          for attempt in range(6):
               try:
                   check()
                   last = None
@@ -75,9 +78,9 @@ jobs:
                   last = e
               except Exception as e:                          # noqa: BLE001
                   last = e
-                  print(f"egress blip {attempt+1}/3:",
-                        type(e).__name__, str(e)[:100], "— retrying in 45s")
-                  time.sleep(45)
+                  print(f"egress blip {attempt+1}/6:",
+                        type(e).__name__, str(e)[:100], "— retrying in 60s")
+                  time.sleep(60)
           if last is not None:
               print("egress check FAILED (persistent):",
                     type(last).__name__, str(last)[:120])
