@@ -104,14 +104,14 @@
   },
   "greenhouse_hosts": {
    "done": false,
-   "slugs": 149,
+   "slugs": 228,
    "pages_hint": 691,
    "sampled": [
     336
    ],
-   "updated": "2027-01-01T08:49:33Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1Ukt1UnKTyxKKdbUz8xLzkxJzSvJzNfPyk8q1jcxMjA3tjA3NDBUMDIwMjY0MjIAYlMTMwAI2xRS",
-   "batches": 50
+   "updated": "2027-01-01T08:58:45Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1cnKT9JNyk8sSinW1E9MSUktSCwy1AcKFutbmBsbm1kYGBgYKRgZGJkZWBoaGxkbG5gYAADkTROX",
+   "batches": 54
   },
   "personio": {
    "done": true,
@@ -145,13 +145,13 @@
   },
   "bamboohr": {
    "done": false,
-   "slugs": 17589,
+   "slugs": 19737,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-01T08:52:34Z",
-   "resume": "eJwNyzEOgCAQBdGr2JoorH_doIXxLC6QaIEY0PtLM3nN-JwGPZLmfJahxJq_4mPtLWBoBZuJwSQjE8kMWF-rfcp1v6Zp97q5EHQBqAO1tgPETuQHqEAZAQ",
-   "batches": 25
+   "updated": "2027-01-01T09:02:37Z",
+   "resume": "eJwFwW0KgCAMANCr9DcwXZqFx5lfpDAXzvvTe4lJRaTI_E4lC1dLteymloOwDfNNzqaLSUzEQz8BPF4BdW6ydJfNgr3BQwDnT3A_KLIY1Q",
+   "batches": 29
   },
   "jazzhr": {
    "done": false,
@@ -161,7 +161,7 @@
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-01T08:55:23Z",
+   "updated": "2027-01-01T09:03:37Z",
    "resume": "eJwtyDEKgDAMAMCvuArS1CAVJ58iWkVTqolNO_h7EdyO83w2s0h8Mgdemj1S9ockXovPxJfWEBSmSEuaE20K4S5bekBi2elSuDPJf-azCTo64waDFVp0tm_RDrZr8QU3_ySa",
    "batches": 32
   },
@@ -195,13 +195,13 @@
    "batches": 3
   },
   "isolved": {
-   "done": false,
-   "slugs": 5995,
+   "done": true,
+   "slugs": 6242,
    "pages_hint": 400,
-   "resume": "eJxLzs_VySzOzylLTcnILErVKU8sKkrNK8_ILMlLrdTUz8pPKtbPzE1MTy3WNzM3MNY1NLA0tzA11ivIS1cwMjAyMbAwNAbShqaWAOddF28",
-   "batches": 18,
+   "resume": "",
+   "batches": 19,
    "hint_unknown": true,
-   "updated": "2027-01-01T08:45:21Z"
+   "updated": "2027-01-01T09:03:55Z"
   },
   "tribepad": {
    "done": true,
@@ -227,9 +227,9 @@
    "pages_hint": 1001,
    "resume": "eJwljFEKwyAQRK_S30IWrSaQnKZYXRrbmg2rxnr7buh8DLzhMZ7SkHojfgfXX_TIQwu3IdXsr6rJpPw3qxP_JYZyef1gB44HMhRq0gBmAk-VC26uQ2DF-Iy5IGOArXJGiFEsxwXWw8POuAsyepKTfmfQZ8Z5Hu3FaDPpxSwyWKt_r0I25w",
    "batches": 9,
-   "updated": "2027-01-01T08:45:45Z"
+   "updated": "2027-01-01T09:04:00Z"
   }
  },
- "updated": "2027-01-01T08:55:23Z",
- "rounds": 72
+ "updated": "2027-01-01T09:04:00Z",
+ "rounds": 73
 }
