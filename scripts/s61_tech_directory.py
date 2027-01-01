@@ -1036,9 +1036,10 @@ def fetch_company(rec: dict) -> dict:
     elif name in CUSTOM_ADAPTERS:
         jobs = CUSTOM_ADAPTERS[name]()
         adapter = f"custom:{_slug(name)}"
-    elif name in PLATFORM_ADAPTERS and _queue_platform(name) in (
-            "phenom", "teamtailor", "icims", "avature",
-            "successfactors", "eightfold", "sitemap-jobs"):
+    elif _queue_platform(name) in PLATFORM_ADAPTERS:
+        # [S66 FIX] the dispatch keys PLATFORM_ADAPTERS by PLATFORM, not by
+        # company name — the old `name in PLATFORM_ADAPTERS` never fired
+        # (every platform board fell to html-links: Arm 523->3, SAP 304->0).
         plat = _queue_platform(name)
         jobs = PLATFORM_ADAPTERS[plat](rec)
         adapter = f"custom:{plat}-platform"
