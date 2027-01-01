@@ -3173,3 +3173,58 @@ The resolve pass converging the tier-5/6 records; the Netlify chain
    re-point (the GHA 429 wall class).
 5. The eightfold session-gated API research (the sitemap covers it —
    the API would add posted-dates/salary detail, low priority).
+
+---
+
+## Session S66 (2027-01-01) — the dispatch-key fix, the generic sitemap adapter, the cap hard-ceiling
+
+**The headline audit find:** S65's platform adapters were never wired
+into the fetch dispatch (`name in PLATFORM_ADAPTERS` — keyed by
+platform, never by company name). A full day of "validated" adapters
+produced 3 junk html-links jobs instead of 523. Fixed + re-fetched:
+Cisco 1216 / Snowflake 392 / Adobe 280 (phenom), ServiceNow 1023
+(avature), SAP 301 (successfactors). **The law: a fetch pass is
+proven end-to-end only when the record's `fetch.adapter` reads the
+platform adapter.**
+
+**The billing fix:** the S65 chain relaunch rode the frozen-toml
+`JSR_CHAIN_DAILY_CAP=30` — 15 legs burned on the fresh account in one
+evening. build.sh now hard-ceilings the env at 12 in code; the
+launcher default 12. The chain continues at 12/day (the account hops
+when enforced).
+
+**The generic sitemap-jobs adapter (the new track's multiplier):**
+196 js-app/static-html queue boards probed → 31 strict-queued (Odoo
+373, Okta 344, NextSilicon 181, Plaid 129, ElevenLabs 101...) —
+the strict filter (blog/docs/info exclusion + slug-like tails) is
+the difference between a feed and a junk pipe. Verified: Okta 60,
+ASML 60, Apple 17, Salesforce 10.
+
+**The session-side resolve (proxy):** 213 records — 12 walled
+homepages cracked, +1 greenhouse slug. The union-merge protocol now
+handles the two-writer report.json (per-company union + field merge —
+the S66 repair of the S65 re-run protocol).
+
+**State at close:** companies 1,060 (tier-6b +155); report 584
+records / ats_live 63 / homepage_error 138 / custom_unknown 239;
+DB 205,494 rows / 81,200 live / 28,437 pending (drain #50+ grinding);
+wd worker live (i=5.2k+/9.4k); the Netlify chain at leg 39+ under
+the 12/day ceiling; all five GHA engines green; the fleet at 91
+tokens (the new TWC PAT added — the wd/grinder account spare).
+
+**The S66 open queue:**
+1. The tier-7 class enumeration (videogame Q112042224 + candidates:
+   developer Q210167, publisher Q1137109, semiconductor Q136675070,
+   aerospace Q936518, technology-company Q18388277, internet Q3800506,
+   dot-com Q1194970) — the patient enumerator is built; resume when
+   qlever's rate window clears (the COUNT storm earned a multi-hour
+   block; paged SELECT only).
+2. The 25 remaining fetch records to converge (Plaid/NextSilicon etc.
+   — cleared fetch records re-fetch next pass).
+3. The js-app deep-research class (~19 remaining of 50: Amazon,
+   Airbnb, Brex, Broadcom, Coinbase — the session-gated SPAs the
+   sitemap doesn't crack).
+4. The fetch_error class (15) re-fingerprint at a quieter hour.
+5. The drain's workday rows → the proxy worker's lane (GHA 429 wall).
+6. AMD's icims variant (jobs.amd.com sitemap path — the S65 502
+   class; probe again via proxy).

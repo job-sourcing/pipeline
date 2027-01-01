@@ -24,8 +24,22 @@ def merge_reports(ours: dict, theirs: dict) -> dict:
     for name in {**oc, **tc}:
         o, t = oc.get(name), tc.get(name)
         if o and t:
-            out[name] = o if RANK.get(o.get("status"), 0) >= RANK.get(
-                t.get("status"), 0) else t
+            ro, rt = RANK.get(o.get("status"), 0), RANK.get(t.get("status"), 0)
+            keep = o if ro >= rt else t
+            other = t if ro >= rt else o
+            # FIELD-LEVEL merge (S66 repair): a tie on status must not lose
+            # the other side's fetch metadata/pointers — merge the fields,
+            # the kept record's non-empty values win.
+            for k, v in other.items():
+                if k == "status":
+                    continue
+                if not keep.get(k) and v:
+                    keep[k] = v
+                elif isinstance(v, dict) and isinstance(keep.get(k), dict):
+                    for kk, vv in v.items():
+                        if vv and not keep[k].get(kk):
+                            keep[k][kk] = vv
+            out[name] = keep
         else:
             out[name] = o or t
     statuses: dict = {}

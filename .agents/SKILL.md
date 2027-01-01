@@ -438,46 +438,42 @@ Each law's one-line form (the full session narrative lives in the kb file):
    English lists; the yield lives in structured/foreign/platform-side
    sources (the A29.4 SPARQL frontier).
 
-## A29. The S65 session laws — the sitemap-is-the-feed + the silent-revert family (2026-12-31)
+## A29. The S65 laws — compressed (detail: kb/domain-tech-directory.md)
 
-1. **The sitemap-is-the-feed law (the platform-adapter cheat code):**
-   a careers board's `/sitemap.xml` (or `/careers/sitemap.xml`) is a
-   FULL job feed on essentially every major ATS platform — the session
-   walls (401s, CSRF gating, JS SPAs, XHR pagination) do NOT gate the
-   sitemap. Six platform adapters now ride it: phenom, icims, avature,
-   successfactors (SAP's is literally an RSS `<item>` feed AT
-   /sitemap.xml), eightfold (the session-gated class cracked BY
-   sitemap: qualcomm 2229 / micron 2977), teamtailor (jsonfeed).
-   Before researching any board's XHR/API, CHECK THE SITEMAP FIRST.
-2. **The silent-revert family (6th+ recurrence):** a whole-tree
-   forward `rsync --delete` (mirror archive→org) reverts or deletes
-   EVERY org-side path the archive doesn't carry — no error, no
-   signal, only git history knows. S64's tier-5 (640→510) + the
-   adapter queue + CONTEXT.md all fell to it. The two-part fix:
-   (a) a family back-sync rule (org→archive BEFORE the forward rsync —
-   the copy-back-before-forward pattern), (b) after ANY mirror round
-   that touched a data family, `git diff` that family's counts (the
-   S64 close lost the tier-5 silently because nobody re-counted).
-3. **The seeder read-path verification law:** when a harvest lane
-   moves its WRITE directory (cc_pools → cdx_pools), every consumer's
-   READ glob must be re-verified the same session — the S61 cdx
-   harvest wrote cdx_pools/ for 10 days while the pool seeder globbed
-   only cc_pools/ (~37k slugs silently never seeded). Symptom to
-   audit for: a lane that keeps committing "+N" while its consumer
-   shows zero fresh input.
-4. **The rate-budgeted enumeration pattern:** qlever.dev (the full
-   Wikidata SPARQL replica; query.wikidata.org walls both the sandbox
-   and the CDN POP) enforces 30s-per-60s — page in ≤2.5k-row pages,
-   checkpoint after every page, resume from the cache file. The
-   SPARQL class enumeration (software-company Q1058914 + subclasses,
-   ~10.8k entities) is the tier-6 expansion source the A28.5
-   saturation law prescribed.
-5. **The large-thin-pack catch-up path:** a sandbox restoring a repo
-   tarball behind N days of engine commits hits "unresolved deltas"
-   on `git fetch` (the thin pack's bases outlive the connection) —
-   retry loops don't fix it. The working path: `git fetch --filter
-   blob:none origin main` (tiny commit/tree pack) then merge (lazy
-   per-blob fetches, each retryable). Also: `git stash` on a tree
-   with live detached writers (the wd worker, a running resolver)
-   is a trap — extract files surgically with `git checkout stash@{0}
-   -- <paths>` instead of popping.
+1. **Sitemap-is-the-feed:** a board's /sitemap.xml is a full job feed
+   on every major ATS — check BEFORE any XHR/API research.
+2. **Silent-revert family:** the mirror's forward rsync --delete
+   reverts org-side paths the archive lacks — back-sync rule +
+   post-mirror re-count are mandatory.
+3. **Seeder read-path law:** when a lane's write dir moves, re-verify
+   every consumer's read glob the same session.
+4. **Rate-budgeted enumeration:** qlever pages + checkpoints + resume;
+   COUNT aggregates blow the budget — paged SELECT only (A30.5).
+5. **Thin-pack catch-up:** behind N days, `git fetch --filter=blob:none`
+   + merge; stash on live-writer trees is a trap — extract via
+   `git checkout stash@{0} -- <paths>`.
+
+## A30. The S66 session laws — the dispatch-key + the strict sitemap filter (2027-01-01)
+
+1. **The dispatch-key law:** an adapter registry keyed by K must
+   dispatch BY K. `name in PLATFORM_ADAPTERS` (keyed by platform) never
+   fired — every platform board fell to html-links for a full day
+   (Arm 523→3, SAP 304→0) while direct-call "validations" read green.
+   A fetch pass is only proven END-TO-END: the record's
+   `fetch.adapter` must read the platform adapter.
+2. **The strict-sitemap-filter law:** a sitemap's job-URL heuristic
+   over-matches (docs /sdk/, blog /role-, /careers/benefits info
+   pages). Exclude blog/docs/support/apply-info paths and require a
+   slug-like tail before queueing. 31 of 43 loose cracks survived.
+3. **The union-merge protocol:** two report writers merge by
+   per-company union with status-rank preference + FIELD-level merge
+   (a tie must not drop the other side's fetch metadata); cursor=max.
+   Cheaper and exact vs the A28.4 re-run (which stays for the DB).
+4. **The frozen-env cap law:** caps live in the code-resident script,
+   never in the zip's frozen toml env (a stale cap=30 burned 15 legs
+   on a fresh account in one evening; build.sh now min()s the env).
+5. **The COUNT-budget trap (qlever):** class-instance COUNTs blow the
+   30s-per-60s budget → multi-hour 429 blocks (Retry-After 211→2050s).
+   Paged SELECT only (the s65/s66 enumerators).
+6. **The rendered-bracket mirage:** tool output can drop `[` — verify
+   suspicious "broken" code at byte level before editing it.

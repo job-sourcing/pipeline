@@ -5648,3 +5648,77 @@ sitemap law, the silent-revert family, the seeder read-path law, the
 rate-budgeted enumeration pattern, the thin-pack catch-up path);
 kb/domain-tech-directory.md S65 section; PLAN S65 entry; the
 GitLab snapshot + the s65close tarball at close.
+
+---
+
+## Session S66 — the dispatch-key bug, the generic sitemap-jobs adapter, the cap hard-ceiling (2027-01-01)
+
+**The arrival audit (26h after S65 close):** engines green — drain
+#50 grinding (pending 40.6k→28.4k, live 74.5k→81.2k), cdx #339
+self-chaining, slug #120, mirror #52, jd-refetch #413, the techdir
+Netlify chain on srbuhiartur73 at leg 36+. Repo restored from the
+s65close tarball + 27-commit catch-up (the A29.5 blob:none path).
+wd worker relaunched (9,446-triple queue). The new Netlify PAT
+(nfp_R2PA…) validated + added to the durable fleet (91 entries —
+the TWC account: wd-ap/wd-eu/jsr-grinder host; burned 355/300,
+period reset Jan 1; a spare token, no new capacity).
+
+**The billing find + fix (the audit head-liner):** the S65 relaunch
+rode the launcher's `JSR_CHAIN_DAILY_CAP="30"` — the S64 12/day
+hot-fix was never applied to the frozen zip toml (the toml is the
+zip's only state carrier). 15 legs burned on the fresh account in
+one evening. Fixed in BOTH places: build.sh HARD-CEILINGS the env at
+12 in code (a stale frozen env can't raise it) + the launcher
+default 12. Law: caps live in code-resident scripts, not frozen env.
+
+**The dispatch-key bug (S65's silent failure, found by the end-to-end
+fetch validation):** `fetch_company`'s platform branch read `name in
+PLATFORM_ADAPTERS` — keyed by platform, never by company name →
+NEVER FIRED. Every platform board fell to html-links for a full day:
+Arm 523→3, SAP 304→0, ServiceNow 1025→1, Micron 2977→0. The S65
+"adapter validated" runs were direct function calls — the wiring was
+never tested. Fixed (`_queue_platform(name) in PLATFORM_ADAPTERS`)
++ re-fetched: **Cisco 1216 / Snowflake 392 / Adobe 280 (phenom),
+ServiceNow 1023 (avature), SAP 301 (successfactors)** — ~3.5k jobs
+that existed all along.
+
+**The generic sitemap-jobs adapter (the A29.1 law generalized):** the
+probe hit 196 js-app/static-html queue boards → 43 loose cracks; the
+loose job-ish filter over-matched (Looker /sdk/ docs, Splashtop blog
+/role- posts, /careers/benefits pages) → the STRICT filter (exclude
+blog/docs/info + slug-like tails) queued **31 boards** (Odoo 373,
+Okta 344, NextSilicon 181, Plaid 129, ElevenLabs 101, Temporal 99,
+Aurora 77, Lovable 72...) with sitemap_path. Fetch-time: sitemap →
+job URLs → JSON-LD JobPosting extraction (og:title fallback).
+Verified: Okta 60, ASML 60, Apple 17, Salesforce 10.
+
+**The session-side resolve pass (proxy workhorse):** 213 records —
+12 walled homepages cracked (homepage_error 152→140), +1 greenhouse
+slug, custom_unknown +18. The union-merge protocol
+(s66_report_union_merge.py: per-company union with status-rank +
+FIELD-level merge — a status tie must not drop the other side's
+fetch metadata; the S66 repair) replaced the A28.4 re-run for
+report.json: 584 companies merged with the chain's legs (ats_live 63
+— the chain converted 11 more in flight).
+
+**Prior track:** pool seed +650 fresh pending (cdx-harvest slugs);
+grinder harvest re-verified (5999 hits, +533 live counted);
+wd-hits seed idempotent (2,686 hits); techdir seed idempotent. DB
+205,494 rows / 81,200 live / 28,437 pending (drain grinding).
+
+**The tier-6b merge:** the 1-49-employee slice (below the S65
+emp≥50 cut) → +155 companies → 1,060 total. The tier-7 class
+enumeration (videogame Q112042224 + 7 candidate classes) got
+rate-blocked: the qlever COUNT queries blew the 30s-per-60s budget
+into multi-hour 429s (Retry-After 211→2050s) — the patient
+enumerator (s66_wikidata_expansion2.py, Retry-After-compliant, paged
+SELECT into wikidata_raw2.json) is built and resumable for the next
+session.
+
+**Docs:** SKILL §A30 (the dispatch-key law, the strict-sitemap
+filter, the union-merge protocol, the frozen-env cap law, the
+COUNT-budget trap, the rendered-bracket mirage) + A29 compressed to
+fit the 30k cap; kb/domain-tech-directory.md S66 section; PLAN S66
+entry; the HANDOFF rewrite. Residence: all session code
+archive-resident (s61_tech_directory.py + 6 s66 tools + build.sh +
+launcher). The GitLab snapshot + the s66close tarball at close.
