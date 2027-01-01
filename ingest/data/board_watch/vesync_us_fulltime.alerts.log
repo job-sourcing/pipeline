@@ -467,3 +467,9 @@ board-watch vesync_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompan
 board-watch vesync_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:vesync: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 2/14
 (2026-12-31T16:33:11)
 
+board-watch vesync_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:vesync: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 3/14
+(2027-01-01T16:32:48)
+
+board-watch vesync_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:vesync: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 4/14
+(2027-01-01T16:41:37)
+

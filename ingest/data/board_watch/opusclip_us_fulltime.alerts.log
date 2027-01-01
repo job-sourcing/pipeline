@@ -198,3 +198,6 @@ board-watch opusclip_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licomp
 board-watch opusclip_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:opusclip: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 3/14
 (2026-12-31T16:11:29)
 
+board-watch opusclip_us_fulltime SOURCE-BLOCKED: source rate-walled (429: licompany:opusclip: LinkedIn guest feed HTTP 429 — wall/rate-limit, failing loudly) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2027-01-01T16:26:28)
+
