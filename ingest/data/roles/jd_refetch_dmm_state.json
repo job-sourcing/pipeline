@@ -1,9 +1,9 @@
 {
- "last_leg": "2026-12-31T22:41:25Z",
+ "last_leg": "2027-01-01T21:26:38Z",
  "transport": "direct",
  "mode": "pending",
- "fetched": 150,
- "remaining": 19,
+ "fetched": 19,
+ "remaining": 0,
  "targets_seen": 4100,
  "pending_snapshot": [
   "adzuna|https://www.adzuna.com/details/5947669624?utm_medium=api&utm_source=46fd1e82",
