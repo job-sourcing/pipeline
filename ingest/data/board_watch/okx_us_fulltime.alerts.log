@@ -1479,3 +1479,6 @@ REPOSTED (Senior) Product Manager, Web3 Security and Risk Control (label reset 5
 REPOSTED Senior Visual Designer (label reset 937d→15d)
 (2027-01-01T15:29:11)
 
+board-watch okx_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=OKX&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T18:30:33)
+
