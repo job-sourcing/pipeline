@@ -2,14 +2,14 @@
  "queries": {
   "lever": {
    "done": false,
-   "slugs": 6774,
+   "slugs": 6930,
    "pages_hint": 419,
    "sampled": [
     389
    ],
-   "updated": "2027-01-01T01:53:54Z",
-   "resume": "eJwFwVEKgCAMANCr9BskuukwjzOnI0pQFIJu33vSj1bfOo-757XbJVdvPGeXxyKwKHo2hTSZQBgMu1ONoGpBrTmAWB6jfRs6JJcgQqTk8QeY5RmM",
-   "batches": 56
+   "updated": "2027-01-01T02:01:24Z",
+   "resume": "eJwFwWEKgCAMBtCr9Ddw6DdL9DjTTaICI6Hz914b7rbPXneOOlc_j_FUaRexh2bLqkzCqrShC5UYC2nrkvoe2KQuHDghACFHAD_DUBZj",
+   "batches": 57
   },
   "ashby": {
    "done": true,
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-01T01:54:18Z",
-   "resume": "eJwFwUsKgCAQANCrtA0Ex1FEF9FRwl9agQNOLrp9710k6iilN5pcRKQwMq-Sn-8docubIksD3hoHAGav7eCRtoinzjmhmbwgoAKvHFit0P5IqBjV",
-   "batches": 36
+   "updated": "2027-01-01T02:03:42Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy4tSExKLE5VMDIwMjIwMTAzMDQwNjAFAHajDmY",
+   "batches": 39
   },
   "personio": {
    "done": true,
@@ -145,25 +145,25 @@
   },
   "bamboohr": {
    "done": false,
-   "slugs": 9903,
+   "slugs": 9904,
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-01T01:54:42Z",
-   "resume": "eJxLzs_VSUrMTcrPzyjSSc7PLUlNzigpykzM0dTPyk8q1i_LTC3XK8gosM9MsTWyUDAyMDI0NDAyMTAyNjI1AACxXBPS",
-   "batches": 9
+   "updated": "2027-01-01T02:06:22Z",
+   "resume": "eJxLzs_VSUrMTcrPzyjSycjPyUnMSynIL08tKk4tKstMTi3W1C_OLEnNTSzQq8jNUTAyMDI2MDYyNbQ0MjYxBQDP4RUI",
+   "batches": 14
   },
   "jazzhr": {
    "done": false,
-   "slugs": 1916,
+   "slugs": 2097,
    "pages_hint": 400,
    "sampled": [
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-01T01:55:26Z",
-   "resume": "eJwlykEKgCAQQNGrtA00zQK7zjgYGOaIMxTdvqS_eouPdCqoNT9CBwUVUCo0KbFxzjgaZDaXMzsVYUM1Fs1QfnXoJJAT6juGvkyRZHDWrfOX3RZv_QvqmCIJ",
-   "batches": 9
+   "updated": "2027-01-01T02:08:18Z",
+   "resume": "eJxLzs_VSSwoyKksyc_KT9JJyszJychMzyhPrNTUB4vr56dUmGeaFeWVFOkXpRbkF5XopqSWpebkF6QWKRgZGBkZGBqZAgkDE2MAWI0amg",
+   "batches": 10
   },
   "breezy": {
    "done": false,
@@ -230,6 +230,6 @@
    "updated": "2027-01-01T01:58:46Z"
   }
  },
- "updated": "2027-01-01T01:58:46Z",
- "rounds": 51
+ "updated": "2027-01-01T02:08:18Z",
+ "rounds": 52
 }
