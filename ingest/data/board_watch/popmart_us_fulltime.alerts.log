@@ -1063,3 +1063,11 @@ NEW Sales Associate | Central Ladprao | Bangkok | 2026-12-31 | https://popmart.w
 NEW Sales Associate | Terminal 21 Asok | Bangkok | 2026-12-31 | https://popmart.wd102.myworkdayjobs.com/popmart/job/Bangkok/Sales-Associate---Terminal-21-Asok_JR102297-1
 (2026-12-31T14:59:16)
 
+board-watch popmart_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Pop+Mart&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T15:28:18)
+
+Pop Mart board-watch 2027-01-01: +0 new, -2 gone (168 active [popmart_us_fulltime])
+GONE Retail Store Manager - Tysons Corner (first seen 2026-12-24)
+GONE Insurance & Risk Coordinator (first seen 2026-09-30)
+(2027-01-01T15:28:18)
+

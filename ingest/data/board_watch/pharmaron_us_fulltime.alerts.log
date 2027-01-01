@@ -381,3 +381,13 @@ GONE Research Associate II,  Medical Device, In Vivo (first seen 2026-11-18)
 GONE Scientist III, Bioassay (first seen 2026-10-11)
 (2026-12-31T14:58:28)
 
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MB8XTXR2HPSR8TH4VSJPG4JS
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2027-01-01T15:28:01)
+
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MB8Y055ZXJQ7977AZE718V1C
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2027-01-01T15:30:53)
+

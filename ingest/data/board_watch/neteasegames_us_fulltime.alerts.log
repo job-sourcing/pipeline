@@ -108,3 +108,6 @@ NEW Concept Artist | Singapore-Guoco Midtown | Posted Today | https://job-boards
 GONE Group Function - Public Company Compliance (first seen 2026-10-07)
 (2026-12-31T14:57:53)
 
+board-watch neteasegames_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NetEase+Games&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T15:27:41)
+
