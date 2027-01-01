@@ -1,10 +1,10 @@
 {
  "_readme": [
-  "tech_directory/companies.json — THE TECH COMPANY DIRECTORY.",
+  "tech_directory/companies.json \u2014 THE TECH COMPANY DIRECTORY.",
   "tier 1-3: curated best-known employers (S61). tier 4: the",
   "Wikipedia unicorn wide-net (S62, Series-B+ by definition,",
   "deduped against the startup layer + the DB + tiers 1-3).",
-  "tier 5: the PUBLIC tech wide-net (S64 — Fortune tech-revenue",
+  "tier 5: the PUBLIC tech wide-net (S64 \u2014 Fortune tech-revenue",
   "2026 + Forbes software top-50 + the former-unicorn exited",
   "mid-caps; the same dedupe sets)."
  ],
@@ -1649,7 +1649,7 @@
    "valuation_usd_b": "2.5"
   },
   {
-   "name": "Ualá",
+   "name": "Ual\u00e1",
    "homepage": "https://www.ual.com",
    "tier": 4,
    "country": "Argentina",
@@ -3216,7 +3216,7 @@
    "revenue_usd_b": ".."
   },
   {
-   "name": "Dassault Systèmes",
+   "name": "Dassault Syst\u00e8mes",
    "homepage": "https://www.dassaultsystmes.com",
    "tier": 5,
    "source": "forbes-software",
@@ -4670,7 +4670,7 @@
    "employees": 800
   },
   {
-   "name": "Anstalt für Kommunale Datenverarbeitung in Bayern",
+   "name": "Anstalt f\u00fcr Kommunale Datenverarbeitung in Bayern",
    "homepage": "http://www.akdb.de",
    "tier": 6,
    "wikidata": "Q570212",
@@ -4922,7 +4922,7 @@
    "employees": 400
   },
   {
-   "name": "WB Games Montréal",
+   "name": "WB Games Montr\u00e9al",
    "homepage": "http://wbgamesmontreal.com/",
    "tier": 6,
    "wikidata": "Q14239494",
@@ -5027,7 +5027,7 @@
    "employees": 330
   },
   {
-   "name": "Don’t Nod",
+   "name": "Don\u2019t Nod",
    "homepage": "https://dont-nod.com/",
    "tier": 6,
    "wikidata": "Q3036861",
@@ -6061,6 +6061,1091 @@
    "tier": 6,
    "wikidata": "Q96739624",
    "employees": 50
+  },
+  {
+   "name": "Grasshopper Manufacture",
+   "homepage": "https://www.grasshopper.co.jp/",
+   "tier": 6,
+   "wikidata": "Q1191897",
+   "employees": 48
+  },
+  {
+   "name": "Small Giant Games",
+   "homepage": "http://www.smallgiantgames.com/",
+   "tier": 6,
+   "wikidata": "Q31086789",
+   "employees": 47
+  },
+  {
+   "name": "Media Molecule",
+   "homepage": "https://www.mediamolecule.com",
+   "tier": 6,
+   "wikidata": "Q651140",
+   "employees": 47
+  },
+  {
+   "name": "Agens",
+   "homepage": "https://agens.no",
+   "tier": 6,
+   "wikidata": "Q116784327",
+   "employees": 46
+  },
+  {
+   "name": "Feral Interactive",
+   "homepage": "https://www.feralinteractive.com/",
+   "tier": 6,
+   "wikidata": "Q863618",
+   "employees": 46
+  },
+  {
+   "name": "Robot Entertainment",
+   "homepage": "http://www.robotentertainment.com/",
+   "tier": 6,
+   "wikidata": "Q1202130",
+   "employees": 45
+  },
+  {
+   "name": "GAMED",
+   "homepage": "https://www.gamed.com",
+   "tier": 6,
+   "wikidata": "Q140159881",
+   "employees": 45
+  },
+  {
+   "name": "Nosotek",
+   "homepage": "http://nosotek.com/",
+   "tier": 6,
+   "wikidata": "Q7061841",
+   "employees": 45
+  },
+  {
+   "name": "Chunsoft",
+   "homepage": "http://www.chunsoft.co.jp/",
+   "tier": 6,
+   "wikidata": "Q778453",
+   "employees": 43
+  },
+  {
+   "name": "Reality Pump Studios",
+   "homepage": "http://www.realitypump.pl",
+   "tier": 6,
+   "wikidata": "Q1502832",
+   "employees": 42
+  },
+  {
+   "name": "Nightdive Studios",
+   "homepage": "https://www.nightdivestudios.com",
+   "tier": 6,
+   "wikidata": "Q18151782",
+   "employees": 42
+  },
+  {
+   "name": "GrandMA Studios",
+   "homepage": "https://grandmastudios.com",
+   "tier": 6,
+   "wikidata": "Q109589494",
+   "employees": 40
+  },
+  {
+   "name": "Cyan Worlds",
+   "homepage": "https://cyan.com",
+   "tier": 6,
+   "wikidata": "Q1146905",
+   "employees": 40
+  },
+  {
+   "name": "Sky Castle Studios, LLC",
+   "homepage": "https://skycastlestudios.com",
+   "tier": 6,
+   "wikidata": "Q138356741",
+   "employees": 40
+  },
+  {
+   "name": "Avy",
+   "homepage": "https://www.avy.se",
+   "tier": 6,
+   "wikidata": "Q141275971",
+   "employees": 40
+  },
+  {
+   "name": "Flai",
+   "homepage": "https://www.useflai.com",
+   "tier": 6,
+   "wikidata": "Q142096408",
+   "employees": 40
+  },
+  {
+   "name": "\u0130leti\u015fim Yaz\u0131l\u0131m",
+   "homepage": "https://www.iletisimyazilim.com/",
+   "tier": 6,
+   "wikidata": "Q142308762",
+   "employees": 40
+  },
+  {
+   "name": "High Impact Games",
+   "homepage": "http://www.highimpactgames.com/",
+   "tier": 6,
+   "wikidata": "Q2311125",
+   "employees": 40
+  },
+  {
+   "name": "Croteam",
+   "homepage": "http://www.croteam.com",
+   "tier": 6,
+   "wikidata": "Q2340010",
+   "employees": 40
+  },
+  {
+   "name": "Square Enix Montr\u00e9al",
+   "homepage": "https://www.studio-onoma.com/en",
+   "tier": 6,
+   "wikidata": "Q24877463",
+   "employees": 40
+  },
+  {
+   "name": "Boss Game Studios",
+   "homepage": "https://web.archive.org/web/20020531085240/http://www.bossgame.com/",
+   "tier": 6,
+   "wikidata": "Q964885",
+   "employees": 40
+  },
+  {
+   "name": "Iron Lore Entertainment",
+   "homepage": "http://www.ironlore.com/",
+   "tier": 6,
+   "wikidata": "Q1517490",
+   "employees": 39
+  },
+  {
+   "name": "Oasys Mobile",
+   "homepage": "http://www.oasysmobile.com/",
+   "tier": 6,
+   "wikidata": "Q15070420",
+   "employees": 38
+  },
+  {
+   "name": "Polycon Oy Ab",
+   "homepage": "https://www.polycon.fi/",
+   "tier": 6,
+   "wikidata": "Q113637149",
+   "employees": 36
+  },
+  {
+   "name": "Cyclone Zero",
+   "homepage": "https://www.cyclone-zero.jp/",
+   "tier": 6,
+   "wikidata": "Q124394520",
+   "employees": 36
+  },
+  {
+   "name": "Vivaldi Technologies",
+   "homepage": "https://vivaldi.com/ja/",
+   "tier": 6,
+   "wikidata": "Q23498557",
+   "employees": 36
+  },
+  {
+   "name": "Claromentis",
+   "homepage": "https://www.claromentis.com/",
+   "tier": 6,
+   "wikidata": "Q135486509",
+   "employees": 35
+  },
+  {
+   "name": "Dawiso",
+   "homepage": "https://www.dawiso.com",
+   "tier": 6,
+   "wikidata": "Q138673372",
+   "employees": 35
+  },
+  {
+   "name": "Visuality",
+   "homepage": "https://www.visuality.pl",
+   "tier": 6,
+   "wikidata": "Q138746057",
+   "employees": 35
+  },
+  {
+   "name": "Calidad Infotech",
+   "homepage": "https://calidadinfotech.com",
+   "tier": 6,
+   "wikidata": "Q141810716",
+   "employees": 35
+  },
+  {
+   "name": "Zynga Dallas",
+   "homepage": "http://www.bonfire-studios.com",
+   "tier": 6,
+   "wikidata": "Q2510684",
+   "employees": 35
+  },
+  {
+   "name": "Klei Entertainment",
+   "homepage": "https://klei.com/",
+   "tier": 6,
+   "wikidata": "Q3181534",
+   "employees": 35
+  },
+  {
+   "name": "Chimera Entertainment",
+   "homepage": "http://www.chimeraentertainment.de/en/",
+   "tier": 6,
+   "wikidata": "Q5099356",
+   "employees": 35
+  },
+  {
+   "name": "Kintsugiyama",
+   "homepage": "https://kintsugiyama.com",
+   "tier": 6,
+   "wikidata": "Q138662979",
+   "employees": 34
+  },
+  {
+   "name": "skip Ltd.",
+   "homepage": "http://www.skiptokyo.com/",
+   "tier": 6,
+   "wikidata": "Q2561594",
+   "employees": 34
+  },
+  {
+   "name": "Game Arts",
+   "homepage": "https://www.gamearts.co.jp/en/",
+   "tier": 6,
+   "wikidata": "Q1493042",
+   "employees": 33
+  },
+  {
+   "name": "Camelot Software Planning",
+   "homepage": "https://www.camelot.co.jp/wp/",
+   "tier": 6,
+   "wikidata": "Q684780",
+   "employees": 33
+  },
+  {
+   "name": "Doofinder",
+   "homepage": "https://www.doofinder.com/",
+   "tier": 6,
+   "wikidata": "Q105871562",
+   "employees": 32
+  },
+  {
+   "name": "MASV Inc.",
+   "homepage": "https://massive.io/about-us/",
+   "tier": 6,
+   "wikidata": "Q138717483",
+   "employees": 32
+  },
+  {
+   "name": "SIMS Co., Ltd.",
+   "homepage": "http://www.sims.co.jp",
+   "tier": 6,
+   "wikidata": "Q4048789",
+   "employees": 32
+  },
+  {
+   "name": "Artica Soluciones Tecnologicas",
+   "homepage": "https://artica.es/quienes-somos/",
+   "tier": 6,
+   "wikidata": "Q50080771",
+   "employees": 32
+  },
+  {
+   "name": "Wube software",
+   "homepage": "https://wube.software/",
+   "tier": 6,
+   "wikidata": "Q26720075",
+   "employees": 31
+  },
+  {
+   "name": "KranX Productions",
+   "homepage": "http://kranx.com/",
+   "tier": 6,
+   "wikidata": "Q4042343",
+   "employees": 31
+  },
+  {
+   "name": "Sony Interactive Entertainment Australia",
+   "homepage": "https://www.playstation.com/en-au/",
+   "tier": 6,
+   "wikidata": "Q111631065",
+   "employees": 30
+  },
+  {
+   "name": "Examu",
+   "homepage": "http://www.examu.co.jp/",
+   "tier": 6,
+   "wikidata": "Q11289760",
+   "employees": 30
+  },
+  {
+   "name": "Nexoya",
+   "homepage": "https://www.nexoya.com",
+   "tier": 6,
+   "wikidata": "Q138412099",
+   "employees": 30
+  },
+  {
+   "name": "SuiteOp",
+   "homepage": "https://suiteop.com",
+   "tier": 6,
+   "wikidata": "Q139885539",
+   "employees": 30
+  },
+  {
+   "name": "NerdHeadz",
+   "homepage": "https://www.nerdheadz.com",
+   "tier": 6,
+   "wikidata": "Q140161102",
+   "employees": 30
+  },
+  {
+   "name": "WislaCode Solutions",
+   "homepage": "https://wislacode.com",
+   "tier": 6,
+   "wikidata": "Q140735408",
+   "employees": 30
+  },
+  {
+   "name": "Playgama",
+   "homepage": "https://playgama.com/",
+   "tier": 6,
+   "wikidata": "Q140768339",
+   "employees": 30
+  },
+  {
+   "name": "Scientia",
+   "homepage": "https://weare.science/",
+   "tier": 6,
+   "wikidata": "Q142377583",
+   "employees": 30
+  },
+  {
+   "name": "yellowTAB",
+   "homepage": "http://www.yellowtab.de",
+   "tier": 6,
+   "wikidata": "Q265164",
+   "employees": 30
+  },
+  {
+   "name": "AdHoc Studio",
+   "homepage": "https://www.adhocstudio.com",
+   "tier": 6,
+   "wikidata": "Q65046575",
+   "employees": 30
+  },
+  {
+   "name": "Typewise",
+   "homepage": "https://typewise.app/",
+   "tier": 6,
+   "wikidata": "Q104181076",
+   "employees": 29
+  },
+  {
+   "name": "Reto-Moto",
+   "homepage": "http://www.reto.dk/",
+   "tier": 6,
+   "wikidata": "Q7316872",
+   "employees": 29
+  },
+  {
+   "name": "A Heartful of Games",
+   "homepage": "https://www.aheartfulofgames.com",
+   "tier": 6,
+   "wikidata": "Q116486467",
+   "employees": 28
+  },
+  {
+   "name": "Integrate Space Corporation",
+   "homepage": "https://integrate.co/",
+   "tier": 6,
+   "wikidata": "Q141105307",
+   "employees": 28
+  },
+  {
+   "name": "Rucoria",
+   "homepage": "https://rucoria.com",
+   "tier": 6,
+   "wikidata": "Q141277380",
+   "employees": 25
+  },
+  {
+   "name": "Raizlabs",
+   "homepage": "https://www.raizlabs.com",
+   "tier": 6,
+   "wikidata": "Q141467320",
+   "employees": 25
+  },
+  {
+   "name": "Arteries Studio",
+   "homepage": "https://arteries.hu/",
+   "tier": 6,
+   "wikidata": "Q142115324",
+   "employees": 25
+  },
+  {
+   "name": "Aerosoft",
+   "homepage": "http://www.aerosoft.com",
+   "tier": 6,
+   "wikidata": "Q15781815",
+   "employees": 25
+  },
+  {
+   "name": "Bit Managers",
+   "homepage": "http://www.bitmanagers.com/",
+   "tier": 6,
+   "wikidata": "Q389063",
+   "employees": 25
+  },
+  {
+   "name": "XFlow",
+   "homepage": "https://www.xflow.dk",
+   "tier": 6,
+   "wikidata": "Q134963253",
+   "employees": 24
+  },
+  {
+   "name": "BRAINR",
+   "homepage": "https://www.brainr.com",
+   "tier": 6,
+   "wikidata": "Q139493086",
+   "employees": 24
+  },
+  {
+   "name": "SkyeBrowse",
+   "homepage": "https://www.skyebrowse.com",
+   "tier": 6,
+   "wikidata": "Q141736781",
+   "employees": 24
+  },
+  {
+   "name": "Supergiant Games",
+   "homepage": "https://www.supergiantgames.com/",
+   "tier": 6,
+   "wikidata": "Q7643396",
+   "employees": 24
+  },
+  {
+   "name": "Studio Fizbin",
+   "homepage": "https://www.studio-fizbin.com/",
+   "tier": 6,
+   "wikidata": "Q107343860",
+   "employees": 23
+  },
+  {
+   "name": "22Cans",
+   "homepage": "http://22cans.com/",
+   "tier": 6,
+   "wikidata": "Q13390603",
+   "employees": 22
+  },
+  {
+   "name": "Quality Unit",
+   "homepage": "https://www.qualityunit.com/",
+   "tier": 6,
+   "wikidata": "Q141720214",
+   "employees": 22
+  },
+  {
+   "name": "Beat Games",
+   "homepage": "https://www.beatgames.com",
+   "tier": 6,
+   "wikidata": "Q81063275",
+   "employees": 22
+  },
+  {
+   "name": "Adeline Software International",
+   "homepage": "https://www.adelinesoftware.com/",
+   "tier": 6,
+   "wikidata": "Q939808",
+   "employees": 21
+  },
+  {
+   "name": "Pixsoffice",
+   "homepage": "https://pixsoffice.com/",
+   "tier": 6,
+   "wikidata": "Q107293786",
+   "employees": 20
+  },
+  {
+   "name": "geOps GmbH",
+   "homepage": "https://geops.com/de",
+   "tier": 6,
+   "wikidata": "Q121358167",
+   "employees": 20
+  },
+  {
+   "name": "Nixxes Software",
+   "homepage": "https://www.nixxes.com",
+   "tier": 6,
+   "wikidata": "Q13219333",
+   "employees": 20
+  },
+  {
+   "name": "Payt",
+   "homepage": "https://paytsoftware.nl/",
+   "tier": 6,
+   "wikidata": "Q135217956",
+   "employees": 20
+  },
+  {
+   "name": "HUSS",
+   "homepage": "https://www.huss.nl/",
+   "tier": 6,
+   "wikidata": "Q135913304",
+   "employees": 20
+  },
+  {
+   "name": "StepTo",
+   "homepage": "https://stepto.net/",
+   "tier": 6,
+   "wikidata": "Q139714525",
+   "employees": 20
+  },
+  {
+   "name": "Studio201",
+   "homepage": "https://studio201.io",
+   "tier": 6,
+   "wikidata": "Q141985853",
+   "employees": 20
+  },
+  {
+   "name": "Oslo Market Solutions",
+   "homepage": "http://www.oslomarketsolutions.no/",
+   "tier": 6,
+   "wikidata": "Q19384835",
+   "employees": 19
+  },
+  {
+   "name": "Ancient",
+   "homepage": "http://www.ancient.co.jp",
+   "tier": 6,
+   "wikidata": "Q2845962",
+   "employees": 19
+  },
+  {
+   "name": "Chucklefish",
+   "homepage": "https://chucklefish.org/",
+   "tier": 6,
+   "wikidata": "Q21563289",
+   "employees": 18
+  },
+  {
+   "name": "DreamFactory",
+   "homepage": "http://www.drf.co.jp",
+   "tier": 6,
+   "wikidata": "Q3039230",
+   "employees": 18
+  },
+  {
+   "name": "Fireproof Studios",
+   "homepage": "https://www.fireproofgames.com/",
+   "tier": 6,
+   "wikidata": "Q15070334",
+   "employees": 17
+  },
+  {
+   "name": "Sweet Baby Inc.",
+   "homepage": "https://sweetbabyinc.com",
+   "tier": 6,
+   "wikidata": "Q107327507",
+   "employees": 16
+  },
+  {
+   "name": "J Street Technology",
+   "homepage": "https://www.jstreettech.com/",
+   "tier": 6,
+   "wikidata": "Q141681008",
+   "employees": 16
+  },
+  {
+   "name": "Ice-Pick Lodge",
+   "homepage": "http://www.ice-pick.com/",
+   "tier": 6,
+   "wikidata": "Q2248318",
+   "employees": 16
+  },
+  {
+   "name": "Thunder Lotus Games",
+   "homepage": "https://thunderlotusgames.com/",
+   "tier": 6,
+   "wikidata": "Q33462821",
+   "employees": 16
+  },
+  {
+   "name": "Sunstorm Interactive",
+   "homepage": "http://sunstormgames.com",
+   "tier": 6,
+   "wikidata": "Q3503991",
+   "employees": 16
+  },
+  {
+   "name": "Red Thread Games",
+   "homepage": "https://www.redthreadgames.com/",
+   "tier": 6,
+   "wikidata": "Q13404085",
+   "employees": 15
+  },
+  {
+   "name": "JK Tech Hub",
+   "homepage": "https://jktechhub.com",
+   "tier": 6,
+   "wikidata": "Q138849533",
+   "employees": 15
+  },
+  {
+   "name": "Endroad",
+   "homepage": "https://www.the-endroad.com",
+   "tier": 6,
+   "wikidata": "Q142082857",
+   "employees": 15
+  },
+  {
+   "name": "Nitrome",
+   "homepage": "http://www.nitrome.com/",
+   "tier": 6,
+   "wikidata": "Q582666",
+   "employees": 15
+  },
+  {
+   "name": "Vivato",
+   "homepage": "https://www.vivato.co.uk/",
+   "tier": 6,
+   "wikidata": "Q141890266",
+   "employees": 14
+  },
+  {
+   "name": "SureAI",
+   "homepage": "http://www.sureai.de/",
+   "tier": 6,
+   "wikidata": "Q3978133",
+   "employees": 14
+  },
+  {
+   "name": "GetMany",
+   "homepage": "https://getmany.com/",
+   "tier": 6,
+   "wikidata": "Q137768449",
+   "employees": 13
+  },
+  {
+   "name": "Tayo SA",
+   "homepage": "https://www.tayo-software.com",
+   "tier": 6,
+   "wikidata": "Q141039641",
+   "employees": 13
+  },
+  {
+   "name": "Urban Games",
+   "homepage": "https://urbangames.com/",
+   "tier": 6,
+   "wikidata": "Q24346102",
+   "employees": 13
+  },
+  {
+   "name": "Dumativa",
+   "homepage": "https://www.dumativa.com.br",
+   "tier": 6,
+   "wikidata": "Q104214913",
+   "employees": 12
+  },
+  {
+   "name": "Overflow",
+   "homepage": "https://0verflow.com/",
+   "tier": 6,
+   "wikidata": "Q1191932",
+   "employees": 12
+  },
+  {
+   "name": "ACE Team",
+   "homepage": "http://www.aceteam.cl/",
+   "tier": 6,
+   "wikidata": "Q2080159",
+   "employees": 12
+  },
+  {
+   "name": "Campo Santo",
+   "homepage": "http://www.camposanto.com",
+   "tier": 6,
+   "wikidata": "Q26822168",
+   "employees": 12
+  },
+  {
+   "name": "Sarepta Studio",
+   "homepage": "https://sareptastudio.com/",
+   "tier": 6,
+   "wikidata": "Q62761254",
+   "employees": 12
+  },
+  {
+   "name": "Roccai ApS",
+   "homepage": "https://roccai.com/",
+   "tier": 6,
+   "wikidata": "Q141734298",
+   "employees": 11
+  },
+  {
+   "name": "Neko Entertainment",
+   "homepage": "http://www.e-neko.com/",
+   "tier": 6,
+   "wikidata": "Q3337882",
+   "employees": 11
+  },
+  {
+   "name": "Aliasworlds Entertainment",
+   "homepage": "http://www.aliasworlds.com",
+   "tier": 6,
+   "wikidata": "Q4033703",
+   "employees": 11
+  },
+  {
+   "name": "Textero",
+   "homepage": "https://textero.io/",
+   "tier": 6,
+   "wikidata": "Q139495894",
+   "employees": 10
+  },
+  {
+   "name": "Rain Games",
+   "homepage": "http://rain-games.com/",
+   "tier": 6,
+   "wikidata": "Q24695424",
+   "employees": 10
+  },
+  {
+   "name": "Axolot Games",
+   "homepage": "http://www.axolotgames.com",
+   "tier": 6,
+   "wikidata": "Q26715453",
+   "employees": 10
+  },
+  {
+   "name": "FDG Entertainment",
+   "homepage": "https://www.fdg-entertainment.com/",
+   "tier": 6,
+   "wikidata": "Q85691737",
+   "employees": 10
+  },
+  {
+   "name": "The Behemoth",
+   "homepage": "https://www.thebehemoth.com/",
+   "tier": 6,
+   "wikidata": "Q3040525",
+   "employees": 9
+  },
+  {
+   "name": "Krillbite Studio",
+   "homepage": "http://www.krillbite.com",
+   "tier": 6,
+   "wikidata": "Q33440274",
+   "employees": 9
+  },
+  {
+   "name": "Nomadroid",
+   "homepage": "https://nomadroid.co/",
+   "tier": 6,
+   "wikidata": "Q124153283",
+   "employees": 8
+  },
+  {
+   "name": "Kepler",
+   "homepage": "https://kepler.ai",
+   "tier": 6,
+   "wikidata": "Q139254909",
+   "employees": 8
+  },
+  {
+   "name": "appfleet",
+   "homepage": "https://appfleet.com/",
+   "tier": 6,
+   "wikidata": "Q104761818",
+   "employees": 7
+  },
+  {
+   "name": "Skjld Labs",
+   "homepage": "https://skjldlabs.com",
+   "tier": 6,
+   "wikidata": "Q141966966",
+   "employees": 7
+  },
+  {
+   "name": "SoftwareCrafting",
+   "homepage": "https://softwarecrafting.in",
+   "tier": 6,
+   "wikidata": "Q142070347",
+   "employees": 7
+  },
+  {
+   "name": "Turbo Tape Games",
+   "homepage": "http://www.turbotapegames.com",
+   "tier": 6,
+   "wikidata": "Q7853820",
+   "employees": 7
+  },
+  {
+   "name": "ProjectMoon",
+   "homepage": "https://projectmoon.studio/",
+   "tier": 6,
+   "wikidata": "Q94649502",
+   "employees": 7
+  },
+  {
+   "name": "Klokan Technologies",
+   "homepage": "https://www.klokantech.com",
+   "tier": 6,
+   "wikidata": "Q121345157",
+   "employees": 6
+  },
+  {
+   "name": "Inlet AS",
+   "homepage": "https://inlet.tech",
+   "tier": 6,
+   "wikidata": "Q134980738",
+   "employees": 6
+  },
+  {
+   "name": "Fozzels",
+   "homepage": "https://fozzels.com/",
+   "tier": 6,
+   "wikidata": "Q140392394",
+   "employees": 6
+  },
+  {
+   "name": "Monolit Labs",
+   "homepage": "https://monolitlabs.ai/",
+   "tier": 6,
+   "wikidata": "Q141037477",
+   "employees": 6
+  },
+  {
+   "name": "UDisc",
+   "homepage": "https://udisc.com/",
+   "tier": 6,
+   "wikidata": "Q83389460",
+   "employees": 6
+  },
+  {
+   "name": "Zeus Technologies",
+   "homepage": "https://zeustech.in",
+   "tier": 6,
+   "wikidata": "Q110158622",
+   "employees": 5
+  },
+  {
+   "name": "Apify",
+   "homepage": "https://apify.com/",
+   "tier": 6,
+   "wikidata": "Q112502991",
+   "employees": 5
+  },
+  {
+   "name": "Allorasoft Private Limited",
+   "homepage": "http://allorasoft.com",
+   "tier": 6,
+   "wikidata": "Q112862354",
+   "employees": 5
+  },
+  {
+   "name": "Mecexis",
+   "homepage": "https://www.mecexis.com",
+   "tier": 6,
+   "wikidata": "Q141542025",
+   "employees": 5
+  },
+  {
+   "name": "Frictional Games",
+   "homepage": "https://www.frictionalgames.com/",
+   "tier": 6,
+   "wikidata": "Q1441169",
+   "employees": 5
+  },
+  {
+   "name": "Sickhead Games",
+   "homepage": "https://www.sickhead.com/",
+   "tier": 6,
+   "wikidata": "Q18358383",
+   "employees": 5
+  },
+  {
+   "name": "Angry Demon Studio",
+   "homepage": "https://angrydemonstudio.com",
+   "tier": 6,
+   "wikidata": "Q57612808",
+   "employees": 5
+  },
+  {
+   "name": "Deep Interactive Entertainment",
+   "homepage": "https://deepinteractiveentertainment.com/",
+   "tier": 6,
+   "wikidata": "Q142320819",
+   "employees": 4
+  },
+  {
+   "name": "Hagalink",
+   "homepage": "https://hagalink.es",
+   "tier": 6,
+   "wikidata": "Q142416797",
+   "employees": 4
+  },
+  {
+   "name": "Pineapple Studios",
+   "homepage": "https://pineapplestudios.com.br/",
+   "tier": 6,
+   "wikidata": "Q142480866",
+   "employees": 4
+  },
+  {
+   "name": "Johnny Two Shoes",
+   "homepage": "http://www.johnnytwoshoes.com",
+   "tier": 6,
+   "wikidata": "Q2696462",
+   "employees": 4
+  },
+  {
+   "name": "Sicilean",
+   "homepage": "https://sicilean.tech/",
+   "tier": 6,
+   "wikidata": "Q141580924",
+   "employees": 3
+  },
+  {
+   "name": "Amanita Design",
+   "homepage": "https://amanita-design.net/",
+   "tier": 6,
+   "wikidata": "Q2540486",
+   "employees": 3
+  },
+  {
+   "name": "I-Jet Media",
+   "homepage": "http://i-jet.ru",
+   "tier": 6,
+   "wikidata": "Q4040948",
+   "employees": 3
+  },
+  {
+   "name": "Zoetrope Interactive",
+   "homepage": "http://www.zoetrope-interactive.com",
+   "tier": 6,
+   "wikidata": "Q4053599",
+   "employees": 3
+  },
+  {
+   "name": "Visiontrick Media AB.",
+   "homepage": "https://www.visiontrick.com/",
+   "tier": 6,
+   "wikidata": "Q62108890",
+   "employees": 3
+  },
+  {
+   "name": "RAC7 Games",
+   "homepage": "https://www.rac7.com/",
+   "tier": 6,
+   "wikidata": "Q103393061",
+   "employees": 2
+  },
+  {
+   "name": "Neverjam Studio",
+   "homepage": "https://neverjam.dev",
+   "tier": 6,
+   "wikidata": "Q116486446",
+   "employees": 2
+  },
+  {
+   "name": "ConcernedApe LLC",
+   "homepage": "https://www.concernedape.com/",
+   "tier": 6,
+   "wikidata": "Q137650268",
+   "employees": 2
+  },
+  {
+   "name": "MKM Labs sp. z o. o.",
+   "homepage": "https://mkmlabs.pl",
+   "tier": 6,
+   "wikidata": "Q139541139",
+   "employees": 2
+  },
+  {
+   "name": "Dragonbaby",
+   "homepage": "https://www.dragonbaby.com/",
+   "tier": 6,
+   "wikidata": "Q139563693",
+   "employees": 2
+  },
+  {
+   "name": "Riverloop",
+   "homepage": "https://riverloop.it/",
+   "tier": 6,
+   "wikidata": "Q141591616",
+   "employees": 2
+  },
+  {
+   "name": "Dennaton Games",
+   "homepage": "http://www.dennaton.com/",
+   "tier": 6,
+   "wikidata": "Q15623283",
+   "employees": 2
+  },
+  {
+   "name": "SFB Games",
+   "homepage": "https://sfbgames.com/",
+   "tier": 6,
+   "wikidata": "Q18161696",
+   "employees": 2
+  },
+  {
+   "name": "Vlambeer",
+   "homepage": "http://www.vlambeer.com",
+   "tier": 6,
+   "wikidata": "Q7939006",
+   "employees": 2
+  },
+  {
+   "name": "Team Reptile",
+   "homepage": "https://team-reptile.com/",
+   "tier": 6,
+   "wikidata": "Q98882067",
+   "employees": 2
+  },
+  {
+   "name": "ColePowered Games",
+   "homepage": "https://colepowered.com",
+   "tier": 6,
+   "wikidata": "Q118142409",
+   "employees": 1
+  },
+  {
+   "name": "geckIT",
+   "homepage": "https://geckit.de/",
+   "tier": 6,
+   "wikidata": "Q138746139",
+   "employees": 1
+  },
+  {
+   "name": "Aiprosol",
+   "homepage": "https://aiprosol.com",
+   "tier": 6,
+   "wikidata": "Q139821891",
+   "employees": 1
+  },
+  {
+   "name": "Manu Games",
+   "homepage": "https://manugames.com",
+   "tier": 6,
+   "wikidata": "Q139955649",
+   "employees": 1
+  },
+  {
+   "name": "Kader Cadre AB",
+   "homepage": "https://www.kadercadre.com",
+   "tier": 6,
+   "wikidata": "Q141406609",
+   "employees": 1
+  },
+  {
+   "name": "Sparse Game Development",
+   "homepage": "https://sparse.ca/",
+   "tier": 6,
+   "wikidata": "Q75496169",
+   "employees": 1
   }
  ]
 }
