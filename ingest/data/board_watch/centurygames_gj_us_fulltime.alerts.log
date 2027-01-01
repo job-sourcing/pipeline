@@ -27,3 +27,9 @@ Century Games board-watch 2026-12-16: +0 new, -1 gone (0 active [centurygames_gj
 GONE Bilingual Game Operations Support (first seen 2026-10-14)
 (2026-12-16T11:34:09)
 
+board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2027-01-01T18:36:42)
+
+board-watch centurygames_gj_us_fulltime FAILED: list fetch crashed (RuntimeError: gjobs:centurygames: firecrawl scrape failed on all 18 fleet keys (last: relay:wrapper-http404) [per-key: fc-0d:relay:wrapper-http404, fc-c3:relay:wrapper-http404, fc-00:relay:wrapper-http404, fc-26:relay:wrapper-http404, fc-07:relay:wrapper-http404, fc-f5:relay:wrapper-http404, fc-24:relay:wrapper-http404, fc-7f:relay:wrapper-http404, fc-32:relay:wrapper-http404, fc-fc:relay:wrapper-http404, fc-d2:relay:wrapper-http404, fc-6e:relay:wrapper-http404, fc-14:relay:wrapper-http404, fc-27:relay:wrapper-http404, fc-22:relay:wrapper-http404, fc-bd:relay:wrapper-http404, fc-6c:relay:wrapper-http404, fc-9a:relay:wrapper-http404] — failing loudly, state untouched)
+(2027-01-01T18:38:47)
+
