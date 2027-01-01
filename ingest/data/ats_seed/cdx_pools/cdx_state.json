@@ -7,7 +7,7 @@
    "sampled": [
     389
    ],
-   "updated": "2027-01-01T00:55:18Z",
+   "updated": "2027-01-01T01:01:21Z",
    "resume": "eJxLztfJSS1LLdLJyk8q1tQvyC9IyU9XMDIwtDQwMbIwMDMxNTIFAOHSCsg",
    "batches": 53
   },
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-01T00:57:21Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz8ksSy1KzC3Qz8pPKtY3MjUxMrYwUjAyMDI0MDeyNDA2NTQ2BwBdbxH5",
-   "batches": 26
+   "updated": "2027-01-01T01:06:17Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUzytNzkktLdbPyk8q1jc1NTI3NrFUMDIwMjEwMjIEQgtDEwBHuRGW",
+   "batches": 29
   },
   "personio": {
    "done": true,
@@ -149,7 +149,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-01T00:59:36Z",
+   "updated": "2027-01-01T01:09:17Z",
    "resume": "eJxLzs_VSUrMTcrPzyjSSc7PLUlNzigpykzM0dTPyk8q1i_LTC3XK8gosM9MsTWyUDAyMDI0NDAyMTAyNjI1AACxXBPS",
    "batches": 9
   },
@@ -230,6 +230,6 @@
    "updated": "2027-01-01T00:48:59Z"
   }
  },
- "updated": "2027-01-01T00:59:36Z",
- "rounds": 46
+ "updated": "2027-01-01T01:09:17Z",
+ "rounds": 47
 }
