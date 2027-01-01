@@ -113,7 +113,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.microsoft.com/v2/global/en/home.html",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Alphabet": {
    "name": "Alphabet",
@@ -155,7 +160,13 @@
    "careers_http": 200,
    "careers_final": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Famazon.jobs%2F",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:amazon",
+    "jobs": 600,
+    "file": "ingest/data/tech_directory/jobs/amazon.jsonl",
+    "at": "2027-01-01T08:47:38Z"
+   }
   },
   "Meta": {
    "name": "Meta",
@@ -330,7 +341,12 @@
    "careers_http": 200,
    "careers_final": "https://www.atlassian.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:icims-platform",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "GitLab": {
    "name": "GitLab",
@@ -776,7 +792,13 @@
    "careers_http": 200,
    "careers_final": "https://www.elastic.co/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 25,
+    "file": "ingest/data/tech_directory/jobs/elastic.jsonl",
+    "at": "2027-01-01T08:48:45Z"
+   }
   },
   "Confluent": {
    "name": "Confluent",
@@ -1218,7 +1240,13 @@
    "careers_http": 200,
    "careers_final": "https://www.zscaler.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 38,
+    "file": "ingest/data/tech_directory/jobs/zscaler.jsonl",
+    "at": "2027-01-01T08:49:28Z"
+   }
   },
   "SentinelOne": {
    "name": "SentinelOne",
@@ -1733,7 +1761,12 @@
    "careers_http": 200,
    "careers_final": "https://company.instacart.com/enterprise-platform/retailer-inquiries",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "DoorDash": {
    "name": "DoorDash",
@@ -1784,7 +1817,12 @@
    "careers_http": 200,
    "careers_final": "https://www.lyft.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Grab": {
    "name": "Grab",
@@ -2079,7 +2117,12 @@
    "careers_http": 200,
    "careers_final": "https://www.klarna.com/us/klarna-apple-pay/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Adyen": {
    "name": "Adyen",
@@ -2193,7 +2236,12 @@
    "careers_http": 200,
    "careers_final": "https://www.revolut.com/joint-accounts/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Wise": {
    "name": "Wise",
@@ -2764,7 +2812,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.booking.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:icims-platform",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Expedia": {
    "name": "Expedia",
@@ -3152,7 +3205,12 @@
    "careers_http": 200,
    "careers_final": "https://www.ti.com/en-us/about-ti/behind-chip/articles/whats-next-for-the-future-of-data-center-networking-optics",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Analog Devices": {
    "name": "Analog Devices",
@@ -3327,7 +3385,12 @@
    "careers_http": 200,
    "careers_final": "http://err.www.mi.com/04.html",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Lenovo": {
    "name": "Lenovo",
@@ -3439,7 +3502,12 @@
    "careers_http": 200,
    "careers_final": "https://career.huawei.com/en",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "DJI": {
    "name": "DJI",
@@ -3517,7 +3585,12 @@
    "careers_http": 200,
    "careers_final": "https://www.jd.com/error2.aspx?from=shopdomain",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Meituan": {
    "name": "Meituan",
@@ -3532,7 +3605,12 @@
    "careers_http": 200,
    "careers_final": "https://career.meituan.com/web/home?source=mtgw",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "NIO": {
    "name": "NIO",
@@ -3638,7 +3716,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.lg.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Panasonic": {
    "name": "Panasonic",
@@ -3703,7 +3786,12 @@
    "careers_http": 200,
    "careers_final": "https://huggingface.co/docs/safetensors/index",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Perplexity": {
    "name": "Perplexity",
@@ -3721,7 +3809,12 @@
    "careers_http": 200,
    "careers_final": "https://www.perplexity.ai/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Scale AI": {
    "name": "Scale AI",
@@ -3942,7 +4035,12 @@
    "careers_http": 200,
    "careers_final": "https://jobs.gem.com/groq",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Cerebras": {
    "name": "Cerebras",
@@ -4484,7 +4582,12 @@
    "careers_http": 200,
    "careers_final": "https://www.vinted.com/how_it_works",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Nord Security": {
    "name": "Nord Security",
@@ -5224,7 +5327,12 @@
    "careers_http": 200,
    "careers_final": "https://www.broadcom.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Qualcomm": {
    "name": "Qualcomm",
@@ -5242,7 +5350,13 @@
    "careers_http": 200,
    "careers_final": "https://careers.qualcomm.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:eightfold-platform",
+    "jobs": 2133,
+    "file": "ingest/data/tech_directory/jobs/qualcomm.jsonl",
+    "at": "2027-01-01T08:47:40Z"
+   }
   },
   "IBM": {
    "name": "IBM",
@@ -5502,7 +5616,12 @@
    "careers_http": 200,
    "careers_final": "https://www.spotify.com/hk-zh/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Uber": {
    "name": "Uber",
@@ -5659,7 +5778,12 @@
    "careers_http": 200,
    "careers_final": "https://www.anthropic.com/responsible-scaling-policy",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "ByteDance": {
    "name": "ByteDance",
@@ -5677,7 +5801,12 @@
    "careers_http": 200,
    "careers_final": "https://jobs.bytedance.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Samsung": {
    "name": "Samsung",
@@ -5971,7 +6100,12 @@
    "careers_http": 200,
    "careers_final": "https://www.careers.zoom.us/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Dropbox": {
    "name": "Dropbox",
@@ -6370,7 +6504,12 @@
    "careers_http": 200,
    "careers_final": "https://www.coinbase.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Epic Games": {
    "name": "Epic Games",
@@ -6403,7 +6542,12 @@
    "careers_http": 200,
    "careers_final": "https://www.spacex.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Alibaba": {
    "name": "Alibaba",
@@ -6421,7 +6565,12 @@
    "careers_http": 200,
    "careers_final": "https://talent.alibaba.com/en/home",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Tencent": {
    "name": "Tencent",
@@ -6435,7 +6584,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.tencent.com/en-us/home.html",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Riot Games": {
    "name": "Riot Games",
@@ -6450,7 +6604,12 @@
    "careers_http": 200,
    "careers_final": "https://www.riotgames.com/en/work-with-us",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Supercell": {
    "name": "Supercell",
@@ -6465,7 +6624,13 @@
    "careers_http": 200,
    "careers_final": "https://supercell.com/en/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 43,
+    "file": "ingest/data/tech_directory/jobs/supercell.jsonl",
+    "at": "2027-01-01T08:50:23Z"
+   }
   },
   "Niantic": {
    "name": "Niantic",
@@ -6483,7 +6648,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.scopely.com/us/en",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:phenom-platform",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "King": {
    "name": "King",
@@ -6501,7 +6671,13 @@
    "careers_http": 200,
    "careers_final": "https://careers.king.com/us/en",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:phenom-platform",
+    "jobs": 2,
+    "file": "ingest/data/tech_directory/jobs/king.jsonl",
+    "at": "2027-01-01T08:50:26Z"
+   }
   },
   "Zynga": {
    "name": "Zynga",
@@ -6606,7 +6782,13 @@
    "careers_http": 200,
    "careers_final": "https://lovable.dev/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 60,
+    "file": "ingest/data/tech_directory/jobs/lovable.jsonl",
+    "at": "2027-01-01T08:50:52Z"
+   }
   },
   "Suno": {
    "name": "Suno",
@@ -6698,7 +6880,12 @@
    "careers_http": 200,
    "careers_final": "https://www.together.ai/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "LangChain": {
    "name": "LangChain",
@@ -6753,7 +6940,12 @@
    "careers_http": 200,
    "careers_final": "https://wandb.ai/site/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Modal": {
    "name": "Modal",
@@ -6768,7 +6960,12 @@
    "careers_http": 200,
    "careers_final": "https://modal.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Replicate": {
    "name": "Replicate",
@@ -6782,7 +6979,12 @@
    "careers_http": 200,
    "careers_final": "https://replicate.com/recraft-ai/recraft-v4-pro",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Airtable": {
    "name": "Airtable",
@@ -6797,7 +6999,13 @@
    "careers_http": 200,
    "careers_final": "https://www.airtable.com/platform/ai-agents",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 16,
+    "file": "ingest/data/tech_directory/jobs/airtable.jsonl",
+    "at": "2027-01-01T08:51:09Z"
+   }
   },
   "Asana": {
    "name": "Asana",
@@ -6812,7 +7020,13 @@
    "careers_http": 200,
    "careers_final": "https://asana.com/product/ai",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 23,
+    "file": "ingest/data/tech_directory/jobs/asana.jsonl",
+    "at": "2027-01-01T08:51:44Z"
+   }
   },
   "Calendly": {
    "name": "Calendly",
@@ -6827,7 +7041,12 @@
    "careers_http": 200,
    "careers_final": "https://calendly.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Loom": {
    "name": "Loom",
@@ -6845,7 +7064,12 @@
    "careers_http": 200,
    "careers_final": "https://www.atlassian.com/company/careers/all-jobs?team=&location=&search=Loom",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:icims-platform",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "1Password": {
    "name": "1Password",
@@ -6896,7 +7120,13 @@
    "careers_http": 200,
    "careers_final": "https://bitwarden.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 18,
+    "file": "ingest/data/tech_directory/jobs/bitwarden.jsonl",
+    "at": "2027-01-01T08:51:55Z"
+   }
   },
   "Tailscale": {
    "name": "Tailscale",
@@ -6911,7 +7141,12 @@
    "careers_http": 200,
    "careers_final": "https://tailscale.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Fly.io": {
    "name": "Fly.io",
@@ -6926,7 +7161,12 @@
    "careers_http": 200,
    "careers_final": "https://fly.io/networking/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Render": {
    "name": "Render",
@@ -6978,7 +7218,12 @@
    "careers_http": 200,
    "careers_final": "https://railway.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Neon": {
    "name": "Neon",
@@ -6993,7 +7238,12 @@
    "careers_http": 200,
    "careers_final": "https://neon.com/docs/introduction/architecture-overview",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "PlanetScale": {
    "name": "PlanetScale",
@@ -7044,7 +7294,12 @@
    "careers_http": 200,
    "careers_final": "https://www.cockroachlabs.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "ClickHouse": {
    "name": "ClickHouse",
@@ -7059,7 +7314,12 @@
    "careers_http": 200,
    "careers_final": "https://clickhouse.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Timescale": {
    "name": "Timescale",
@@ -7074,7 +7334,13 @@
    "careers_http": 200,
    "careers_final": "https://www.tigerdata.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 5,
+    "file": "ingest/data/tech_directory/jobs/timescale.jsonl",
+    "at": "2027-01-01T08:52:01Z"
+   }
   },
   "Temporal": {
    "name": "Temporal",
@@ -7089,7 +7355,13 @@
    "careers_http": 200,
    "careers_final": "https://temporal.io/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 60,
+    "file": "ingest/data/tech_directory/jobs/temporal.jsonl",
+    "at": "2027-01-01T08:52:58Z"
+   }
   },
   "Airbyte": {
    "name": "Airbyte",
@@ -7104,7 +7376,12 @@
    "careers_http": 200,
    "careers_final": "https://airbyte.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Fivetran": {
    "name": "Fivetran",
@@ -7134,7 +7411,12 @@
    "careers_http": 200,
    "careers_final": "https://www.getdbt.com/product/cost-optimization",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Dagster": {
    "name": "Dagster",
@@ -7152,7 +7434,12 @@
    "careers_http": 200,
    "careers_final": "https://www.prefect.io/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Prefect": {
    "name": "Prefect",
@@ -7167,7 +7454,12 @@
    "careers_http": 200,
    "careers_final": "https://www.prefect.io/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Metabase": {
    "name": "Metabase",
@@ -7182,7 +7474,12 @@
    "careers_http": 200,
    "careers_final": "https://www.metabase.com/jobs",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Looker": {
    "name": "Looker",
@@ -7197,7 +7494,12 @@
    "careers_http": 200,
    "careers_final": "https://cloud.google.com/contact",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Hex": {
    "name": "Hex",
@@ -7212,7 +7514,13 @@
    "careers_http": 200,
    "careers_final": "https://hex.tech/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 41,
+    "file": "ingest/data/tech_directory/jobs/hex.jsonl",
+    "at": "2027-01-01T08:54:00Z"
+   }
   },
   "Deepnote": {
    "name": "Deepnote",
@@ -7227,7 +7535,12 @@
    "careers_http": 200,
    "careers_final": "https://deepnote.com/docs/integrations",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Mozilla": {
    "name": "Mozilla",
@@ -7241,7 +7554,12 @@
    "careers_http": 200,
    "careers_final": "https://www.mozilla.org/en-US/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Wikimedia": {
    "name": "Wikimedia",
@@ -7305,7 +7623,12 @@
    "careers_http": 200,
    "careers_final": "https://signal.org/workworkwork/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Proton": {
    "name": "Proton",
@@ -7323,7 +7646,12 @@
    "careers_http": 200,
    "careers_final": "https://proton.me/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Brave": {
    "name": "Brave",
@@ -7379,7 +7707,12 @@
    "careers_http": 200,
    "careers_final": "https://duckduckgo.com/hiring",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Kagi": {
    "name": "Kagi",
@@ -7393,7 +7726,12 @@
    "careers_http": 200,
    "careers_final": "https://help.kagi.com/kagi/company/hiring-kagi.html",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Exa": {
    "name": "Exa",
@@ -7445,7 +7783,12 @@
    "careers_http": 200,
    "careers_final": "https://www.tavily.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Jina AI": {
    "name": "Jina AI",
@@ -7588,7 +7931,12 @@
    "careers_http": 200,
    "careers_final": "https://www.daytona.io/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Val Town": {
    "name": "Val Town",
@@ -7602,7 +7950,12 @@
    "careers_http": 200,
    "careers_final": "https://www.val.town/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "iFinex Inc.": {
    "name": "iFinex Inc.",
@@ -7651,7 +8004,12 @@
    "careers_http": 200,
    "careers_final": "https://www.figureai.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Safe Superintelligence": {
    "name": "Safe Superintelligence",
@@ -7749,7 +8107,12 @@
    "careers_http": 200,
    "careers_final": "https://fal.ai/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Helion Energy": {
    "name": "Helion Energy",
@@ -7914,7 +8277,12 @@
    "careers_http": 200,
    "careers_final": "https://jobs.bitmain.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "GoodLeap": {
    "name": "GoodLeap",
@@ -7999,7 +8367,12 @@
    "careers_http": 200,
    "careers_final": "https://instinct.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "KuCoin": {
    "name": "KuCoin",
@@ -8013,7 +8386,12 @@
    "careers_http": 200,
    "careers_final": "https://www.kucoin.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Oyo": {
    "name": "Oyo",
@@ -8059,7 +8437,12 @@
    "careers_http": 200,
    "careers_final": "https://www.rapyd.net/company/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Dream11": {
    "name": "Dream11",
@@ -8077,7 +8460,12 @@
    "careers_http": 200,
    "careers_final": "https://www.dream11.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "StarkWare Industries": {
    "name": "StarkWare Industries",
@@ -8106,7 +8494,12 @@
    "careers_http": 200,
    "careers_final": "https://www.dapperlabs.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Razorpay": {
    "name": "Razorpay",
@@ -8175,7 +8568,12 @@
    "careers_http": 200,
    "careers_final": "https://www.wedoctor.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Ziroom": {
    "name": "Ziroom",
@@ -8193,7 +8591,12 @@
    "careers_http": 200,
    "careers_final": "https://www.ziroom.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "CRED": {
    "name": "CRED",
@@ -8241,7 +8644,12 @@
    "careers_http": 200,
    "careers_final": "https://flappingairplanes.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Xingsheng Youxuan": {
    "name": "Xingsheng Youxuan",
@@ -8371,7 +8779,12 @@
    "careers_http": 200,
    "careers_final": "https://www.phonepe.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Viva Republica": {
    "name": "Viva Republica",
@@ -8431,7 +8844,12 @@
    "careers_http": 200,
    "careers_final": "https://www.ofbusiness.com/financial-services",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Qonto": {
    "name": "Qonto",
@@ -8522,7 +8940,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.wonderful.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Animoca Brands": {
    "name": "Animoca Brands",
@@ -8537,7 +8960,12 @@
    "careers_http": 200,
    "careers_final": "https://www.animocabrands.com/our-projects/consumer-business",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Octopus Energy": {
    "name": "Octopus Energy",
@@ -8555,7 +8983,12 @@
    "careers_http": 200,
    "careers_final": "https://octopusenergy.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "GetBlock": {
    "name": "GetBlock",
@@ -8604,7 +9037,12 @@
    "careers_http": 200,
    "careers_final": "https://www.yellomobile.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Megvii": {
    "name": "Megvii",
@@ -8622,7 +9060,12 @@
    "careers_http": 200,
    "careers_final": "https://www.megvii.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "QuintoAndar": {
    "name": "QuintoAndar",
@@ -8640,7 +9083,12 @@
    "careers_http": 200,
    "careers_final": "https://www.quintoandar.com.br/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Articulate": {
    "name": "Articulate",
@@ -8654,7 +9102,12 @@
    "careers_http": 200,
    "careers_final": "https://www.articulate.com/about/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "ShareChat": {
    "name": "ShareChat",
@@ -8672,7 +9125,12 @@
    "careers_http": 200,
    "careers_final": "https://sharechat.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Shouqi": {
    "name": "Shouqi",
@@ -8731,7 +9189,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.cars24.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Kurly": {
    "name": "Kurly",
@@ -8780,7 +9243,12 @@
    "careers_http": 200,
    "careers_final": "https://upstox.com:443/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Plus.ai": {
    "name": "Plus.ai",
@@ -8794,7 +9262,12 @@
    "careers_http": 200,
    "careers_final": "https://plusai.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Starburst Data": {
    "name": "Starburst Data",
@@ -8812,7 +9285,12 @@
    "careers_http": 200,
    "careers_final": "https://www.starburstdata.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Flutterwave": {
    "name": "Flutterwave",
@@ -8826,7 +9304,12 @@
    "careers_http": 200,
    "careers_final": "https://www.flutterwave.com/us/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Eruditus": {
    "name": "Eruditus",
@@ -8876,7 +9359,12 @@
    "careers_http": 200,
    "careers_final": "https://udaan.com/en/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Wildlife": {
    "name": "Wildlife",
@@ -8906,7 +9394,12 @@
    "careers_http": 200,
    "careers_final": "https://us.cmrsurgical.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Traveloka": {
    "name": "Traveloka",
@@ -8924,7 +9417,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.traveloka.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "MessageBird": {
    "name": "MessageBird",
@@ -8939,7 +9437,13 @@
    "careers_http": 200,
    "careers_final": "https://bird.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 6,
+    "file": "ingest/data/tech_directory/jobs/messagebird.jsonl",
+    "at": "2027-01-01T08:54:58Z"
+   }
   },
   "Souche": {
    "name": "Souche",
@@ -8953,7 +9457,12 @@
    "careers_http": 200,
    "careers_final": "https://www.souche.com/used-car/car-f5115812d8fcddf2980c47e5d241fa95?live=1&ref=v1.k1.KeRz0bYV7S401TOo7nCb8Mt-d4DUJoBzkfT42JpR7W3YLiTTGnX6mSjuj0VYqe1wMRXNMOKLt30r6PGq7SFSzecHl5gAhxg6LyGyVCjaQ5ENE6MhbEdDEj_iwO2GLmFxhzqT9RS-e7H7M7QFPhHHijVjJxfeXJQ",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "VANCL": {
    "name": "VANCL",
@@ -8987,7 +9496,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.veepee.com/fr/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "VIPKID": {
    "name": "VIPKID",
@@ -9005,7 +9519,12 @@
    "careers_http": 200,
    "careers_final": "https://www.vipkid.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Wefox": {
    "name": "Wefox",
@@ -9023,7 +9542,12 @@
    "careers_http": 200,
    "careers_final": "https://www.wefox.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Workrise": {
    "name": "Workrise",
@@ -9038,7 +9562,12 @@
    "careers_http": 200,
    "careers_final": "https://www.rigup.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "BharatPe": {
    "name": "BharatPe",
@@ -9052,7 +9581,12 @@
    "careers_http": 200,
    "careers_final": "https://www.bharatpe.com/career",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "OakNorth": {
    "name": "OakNorth",
@@ -9104,7 +9638,12 @@
    "careers_http": 200,
    "careers_final": "https://www.dreamgames.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Daangn Market": {
    "name": "Daangn Market",
@@ -9133,7 +9672,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.tridge.com",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Odoo": {
    "name": "Odoo",
@@ -9147,7 +9691,13 @@
    "careers_http": 200,
    "careers_final": "https://www.odoo.com/jobs",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 60,
+    "file": "ingest/data/tech_directory/jobs/odoo.jsonl",
+    "at": "2027-01-01T08:56:57Z"
+   }
   },
   "AmWINS Group": {
    "name": "AmWINS Group",
@@ -9298,7 +9848,12 @@
    "careers_http": 200,
    "careers_final": "https://www.honeybook.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Mozido": {
    "name": "Mozido",
@@ -9316,7 +9871,12 @@
    "careers_http": 200,
    "careers_final": "https://www.mozido.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Highspot": {
    "name": "Highspot",
@@ -9334,7 +9894,12 @@
    "careers_http": 200,
    "careers_final": "https://app.highspot.com/signin",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "MPL": {
    "name": "MPL",
@@ -9395,7 +9960,12 @@
    "careers_http": 200,
    "careers_final": "https://gomotive.com/company/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Blackwall": {
    "name": "Blackwall",
@@ -9489,7 +10059,12 @@
    "careers_http": 200,
    "careers_final": "https://www.bkash.com/career",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Bought By Many": {
    "name": "Bought By Many",
@@ -9507,7 +10082,12 @@
    "careers_http": 200,
    "careers_final": "https://many-group.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "FlixMobility": {
    "name": "FlixMobility",
@@ -9610,7 +10190,12 @@
     }
    ],
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Firstp2p": {
    "name": "Firstp2p",
@@ -9816,7 +10401,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.zerodha.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Zilch": {
    "name": "Zilch",
@@ -9831,7 +10421,12 @@
    "careers_http": 200,
    "careers_final": "https://www.zilch.com/uk/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Akulaku": {
    "name": "Akulaku",
@@ -9876,7 +10471,12 @@
    "careers_http": 200,
    "careers_final": "https://zigbang.career.greetinghr.com/ko/home?utm_source=zigbang_home&utm_medium=homepage&utm_campaign=usual",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Bunq": {
    "name": "Bunq",
@@ -9931,7 +10531,12 @@
    "careers_http": 200,
    "careers_final": "https://www.coinswitchkuber.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Prosper Marketplace": {
    "name": "Prosper Marketplace",
@@ -9991,7 +10596,12 @@
    "careers_http": 200,
    "careers_final": "https://www.megazone.com/us/about/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Landa Digital Printing": {
    "name": "Landa Digital Printing",
@@ -10009,7 +10619,12 @@
    "careers_http": 200,
    "careers_final": "https://www.landadigitalprinting.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "NantOmics": {
    "name": "NantOmics",
@@ -10071,7 +10686,12 @@
    "careers_http": 200,
    "careers_final": "https://www.spinny.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "ADVASA": {
    "name": "ADVASA",
@@ -10104,7 +10724,12 @@
    "careers_http": 200,
    "careers_final": "https://www.carsome.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Dutchie.com": {
    "name": "Dutchie.com",
@@ -10225,7 +10850,12 @@
    "careers_http": 200,
    "careers_final": "https://www.solarisgroup.com/en/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Aiways": {
    "name": "Aiways",
@@ -10243,7 +10873,12 @@
    "careers_http": 200,
    "careers_final": "https://www.aiways.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Clari": {
    "name": "Clari",
@@ -10258,7 +10893,12 @@
    "careers_http": 200,
    "careers_final": "https://www.salesloft.com/company/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "SmartHR": {
    "name": "SmartHR",
@@ -10289,7 +10929,12 @@
    "careers_http": 200,
    "careers_final": "https://www.cult.fit/workouts",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "KreditBee": {
    "name": "KreditBee",
@@ -10304,7 +10949,12 @@
    "careers_http": 200,
    "careers_final": "https://www.kreditbee.in/careers/nurture",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Devo, Inc.": {
    "name": "Devo, Inc.",
@@ -10335,7 +10985,12 @@
    "careers_http": 200,
    "careers_final": "https://www.molbiodiagnostics.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Mu Sigma": {
    "name": "Mu Sigma",
@@ -10364,7 +11019,13 @@
    "careers_http": 200,
    "careers_final": "https://www.nextsilicon.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 60,
+    "file": "ingest/data/tech_directory/jobs/nextsilicon.jsonl",
+    "at": "2027-01-01T08:57:43Z"
+   }
   },
   "NotCo": {
    "name": "NotCo",
@@ -10409,7 +11070,12 @@
    "careers_http": 200,
    "careers_final": "https://www.starlingbank.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "5ire": {
    "name": "5ire",
@@ -10457,7 +11123,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.zbjcom.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Ascend Money": {
    "name": "Ascend Money",
@@ -10493,7 +11164,12 @@
    "careers_http": 200,
    "careers_final": "https://hellobike.zhiye.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Suning Sports": {
    "name": "Suning Sports",
@@ -10607,7 +11283,12 @@
    "careers_http": 200,
    "careers_final": "https://www.eucalyptushealth.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Deliverect": {
    "name": "Deliverect",
@@ -10621,7 +11302,12 @@
    "careers_http": 200,
    "careers_final": "https://www.deliverect.com/en/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "OneCard": {
    "name": "OneCard",
@@ -10639,7 +11325,12 @@
    "careers_http": 200,
    "careers_final": "https://www.onecard.com/sa-ar/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Bucketplace": {
    "name": "Bucketplace",
@@ -10653,7 +11344,12 @@
    "careers_http": 200,
    "careers_final": "https://www.bucketplace.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Chargebee": {
    "name": "Chargebee",
@@ -10709,7 +11405,12 @@
    "careers_http": 200,
    "careers_final": "https://www.fivestarfinance.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Panther Labs, Inc.": {
    "name": "Panther Labs, Inc.",
@@ -10742,7 +11443,12 @@
    "careers_http": 200,
    "careers_final": "https://www.pristyncare.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "none",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "QOMPLX, Inc.": {
    "name": "QOMPLX, Inc.",
@@ -10772,7 +11478,12 @@
    "careers_http": 200,
    "careers_final": "https://www.rebelfoods.com/working-at-rebel",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Slash": {
    "name": "Slash",
@@ -10824,7 +11535,12 @@
    "careers_http": 200,
    "careers_final": "https://symphony.com/company/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Voyager": {
    "name": "Voyager",
@@ -10902,7 +11618,13 @@
    "careers_http": 200,
    "careers_final": "https://corgi.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 60,
+    "file": "ingest/data/tech_directory/jobs/corgi.jsonl",
+    "at": "2027-01-01T08:58:37Z"
+   }
   },
   "ETCP": {
    "name": "ETCP",
@@ -10950,7 +11672,12 @@
    "careers_http": 200,
    "careers_final": "https://www.krspace.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Cart.com": {
    "name": "Cart.com",
@@ -10968,7 +11695,12 @@
    "careers_http": 200,
    "careers_final": "https://www.cartcom.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Incode": {
    "name": "Incode",
@@ -11052,7 +11784,12 @@
    "careers_http": 200,
    "careers_final": "https://www.recroom.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Wabi": {
    "name": "Wabi",
@@ -11097,7 +11834,12 @@
    "careers_http": 200,
    "careers_final": "https://www.businessinsider.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Merama": {
    "name": "Merama",
@@ -11140,7 +11882,12 @@
    "careers_http": 200,
    "careers_final": "https://dentalmonitoring.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Deutsche Health": {
    "name": "Deutsche Health",
@@ -11158,7 +11905,12 @@
    "careers_http": 200,
    "careers_final": "https://www.deutschehealth.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Droom": {
    "name": "Droom",
@@ -11204,7 +11956,12 @@
    "careers_http": 200,
    "careers_final": "https://careers.forto.com/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Mindtickle": {
    "name": "Mindtickle",
@@ -11237,7 +11994,12 @@
    "careers_http": 200,
    "careers_final": "https://www.myglamm.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Triple-1": {
    "name": "Triple-1",
@@ -11255,7 +12017,12 @@
    "careers_http": 200,
    "careers_final": "https://www.triple1.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "upGrad": {
    "name": "upGrad",
@@ -11270,7 +12037,12 @@
    "careers_http": 200,
    "careers_final": "https://www.upgrad.com/hk/about/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Warhound": {
    "name": "Warhound",
@@ -11301,7 +12073,13 @@
    "careers_http": 200,
    "careers_final": "https://www.deputy.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 25,
+    "file": "ingest/data/tech_directory/jobs/deputy.jsonl",
+    "at": "2027-01-01T08:58:59Z"
+   }
   },
   "3DOM Alliance, Inc.": {
    "name": "3DOM Alliance, Inc.",
@@ -11331,7 +12109,13 @@
    "careers_http": 200,
    "careers_final": "https://www.acko.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:sitemap-jobs-platform",
+    "jobs": 9,
+    "file": "ingest/data/tech_directory/jobs/acko.jsonl",
+    "at": "2027-01-01T08:59:08Z"
+   }
   },
   "Carousell": {
    "name": "Carousell",
@@ -11389,7 +12173,12 @@
    "careers_http": 200,
    "careers_final": "https://www.globalbees.com/career.html",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Luoji Siwei": {
    "name": "Luoji Siwei",
@@ -11407,7 +12196,12 @@
    "careers_http": 200,
    "careers_final": "https://www.luojisiwei.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Drools": {
    "name": "Drools",
@@ -11468,7 +12262,12 @@
    "careers_http": 200,
    "careers_final": "https://www.zego.com/careers/",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "VALD": {
    "name": "VALD",
@@ -11482,7 +12281,12 @@
    "careers_http": 200,
    "careers_final": "https://www.vald.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Substrate": {
    "name": "Substrate",
@@ -11536,7 +12340,12 @@
    "careers_http": 200,
    "careers_final": "https://www.pentera.com/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "VectorBuilder, Inc.": {
    "name": "VectorBuilder, Inc.",
@@ -11594,7 +12403,12 @@
    "careers_http": 200,
    "careers_final": "https://www.ambermedia.de/promotionaktionen",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Aqua Security": {
    "name": "Aqua Security",
@@ -11695,7 +12509,12 @@
     }
    ],
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Cadence Solutions, Inc.": {
    "name": "Cadence Solutions, Inc.",
@@ -11787,7 +12606,12 @@
    "careers_http": 200,
    "careers_final": "https://www.dxy.com/global/careers",
    "custom_links": [],
-   "status": "custom_unknown"
+   "status": "custom_unknown",
+   "fetch": {
+    "adapter": "custom:html-links",
+    "jobs": 0,
+    "error": "no jobs returned"
+   }
   },
   "Earnix": {
    "name": "Earnix",
@@ -14629,6 +15453,6 @@
    "personio": 1,
    "recruitee": 1
   },
-  "at": "2027-01-01T01:28:13Z"
+  "at": "2027-01-01T08:44:43Z"
  }
 }
