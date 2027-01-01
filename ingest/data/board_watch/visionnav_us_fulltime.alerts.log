@@ -97,3 +97,9 @@ board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Ser
 board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Server Error: Bad Gateway for url: https://www.visionnav.com/about/data.php)
 (2027-01-01T15:30:45)
 
+board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Server Error: Bad Gateway for url: https://www.visionnav.com/about/data.php)
+(2027-01-01T18:30:10)
+
+board-watch visionnav_us_fulltime FAILED: list fetch crashed (HTTPError: 502 Server Error: Bad Gateway for url: https://www.visionnav.com/about/data.php)
+(2027-01-01T18:33:55)
+
