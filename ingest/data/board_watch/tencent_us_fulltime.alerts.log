@@ -1327,3 +1327,27 @@ board-watch tencent_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Cli
 board-watch tencent_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs) — SOURCE-BLOCKED, state untouched; streak 10/14
 (2027-01-01T15:30:59)
 
+board-watch tencent_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs) — SOURCE-BLOCKED, state untouched; streak 11/14
+(2027-01-01T18:31:11)
+
+board-watch tencent_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Tencent&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T18:35:36)
+
+Tencent board-watch 2027-01-01: +3 new, -0 gone (79 active [tencent_us_fulltime])
+NEW Software Engineer, Cross Border Payment (Intern) | Singapore-CapitaSky | Posted 2 Days Ago | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Software-Engineer--Cross-Border-Payment--Intern-_R108579
+NEW 《洛克王国：世界》海外区域发行经理（日韩） | Japan-Tokyo-Business Tower | Posted 3 Days Ago | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/XMLNAME------_R108542-2
+NEW Global AI Marketing Manager (To‑C Products) | Singapore-CapitaSky | Posted 3 Days Ago | https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Global-AI-Marketing-Manager--To-C-Products-_R108576
+REPOSTED (22)
+REPOSTED Principal Publishing Producer (label reset 5d→1d)
+REPOSTED Technical Director (label reset 30+d→1d)
+REPOSTED Business Development Manager (AI & Game Tech) (label reset 30+d→1d)
+REPOSTED IDC Procurement Business Manager (label reset 30+d→1d)
+REPOSTED LLM Inference Platform Engineer (label reset 7d→1d)
+REPOSTED MaaS Compute Resource Operations Expert (label reset 27d→1d)
+REPOSTED Principal Multimodal Large Model Data Engineer (label reset 24d→1d)
+REPOSTED Regional Data Center Subject Expert (label reset 20d→1d)
+REPOSTED Senior AI Infrastructure Engineer (label reset 30+d→1d)
+REPOSTED Senior Business Development Manager (label reset 30+d→1d)
+REPOSTED … and 12 more (reposts.jsonl)
+(2027-01-01T18:35:36)
+

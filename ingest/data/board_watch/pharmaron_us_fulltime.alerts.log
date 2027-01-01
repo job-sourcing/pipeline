@@ -391,3 +391,13 @@ board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netl
 Build and deploy your own site for free: https://netlify.new/?utm_ca)
 (2027-01-01T15:30:53)
 
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MB988H3FBTBYR5A41TJRKMXA
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2027-01-01T18:30:13)
+
+board-watch pharmaron_us_fulltime FAILED: list fetch crashed (RuntimeError: Netlify US-proxy transport error HTTP 404: Not Found - Request ID: 01MB98EFQD9QB3WG5SQKV1HTWS
+
+Build and deploy your own site for free: https://netlify.new/?utm_ca)
+(2027-01-01T18:33:28)
+
