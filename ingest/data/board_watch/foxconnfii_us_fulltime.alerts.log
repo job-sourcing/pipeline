@@ -410,3 +410,13 @@ NEW Program Manager (NVD) | San Jose, CA | 2026-12-31 | https://foxconnassemblyl
 GONE HR Specialist - HRIS &amp; HR Data (first seen 2026-10-16)
 (2026-12-31T14:59:13)
 
+board-watch foxconnfii_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Foxconn+Industrial+Internet&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-01T15:28:51)
+
+Foxconn Industrial Internet board-watch 2027-01-01: +2 new, -2 gone (189 active [foxconnfii_us_fulltime])
+NEW HR Generalist | San Jose, CA | 2026-12-31 | https://foxconnassemblyllc.applytojob.com/apply/Qh5ngRXc9S/HR-Generalist
+NEW HR Specialist (Employee Training) | San Jose, CA | 2026-12-31 | https://foxconnassemblyllc.applytojob.com/apply/eZUFmWSI95/HR-Specialist-Employee-Training
+GONE HR Generalist (first seen 2026-12-12)
+GONE HR Specialist (Employee Training) (first seen 2026-09-27)
+(2027-01-01T15:28:51)
+
