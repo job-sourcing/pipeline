@@ -87,12 +87,7 @@ jobs:
             echo "::warning::daily cap (80) — resting until the UTC rollover"
             exit 0
           fi
-          DONE=$(python3 -c "
-import json
-try:
-    s=json.load(open('ingest/data/jobs/_state/shard${SHARD}of${SHARDS}.json'))
-    print('1' if s.get('done') else '0')
-except Exception: print('0')")
+          DONE=$(python3 scripts/s70_shard_done.py "$SHARD" "$SHARDS")
           if [ "$DONE" = "1" ]; then
             echo "shard $SHARD/$SHARDS complete — resting"
             exit 0
