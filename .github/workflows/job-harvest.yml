@@ -1,0 +1,106 @@
+name: Job Harvest (the mass job fetch)
+
+# S70 — THE JOB-COLLECTION SCALE-OUT: the drain DISCOVERS ~2.5M jobs on
+# 99k live boards but only ~2% were ever FETCHED. This lane fetches the
+# FULL listings into gzip shards (ingest/data/jobs/<ats>/<slug>.jsonl.gz)
+# — self-chaining legs per shard, the state rides the repo, the public
+# repo's GHA minutes are free.
+#
+# Launch: workflow_dispatch with shard=<i> shards=<N> (N parallel legs).
+# The leg: harvest --budget → commit shards+state → dispatch next leg
+# (same shard) until the shard reports done.
+
+on:
+  workflow_dispatch:
+    inputs:
+      shard:
+        description: "shard index (0..shards-1)"
+        required: false
+        default: "0"
+      shards:
+        description: "total shards (parallel legs)"
+        required: false
+        default: "4"
+  schedule:
+    - cron: "0 */6 * * *"   # keep-alive: re-kick a full pass if idle
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: harvest-shard-${{ github.event.inputs.shard || 'cron' }}
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Harvest a shard (time-budgeted, resumable)
+        env:
+          SHARD: ${{ github.event.inputs.shard || '0' }}
+          SHARDS: ${{ github.event.inputs.shards || '4' }}
+        run: |
+          set -o pipefail
+          python3 scripts/s70_job_harvest.py \
+            --shard "$SHARD" --shards "$SHARDS" --budget 3300 2>&1 | tail -25
+      - name: Commit the shards + state (race-proof)
+        if: always()
+        run: |
+          set -o pipefail
+          git config user.email "harvest@local" || true
+          git config user.name "job-harvest" || true
+          mkdir -p /tmp/hold && cp -r ingest/data/jobs /tmp/hold/ 2>/dev/null || true
+          push_ok=0
+          for i in 1 2 3; do
+            git fetch origin main --depth=1 -q || git fetch origin -q || true
+            git reset --hard origin/main -q
+            mkdir -p ingest/data && rm -rf ingest/data/jobs && cp -r /tmp/hold/jobs ingest/data/jobs 2>/dev/null || true
+            git add ingest/data/jobs
+            if git diff --cached --quiet; then
+              echo "nothing new (attempt $i)"; push_ok=1; break
+            fi
+            git commit -q -m "job-harvest: shard $SHARD/$SHARDS +jobs [skip ci]"
+            if git push -q origin HEAD:main; then push_ok=1; break; fi
+            echo "push raced (attempt $i) — refetching"; sleep 5
+          done
+          [ "$push_ok" = "1" ] || { echo "::error::harvest push failed"; exit 1; }
+      - name: Dispatch the next leg (unless the shard is done)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHARD: ${{ github.event.inputs.shard || '0' }}
+          SHARDS: ${{ github.event.inputs.shards || '4' }}
+        run: |
+          TODAY=$(date -u +%F)
+          COUNT=$(curl -s -H "Authorization: token $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/job-harvest.yml/runs?per_page=1&created=%3E%3D$TODAY" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('total_count', 0))")
+          echo "job-harvest runs today: $COUNT"
+          if [ "$COUNT" -ge 80 ]; then
+            echo "::warning::daily cap (80) — resting until the UTC rollover"
+            exit 0
+          fi
+          DONE=$(python3 -c "
+import json
+try:
+    s=json.load(open('ingest/data/jobs/_state/shard${SHARD}of${SHARDS}.json'))
+    print('1' if s.get('done') else '0')
+except Exception: print('0')")
+          if [ "$DONE" = "1" ]; then
+            echo "shard $SHARD/$SHARDS complete — resting"
+            exit 0
+          fi
+          curl -sf -X POST \
+            -H "Authorization: token $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/job-harvest.yml/dispatches" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"shard\":\"$SHARD\",\"shards\":\"$SHARDS\"}}" \
+            && echo "next leg dispatched (shard $SHARD)" \
+            || echo "::warning::dispatch failed — the */6h cron re-kicks"

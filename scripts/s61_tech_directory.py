@@ -539,21 +539,36 @@ def _jobs_ashby(slug: str) -> list[dict]:
 
 
 def _jobs_smartrecruiters(slug: str) -> list[dict]:
-    st, body, _ = _get(
-        f"https://api.smartrecruiters.com/v1/companies/"
-        f"{urllib.parse.quote(slug)}/postings?limit=100")
-    if st != 200:
-        return []
-    out = []
-    for j in json.loads(body).get("content", []):
-        ref = j.get("ref")
-        ref_url = ref.get("publicUrl", "") if isinstance(ref, dict) else (
-            ref if isinstance(ref, str) else "")
-        out.append({"title": j.get("name", ""),
-                    "location": (j.get("location") or {}).get("city", ""),
-                    "url": j.get("url", "") or ref_url,
-                    "posted": j.get("releasedDate", ""),
-                    "id": j.get("id")})
+    """[S70] PAGINATED — the 100-cap fetcher truncated the big boards
+    (dominos has ~25k postings). Page limit=100 with offset to the
+    full totalCount (cap 5,000/board to bound the harvest)."""
+    out: list[dict] = []
+    offset = 0
+    while offset < 5000:
+        st, body, _ = _get(
+            f"https://api.smartrecruiters.com/v1/companies/"
+            f"{urllib.parse.quote(slug)}/postings?limit=100&offset={offset}")
+        if st != 200:
+            break
+        try:
+            d = json.loads(body)
+        except ValueError:
+            break
+        page = d.get("content", [])
+        for j in page:
+            ref = j.get("ref")
+            ref_url = (ref.get("publicUrl", "") if isinstance(ref, dict)
+                       else (ref if isinstance(ref, str) else ""))
+            out.append({"title": j.get("name", ""),
+                        "location": (j.get("location") or {}).get("city", ""),
+                        "url": j.get("url", "") or ref_url,
+                        "posted": j.get("releasedDate", ""),
+                        "id": j.get("id")})
+        total = int(d.get("totalFound", 0) or d.get("totalCount", 0) or 0)
+        offset += 100
+        if not page or offset >= min(total, 5000):
+            break
+        time.sleep(0.15)
     return out
 
 
@@ -621,26 +636,36 @@ def _jobs_rippling(slug: str) -> list[dict]:
 
 
 def _jobs_workday(triple: str) -> list[dict]:
+    """[S70] PAGINATED (limit 20, offset to total; cap 5,000/board —
+    the single 20-page fetcher truncated the 486k-job workday fleet)."""
     tenant, inst, site = triple.split("|")
-    payload = json.dumps({"appliedFacets": {}, "limit": 20, "offset": 0,
-                          "searchText": ""}).encode()
-    req = urllib.request.Request(
-        f"https://{tenant}.{inst}.myworkdayjobs.com/wday/cxs/{tenant}/"
-        f"{site}/jobs", data=payload,
-        headers={**UA, "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=25) as r:
-            d = json.loads(r.read())
-    except Exception:                                             # noqa: BLE001
-        return []
-    out = []
-    for j in d.get("jobPostings", []):
-        out.append({"title": j.get("title", ""),
-                    "location": j.get("locationsText", ""),
-                    "url": f"https://{tenant}.{inst}.myworkdayjobs.com/"
-                           f"en-US/{site}/job/{urllib.parse.quote(j.get('externalPath',''))}",
-                    "posted": j.get("postedOn", ""),
-                    "id": j.get("bulletJobId") or j.get("externalPath")})
+    out: list[dict] = []
+    offset = 0
+    while offset < 5000:
+        payload = json.dumps({"appliedFacets": {}, "limit": 20,
+                              "offset": offset, "searchText": ""}).encode()
+        req = urllib.request.Request(
+            f"https://{tenant}.{inst}.myworkdayjobs.com/wday/cxs/{tenant}/"
+            f"{site}/jobs", data=payload,
+            headers={**UA, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                d = json.loads(r.read())
+        except Exception:                                         # noqa: BLE001
+            break
+        page = d.get("jobPostings", [])
+        for j in page:
+            out.append({"title": j.get("title", ""),
+                        "location": j.get("locationsText", ""),
+                        "url": f"https://{tenant}.{inst}.myworkdayjobs.com/"
+                               f"en-US/{site}/job/{urllib.parse.quote(j.get('externalPath',''))}",
+                        "posted": j.get("postedOn", ""),
+                        "id": j.get("bulletJobId") or j.get("externalPath")})
+        total = int(d.get("total", 0) or 0)
+        offset += 20
+        if not page or offset >= min(total, 5000):
+            break
+        time.sleep(0.1)
     return out
 
 
