@@ -3284,3 +3284,54 @@ green; the mirror round green.
 5. The wd worker's live yield is ~0 (the queue classes exhausted) —
    consider retargeting its classes or resting it.
 6. The drain's workday rows → the proxy lane (the GHA 429 wall).
+
+---
+
+## Session S68 (2027-01-02 early) — the fold extension, role details, 5 class waves
+
+**The arrival audit (13h after S67):** the drain completed again
+(live 91.4k→99,137, +7.8k; 2.53M jobs); pools fully consumed (0 fresh
+slugs — the cdx was cap-limited Jan 1). Re-lit: cdx (fresh-day cap),
+the techdir chain for Jan 2 (via the launcher after the hand-built-zip
+exit-2 lesson), the wd worker (resurrection class active: sjrmc 186,
+rockwoolgroup 26 — 889 live hits by mid-session).
+
+**The 78-board fold day (the headliner):** the slug-probe extended to
+ALL unresolved populations — static-html/fetch_error 61/179 (SpaceX
+greenhouse 3,647, OpenAI ashby 875, Anthropic 736, Stripe 716, Rocket
+Lab 570, Lucid 617, Waymo 292, Datadog 373, Roblox 247, GitLab 242...)
++ custom_unknown 17/204 (Elastic 293, Zscaler 303, Pure Storage 451,
+Wolt 192, Fivetran 169...). ats_live 75→**153**; jobs 21.8k→**34.5k**.
+
+**The role-details enrichment:** greenhouse/ashby fetchers →
+content=true (full JD + team + office/workplace per job, one
+board-level call). 146 boards re-fetched; 117MB of JD-backed records.
+
+**The class waves:** semiconductor 59, aerospace 682, internet 19,
+dot-com 952, videogame-developer 6,500 → merged by QID-age slices
+(+1,085) → **3,645 companies across 13 tiers** (raw2: 26.7k rows,
+7 classes).
+
+**State at close:** report 617 records / ats_live 153; DB 222,707
+rows / 99,137 live / 0 pending (pools consumed — the drain needs the
+cdx to find fresh slugs); all engines re-lit (cdx #386+, chain Jan-2
+leg-1, wd worker); the mirror needs a round for the S68 state.
+
+**The S68 open queue:**
+1. **The mirror round** for the S68 state (the tripwire protocol:
+   residence-push ALL session code first — s61/s67 scripts edited
+   this session).
+2. **The cdx platform-front expansion** (freshteam/jobsoid/softgarden/
+   join/traffit/recruiterflow/jobvite/icims) — needs measured probe
+   contracts (RA16); measure one live tenant per platform.
+3. **The next fold populations:** the report's homepage_error (156)
+   + careers_error (59) records — the slug probe hasn't run there
+   (they're error-class but the BOARD may still be on a known ATS —
+   probe the names).
+4. **The tier-8 leftover waves:** raw2 holds aerospace 682/dotcom 952/
+   vgdev 6,500 — only QID-age slices merged; deeper slices await.
+5. **The js-app genuinely-custom class** (~30 boards) — Klarna/
+   Confluent/Broadcom XHR probes missed; needs network-inspection
+   research or accept loss.
+6. **Amazon deep re-fetch** (paging past 600) + sitemap-jobs cap
+   raise (60/board).

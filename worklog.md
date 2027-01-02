@@ -5781,3 +5781,62 @@ residence-push in the SAME step, before any mirror round.
 (drain #57 grinding; the techdir seed's 4 rows re-apply after its
 checkpoint per RA16). wd worker relaunched (9,688 triples; the
 cdx/dead classes yield 0 live — the queue is nearly exhausted).
+
+---
+
+## Session S68 — the fold extension (78 boards), role-details enrichment, 5 class waves (2027-01-02)
+
+**The arrival audit (13h after S67 close):** the drain had completed
+again overnight — live 91.4k→**99,137** (+7.8k), 2.53M jobs, pending=0;
+the pools fully consumed (seed found 0 fresh). cdx #378 had hit its
+40/day cap at 17:42 Jan 1 (the archive egress also degraded mid-run:
+the egress check passed but the batch requests got connection-refused —
+the fail-soft held). Re-lit: cdx (fresh-day cap reset, #382+ grinding),
+the techdir chain for Jan 2 (legs_today reset), the wd worker (its
+resurrection class ACTIVE: rockwoolgroup 26, sjrmc 186, leonardo 1 —
+the "0 yield" was the early phase; the worker found 889 live hits by
+mid-session).
+
+**THE FOLD EXTENSION (the day's headliner — 78 boards, ~12.8k jobs):**
+the fold-by-slug-probe (S67's js-app class) extended to the remaining
+queue classes:
+- static-html + fetch_error (179 boards probed): **61 folded** —
+  SpaceX greenhouse 3,647, OpenAI ashby 875, Anthropic greenhouse
+  736, Stripe 716, Rocket Lab 570, Lucid Motors 617, Waymo 292,
+  Datadog 373, Roblox 247, GitLab 242, Robinhood 201, Riot Games 189,
+  Scale AI 152, Perplexity 155, ClickHouse 230, Cerebras 109, Figure
+  AI 116, Canva smartrecruiters 30, Grab 100, Delivery Hero 100...
+- the report's custom_unknown class (204 records probed): **17 folded**
+  — Elastic greenhouse 293, Zscaler 303, Asana 116, Fivetran 169,
+  Pure Storage 451, Wolt 192, Lovable greenhouse 60 + ashby 72,
+  Temporal ashby 97, The Hut Group 81, Pivotal lever 40...
+- ats_live 75 → **153**; the fetched-job total 21.8k → **34.5k**
+  (greenhouse 17,288 / ashby 3,889 / eightfold 5,117 / phenom 3,129 /
+  avature 1,742 / amazon 600 / icims 523...).
+
+**THE ROLE-DETAILS ENRICHMENT (the "role details" front):** the
+greenhouse + ashby fetchers now use content=true — the board-level
+call returns every job WITH departments (the team), offices/workplace
+and the FULL JD content in one request (stripe: 716 jobs ~3MB).
+Re-fetched 146 boards: every greenhouse/ashby job record now carries
+team + office/workplace + content (117MB of jobs jsonl, 34.5k jobs).
+
+**The class waves (the Wikidata enumerator chain):** semiconductor
+Q136675070 (59 — a new sparse class), aerospace Q936518 (682),
+internet Q3800506 (19), dot-com Q1194970 (952), videogame-developer
+Q210167 (6,500) — merged by QID-age slices → +1,085 companies
+(vgdev t9 +500, aerospace t10 +235, dotcom t11 +300, semiconductor
+t12 +34, internet t13 +16) → **3,645 companies across 13 tiers**.
+
+**The one-off adapter notes:** Klarna/Confluent/Broadcom XHR probes
+all missed (403/SPA-HTML/404) — the genuinely-custom class stands at
+~30 boards. The cdx platform-front expansion (freshteam/jobsoid/
+softgarden/join/traffit/recruiterflow hosts + jobvite/icims paths)
+needs measured probe contracts first (RA16) — the CDX-via-proxy
+shape sampling was mostly domain-level noise; deferred with notes.
+
+**The chain relaunch lesson:** the hand-built zip (my S68 relaunch)
+used `bash netlify/build.sh` + `publish=netlify/publish` — the
+launcher's real layout is `bash build.sh` + `publish=dist` (exit-2
+build death). ALWAYS launch via s63_chain_launcher.py (it now also
+creates a fresh site per launch — b3985d74 this round).

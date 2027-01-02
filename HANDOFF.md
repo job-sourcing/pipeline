@@ -16,34 +16,35 @@
 > | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-wayback-cdx.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2027-01-01 midday, S67 close):** all engines
-> green — drain #57 grinding 18,394 pending (live 91,383 after the
-> overnight +10.2k), cdx #374 self-chaining, slug #121, mirror #56
-> GREEN (after a 3-strike tripwire saga), jd-refetch complete, the wd
-> proxy worker live (9,688 triples; the cdx/dead queue nearly
-> exhausted — 0 live yield). The techdir Netlify chain RESTING at its
-> 12/day cap (verified in production — the S66 fix held). The
-> tech-directory: **2,560 companies, 21,797 jobs, ats_live 75** —
-> the S67 slug-probe fold (11 js-app boards: Airbnb/Brex/Coinbase/
-> MongoDB/Lyft greenhouse...), the Amazon one-off (600), tier-8
-> (+800: Google — a tier-1 curation gap fixed), the fetch-condition
-> gap closed (custom_unknown + queued adapter = fetchable).
+> **State one-liner (2027-01-02 early, S68 close):** all engines
+> re-lit — drain completed (live 99,137, +7.8k; pools CONSUMED — 0
+> fresh slugs; the drain needs the cdx to find new ones), cdx #386+
+> self-chaining on the fresh-day cap, slug #123, mirror needs a round
+> for the S68 state, the techdir Netlify chain re-launched for Jan 2
+> (b3985d74 via the launcher — NEVER hand-build the zip), the wd
+> proxy worker ACTIVE (resurrection class: sjrmc 186, rockwool 26;
+> 889 live hits this session). The tech-directory: **3,645 companies
+> across 13 tiers, ats_live 153, 34.5k jobs (117MB JD-backed)** —
+> the 78-board fold day (SpaceX/OpenAI/Anthropic/Stripe/Rocket Lab/
+> Lucid/Waymo/Datadog... greenhouse+ashby via direct slug probes) +
+> the content=true role-details enrichment.
 
-**⚠️ READ FIRST — the S67 audit finds:**
-1. **THE TRIPWIRE PROTOCOL (3 strikes):** the mirror's code-residence
-   tripwire fires on ANY org≠archive code difference — including a
-   residence push AHEAD of org. Push origin AND residence-push in the
-   SAME step, before any mirror round; read the drift line
-   (`FAIL: ...:$DRIFT` names the files); re-dispatch + re-count (A29.2).
-2. **The mirror-cron starvation class:** the 03:23/15:37 UTC crons can
-   silently not fire — check the mirror lane each session and dispatch
-   manually when a round is missing.
-3. **The fold-by-slug-probe law:** probe company-name slugs against
-   greenhouse/lever/ashby/smartrecruiters/rippling board APIs BEFORE
-   researching any custom SPA — 11/41 js-app boards folded (the
-   variant slugs all missed: the rest are genuinely custom).
-4. **The fetch-condition gap:** custom_unknown boards with a queued
-   platform adapter were unfetchable (27 sat unfetched) — fixed.
+**⚠️ READ FIRST — the S68 audit finds:**
+1. **THE FOLD-PROBE-ALL-CLASSES LAW:** run the slug probe (s67_ats_
+   slug_probe.py + s67_fold_slug_hits.py) over EVERY unresolved
+   population — js-app, static-html, fetch_error, custom_unknown,
+   and NEXT: the homepage_error/careers_error records (the board may
+   still be on a known ATS even when the careers page errored).
+2. **The chain-launcher law:** NEVER hand-build the chain zip —
+   `s63_chain_launcher.py --label <acct> --site-name <name>` (the
+   real toml: `bash build.sh` + publish=dist; a wrong toml = exit-2).
+3. **The tripwire protocol (still live):** residence-push ALL session
+   code BEFORE any mirror round (s61 + the s67 scripts were edited
+   this session).
+4. **The pools are CONSUMED:** the cdx is the only slug source
+   running — the platform-front expansion (freshteam/jobsoid/
+   softgarden/join/traffit/recruiterflow/jobvite/icims) needs measured
+   probe contracts (RA16) before seeding.
 
 **Pending live items (check FIRST):**
 (a) **The engines** — drain (self-chains while pending>0; re-light
@@ -112,44 +113,41 @@ C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S66 snapshot: …")
 git update-ref refs/heads/gl-s66 $C && git push gitlab gl-s66:main
 ```
 
-## 3. The S67 invariants (the newest — respect these)
+## 3. The S68 invariants (the newest — respect these)
 
-1. **The tripwire protocol (§A31.3):** org==archive on every code
-   file BEFORE a mirror round; the drift line names the files; fix
-   both directions in the same step.
-2. **The fold-by-slug-probe (§A31.1):** direct board-API probes by
-   company-name slug — the cheapest fold class (11/41 js-app).
-3. **The fetch-condition law (§A31.2):** a queued adapter must make
-   its board fetchable even when classified custom_unknown.
-4. **The mirror-cron starvation class (§A31.4):** dispatch manually
-   when the 03:23/15:37 rounds go missing.
-5. **The chain cap in production (§A31.5):** 12/day held; the chain
-   needs a next-day re-light (no self-wake) — relaunch the launcher
-   in a new session (state rides the repo).
-6. **The earlier laws stand** (§A16–§A30: single-writer DB,
+1. **The fold-probe-ALL-classes law (§A32.1):** run the slug probe over
+   every unresolved population (78 boards folded in two sessions).
+2. **The content=true enrichment (§A32.2):** board-level job APIs
+   return full JD + team in the same call — never settle for
+   content=false.
+3. **The chain-launcher law (§A32.4):** always
+   `s63_chain_launcher.py --label <acct> --site-name <name>`.
+4. **The tripwire protocol (§A31.3):** org==archive on all code before
+   a mirror round; read the drift line; fix both directions.
+5. **The earlier laws stand** (§A16–§A31: single-writer DB,
    code-residence, actual-leg-time billing, dispatch-key,
-   strict-sitemap-filter, union-merge, frozen-env cap, sitemap-is-
-   the-feed, silent-revert family, seeder read-path...).
+   strict-sitemap-filter, union-merge, frozen-env cap,
+   sitemap-is-the-feed, silent-revert family, seeder read-path,
+   fetch-condition, mirror-cron starvation...).
 
 ## 4. Next session's first moves
 
-1. The pending live items (a)-(e) — engines, the wd worker, the chain
-   (re-light for the new day: `s63_chain_launcher.py` — the state
-   rides the repo), the harvest+seed.
-2. **The tier-8 remaining waves** — semiconductor (Q136675070),
-   aerospace (Q936518), internet (Q3800506), dot-com (Q1194970),
-   videogame developer (Q210167), publisher (Q1137109): the patient
-   enumerator (`s66_wikidata_expansion2.py <QID> <tag>`) + the merge
-   (`s67_tier8_class_merge.py <tag> <slice> <tier>`).
-3. **The Amazon deep re-fetch** (paging past 600 — the proxy
-   repetition break; alternate proxies per page).
-4. **The js-app genuinely-custom class** (~30 boards: Broadcom,
-   Confluent, Klarna, DuckDuckGo — per-board XHR research or accept
-   loss); **the static-html class** (156 boards — per-site parsers,
-   low ROI).
-5. **The wd worker retarget** — the cdx/dead classes yield ~0 live;
-   retarget or rest it (its 9.7k queue is nearly exhausted).
-6. **The drain's workday rows** → the proxy lane (the GHA 429 wall).
+1. The pending live items (a)-(e) — engines, the wd worker, the chain,
+   the harvest+seed (pools are CONSUMED — seed only after the cdx
+   finds fresh slugs).
+2. **The mirror round for the S68 state** — residence-push all
+   session code first (s61 + s67 scripts), then dispatch, then
+   re-count (A29.2).
+3. **The homepage_error/careers_error slug-probe** (the next fold
+   population — ~215 records whose boards may still be on known ATS).
+4. **The cdx platform-front expansion** (measure one live tenant per
+   platform: freshteam/jobsoid/softgarden/join/traffit/recruiterflow/
+   jobvite/icims; add probe contracts + QUERIES entries).
+5. **The deeper tier slices** (raw2 holds vgdev 6,500/aerospace 682/
+   dotcom 952 — only QID-age slices merged) + the Amazon deep
+   re-fetch + the sitemap-jobs 60-cap raise.
+6. **The js-app genuinely-custom class** (~30 boards: Klarna, Confluent,
+   Broadcom — XHR probes missed; network-inspection research needed).
 
 **Env/hygiene notes:** `index.commoncrawl.org` and `web.archive.org`
 are TCP-refused from the sandbox (CDX runs on GHA); query.wikidata.org

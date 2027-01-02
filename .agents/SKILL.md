@@ -419,33 +419,31 @@ Each law's one-line form (the full session narrative lives in the kb file):
    POP egress PASSES them — the resolver's `_get` retries the blocked
    classes through the rotating proxies (binary-safe relay).
 
-## A28. The S64 laws — compressed (detail: kb/domain-netlify-edge-proxy.md §8 + kb/domain-tech-directory.md)
+## A28. The S64 laws — compressed (detail: kb/domain-netlify-edge-proxy.md §8)
 
 1. **Actual-leg-time billing:** free Netlify accounts bill the FULL
-   leg wall-time — keep legs short (240s) + caps low (12/day).
+   leg wall-time — short legs (240s) + low caps (12/day).
 2. **Fingerprint-then-fold:** custom boards → platform fingerprint →
    fold known-ATS hiders via proxy probes (+ the DB-evidence fallback).
-3. **Platform-adapter generality:** one adapter per platform covers
-   every board on it (see A29.1 — the sitemap cheat code).
-4. **Concurrent-report-writer:** take origin's report + re-run the
-   idempotent passes (superseded for report.json by A30.3's union).
+3. **Platform-adapter generality + sitemap:** one adapter per platform
+   covers every board on it; check the sitemap first (A29.1).
+4. **Concurrent-report-writer:** superseded for report.json by the
+   A30.3 union-merge.
 5. **Dedupe-set saturation:** English lists are eaten — the yield
-   lives in structured/foreign/platform-side sources (A29.4).
+   lives in structured/platform-side sources (A29.4).
 
 ## A29. The S65 laws — compressed (detail: kb/domain-tech-directory.md)
 
 1. **Sitemap-is-the-feed:** a board's /sitemap.xml is a full job feed
-   on every major ATS — check BEFORE any XHR/API research.
-2. **Silent-revert family:** the mirror's forward rsync --delete
-   reverts org-side paths the archive lacks — back-sync rule +
-   post-mirror re-count are mandatory.
+   on every major ATS — check BEFORE XHR research.
+2. **Silent-revert family:** the mirror's rsync --delete reverts
+   org-side paths the archive lacks — back-sync + post-mirror re-count.
 3. **Seeder read-path law:** when a lane's write dir moves, re-verify
-   every consumer's read glob the same session.
+   every consumer's read glob.
 4. **Rate-budgeted enumeration:** qlever pages + checkpoints + resume;
-   COUNT aggregates blow the budget — paged SELECT only (A30.5).
-5. **Thin-pack catch-up:** behind N days, `git fetch --filter=blob:none`
-   + merge; stash on live-writer trees is a trap — extract via
-   `git checkout stash@{0} -- <paths>`.
+   paged SELECT only.
+5. **Thin-pack catch-up:** behind N days, fetch --filter=blob:none +
+   merge; stash on live-writer trees is a trap — extract surgically.
 
 ## A30. The S66 laws — compressed (detail: kb/domain-tech-directory.md)
 
@@ -455,40 +453,46 @@ Each law's one-line form (the full session narrative lives in the kb file):
 2. **Strict-sitemap filter:** job-URL heuristics over-match docs/blog/
    info pages — exclude + require slug-like tails (31/43 survived).
 3. **Union-merge protocol:** two report writers = per-company union +
-   status-rank + FIELD-level merge (cursor=max) — cheaper than the
-   A28.4 re-run, which stays for the DB.
-4. **Frozen-env cap law:** caps live in code-resident scripts, never
-   in the zip's frozen toml env.
-5. **COUNT-budget trap:** qlever class COUNTs blow the budget into
-   multi-hour 429 blocks — paged SELECT only.
-6. **Rendered-bracket mirage:** tool output can drop `[` — verify
-   suspicious code at byte level before editing.
+   FIELD-level merge (cursor=max); the A28.4 re-run stays for the DB.
+4. **Frozen-env cap law:** caps live in code, never in the zip toml.
+5. **COUNT-budget trap:** qlever COUNTs blow the budget — paged
+   SELECT only.
+6. **Rendered-bracket mirage:** tool output can drop `[` — verify at
+   byte level before editing.
 
-## A31. The S67 session laws — the slug-probe fold + the tripwire protocol (2027-01-01)
+## A31. The S67 laws — compressed (detail: kb/domain-tech-directory.md)
 
-1. **The fold-by-slug-probe law:** before researching a custom SPA,
-   probe the company-name slug against the KNOWN board APIs
-   (greenhouse/lever/ashby/smartrecruiters/rippling) — 11 of 41
-   js-app boards folded that way (Airbnb 197, Brex 283, Coinbase
-   211, MongoDB 426...). The fold needs NO HTML detection — the
-   board API's 200+jobs IS the evidence (RA16 seeds it).
-2. **The fetch-condition law:** an adapter queue entry must make its
-   board fetchable EVEN when the resolver classified it
-   custom_unknown — the S67 gap: 27 boards with queued adapters sat
-   unfetched because the loop only took ats_live/custom.
-3. **The tripwire protocol (3 strikes, refined):** the mirror's
-   code-residence tripwire fires on ANY org≠archive code difference
-   — including a residence push AHEAD of org (the inverted
-   direction). The rule: push origin AND residence-push in the SAME
-   step, BEFORE any mirror round; re-dispatch the mirror after each
-   fix and read its drift line (`FAIL: ... :$DRIFT` names the files).
-4. **The mirror-cron starvation class:** the 03:23/15:37 UTC mirror
-   crons can silently not fire (GitHub cron under load) — after any
-   session with org-side changes, check the mirror lane and dispatch
-   manually if the round is missing.
-5. **The chain cap in production:** the 12/day ceiling held — the
-   chain is a continuity lane; a capped chain needs the next day's
-   re-light (no self-wake).
-6. **QID-age notability proxy:** low Wikidata QID tracks notability
-   (the tier-8 slice surfaced Google MISSING from the curated tier-1
-   set — probe the basics before trusting a curated list).
+1. **Fold-by-slug-probe:** probe company-name slugs against the KNOWN
+   board APIs BEFORE researching any custom SPA — the cheapest fold.
+2. **Fetch-condition law:** a queued adapter must make its board
+   fetchable even when classified custom_unknown.
+3. **Tripwire protocol:** org==archive on every code file BEFORE a
+   mirror round; the drift line names the files; fix both directions
+   in the same step.
+4. **Mirror-cron starvation:** dispatch manually when the 03:23/15:37
+   rounds go missing.
+5. **Chain cap in production:** 12/day held; a capped chain needs the
+   next day's re-light (no self-wake).
+6. **QID-age notability proxy:** low QID tracks notability (Google was
+   MISSING from the curated tier-1 set).
+
+## A32. The S68 session laws — the fold extension + role details (2027-01-02)
+
+1. **The fold-probe-ALL-classes law:** run the slug probe over EVERY
+   unresolved population (js-app 11/41, static-html+fetch_error
+   61/179, custom_unknown 17/204) — the known-ATS hiders concentrate
+   there; 78 boards folded in two sessions for ~zero research cost.
+2. **The content=true enrichment law (role details):** the board-level
+   job APIs (greenhouse, ashby) return the FULL JD + team + offices in
+   the same request — content=false left the role details on the
+   floor. One enriched pass = 117MB of JD-backed records.
+3. **The enumerator chain pattern:** a bash for-loop over class QIDs
+   with the patient enumerator (ABSOLUTE script paths — cwd-relative
+   ran a stale copy); 6 classes/2h in the background.
+4. **The chain-launcher law:** NEVER hand-build the chain zip — the
+   launcher's layout (`bash build.sh` + publish=dist) differs from the
+   KB's description; always `s63_chain_launcher.py --label <acct>
+   --site-name <name>` (it creates a fresh site per launch).
+5. **The wd resurrection class:** dead/error triples DO contain live
+   boards (sjrmc 186) — the early 0-yield is not exhaustion; let the
+   worker run its budget.

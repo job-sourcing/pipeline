@@ -15,14 +15,17 @@
    ATS track) or a CUSTOM board (one-off adapter queue). Sources:
    tiers 1-3 curated, tier 4 Wikipedia unicorns, tier 5 public-tech
    wide-net (S64), tier 6 the Wikidata SPARQL enumeration (S65,
-   905) + tier-6b small employers (S66, 1,060), tier 7 videogame
-   (S66, +700), tier 8 technology-company (S67, +800 — Google found
-   MISSING from the curated set) → 2,560 companies. Expand every
-   round. The adapter stack (S66 fixed, flowing end-to-end): phenom /
-   icims / avature / successfactors / eightfold / teamtailor + the
-   GENERIC sitemap-jobs (31 boards) + amazon one-off (S67) — 21.8k
-   jobs. The fold-by-slug-probe (S67): 11 js-app boards folded via
-   direct board-API probes.
+   905) + tier-6b small employers (S66), tier 7 videogame (S66),
+   tier 8 technology-company (S67 — Google found MISSING from the
+   curated set), tiers 9-13 the class waves (S68: vgdev/aerospace/
+   dotcom/semiconductor/internet) → 3,645 companies across 13 tiers.
+   Expand every round. The adapter stack (S66 fixed, flowing
+   end-to-end): phenom / icims / avature / successfactors / eightfold
+   / teamtailor + the GENERIC sitemap-jobs + amazon one-off (S67) —
+   34.5k jobs (117MB, JD-backed since the S68 content=true enrichment).
+   The fold-by-slug-probe (S67/S68): 89 boards folded via direct
+   board-API probes (js-app + static-html + fetch_error +
+   custom_unknown classes).
 3. **Collect the jobs** (the fetch passes → `jobs/*.jsonl`); keep the
    engines (5 GHA chains + the Netlify chain) running OPTIMALLY.
 4. **The Netlify fleet (91 tokens / ~87 accounts)** is shared with the
