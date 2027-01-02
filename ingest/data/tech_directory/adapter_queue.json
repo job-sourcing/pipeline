@@ -46,10 +46,11 @@
    "name": "Adyen",
    "url": "https://careers.adyen.com",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:45Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:44:45Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/adyen (190 jobs)"
   },
   "Airbnb": {
    "name": "Airbnb",
@@ -65,10 +66,11 @@
    "name": "Airbyte",
    "url": "https://airbyte.com/company/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:46Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:44:46Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/airbyte (8 jobs)"
   },
   "Airtable": {
    "name": "Airtable",
@@ -122,28 +124,31 @@
    "name": "Amber Group",
    "url": "https://www.ambermedia.de/promotionaktionen",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:54Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:44:54Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/ambergroup (3 jobs)"
   },
   "Animoca Brands": {
    "name": "Animoca Brands",
    "url": "https://www.animocabrands.com/our-projects/consumer-business",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:54Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:44:54Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/animocabrands (15 jobs)"
   },
   "Anthropic": {
    "name": "Anthropic",
    "url": "https://www.anthropic.com/responsible-scaling-policy",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:55Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:44:55Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/anthropic (736 jobs)"
   },
   "Apple": {
    "name": "Apple",
@@ -170,10 +175,11 @@
    "name": "Articulate",
    "url": "https://www.articulate.com/about/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:44:56Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:44:56Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/articulate (1 jobs)"
   },
   "Asana": {
    "name": "Asana",
@@ -324,10 +330,11 @@
    "name": "ByteDance",
    "url": "https://jobs.bytedance.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:08Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:45:08Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/bytedance (2 jobs)"
   },
   "CARS24": {
    "name": "CARS24",
@@ -361,19 +368,21 @@
    "name": "Calendly",
    "url": "https://calendly.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:14Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:14Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/calendly (2 jobs)"
   },
   "Canva": {
    "name": "Canva",
    "url": "https://www.canva.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:17Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:45:17Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/canva (30 jobs)"
   },
   "Carsome": {
    "name": "Carsome",
@@ -397,10 +406,11 @@
    "name": "Cerebras",
    "url": "https://www.cerebras.ai/join-us",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:18Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:45:18Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/cerebras (109 jobs)"
   },
   "Character.AI": {
    "name": "Character.AI",
@@ -463,19 +473,21 @@
    "name": "ClickHouse",
    "url": "https://clickhouse.com/company/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:22Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:45:22Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/clickhouse (230 jobs)"
   },
   "Cockroach Labs": {
    "name": "Cockroach Labs",
    "url": "https://www.cockroachlabs.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:23Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:23Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/cockroachlabs (7 jobs)"
   },
   "CoinSwitch Kuber": {
    "name": "CoinSwitch Kuber",
@@ -583,10 +595,11 @@
    "name": "Datadog",
    "url": "https://careers.datadoghq.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:31Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:31Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/datadog (373 jobs)"
   },
   "Daytona": {
    "name": "Daytona",
@@ -619,10 +632,11 @@
    "name": "Delivery Hero",
    "url": "https://careers.deliveryhero.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:37Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:45:37Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/deliveryhero (100 jobs)"
   },
   "Dental Monitoring": {
    "name": "Dental Monitoring",
@@ -675,10 +689,11 @@
    "name": "Discord",
    "url": "https://discord.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:43Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:43Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/discord (26 jobs)"
   },
   "Divvy Homes": {
    "name": "Divvy Homes",
@@ -693,10 +708,11 @@
    "name": "Docker",
    "url": "https://www.docker.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:44Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:45:44Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/docker (28 jobs)"
   },
   "DoorDash": {
    "name": "DoorDash",
@@ -711,10 +727,11 @@
    "name": "Dream Games",
    "url": "https://www.dreamgames.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:48Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:48Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/dreamgames (1 jobs)"
   },
   "Dream11": {
    "name": "Dream11",
@@ -729,10 +746,11 @@
    "name": "Dropbox",
    "url": "https://jobs.dropbox.com",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:51Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:51Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/dropbox (88 jobs)"
   },
   "DuckDuckGo": {
    "name": "DuckDuckGo",
@@ -825,19 +843,21 @@
    "name": "Fastly",
    "url": "https://www.fastly.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:57Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:57Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/fastly (49 jobs)"
   },
   "Figure AI": {
    "name": "Figure AI",
    "url": "https://www.figureai.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:45:57Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:45:57Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/figureai (116 jobs)"
   },
   "Five Star Finance": {
    "name": "Five Star Finance",
@@ -933,19 +953,21 @@
    "name": "GitLab",
    "url": "https://about.gitlab.com/jobs/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:03Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:46:03Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/gitlab (242 jobs)"
   },
   "Glean": {
    "name": "Glean",
    "url": "https://www.glean.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:04Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:46:04Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/glean (1 jobs)"
   },
   "GlobalBees": {
    "name": "GlobalBees",
@@ -969,10 +991,11 @@
    "name": "Grab",
    "url": "https://www.grab.com/sg/driver/drive",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:05Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:46:05Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/grab (100 jobs)"
   },
   "Groq": {
    "name": "Groq",
@@ -1034,10 +1057,11 @@
    "name": "HoneyBook",
    "url": "https://www.honeybook.com/company/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:14Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:46:14Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/honeybook (10 jobs)"
   },
   "Hostaway": {
    "name": "Hostaway",
@@ -1097,10 +1121,11 @@
    "name": "Insider",
    "url": "https://www.businessinsider.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:20Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:46:20Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/insider (8 jobs)"
   },
   "Instacart": {
    "name": "Instacart",
@@ -1276,10 +1301,11 @@
    "name": "Lucid Motors",
    "url": "https://lucidmotors.com:443/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:38Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:46:38Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/lucidmotors (617 jobs)"
   },
   "Luoji Siwei": {
    "name": "Luoji Siwei",
@@ -1322,10 +1348,11 @@
    "name": "MEGAZONE",
    "url": "https://www.megazone.com/us/about/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:50Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:46:50Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/megazone (10 jobs)"
   },
   "ManoMano": {
    "name": "ManoMano",
@@ -1388,10 +1415,11 @@
    "name": "Metabase",
    "url": "https://www.metabase.com/jobs",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:55Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:46:55Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/metabase (21 jobs)"
   },
   "Micron": {
    "name": "Micron",
@@ -1434,10 +1462,11 @@
    "name": "Modal",
    "url": "https://modal.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:46:58Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:46:58Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/modal (73 jobs)"
   },
   "Moglix": {
    "name": "Moglix",
@@ -1480,10 +1509,11 @@
    "name": "Mozilla",
    "url": "https://www.mozilla.org/en-US/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:02Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:02Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/mozilla (119 jobs)"
   },
   "MuleSoft": {
    "name": "MuleSoft",
@@ -1526,10 +1556,11 @@
    "name": "Neon",
    "url": "https://neon.com/docs/introduction/architecture-overview",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:07Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:47:07Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/neon (6 jobs)"
   },
   "Netflix": {
    "name": "Netflix",
@@ -1565,19 +1596,21 @@
    "name": "NoBroker",
    "url": "https://www.nobroker.in/rental-agreement",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:16Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:47:16Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/nobroker (1 jobs)"
   },
   "Nord Security": {
    "name": "Nord Security",
    "url": "https://nordsecurity.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:17Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:47:17Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/nord-security (88 jobs)"
   },
   "OCSiAl": {
    "name": "OCSiAl",
@@ -1652,10 +1685,11 @@
    "name": "OpenAI",
    "url": "https://openai.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:27Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:47:27Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/openai (875 jobs)"
   },
   "OrCam": {
    "name": "OrCam",
@@ -1717,10 +1751,11 @@
    "name": "Perplexity",
    "url": "https://www.perplexity.ai/careers",
    "http": 403,
-   "platform": "fetch_error",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:39Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:47:39Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/perplexity (155 jobs)"
   },
   "PhonePe": {
    "name": "PhonePe",
@@ -1735,10 +1770,11 @@
    "name": "Pinterest",
    "url": "https://careers.pinterest.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:41Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:41Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/pinterest (136 jobs)"
   },
   "Plaid": {
    "name": "Plaid",
@@ -1773,10 +1809,11 @@
    "name": "Prefect",
    "url": "https://www.prefect.io/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:46Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:47:46Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/prefect (4 jobs)"
   },
   "Pristyn Care": {
    "name": "Pristyn Care",
@@ -1791,10 +1828,11 @@
    "name": "Proton",
    "url": "https://careers.proton.me/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:49Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:49Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/proton (43 jobs)"
   },
   "Qualcomm": {
    "name": "Qualcomm",
@@ -1810,19 +1848,21 @@
    "name": "QuintoAndar",
    "url": "https://careers.quintoandar.com/",
    "http": 403,
-   "platform": "fetch_error",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:50Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:50Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/quintoandar (75 jobs)"
   },
   "Railway": {
    "name": "Railway",
    "url": "https://railway.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:51Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:47:51Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/railway (7 jobs)"
   },
   "Rapyd": {
    "name": "Rapyd",
@@ -1837,10 +1877,11 @@
    "name": "Rebel Foods",
    "url": "https://www.rebelfoods.com/working-at-rebel",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:53Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:47:53Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/rebelfoods (1 jobs)"
   },
   "Rec Room": {
    "name": "Rec Room",
@@ -1891,10 +1932,11 @@
    "name": "Riot Games",
    "url": "https://www.riotgames.com/en/work-with-us",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:58Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:58Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/riotgames (189 jobs)"
   },
   "Rivian": {
    "name": "Rivian",
@@ -1909,28 +1951,31 @@
    "name": "Robinhood",
    "url": "https://careers.robinhood.com",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:47:59Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:47:59Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/robinhood (201 jobs)"
   },
   "Roblox": {
    "name": "Roblox",
    "url": "https://careers.roblox.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:00Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:00Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/roblox (247 jobs)"
   },
   "Rocket Lab": {
    "name": "Rocket Lab",
    "url": "https://rocketlabcorp.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:00Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:00Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/rocketlab (570 jobs)"
   },
   "Roper Technologies": {
    "name": "Roper Technologies",
@@ -1974,10 +2019,11 @@
    "name": "Scale AI",
    "url": "https://scale.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:07Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:07Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/scaleai (152 jobs)"
   },
   "Sennder": {
    "name": "Sennder",
@@ -1992,10 +2038,11 @@
    "name": "Sentry",
    "url": "https://sentry.io/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:09Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:48:09Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/sentry (32 jobs)"
   },
   "ServiceNow": {
    "name": "ServiceNow",
@@ -2086,10 +2133,11 @@
    "name": "Solarisbank",
    "url": "https://www.solarisgroup.com/en/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:17Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:17Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/solarisbank (14 jobs)"
   },
   "Souche": {
    "name": "Souche",
@@ -2104,10 +2152,11 @@
    "name": "SpaceX",
    "url": "https://www.spacex.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:18Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:18Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/spacex (3647 jobs)"
   },
   "Spendesk": {
    "name": "Spendesk",
@@ -2179,10 +2228,11 @@
    "name": "Stripe",
    "url": "https://stripe.com/en-hk/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:23Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:23Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/stripe (716 jobs)"
   },
   "Supercell": {
    "name": "Supercell",
@@ -2199,10 +2249,11 @@
    "name": "Symphony",
    "url": "https://symphony.com/company/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:24Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:24Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/symphony (17 jobs)"
   },
   "Synopsys": {
    "name": "Synopsys",
@@ -2228,10 +2279,11 @@
    "name": "Tavily",
    "url": "https://www.tavily.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:26Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:26Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/tavily (13 jobs)"
   },
   "Temporal": {
    "name": "Temporal",
@@ -2295,10 +2347,11 @@
    "name": "Together AI",
    "url": "https://www.together.ai/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:30Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:30Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/togetherai (84 jobs)"
   },
   "Traveloka": {
    "name": "Traveloka",
@@ -2377,10 +2430,11 @@
    "name": "VIPKID",
    "url": "https://www.vipkid.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:35Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:48:35Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/vipkid (1 jobs)"
   },
   "Vagaro": {
    "name": "Vagaro",
@@ -2404,10 +2458,11 @@
    "name": "Veepee",
    "url": "https://careers.veepee.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:40Z"
+   "adapter": "FETCHERS:lever",
+   "fetched_at": "2026-12-26T07:48:40Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/veepee (61 jobs)"
   },
   "Vestiaire Collective": {
    "name": "Vestiaire Collective",
@@ -2441,10 +2496,11 @@
    "name": "Waymo",
    "url": "https://careers.withwaymo.com",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:43Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:43Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/waymo (292 jobs)"
   },
   "WeDoctor": {
    "name": "WeDoctor",
@@ -2477,10 +2533,11 @@
    "name": "Wikimedia",
    "url": "https://wikimediafoundation.org/jobs/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "greenhouse",
    "status": "custom",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:46Z"
+   "adapter": "FETCHERS:greenhouse",
+   "fetched_at": "2026-12-26T07:48:46Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/wikimedia (17 jobs)"
   },
   "Wise": {
    "name": "Wise",
@@ -2514,10 +2571,11 @@
    "name": "Wonderful",
    "url": "https://careers.wonderful.com/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:49Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:48:49Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/wonderful (122 jobs)"
   },
   "Workrise": {
    "name": "Workrise",
@@ -2532,10 +2590,11 @@
    "name": "Xiaomi",
    "url": "https://www.mi.com/careers",
    "http": 200,
-   "platform": "static-html",
+   "platform": "smartrecruiters",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:51Z"
+   "adapter": "FETCHERS:smartrecruiters",
+   "fetched_at": "2026-12-26T07:48:51Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: smartrecruiters/xiaomi (1 jobs)"
   },
   "Yello Mobile": {
    "name": "Yello Mobile",
@@ -2586,10 +2645,11 @@
    "name": "Zego",
    "url": "https://www.zego.com/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:48:56Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:48:56Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/zego (10 jobs)"
   },
   "Zerodha": {
    "name": "Zerodha",
@@ -2613,10 +2673,11 @@
    "name": "Zilch",
    "url": "https://www.zilch.com/uk/careers/",
    "http": 200,
-   "platform": "static-html",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "",
-   "fetched_at": "2026-12-26T07:49:00Z"
+   "adapter": "FETCHERS:ashby",
+   "fetched_at": "2026-12-26T07:49:00Z",
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/zilch (20 jobs)"
   },
   "Ziroom": {
    "name": "Ziroom",
