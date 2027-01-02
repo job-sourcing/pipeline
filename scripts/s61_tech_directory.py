@@ -473,17 +473,26 @@ def resolve_company(name: str, homepage: str, tier: int,
 
 # ── the fetch layer: the platform APIs (the free adapters) ───────────────
 def _jobs_greenhouse(slug: str) -> list[dict]:
+    """[S68] content=true — the board-level call returns EVERY job with
+    departments (the team), offices and the full JD content in ONE
+    request (stripe: 716 jobs, ~3MB). The role-details front: team +
+    office + content ride the jsonl."""
     st, body, _ = _get(f"https://boards-api.greenhouse.io/v1/boards/"
-                       f"{urllib.parse.quote(slug)}/jobs?content=false")
+                       f"{urllib.parse.quote(slug)}/jobs?content=true")
     if st != 200:
         return []
     out = []
     for j in json.loads(body).get("jobs", []):
+        deps = j.get("departments") or []
+        offs = j.get("offices") or []
         out.append({"title": j.get("title", ""),
                     "location": (j.get("location") or {}).get("name", ""),
                     "url": j.get("absolute_url", ""),
                     "posted": j.get("updated_at", ""),
-                    "id": j.get("id")})
+                    "id": j.get("id"),
+                    "team": (deps[0].get("name") if deps else ""),
+                    "office": (offs[0].get("name") if offs else ""),
+                    "content": (j.get("content") or "")[:6000]})
     return out
 
 
@@ -514,11 +523,18 @@ def _jobs_ashby(slug: str) -> list[dict]:
     # "jobBoard.jobPostings" form (that guess produced nothing)
     out = []
     for j in json.loads(body).get("jobs", []):
+        # [S68] role details: team (department), remote flag, JD excerpt
         out.append({"title": j.get("title", ""),
                     "location": (j.get("location") or ""),
                     "url": j.get("jobUrl", ""),
                     "posted": j.get("publishedAt", ""),
-                    "id": j.get("id")})
+                    "id": j.get("id"),
+                    "team": (j.get("department") or ""),
+                    "workplace": (j.get("workplaceType") or ""),
+                    "remote": j.get("isRemote"),
+                    "content": re.sub(r"<[^>]+>", " ",
+                                      j.get("descriptionPlain") or "")
+                    [:6000]})
     return out
 
 

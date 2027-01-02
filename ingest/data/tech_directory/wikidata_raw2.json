@@ -129470,5 +129470,5325 @@
 "emp": "",
 "site": "http://hypersloth.co.uk/",
 "cls": "techcompany"
+},
+{
+"qid": "Q105976864",
+"name": "Wingtech Technology",
+"emp": "",
+"site": "http://www.wingtech.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q106638814",
+"name": "SkyWater Technology",
+"emp": "",
+"site": "https://www.skywatertechnology.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q108685519",
+"name": "Baikal Electronics",
+"emp": "120.0",
+"site": "https://www.baikalelectronics.ru/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q112675136",
+"name": "Bouffalo Lab",
+"emp": "",
+"site": "https://www.bouffalolab.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q113322310",
+"name": "WIN Semiconductors",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q114734803",
+"name": "MoSys",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q115821989",
+"name": "ServerWorks",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "48000.0",
+"site": "https://micron.cn",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "48000.0",
+"site": "https://tw.micron.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "48000.0",
+"site": "https://www.micron.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "48000.0",
+"site": "https://www.micron.com.jp",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "61000.0",
+"site": "https://micron.cn",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "61000.0",
+"site": "https://tw.micron.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "61000.0",
+"site": "https://www.micron.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1197548",
+"name": "Micron Technology",
+"emp": "61000.0",
+"site": "https://www.micron.com.jp",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1208459",
+"name": "Dialog Semiconductor",
+"emp": "",
+"site": "http://www.dialog-semiconductor.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q123421423",
+"name": "Hangzhou Garen Semiconductor Company Limited",
+"emp": "",
+"site": "http://garen.cc/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q124260648",
+"name": "Globalfoundries Dresden",
+"emp": "",
+"site": "https://gf.com/de/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q130645497",
+"name": "Cologne Chip",
+"emp": "",
+"site": "https://www.colognechip.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1324854",
+"name": "Elan Microelectronics Corporation",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1539149",
+"name": "Vanguard International Semiconductor Corporation",
+"emp": "",
+"site": "https://www.vis.com.tw/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q1580324",
+"name": "Mostek",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q16465855",
+"name": "Nuklonas",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q16992643",
+"name": "Entropic Communications",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q17031047",
+"name": "Richtek Technology Corporation",
+"emp": "",
+"site": "http://www.richtek.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q17088140",
+"name": "Silicon Systems",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q17109447",
+"name": "M/A-COM Technology Solutions",
+"emp": "",
+"site": "https://www.macom.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q21095035",
+"name": "Espressif Systems",
+"emp": "517.0",
+"site": "http://espressif.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q21095035",
+"name": "Espressif Systems",
+"emp": "578.0",
+"site": "http://espressif.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q21095035",
+"name": "Espressif Systems",
+"emp": "625.0",
+"site": "http://espressif.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q21175592",
+"name": "LG Semiconductor",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q2130428",
+"name": "Ramtron International",
+"emp": "",
+"site": "http://www.ramtron.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q25394205",
+"name": "Alfa",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q2826795",
+"name": "Agere Systems",
+"emp": "17000.0",
+"site": "http://www.agere.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q29123019",
+"name": "MACOM (Japan)",
+"emp": "",
+"site": "https://www.macom.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q29123024",
+"name": "MACOM (United Kingdom)",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q4652177",
+"name": "AKM Semiconductor, Inc.",
+"emp": "",
+"site": "http://www.akm.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q47485387",
+"name": "Zhaoxin",
+"emp": "",
+"site": "http://www.zhaoxin.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q4915475",
+"name": "Bipolar Integrated Technology",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q50040498",
+"name": "Diodes (China)",
+"emp": "",
+"site": "https://www.diodes.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q5279096",
+"name": "Diodes Incorporated",
+"emp": "",
+"site": "http://www.diodes.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q55639089",
+"name": "ASMedia",
+"emp": "",
+"site": "https://www.asmedia.com.tw/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q592443",
+"name": "Signetics",
+"emp": "",
+"site": "http://www.signetics.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q59491380",
+"name": "Ampere Computing",
+"emp": "",
+"site": "http://amperecomputing.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q60787452",
+"name": "Changxin Memory Technologies",
+"emp": "3000.0",
+"site": "https://www.cxmt.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q6414516",
+"name": "Kionix",
+"emp": "1000.0",
+"site": "http://www.kionix.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q648533",
+"name": "Semiconductor Manufacturing International Corporation",
+"emp": "",
+"site": "https://www.smics.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q65239866",
+"name": "Japan Semiconductor Corporation",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q6839039",
+"name": "Micrel",
+"emp": "",
+"site": "http://www.micrel.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q699848",
+"name": "MediaTek",
+"emp": "17377.0",
+"site": "https://www.mediatek.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q701636",
+"name": "Powerchip",
+"emp": "",
+"site": "http://www.powerchip.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q7119723",
+"name": "PMC-Sierra",
+"emp": "",
+"site": "http://pmcs.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q7129795",
+"name": "Panafacom",
+"emp": "",
+"site": "https://www.pfu.fujitsu.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q8026167",
+"name": "Wintec Industries Inc.",
+"emp": "",
+"site": "http://www.wintecind.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q8030218",
+"name": "Wolfson Microelectronics",
+"emp": "",
+"site": "http://www.wolfsonmicro.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q85047637",
+"name": "Cal-Tex Semiconductor",
+"emp": "",
+"site": "",
+"cls": "semiconductor"
+},
+{
+"qid": "Q863127",
+"name": "International Rectifier",
+"emp": "4500.0",
+"site": "http://www.irf.com/",
+"cls": "semiconductor"
+},
+{
+"qid": "Q863675",
+"name": "Freescale Semiconductor",
+"emp": "21500.0",
+"site": "http://www.freescale.com",
+"cls": "semiconductor"
+},
+{
+"qid": "Q86826496",
+"name": "Advanced Power Electronics Corp.",
+"emp": "",
+"site": "http://www.a-power.com.tw",
+"cls": "semiconductor"
+},
+{
+"qid": "Q101539014",
+"name": "European Aeronautic Defence and Space",
+"emp": "",
+"site": "http://www.eads.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q102126460",
+"name": "EnduroSat",
+"emp": "",
+"site": "https://www.endurosat.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q10299448",
+"name": "IPE",
+"emp": "",
+"site": "http://www.ipeaeronaves.com.br/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1030096",
+"name": "Orbital Sciences Corporation",
+"emp": "3300.0",
+"site": "http://www.orbital.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q10357714",
+"name": "Raytheon Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q10444867",
+"name": "FFV Aerotech",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q10479905",
+"name": "Edgley Aircraft Limited",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q104846573",
+"name": "Pixxel",
+"emp": "",
+"site": "http://pixxel.space/",
+"cls": "aerospace"
+},
+{
+"qid": "Q104849207",
+"name": "Satellize",
+"emp": "",
+"site": "http://satellize.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q104855434",
+"name": "Exosonic",
+"emp": "",
+"site": "https://www.exosonic.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q104879236",
+"name": "AgniKul Cosmos",
+"emp": "",
+"site": "https://agnikul.in/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051494",
+"name": "Caudron",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051815",
+"name": "Airbus DS Geo",
+"emp": "583.0",
+"site": "https://www.astrium-geo.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051815",
+"name": "Airbus DS Geo",
+"emp": "583.0",
+"site": "https://www.geo-airbusds.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051815",
+"name": "Airbus DS Geo",
+"emp": "583.0",
+"site": "https://www.intelligence-airbusds.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051815",
+"name": "Airbus DS Geo",
+"emp": "583.0",
+"site": "http://www.spotimage.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1051815",
+"name": "Airbus DS Geo",
+"emp": "583.0",
+"site": "http://www.spotimage.fr",
+"cls": "aerospace"
+},
+{
+"qid": "Q105557",
+"name": "Embraer",
+"emp": "19179.0",
+"site": "https://www.embraer.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q10571061",
+"name": "Luton Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q105806368",
+"name": "Morrow Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q106042337",
+"name": "Schroeder fire balloons",
+"emp": "",
+"site": "https://schroederballon.de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q106042484",
+"name": "Raven Europe",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q106043551",
+"name": "Semco Balloon",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q106727790",
+"name": "Anavia",
+"emp": "",
+"site": "https://anavia.eu/en/",
+"cls": "aerospace"
+},
+{
+"qid": "Q107525997",
+"name": "Heart Aerospace",
+"emp": "",
+"site": "https://heartaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q108136853",
+"name": "Shark.Aero",
+"emp": "",
+"site": "https://www.shark.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q108317599",
+"name": "Rocket Factory Augsburg AG",
+"emp": "",
+"site": "https://www.rfa.space/",
+"cls": "aerospace"
+},
+{
+"qid": "Q108558306",
+"name": "Swift Autonomy",
+"emp": "",
+"site": "https://www.swifttacticalsystems.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q109021223",
+"name": "Eastern Aircraft Division",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q109076862",
+"name": "Technoflug Leichtflugzeugbau",
+"emp": "",
+"site": "https://www.technoflug.de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q109669481",
+"name": "SR Space",
+"emp": "60.0",
+"site": "https://srspace.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q110236286",
+"name": "Stoke Space",
+"emp": "18.0",
+"site": "https://www.stokespace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q110639966",
+"name": "Radian Aerospace",
+"emp": "",
+"site": "http://radianaerospace.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q110722662",
+"name": "Phantom Space Corporation",
+"emp": "",
+"site": "https://www.phantomspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q11083177",
+"name": "Skunk Works",
+"emp": "",
+"site": "https://lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/skunkworks.html",
+"cls": "aerospace"
+},
+{
+"qid": "Q110870832",
+"name": "Orbital ATK",
+"emp": "",
+"site": "https://www.orbitalatk.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1112358",
+"name": "Columbia Aircraft Manufacturing Corporation",
+"emp": "",
+"site": "http://www.flycolumbia.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q111265299",
+"name": "DeViRo",
+"emp": "",
+"site": "https://deviro.ua",
+"cls": "aerospace"
+},
+{
+"qid": "Q1115363",
+"name": "Comac",
+"emp": "",
+"site": "http://www.comac.cc",
+"cls": "aerospace"
+},
+{
+"qid": "Q1116315",
+"name": "Commonwealth Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q11207295",
+"name": "Helio Aircraft Company",
+"emp": "",
+"site": "http://www.helioaircraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1120863",
+"name": "Comp Air",
+"emp": "",
+"site": "http://www.compairinc.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1121187",
+"name": "Paulista",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q11223969",
+"name": "IHI Aerospace",
+"emp": "1000.0",
+"site": "https://www.ihi.co.jp/ia/en/index.html",
+"cls": "aerospace"
+},
+{
+"qid": "Q11223969",
+"name": "IHI Aerospace",
+"emp": "1000.0",
+"site": "http://www.ihi.co.jp/ia/",
+"cls": "aerospace"
+},
+{
+"qid": "Q11253118",
+"name": "Petlyakov",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1128353",
+"name": "Airbus Defence and Space S.A.",
+"emp": "8717.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q113112349",
+"name": "Teledyne Ryan",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q113289169",
+"name": "Space Forge",
+"emp": "",
+"site": "https://www.spaceforge.co.uk/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1136766",
+"name": "Fairchild",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1138291",
+"name": "Curtiss-Wright",
+"emp": "10000.0",
+"site": "https://www.curtisswright.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q113838854",
+"name": "Keka Aerospace",
+"emp": "200.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q114201044",
+"name": "PION Labs",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q11454",
+"name": "Fieseler",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1145694",
+"name": "Curtiss",
+"emp": "21000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q11509438",
+"name": "Nippi",
+"emp": "",
+"site": "https://www.nippi.co.jp/",
+"cls": "aerospace"
+},
+{
+"qid": "Q115804131",
+"name": "Oje Parvaz Mado Nafar Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q116319",
+"name": "Rocket Lab",
+"emp": "",
+"site": "https://rocketlabcorp.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q116739501",
+"name": "Space Kidz India",
+"emp": "",
+"site": "https://www.spacekidzindia.in/",
+"cls": "aerospace"
+},
+{
+"qid": "Q117452958",
+"name": "Vast",
+"emp": "",
+"site": "https://www.vastspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q118959",
+"name": "Zeebruges",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q120496353",
+"name": "MinoSpace",
+"emp": "",
+"site": "https://www.minospace.cn",
+"cls": "aerospace"
+},
+{
+"qid": "Q12061755",
+"name": "Meyers Aircraft Company",
+"emp": "",
+"site": "http://www.meyersaircraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q122418882",
+"name": "Lawrence Sperry Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q122446484",
+"name": "Alphonse Tellier et Cie",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q122476361",
+"name": "Connecticut Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q122525587",
+"name": "J. V. Martin",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1231877",
+"name": "Nieuport",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q123357952",
+"name": "UTIAS Space Flight Laboratory",
+"emp": "",
+"site": "https://www.utias-sfl.net/",
+"cls": "aerospace"
+},
+{
+"qid": "Q123415074",
+"name": "Vaya Defense & Space",
+"emp": "",
+"site": "https://www.vayaspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1238270",
+"name": "Letov",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1245945",
+"name": "Dornier Werke Altenrhein",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q124658451",
+"name": "K2 Space Corporation",
+"emp": "",
+"site": "https://www.k2space.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1247380",
+"name": "Spectrum Aeronautical",
+"emp": "",
+"site": "http://www.spectrum.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q124803426",
+"name": "Canadensys",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125314813",
+"name": "Boeing Global Services",
+"emp": "",
+"site": "https://services.boeing.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q125421397",
+"name": "Hyundai Space and Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125453716",
+"name": "BAE Systems Space & Mission Systems",
+"emp": "5200.0",
+"site": "https://www.baesystems.com/en-us/our-company/inc-businesses/space-and-mission-systems",
+"cls": "aerospace"
+},
+{
+"qid": "Q125912168",
+"name": "Eberhart Aeroplane and Motor Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125912373",
+"name": "Hall Aluminum Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q12591656",
+"name": "Daewoo Heavy Industries",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125962297",
+"name": "Stearman-Hammond Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125964000",
+"name": "Bristol Aeronautical Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125971414",
+"name": "Langley Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125974471",
+"name": "W. L. Maxon",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125975661",
+"name": "Viking Flying Boat Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q125976039",
+"name": "Pennsylvania Aircraft Syndicate",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1273370",
+"name": "E.N.V. Motor Syndicate",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1273814",
+"name": "EADS 3 Sigma",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q12741048",
+"name": "Societatea Pentru Exploatări Tehnice",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q128229178",
+"name": "Samsung Precision",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q13031797",
+"name": "North American Rockwell",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q131142182",
+"name": "Gravitics",
+"emp": "",
+"site": "https://www.gravitics.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q131447064",
+"name": "Aerial Navigation Company of America",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q131651711",
+"name": "Centrair",
+"emp": "",
+"site": "https://centrair.eu/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1316794",
+"name": "SNCASE",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q13220673",
+"name": "Vickers",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q133529023",
+"name": "Electra.Aero",
+"emp": "",
+"site": "https://www.electra.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q133730800",
+"name": "Maeve Aerospace",
+"emp": "",
+"site": "https://maeve.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q133844373",
+"name": "Frankfort Sailplane Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q133846139",
+"name": "Gould Aeronautical Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q133871037",
+"name": "Airships Ltd.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q133871086",
+"name": "Westinghouse Airships Inc.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1339417",
+"name": "Ypiranga",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1342845",
+"name": "English Electric",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q136201303",
+"name": "De Havilland Canada",
+"emp": "",
+"site": "https://dehavilland.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q136426",
+"name": "Progress State Research and Production Rocket Space Center",
+"emp": "17703.0",
+"site": "http://en.samspace.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q136426",
+"name": "Progress State Research and Production Rocket Space Center",
+"emp": "17703.0",
+"site": "http://fr.samspace.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q136426",
+"name": "Progress State Research and Production Rocket Space Center",
+"emp": "17703.0",
+"site": "http://samspace.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q136478",
+"name": "Shenyang Aircraft Corporation",
+"emp": "16000.0",
+"site": "https://www.sac.avic.com//",
+"cls": "aerospace"
+},
+{
+"qid": "Q136649890",
+"name": "Inversion Space",
+"emp": "",
+"site": "https://www.inversionspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1381634",
+"name": "Evektor-Aerotechnik",
+"emp": "102.0",
+"site": "https://www.evektor.cz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1391936",
+"name": "de Havilland Australia",
+"emp": "",
+"site": "http://www.boeing.com.au/HdH/index.html",
+"cls": "aerospace"
+},
+{
+"qid": "Q139601072",
+"name": "CatPet",
+"emp": "",
+"site": "https://catpet.app",
+"cls": "aerospace"
+},
+{
+"qid": "Q139603021",
+"name": "IMF Rockets",
+"emp": "",
+"site": "https://www.imfrocket.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q139960691",
+"name": "TL-Ultralight",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q140548689",
+"name": "Binder Motorenbau",
+"emp": "",
+"site": "https://binder-flugmotorenbau.de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q140548690",
+"name": "Eiri-Avion",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1411762",
+"name": "Scaled Composites",
+"emp": "200.0",
+"site": "https://www.scaled.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q141489575",
+"name": "FlyFocus",
+"emp": "",
+"site": "https://flyfocus.pl/",
+"cls": "aerospace"
+},
+{
+"qid": "Q141620836",
+"name": "Moswey Segelflugzeug-Werke",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q141621056",
+"name": "Jakob Spalinger aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q141800687",
+"name": "Farner-Werke",
+"emp": "",
+"site": "https://www.farner-aviation.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1419175",
+"name": "Royal Aircraft Establishment",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1426219",
+"name": "Sopwith Aviation Company",
+"emp": "5000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1426388",
+"name": "Glenn L. Martin Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q142652392",
+"name": "Aeronautica Lombarda",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q142718394",
+"name": "Inspired Flight Technologies",
+"emp": "",
+"site": "https://inspiredflight.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1428793",
+"name": "Sud-Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1433230",
+"name": "Reims Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q14517591",
+"name": "OKB Fakel",
+"emp": "",
+"site": "https://fakel-russia.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1468885",
+"name": "Glasflügel",
+"emp": "",
+"site": "http://www.streifly.de/home-e.htm",
+"cls": "aerospace"
+},
+{
+"qid": "Q1471748",
+"name": "SNCAO",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1476227",
+"name": "Nakajima",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1478657",
+"name": "Fábrica Argentina de Aviones",
+"emp": "",
+"site": "https://www.fadeasa.com.ar/es/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "57000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "174000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "295000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "307000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "313000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1485061",
+"name": "GE Aerospace",
+"emp": "333000.0",
+"site": "https://www.geaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1500483",
+"name": "Viking Air",
+"emp": "",
+"site": "http://www.vikingair.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q15040669",
+"name": "Westinghouse Aviation Gas Turbine Division",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15050549",
+"name": "GAZ-45",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15050550",
+"name": "GAZ-117",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15052135",
+"name": "Progress Works",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1508849",
+"name": "Shanghai Aircraft Manufacturing Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1510005",
+"name": "Hawker Beechcraft",
+"emp": "",
+"site": "http://www.hawkerbeechcraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1512172",
+"name": "Valtion lentokonetehdas",
+"emp": "1697.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15129571",
+"name": "Service technique de l'aéronautique",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1513679",
+"name": "Nord Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15137132",
+"name": "Ruston Proctor",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15141590",
+"name": "Seversky Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1516576",
+"name": "Latécoère",
+"emp": "14.0",
+"site": "https://www.latecoere.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1532217",
+"name": "Gloster Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1544294",
+"name": "Great Lakes Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q154470",
+"name": "Messerschmitt",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q155296",
+"name": "Heinkel",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1554299",
+"name": "Gulfstream Aerospace",
+"emp": "13000.0",
+"site": "http://www.gulfstream.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q155896",
+"name": "Fokker",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1572992",
+"name": "Sokol",
+"emp": "",
+"site": "https://sokolplant.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q158276",
+"name": "AEG",
+"emp": "11000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15839366",
+"name": "Hybrid Air Vehicles",
+"emp": "",
+"site": "https://www.hybridairvehicles.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1584666",
+"name": "Klemm",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15901160",
+"name": "Aero Industrial Colombiana",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q15925453",
+"name": "Menasco",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q16001459",
+"name": "ABS",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1602482",
+"name": "Helibras",
+"emp": "452.0",
+"site": "http://www.helibras.com.br",
+"cls": "aerospace"
+},
+{
+"qid": "Q161168",
+"name": "Junkers",
+"emp": "",
+"site": "https://www.junkers.de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1626480",
+"name": "Honda Aircraft Company",
+"emp": "1200.0",
+"site": "http://www.hondajet.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1633689",
+"name": "Rutan Aircraft Factory",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1635773",
+"name": "Dewoitine",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1651359",
+"name": "Microsat Systems Canada Inc.",
+"emp": "",
+"site": "http://www.mscinc.ca/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1656412",
+"name": "Short Brothers",
+"emp": "",
+"site": "http://www.belfast.aero.bombardier.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q165765",
+"name": "Dornier",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1658051",
+"name": "Ikarbus",
+"emp": "",
+"site": "http://www.ikarbus.rs",
+"cls": "aerospace"
+},
+{
+"qid": "Q165994",
+"name": "Focke-Wulf",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1662169",
+"name": "Neiva",
+"emp": "",
+"site": "http://www.aeroneiva.com.br/",
+"cls": "aerospace"
+},
+{
+"qid": "Q169052",
+"name": "Airco",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q16912022",
+"name": "Hanriot",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q16950559",
+"name": "Commonwealth Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q16980472",
+"name": "Huff-Daland Aero Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q16985472",
+"name": "Textron Aviation",
+"emp": "",
+"site": "http://www.textronaviation.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q16987400",
+"name": "Zenith Aircraft Company",
+"emp": "",
+"site": "http://www.zenithair.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q16992249",
+"name": "Flylight",
+"emp": "",
+"site": "http://www.flylight.co.uk/",
+"cls": "aerospace"
+},
+{
+"qid": "Q16998440",
+"name": "National Aircraft Factory",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q17025738",
+"name": "TL Ultralight",
+"emp": "",
+"site": "http://www.tl-ultralight.net/en/index.php",
+"cls": "aerospace"
+},
+{
+"qid": "Q1713670",
+"name": "Junkers Motorenbau und Junkers Flugzeugwerk",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q17173222",
+"name": "AeroLites",
+"emp": "",
+"site": "http://www.homebuilt.org/kits/aerolites/aerolites.html",
+"cls": "aerospace"
+},
+{
+"qid": "Q1722848",
+"name": "Kaman Corporation",
+"emp": "4743.0",
+"site": "http://www.kaman.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1737487",
+"name": "Kazan Helicopters",
+"emp": "",
+"site": "http://www.kazanhelicopters.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q173778",
+"name": "Bölkow",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1740353",
+"name": "Keystone Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q17519164",
+"name": "Breda-Nardi",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q176035",
+"name": "Breguet Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1771558",
+"name": "Daher-SOCATA",
+"emp": "",
+"site": "http://www.daher.com/en/constructeur-davions/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1780728",
+"name": "Miles Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1781354",
+"name": "Sud-Ouest",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q17911",
+"name": "Piaggio Aerospace",
+"emp": "1450.0",
+"site": "http://www.piaggioaerospace.it/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1806984",
+"name": "Saunders-Roe",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1811708",
+"name": "Bloch",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1815436",
+"name": "Guldentops",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q18156798",
+"name": "Astra",
+"emp": "",
+"site": "http://astra.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q18199169",
+"name": "Noorduyn Norseman Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1825353",
+"name": "Limbach",
+"emp": "",
+"site": "https://limflug.de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q18367157",
+"name": "Boeing Military Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1854757",
+"name": "Antoinette",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q185996",
+"name": "Schempp-Hirth",
+"emp": "",
+"site": "http://www.schempp-hirth.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1881344",
+"name": "MD Helicopters",
+"emp": "",
+"site": "http://www.mdhelicopters.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q188508",
+"name": "Russian Aircraft Corporation MiG",
+"emp": "10090.0",
+"site": "http://www.migavia.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1891895",
+"name": "Morane-Saulnier",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1911088",
+"name": "Maule Air",
+"emp": "",
+"site": "http://www.mauleairinc.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q193007",
+"name": "Sukhoi",
+"emp": "26000.0",
+"site": "http://www.sukhoi.org/",
+"cls": "aerospace"
+},
+{
+"qid": "Q19358915",
+"name": "Cetus Aero",
+"emp": "",
+"site": "http://cetus.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q193701",
+"name": "SpaceX",
+"emp": "22000.0",
+"site": "https://spacex.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1939632",
+"name": "Swift Engineering",
+"emp": "500.0",
+"site": "http://www.swiftengineering.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q1939817",
+"name": "MSJ Asset Management Company",
+"emp": "",
+"site": "https://www.mitsubishiaircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q194009",
+"name": "Tupolev",
+"emp": "4049.0",
+"site": "https://uacrussia.ru/ru/corporation/personnel-policy/auc-ao-tupolev/osnovnye-svedeniya/",
+"cls": "aerospace"
+},
+{
+"qid": "Q194009",
+"name": "Tupolev",
+"emp": "9648.0",
+"site": "https://uacrussia.ru/ru/corporation/personnel-policy/auc-ao-tupolev/osnovnye-svedeniya/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1946745",
+"name": "Mooney International Corporation",
+"emp": "",
+"site": "http://www.mooney.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q19509388",
+"name": "Northrop Grumman Innovation Systems",
+"emp": "",
+"site": "https://www.northropgrumman.com/space/",
+"cls": "aerospace"
+},
+{
+"qid": "Q19604423",
+"name": "Historic Flying Limited",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q196253",
+"name": "Hughes Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1964881",
+"name": "Rand Robinson Engineering",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1972599",
+"name": "SNCAC",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q1973625",
+"name": "Abrams Air Craft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q19868340",
+"name": "Radioplane Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q19877244",
+"name": "Custom Flight",
+"emp": "",
+"site": "http://www.customflightltd.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q19892793",
+"name": "InterPlane Aircraft",
+"emp": "",
+"site": "http://www.interplaneaircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q1992531",
+"name": "Hawker Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2010416",
+"name": "Promavia",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q20164459",
+"name": "Alliant Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q201815",
+"name": "McDonnell Douglas",
+"emp": "63000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2028834",
+"name": "Dutch Automotive and Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q20312418",
+"name": "Aerochute International",
+"emp": "",
+"site": "http://aerochute.com.au",
+"cls": "aerospace"
+},
+{
+"qid": "Q2031924",
+"name": "Aeronca",
+"emp": "",
+"site": "http://aeroncainc.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q205622",
+"name": "Space Systems",
+"emp": "",
+"site": "https://www.airbus.com/en/products-services/space",
+"cls": "aerospace"
+},
+{
+"qid": "Q2060623",
+"name": "Aeronáutica Agrícola Mexicana SA",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2061821",
+"name": "Supermarine",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2065581",
+"name": "Pazmany Aircraft Corporation",
+"emp": "",
+"site": "http://www.pazmany.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q20715019",
+"name": "Eagles Wing Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q20715075",
+"name": "Sorrell Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q207278",
+"name": "ZLIN AERO",
+"emp": "138.0",
+"site": "http://zlinaircraft.eu/",
+"cls": "aerospace"
+},
+{
+"qid": "Q20798148",
+"name": "CERVA",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2086171",
+"name": "Satco Air",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q20870461",
+"name": "Sky Science",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q20870496",
+"name": "Wombat Gyrocopters",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2089637",
+"name": "Phönix",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2092079",
+"name": "Continental Motors",
+"emp": "",
+"site": "https://continental.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q20982696",
+"name": "Krasniye Kryl'ya",
+"emp": "",
+"site": "http://www.redwings.ru",
+"cls": "aerospace"
+},
+{
+"qid": "Q21014437",
+"name": "Flugzeug-Union Süd",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q21020549",
+"name": "Layzell Gyroplanes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2102626",
+"name": "Lambert Aircraft Engineering",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q21159907",
+"name": "Hamilton",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q212268",
+"name": "Antonov",
+"emp": "",
+"site": "https://www.antonov.com/en",
+"cls": "aerospace"
+},
+{
+"qid": "Q212268",
+"name": "Antonov",
+"emp": "",
+"site": "http://www.antonov.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2127190",
+"name": "Martinsyde",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2147446",
+"name": "Rhein-Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2164315",
+"name": "Société Pour L'Aviation et ses Dérivés",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2164385",
+"name": "Tecnam",
+"emp": "",
+"site": "https://www.tecnam.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q2169174",
+"name": "Vreeburg",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q21716373",
+"name": "Thruster Air Services",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2189543",
+"name": "Euro-Enaer",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q219501",
+"name": "Saab Group",
+"emp": "22000.0",
+"site": "https://www.saab.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q22084825",
+"name": "Dhruva Space",
+"emp": "",
+"site": "http://www.dhruvaspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q22101824",
+"name": "Asso Aerei",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q22101871",
+"name": "Bailey Aviation",
+"emp": "",
+"site": "http://www.baileyaviation.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q22101962",
+"name": "Paramania",
+"emp": "",
+"site": "http://www.flyparamania.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q22101974",
+"name": "Rad Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q22102003",
+"name": "Sperwill Ltd",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2214414",
+"name": "Spyker",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2219348",
+"name": "Myasishchev Design Bureau",
+"emp": "",
+"site": "http://www.emz-m.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2264354",
+"name": "Caproni",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2272368",
+"name": "Renard Aircraft and Engine Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2290583",
+"name": "Siemens & Halske",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q229512",
+"name": "3Xtrim",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2297050",
+"name": "SNCAN",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016369",
+"name": "EasyUp",
+"emp": "",
+"site": "http://easyup.cc",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016373",
+"name": "Gemini Powered Parachutes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016376",
+"name": "Harmening's High Flyers",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016380",
+"name": "Longren Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016382",
+"name": "Offpiste Aviation Limited",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016390",
+"name": "Skymaster Powered Parachutes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23016397",
+"name": "Viking Aircraft Inc.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2303010",
+"name": "Carley's Aeroplanes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23043182",
+"name": "Airtime Products",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q23043208",
+"name": "Wasp Flight Systems",
+"emp": "",
+"site": "http://waspsystems.co.uk/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2306569",
+"name": "Jihlavan",
+"emp": "",
+"site": "http://www.jihlavan.cz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2340213",
+"name": "Hispano Aviación",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2382556",
+"name": "MKB Raduga",
+"emp": "",
+"site": "http://www.ktrv.ru/about/structure/458/",
+"cls": "aerospace"
+},
+{
+"qid": "Q238765",
+"name": "Alliant Techsystems",
+"emp": "",
+"site": "http://www.atk.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2390523",
+"name": "Ideal",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2397925",
+"name": "Taylorcraft Aircraft",
+"emp": "",
+"site": "http://www.taylorcraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q24039775",
+"name": "Boom Technology",
+"emp": "",
+"site": "https://boomsupersonic.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q241828",
+"name": "Kamov",
+"emp": "",
+"site": "https://www.rhc.aero/structure/nhc",
+"cls": "aerospace"
+},
+{
+"qid": "Q2460674",
+"name": "Clerget-Blin",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q249190",
+"name": "Avro",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q24993644",
+"name": "Airwave Gliders",
+"emp": "",
+"site": "http://www.airwave-gliders.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2560018",
+"name": "LACAB",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2582531",
+"name": "PZL-Świdnik",
+"emp": "",
+"site": "https://www.pzlswidnik.pl/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2588244",
+"name": "Stampe & Renard",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2593772",
+"name": "Vympel",
+"emp": "2857.0",
+"site": "http://vympelmkb.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q262737",
+"name": "ABC Motors",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q264346",
+"name": "Aero Boero",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2651119",
+"name": "Alpi Aviation",
+"emp": "",
+"site": "http://www.alpiaviation.com/it/home.htm",
+"cls": "aerospace"
+},
+{
+"qid": "Q2657594",
+"name": "Kawanishi Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2667719",
+"name": "Aviation Industry Corporation of China, Ltd.",
+"emp": "535942.0",
+"site": "https://en.avic.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2667719",
+"name": "Aviation Industry Corporation of China, Ltd.",
+"emp": "535942.0",
+"site": "http://www.avic.com.cn",
+"cls": "aerospace"
+},
+{
+"qid": "Q27143",
+"name": "Avia",
+"emp": "",
+"site": "http://www.avia.cz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q27346626",
+"name": "S7 Space",
+"emp": "",
+"site": "https://s7space.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q27346626",
+"name": "S7 Space",
+"emp": "",
+"site": "https://s7space.ru/en/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2755948",
+"name": "Aeritalia",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2761690",
+"name": "Koolhoven",
+"emp": "1200.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q276804",
+"name": "Robin Aircraft",
+"emp": "",
+"site": "http://www.robin-aircraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q279895",
+"name": "RWD",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q28065783",
+"name": "Jonker Sailplanes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2811998",
+"name": "CNNA",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2818898",
+"name": "ANF Les Mureaux",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2823371",
+"name": "Sierradyne",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2823373",
+"name": "Acme",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2823474",
+"name": "Acro Sport",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2825373",
+"name": "Advanced Soaring Concepts",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2825568",
+"name": "Aerauto",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2825570",
+"name": "Aereon",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2825613",
+"name": "Aero Spacelines",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2825633",
+"name": "Aeromarine",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q283666",
+"name": "de Havilland Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2842844",
+"name": "American Affordable Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2845666",
+"name": "Anatra",
+"emp": "3430.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q285246",
+"name": "de Havilland Canada",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2864224",
+"name": "Arrow Aircraft Ltd.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q286984",
+"name": "Spaceflight Systems",
+"emp": "",
+"site": "http://www.andrews-space.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q2874272",
+"name": "Aviamilano",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q287734",
+"name": "Tbilisi Aircraft Manufacturing",
+"emp": "",
+"site": "http://www.tam.ge/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2878220",
+"name": "Bach Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2881351",
+"name": "Kubíček Factory",
+"emp": "",
+"site": "https://www.kubicekballoons.cz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2884602",
+"name": "Barkley-Grow Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q28971016",
+"name": "Saab (Switzerland)",
+"emp": "",
+"site": "http://saabgroup.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q28971336",
+"name": "BAE Systems (United States)",
+"emp": "",
+"site": "http://www.baesystems.com/en-us/our-company/bae-systems-inc/about-us",
+"cls": "aerospace"
+},
+{
+"qid": "Q28971959",
+"name": "Curtiss-Wright (United Kingdom)",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q28974597",
+"name": "Boeing Spain",
+"emp": "",
+"site": "http://www.boeing.es/",
+"cls": "aerospace"
+},
+{
+"qid": "Q2925706",
+"name": "British Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q2934065",
+"name": "Call Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q293494",
+"name": "Aerospace Industrial Development Corporation",
+"emp": "3196.0",
+"site": "http://www.aidc.com.tw/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3000994",
+"name": "Pattist-Walraven",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q302544",
+"name": "LET Aircraft Industries",
+"emp": "1085.0",
+"site": "http://www.let.cz",
+"cls": "aerospace"
+},
+{
+"qid": "Q30259957",
+"name": "Robot Aviation (Norway)",
+"emp": "",
+"site": "http://www.robotaviation.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q30290841",
+"name": "Microcosm",
+"emp": "",
+"site": "http://www.microcosminc.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3041271",
+"name": "Voisin",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3056837",
+"name": "SSVOBB",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q306772",
+"name": "E. D. Abbott Ltd",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3071233",
+"name": "Fiat Aviazione",
+"emp": "",
+"site": "http://www.aviogroup.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q308889",
+"name": "Cessna",
+"emp": "",
+"site": "https://cessna.txtav.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q31086161",
+"name": "ICEYE",
+"emp": "1500.0",
+"site": "https://www.iceye.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q3112810",
+"name": "Government Aircraft Factories",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3125008",
+"name": "Westland Helicopters",
+"emp": "",
+"site": "http://www.agustawestland.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3127492",
+"name": "Harlow Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q314302",
+"name": "Schütte-Lanz",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q315350",
+"name": "Scheibe Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3153611",
+"name": "Interstate Aircraft and Engineering Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3155720",
+"name": "Issoire Aviation",
+"emp": "",
+"site": "http://www.issoire-aviation.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3177393",
+"name": "Jero",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3179924",
+"name": "Jodel",
+"emp": "",
+"site": "http://www.avionsjodel.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3216908",
+"name": "Lancashire",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q324497",
+"name": "Pfalz-Flugzeugwerke",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q324533",
+"name": "Halberstadt",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3273202",
+"name": "MSW Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q329953",
+"name": "Northrop Grumman Corporation",
+"emp": "65600.0",
+"site": "https://www.northropgrumman.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3307335",
+"name": "Iniziative Industriali Italiane",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q33074820",
+"name": "Aerodynos de Colombia",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q33104082",
+"name": "BRM AERO",
+"emp": "",
+"site": "https://www.bristell.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q33109177",
+"name": "Aeropro",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q333498",
+"name": "Bombardier",
+"emp": "13800.0",
+"site": "https://www.bombardier.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q336716",
+"name": "SyberJet Aircraft",
+"emp": "",
+"site": "http://www.syberjet.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q3414452",
+"name": "Quickie Aircraft",
+"emp": "",
+"site": "http://www.quickheads.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3453186",
+"name": "Rumpler",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3459037",
+"name": "Fratelli Nardi",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3460326",
+"name": "Szybowcowy Zakład Doświadczalny",
+"emp": "",
+"site": "https://szdallstar.com/de/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3487922",
+"name": "Société de construction des avions Hurel-Dubois",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3488043",
+"name": "Wibault",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3488532",
+"name": "SNCAM",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3493556",
+"name": "Spirit AeroSystems",
+"emp": "",
+"site": "https://www.spiritaero.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3516578",
+"name": "Société Générale d'Aéronautique",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3538176",
+"name": "Travel Air",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3548016",
+"name": "Aachen Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3550686",
+"name": "United Aircraft and Transport Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q355427",
+"name": "Darzhavna Aeroplanna Rabotilnitsa",
+"emp": "",
+"site": "http://www.aeroplanesdar.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q3566559",
+"name": "Wassmer",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q358594",
+"name": "Collins Aerospace",
+"emp": "68000.0",
+"site": "https://www.collinsaerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3600915",
+"name": "AER",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q360344",
+"name": "Advanced Aerodynamics and Structures Inc.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3615",
+"name": "Société de Construction Aéronavale",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3627889",
+"name": "Ateliers Aéronautiques de Suresnes",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3655754",
+"name": "Cantieri Aeronautici e Navali Triestini",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q370337",
+"name": "Hiro Naval Arsenal",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q373225",
+"name": "Virgin Galactic",
+"emp": "",
+"site": "https://www.virgingalactic.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3737487",
+"name": "Fabbrica Aeroplani Ing. O. Pomilio",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q37411572",
+"name": "Aerolab SRL",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q374451",
+"name": "Boeing Rotorcraft Systems",
+"emp": "",
+"site": "https://www.boeing.com/defense/rotorcraft",
+"cls": "aerospace"
+},
+{
+"qid": "Q3809325",
+"name": "Kellett Autogiro Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q381109",
+"name": "Aerfer",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q381202",
+"name": "AERO Vodochody Aerospace",
+"emp": "1548.0",
+"site": "http://www.aero.cz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3822121",
+"name": "Ultramagic",
+"emp": "",
+"site": "http://ultramagic.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q382660",
+"name": "Aviolanda",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3840882",
+"name": "Luscombe Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3873394",
+"name": "Naval Aircraft Factory",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q38816650",
+"name": "Northrop Grumman Aeronautics Systems",
+"emp": "20500.0",
+"site": "https://www.northropgrumman.com/who-we-are/business-sectors/aeronautics-systems/",
+"cls": "aerospace"
+},
+{
+"qid": "Q38929465",
+"name": "Chaika",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q38967443",
+"name": "Sportavia-Pützer",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q39151451",
+"name": "LIBIS aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q391720",
+"name": "Apex Aircraft",
+"emp": "",
+"site": "http://www.apex-aircraft.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q392438",
+"name": "Ulan-Ude Aviation Plant",
+"emp": "",
+"site": "http://www.russianhelicopters.aero/ru/uuaz/",
+"cls": "aerospace"
+},
+{
+"qid": "Q3944968",
+"name": "Sailplane Corporation of America",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q3963282",
+"name": "Società Anonima Meccanica Lombarda",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q400153",
+"name": "PZL Mielec",
+"emp": "",
+"site": "http://www.pzlmielec.com.pl/",
+"cls": "aerospace"
+},
+{
+"qid": "Q400153",
+"name": "PZL Mielec",
+"emp": "",
+"site": "http://www.pzlmielec.com.pl/en/",
+"cls": "aerospace"
+},
+{
+"qid": "Q4033165",
+"name": "Abbott-Baynes Sailplanes Ltd",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4036133",
+"name": "Chincul",
+"emp": "500.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q409101",
+"name": "Airspeed Ltd.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q421005",
+"name": "Novosibirsk Aircraft Production Association",
+"emp": "5941.0",
+"site": "http://www.napo.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q42294221",
+"name": "Marske gliders",
+"emp": "",
+"site": "http://www.marskeaircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q42900882",
+"name": "Aviotehas",
+"emp": "",
+"site": "http://www.wikidata.org/.well-known/genid/87461f6ae56f803c0adbee50a98c320d",
+"cls": "aerospace"
+},
+{
+"qid": "Q429877",
+"name": "Canadair",
+"emp": "",
+"site": "http://www.bombardier.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q43300799",
+"name": "Magni Gyro",
+"emp": "",
+"site": "http://www.magnigyro.it/",
+"cls": "aerospace"
+},
+{
+"qid": "Q4353596",
+"name": "Production Corporation Polyot",
+"emp": "4500.0",
+"site": "http://www.polyot.su",
+"cls": "aerospace"
+},
+{
+"qid": "Q4354860",
+"name": "AVIC I",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4408460",
+"name": "Saratov Aviation Plant",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q448075",
+"name": "Slingsby Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q449044",
+"name": "Partenavia",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q450785",
+"name": "Folland Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4508250",
+"name": "Foundation for the Development and Construction of an Experimental Helicopter",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4577956",
+"name": "Aermacchi",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q459083",
+"name": "ATR",
+"emp": "1080.0",
+"site": "https://www.atr-aircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q460487",
+"name": "Dassault Aviation",
+"emp": "11398.0",
+"site": "https://www.dassault-aviation.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q461210",
+"name": "Rockwell Collins",
+"emp": "",
+"site": "https://www.rockwellcollins.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q462234",
+"name": "Rolladen Schneider Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q463261",
+"name": "Grumman",
+"emp": "23000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4650951",
+"name": "AC Mobil 34",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4651079",
+"name": "Aircraft Disposals Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q466871",
+"name": "Siemens-Schuckert",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4672951",
+"name": "Ace",
+"emp": "",
+"site": "http://www.aceaircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q4680832",
+"name": "Adaro",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4680961",
+"name": "Adcox Aviation Trade School",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4686118",
+"name": "Advanced Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4687982",
+"name": "Aerial Distributors",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4687991",
+"name": "Mercury Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4688123",
+"name": "Aero Consult Light Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4688130",
+"name": "Aero Design Associates",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4688152",
+"name": "Aero Resources",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4688351",
+"name": "Aeronautical Development Agency",
+"emp": "",
+"site": "http://www.ada.gov.in/",
+"cls": "aerospace"
+},
+{
+"qid": "Q4688463",
+"name": "Aerosport",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4696323",
+"name": "Ahrens Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q469704",
+"name": "Siebel",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4697833",
+"name": "Air Craft Marine Engineering",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4698512",
+"name": "Aircraft Manufacturing and Design",
+"emp": "",
+"site": "http://www.newplane.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q471915",
+"name": "LWS",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4728561",
+"name": "All American Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4742963",
+"name": "American Airmotive",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4743117",
+"name": "American Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4743882",
+"name": "American General Aviation Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q47490908",
+"name": "Avions Fournier",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4754078",
+"name": "Anderson Greenwood Crosby",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q476992",
+"name": "Aviatik",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q477532",
+"name": "Hunting Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4782675",
+"name": "Aquaflight",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4787492",
+"name": "Arctic Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4816784",
+"name": "Atlas Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4823864",
+"name": "Australian Autogyro",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4828600",
+"name": "Aviasud",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4828627",
+"name": "Aviation Composite Technology",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4828922",
+"name": "Avions Mauboussin",
+"emp": "",
+"site": "https://www.avionsmauboussin.fr/",
+"cls": "aerospace"
+},
+{
+"qid": "Q4829490",
+"name": "Avro International Aerospace",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4833248",
+"name": "Aérospatiale-Matra",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4834519",
+"name": "BAE Systems AB",
+"emp": "",
+"site": "http://www.baesystems.com/en/our-companies/our-businesses/platforms-and-services/careers/careers-in-sweden",
+"cls": "aerospace"
+},
+{
+"qid": "Q4834524",
+"name": "BAE Systems Inc.",
+"emp": "41000.0",
+"site": "http://www.baesystems.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q4837614",
+"name": "Babcock Airplane Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q48771107",
+"name": "ExPace",
+"emp": "",
+"site": "http://expace.com.cn",
+"cls": "aerospace"
+},
+{
+"qid": "Q4879708",
+"name": "Beecraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q48815718",
+"name": "Weatherly Aviation Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q488470",
+"name": "Korea Aerospace Industries",
+"emp": "",
+"site": "https://www.koreaaero.com/EN/",
+"cls": "aerospace"
+},
+{
+"qid": "Q488470",
+"name": "Korea Aerospace Industries",
+"emp": "",
+"site": "https://www.koreaaero.com/KO/",
+"cls": "aerospace"
+},
+{
+"qid": "Q49000882",
+"name": "Walter Uetz Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4916017",
+"name": "Birdman Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q492062",
+"name": "Wright-Martin",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q49252",
+"name": "Indonesian Aerospace",
+"emp": "",
+"site": "http://www.indonesian-aerospace.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q4927571",
+"name": "Blood Brothers Machine Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4972653",
+"name": "Brochet",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q4998584",
+"name": "Burgess Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5014056",
+"name": "CSC Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5026174",
+"name": "Cameron Balloons",
+"emp": "",
+"site": "https://www.cameronballoons.co.uk/",
+"cls": "aerospace"
+},
+{
+"qid": "Q5029804",
+"name": "Canadian Car and Foundry",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5060301",
+"name": "Central Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5109150",
+"name": "Christen Industries",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5122038",
+"name": "Cirrus Aero-Engines",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5162693",
+"name": "Conroy Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5165266",
+"name": "Continental Copters",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q517841",
+"name": "Vereinigte Flugtechnische Werke",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q51885991",
+"name": "AeroVolga",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q51924569",
+"name": "Leichtflugtechnik-Union",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5194285",
+"name": "Cunliffe-Owen Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5194304",
+"name": "Cunningham-Hall Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q519560",
+"name": "North American Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q520263",
+"name": "Farman Aviation Works",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5225568",
+"name": "Dart Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q523093",
+"name": "Advanced Aeromarine",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5244409",
+"name": "de Havilland Aeronautical Technical School",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5265845",
+"name": "Detroit Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q52929900",
+"name": "Socata",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q52930167",
+"name": "EADS Socata",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q530465",
+"name": "Luft-Fahrzeug-Gesellschaft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q530523",
+"name": "Bristol Siddeley",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q53121166",
+"name": "Aero East Europe",
+"emp": "",
+"site": "http://www.aeroeast.net",
+"cls": "aerospace"
+},
+{
+"qid": "Q5346357",
+"name": "Skoda-Kauba",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5365761",
+"name": "Elliotts of Newbury",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q536845",
+"name": "Advanced Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5404875",
+"name": "Etrich",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q541477",
+"name": "Daimler-Benz AG",
+"emp": "90000.0",
+"site": "http://www.daimler.de",
+"cls": "aerospace"
+},
+{
+"qid": "Q541477",
+"name": "Daimler-Benz AG",
+"emp": "149800.0",
+"site": "http://www.daimler.de",
+"cls": "aerospace"
+},
+{
+"qid": "Q541477",
+"name": "Daimler-Benz AG",
+"emp": "300068.0",
+"site": "http://www.daimler.de",
+"cls": "aerospace"
+},
+{
+"qid": "Q541477",
+"name": "Daimler-Benz AG",
+"emp": "368200.0",
+"site": "http://www.daimler.de",
+"cls": "aerospace"
+},
+{
+"qid": "Q541905",
+"name": "NPP Zvezda",
+"emp": "1787.0",
+"site": "http://www.zvezda-npp.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q54263821",
+"name": "Relativity Space",
+"emp": "60.0",
+"site": "https://www.relativityspace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q5428135",
+"name": "Fabrica de Aviones Anahuac",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5430051",
+"name": "Fairchild-Hiller Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5430059",
+"name": "Fairchild",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5430074",
+"name": "Fairchild Industries",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5430086",
+"name": "Fairchild Stratos",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5433735",
+"name": "Fane Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q543635",
+"name": "Air Department",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5458380",
+"name": "Fleet Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q547465",
+"name": "Luftschiffbau Zeppelin",
+"emp": "",
+"site": "http://www.zeppelinflug.de",
+"cls": "aerospace"
+},
+{
+"qid": "Q547503",
+"name": "SIAI-Marchetti",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q548341",
+"name": "Piasecki Helicopter Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q549189",
+"name": "Sikorsky Aircraft Corporation",
+"emp": "15975.0",
+"site": "http://www.sikorsky.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q5513251",
+"name": "GE Aerospace",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5523405",
+"name": "Garland Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5531670",
+"name": "General Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q55525588",
+"name": "Airbus Canada",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5566698",
+"name": "Glasair Aviation",
+"emp": "",
+"site": "http://www.glasairaviation.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q561036",
+"name": "Grob Aircraft",
+"emp": "",
+"site": "http://www.grob-aircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q56293495",
+"name": "Alpavia",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5663361",
+"name": "Harper Aircraft Manufacturing Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5754264",
+"name": "Higgins Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q5754294",
+"name": "Higgins Industries",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q577703",
+"name": "Atlas",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q586346",
+"name": "Westland Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q589590",
+"name": "AviaBellanca Aircraft",
+"emp": "",
+"site": "http://www.aviabellancainc.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q597271",
+"name": "Stampe et Vertongen",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q60169620",
+"name": "Alfons Pützer KG",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6048144",
+"name": "International Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6066718",
+"name": "Iran Aircraft Manufacturing Industrial Company",
+"emp": "",
+"site": "http://www.hesa.ir/",
+"cls": "aerospace"
+},
+{
+"qid": "Q60744961",
+"name": "Samsung Aerospace",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q60754620",
+"name": "Vertical Aerospace",
+"emp": "",
+"site": "https://www.vertical-aerospace.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q6110203",
+"name": "Jabiru",
+"emp": "",
+"site": "http://www.jabiru.net.au/",
+"cls": "aerospace"
+},
+{
+"qid": "Q6119725",
+"name": "Jacobs",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6126743",
+"name": "Sfreddo & Paolini",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q613254",
+"name": "Pilatus Aircraft",
+"emp": "",
+"site": "http://www.pilatus-aircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q61678605",
+"name": "Thomas Brothers Aeroplane Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q624899",
+"name": "Arado Flugzeugwerke",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q629536",
+"name": "Rohrbach Metall-Flugzeugbau",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q633316",
+"name": "Blackburn Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q634227",
+"name": "Beechcraft",
+"emp": "",
+"site": "http://beechcraft.txtav.com/en",
+"cls": "aerospace"
+},
+{
+"qid": "Q6395634",
+"name": "Keuthan Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q639966",
+"name": "Vultee Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6414061",
+"name": "Kinner Airplane & Motor Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q644239",
+"name": "Zenair",
+"emp": "",
+"site": "http://www.zenair.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q644459",
+"name": "Vought",
+"emp": "6642.0",
+"site": "http://www.triumphgroup.com/companies/triumph-aerostructures-vought-aircraft-division",
+"cls": "aerospace"
+},
+{
+"qid": "Q6478960",
+"name": "Lakes Flying Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q648280",
+"name": "Mitsubishi Heavy Industries",
+"emp": "68213.0",
+"site": "https://www.mhi.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q648292",
+"name": "Armstrong Whitworth Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6482961",
+"name": "Lancair",
+"emp": "",
+"site": "http://www.lancair.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q6489604",
+"name": "Larkin Aircraft Supply Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q650639",
+"name": "Aérospatiale",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q65078642",
+"name": "G Elias & Brother",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q65146667",
+"name": "SPUTNIX",
+"emp": "",
+"site": "http://sputnix.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q65153778",
+"name": "OKB Simonov",
+"emp": "",
+"site": "http://okbsimonova.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q65172176",
+"name": "Ural Works of Civil Aviation",
+"emp": "",
+"site": "http://www.uwca.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q654907",
+"name": "Bristol Aeroplane Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q655224",
+"name": "British Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6552925",
+"name": "Lindstrand Balloons",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q659262",
+"name": "CANSA",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q66",
+"name": "Boeing",
+"emp": "171000.0",
+"site": "https://boeing.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q661387",
+"name": "Nederlandse Helikopter Industrie",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6712416",
+"name": "M. B. Arpin & Co.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q679905",
+"name": "Abaris Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6800755",
+"name": "McCulloch Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6807410",
+"name": "Medway Microlights",
+"emp": "",
+"site": "http://ravenmad.co.uk",
+"cls": "aerospace"
+},
+{
+"qid": "Q6883009",
+"name": "Mitsubishi Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q689159",
+"name": "Armstrong Whitworth",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q689325",
+"name": "Armstrong Siddeley",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6901476",
+"name": "Monocoupe Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q696016",
+"name": "Gotha",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q6970251",
+"name": "National Aircraft Factory No. 2",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q699551",
+"name": "Daimler Motors Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q700147",
+"name": "Albatros",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7049888",
+"name": "Noorduyn",
+"emp": "",
+"site": "http://www.norduyn.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q7126364",
+"name": "Paladin Industries",
+"emp": "",
+"site": "http://chuteme.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7139243",
+"name": "Parnall",
+"emp": "",
+"site": "https://parnallaircraftcompany.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7200443",
+"name": "Plage i Laśkiewicz",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7217236",
+"name": "Hansa-Brandenburg",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q722976",
+"name": "Antonov Serial Production Plant",
+"emp": "",
+"site": "http://www.antonov.com/services/antonov-serial-plant?lang=ru",
+"cls": "aerospace"
+},
+{
+"qid": "Q7231009",
+"name": "Port Victoria Marine Experimental Aircraft Depot",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7233",
+"name": "Lockheed Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7293437",
+"name": "Rans Designs",
+"emp": "",
+"site": "http://www.rans.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7309998",
+"name": "Reid and Sigrist",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q734775",
+"name": "Smolensk Aviation Plant",
+"emp": "",
+"site": "http://www.smaz.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7388885",
+"name": "SA Centrair",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q739416",
+"name": "BAE Systems",
+"emp": "82500.0",
+"site": "https://www.baesystems.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q739416",
+"name": "BAE Systems",
+"emp": "85800.0",
+"site": "https://www.baesystems.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q739416",
+"name": "BAE Systems",
+"emp": "100000.0",
+"site": "https://www.baesystems.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q742688",
+"name": "Aerotechnik",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7439790",
+"name": "Sea-Bow International",
+"emp": "",
+"site": "http://sea-bow.ca/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7454010",
+"name": "United Helicopters",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q750141",
+"name": "McDonnell Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q750644",
+"name": "Scottish Aviation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7507430",
+"name": "Sichuan Lantian Helicopter Company Limited",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7548166",
+"name": "Snow Aeronautical",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7598167",
+"name": "Standard Aircraft Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7618302",
+"name": "Stoddard-Hamilton Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q763052",
+"name": "Vickers-Armstrongs",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7698045",
+"name": "Temco Aircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7707492",
+"name": "Texas Aero Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q7709019",
+"name": "Thaden Metal Aircraft Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q772768",
+"name": "Antonov ASTC",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q790802",
+"name": "Aviat Aircraft Inc.",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q791481",
+"name": "Avro Canada",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q791733",
+"name": "Aviadvigatel",
+"emp": "2663.0",
+"site": "http://www.avid.ru/",
+"cls": "aerospace"
+},
+{
+"qid": "Q7939967",
+"name": "Volaircraft",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q795324",
+"name": "Boeing Defense, Space & Security",
+"emp": "68000.0",
+"site": "http://www.boeing.com/defense/",
+"cls": "aerospace"
+},
+{
+"qid": "Q795324",
+"name": "Boeing Defense, Space & Security",
+"emp": "68000.0",
+"site": "http://www.boeing.com/space/",
+"cls": "aerospace"
+},
+{
+"qid": "Q80092716",
+"name": "Optica Industries",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q80093928",
+"name": "Brooklands Aerospace",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q80095680",
+"name": "AeroElvira Limited",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q8022353",
+"name": "Willow Run",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q8024805",
+"name": "Windward Performance",
+"emp": "",
+"site": "http://windward-performance.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q8028556",
+"name": "Wittemann-Lewis",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q80331632",
+"name": "ClearSpace",
+"emp": "30.0",
+"site": "https://clearspace.today/",
+"cls": "aerospace"
+},
+{
+"qid": "Q80331632",
+"name": "ClearSpace",
+"emp": "30.0",
+"site": "https://www.clearspace.today",
+"cls": "aerospace"
+},
+{
+"qid": "Q805116",
+"name": "Ball Aerospace & Technologies",
+"emp": "3000.0",
+"site": "https://www.ball.com/aerospace",
+"cls": "aerospace"
+},
+{
+"qid": "Q8072872",
+"name": "Zivko Aeronautics",
+"emp": "",
+"site": "http://www.zivko.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q815695",
+"name": "Bell Aircraft Corporation",
+"emp": "50000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q815723",
+"name": "Bell Textron",
+"emp": "",
+"site": "https://www.bellflight.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q817135",
+"name": "Beneš-Mráz",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q825885",
+"name": "PAL-V",
+"emp": "",
+"site": "https://www.pal-v.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q830129",
+"name": "DFW",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q836325",
+"name": "Messerschmitt-Bölkow-Blohm",
+"emp": "19255.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q836325",
+"name": "Messerschmitt-Bölkow-Blohm",
+"emp": "38500.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q836325",
+"name": "Messerschmitt-Bölkow-Blohm",
+"emp": "40000.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q836947",
+"name": "Convair",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q85746469",
+"name": "Bellatrix Aerospace",
+"emp": "",
+"site": "https://www.bellatrix.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q85802558",
+"name": "Spectrum Astro",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q86894155",
+"name": "Northrop Grumman Space Systems",
+"emp": "23000.0",
+"site": "https://www.northropgrumman.com/who-we-are/business-sectors/space-systems",
+"cls": "aerospace"
+},
+{
+"qid": "Q871620",
+"name": "Gerner",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q87457020",
+"name": "Command-Aire",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q876017",
+"name": "Israel Aerospace Industries Ltd",
+"emp": "16500.0",
+"site": "http://www.iai.co.il",
+"cls": "aerospace"
+},
+{
+"qid": "Q87742746",
+"name": "Rotorvox GGC GmbH",
+"emp": "",
+"site": "https://www.rotorvox.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q878020",
+"name": "Stemme AG",
+"emp": "",
+"site": "https://www.stemme.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q887091",
+"name": "Blériot",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q891779",
+"name": "Bombardier Aerospace",
+"emp": "",
+"site": "http://www.aerospace.bombardier.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q911456",
+"name": "Brewster Aeronautical Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q912979",
+"name": "Northrop",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q918733",
+"name": "British Aerospace",
+"emp": "",
+"site": "http://www.bae.co.uk/",
+"cls": "aerospace"
+},
+{
+"qid": "Q920995",
+"name": "Britten-Norman",
+"emp": "",
+"site": "https://britten-norman.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q928718",
+"name": "Eclipse Aerospace",
+"emp": "",
+"site": "http://www.eclipse.aero/",
+"cls": "aerospace"
+},
+{
+"qid": "Q928718",
+"name": "Eclipse Aerospace",
+"emp": "",
+"site": "http://www.eclipseaerospace.net/",
+"cls": "aerospace"
+},
+{
+"qid": "Q934012",
+"name": "Piper Aircraft",
+"emp": "",
+"site": "http://www.piper.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q9380477",
+"name": "PZL Rzeszów",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q94094",
+"name": "Aichi",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q950095",
+"name": "Republic Aviation Corporation",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q950693",
+"name": "Potez",
+"emp": "",
+"site": "http://www.potez.com",
+"cls": "aerospace"
+},
+{
+"qid": "Q952062",
+"name": "Hawker Siddeley",
+"emp": "4500.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q956756",
+"name": "Alenia Aermacchi",
+"emp": "10483.0",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q960308",
+"name": "Budd Company",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q96238039",
+"name": "HKK",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q965204",
+"name": "Handley Page",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q965259",
+"name": "PZL",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q966562",
+"name": "Cirrus Aircraft Corporation",
+"emp": "2418.0",
+"site": "http://www.cirrusaircraft.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q97947684",
+"name": "Proyecto Petrel S.A.",
+"emp": "",
+"site": "https://en.avionespetrel.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q97947684",
+"name": "Proyecto Petrel S.A.",
+"emp": "",
+"site": "https://www.avionespetrel.com/",
+"cls": "aerospace"
+},
+{
+"qid": "Q98525422",
+"name": "Skyroot Aerospace",
+"emp": "",
+"site": "https://skyroot.in/",
+"cls": "aerospace"
+},
+{
+"qid": "Q98642731",
+"name": "Mustang Aeronautics",
+"emp": "",
+"site": "",
+"cls": "aerospace"
+},
+{
+"qid": "Q994221",
+"name": "Hongdu",
+"emp": "",
+"site": "https://www.hongdu.com.cn/",
+"cls": "aerospace"
+},
+{
+"qid": "Q106197687",
+"name": "Flytunes",
+"emp": "",
+"site": "https://flytunes.fm",
+"cls": "internet"
+},
+{
+"qid": "Q114564444",
+"name": "VCCorp",
+"emp": "",
+"site": "https://vccorp.vn/",
+"cls": "internet"
+},
+{
+"qid": "Q115800486",
+"name": "Lifull Connect",
+"emp": "",
+"site": "https://www.lifullconnect.com/",
+"cls": "internet"
+},
+{
+"qid": "Q116259002",
+"name": "Mitula",
+"emp": "",
+"site": "https://www.mitula.com/",
+"cls": "internet"
+},
+{
+"qid": "Q126735530",
+"name": "Gongbi Quanshu",
+"emp": "",
+"site": "https://gongbiquanshu.cn",
+"cls": "internet"
+},
+{
+"qid": "Q126888337",
+"name": "Klook",
+"emp": "",
+"site": "",
+"cls": "internet"
+},
+{
+"qid": "Q127122854",
+"name": "SnapNames",
+"emp": "",
+"site": "https://www.snapnames.com/",
+"cls": "internet"
+},
+{
+"qid": "Q130057776",
+"name": "Q42",
+"emp": "",
+"site": "https://www.q42.com/",
+"cls": "internet"
+},
+{
+"qid": "Q130057776",
+"name": "Q42",
+"emp": "",
+"site": "https://www.q42.nl/",
+"cls": "internet"
+},
+{
+"qid": "Q136088502",
+"name": "RightCom Benin",
+"emp": "",
+"site": "https://rightcom.com/",
+"cls": "internet"
+},
+{
+"qid": "Q137999624",
+"name": "Zoon",
+"emp": "",
+"site": "https://zoon.ru/",
+"cls": "internet"
+},
+{
+"qid": "Q139297025",
+"name": "ESPOT",
+"emp": "",
+"site": "https://espot.mx",
+"cls": "internet"
+},
+{
+"qid": "Q140685437",
+"name": "Backorder Ltd",
+"emp": "",
+"site": "https://backorder.com/en",
+"cls": "internet"
+},
+{
+"qid": "Q140717293",
+"name": "Applied Digital Arts",
+"emp": "",
+"site": "http://www.applied-digital-arts.com/",
+"cls": "internet"
+},
+{
+"qid": "Q141887820",
+"name": "doctorSIM",
+"emp": "",
+"site": "https://www.doctorsim.com/",
+"cls": "internet"
+},
+{
+"qid": "Q142330032",
+"name": "Daily Spotted",
+"emp": "",
+"site": "https://dailyspotted.com/",
+"cls": "internet"
+},
+{
+"qid": "Q18688915",
+"name": "Lippupiste",
+"emp": "",
+"site": "https://www.lippu.fi/",
+"cls": "internet"
+},
+{
+"qid": "Q30594076",
+"name": "Scalyr",
+"emp": "",
+"site": "",
+"cls": "internet"
+},
+{
+"qid": "Q6934761",
+"name": "multimap.com",
+"emp": "",
+"site": "http://www.multimap.com/",
+"cls": "internet"
 }
 ]
