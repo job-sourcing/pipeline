@@ -278,7 +278,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
-    ap.add_argument("--budget", type=int, default=2700)
+    ap.add_argument("--budget", type=int, default=2400)
     ap.add_argument("--ats", default="")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
@@ -318,13 +318,26 @@ def main() -> int:
         fn = fetchers.get(ats)
         if not fn:
             continue
+        # [S70-fix] a PER-BOARD wall cap: a hung fetcher (a slow-paging
+        # big board) must not eat the leg — SIGALRM kills the fetch
+        # after 120s and the board is a miss. The first legs hung 95+
+        # min past their budget on single boards (no per-board timeout).
+        import signal
+
+        def _alarm(signum, frame):
+            raise TimeoutError("board fetch exceeded 120s")
+        signal.signal(signal.SIGALRM, _alarm)
+        signal.alarm(120)
         try:
             jobs = fn(slug)
         except Exception as e:                                # noqa: BLE001
             print(f"[miss] {ats}/{slug}: {type(e).__name__} {str(e)[:60]}",
                   flush=True)
             jobs, errors = None, errors + 1
+            signal.alarm(0)
             continue
+        finally:
+            signal.alarm(0)
         fetched += 1
         if not jobs:
             empty += 1

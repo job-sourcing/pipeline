@@ -34,7 +34,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,7 +49,7 @@ jobs:
         run: |
           set -o pipefail
           python3 scripts/s70_job_harvest.py \
-            --shard "$SHARD" --shards "$SHARDS" --budget 3300 2>&1 | tail -25
+            --shard "$SHARD" --shards "$SHARDS" --budget 2100 2>&1 | tail -25
       - name: Commit the shards + state (race-proof)
         if: always()
         run: |
