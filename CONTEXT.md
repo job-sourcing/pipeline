@@ -27,8 +27,12 @@
    board-API probes (js-app + static-html + fetch_error +
    custom_unknown + error-class records). Amazon's full feed cracked
    (S69: 9,900 jobs — a CUSTOM_ADAPTERS shadow had capped it at 600).
-3. **Collect the jobs** (the fetch passes → `jobs/*.jsonl`); keep the
-   engines (5 GHA chains + the Netlify chain) running OPTIMALLY.
+3. **Collect the jobs** — THE S70 COVERAGE AUDIT: discovered 2.53M
+   postings on 99k live boards vs ~2-4% fetched → the JOB-HARVEST lane
+   (S70): self-chaining per-shard GHA legs over the live boards into
+   `ingest/data/jobs/<ats>/*.jsonl.gz` (the public repo's free
+   minutes; the gitignore exception + staged-path assertion are part
+   of the lane's contract). Keep the engines running OPTIMALLY.
 4. **The Netlify fleet (91 tokens / ~87 accounts)** is shared with the
    user's OTHER automation (aigc/fq/cndrama lanes — MZ08/dennysanpablo/
    dollartree/cafesoleil + the helpful-sprinkles loop). NEVER touch

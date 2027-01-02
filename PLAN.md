@@ -3383,3 +3383,54 @@ snapshot).
    custom_unknown (~254 post-tier-resolve) — re-probe after the tier
    chain lands new records.
 5. **The js-app genuinely-custom class** (~30 boards) — still parked.
+
+---
+
+## Session S70 (2027-01-02 midday) — THE COVERAGE AUDIT + THE HARVEST SCALE-OUT
+
+**The user's question answered (the audit):** discovered
+**2,526,916 job postings on 99,150 live boards**; fetched records on
+disk ≈ **2-4%** (the tech-dir 45k + the watched-board stores 161-1,000
+boards). The biggest discovered feeds: smartrecruiters 501k, workday
+486k, icims 464k, workable 236k, greenhouse 233k.
+
+**THE SCALE-OUT (GHA = the free compute; the public org repo):**
+- `s70_job_harvest.py` + `job-harvest.yml` — 17 platform fetchers,
+  gz shards to `ingest/data/jobs/<ats>/<slug>.jsonl.gz`, self-chaining
+  per-shard legs, per-shard concurrency, 80 legs/day cap.
+- The pagination fixes: smr 100/board → paged via totalFound (dominos
+  5,000 in 24s verified); workday 20/board → paged via CXS total.
+- The pilot: 130 boards/57s (2.3/s). **The first real legs: 8,946
+  boards / 81,823 jobs per 55-min leg** — but the commits DIED on the
+  gitignore trap (`ingest/data/*` silently dropped the shards; every
+  leg's work lost). FIXED (`!ingest/data/jobs/` + the staged-path
+  assertion law) — re-dispatched 4 shards at 10:55; the fix landed
+  before their commit steps.
+- Projected: 99k boards / ~2.3M jobs in ~16-20 legs ≈ hours of 4-
+  parallel self-chaining. Monitor: the shard states on origin
+  (`ingest/data/jobs/_state/shard<k>of4.json`) + the gz shards.
+
+**The engine fronts:** the wd worker productive (usc 646!, sky 295,
+usbank/elavon 44); the tier-resolve chain relaunched (tier 6-9);
+cdx self-chaining (#410+); the new cdx fronts discovering tenants
+(cdx_traffit.json landed); codespaces checked (2 stale shutdown — the
+start API 404s; deferred).
+
+**State at close:** DB live 99,150; report 715+ records (tier chain
+grinding); the harvest legs in flight (their first COMMITS land
+~11:55-12:10 — verify the shards + states on origin next session).
+
+**The S70 open queue:**
+1. **VERIFY THE HARVEST COMMITS** (the gitignore fix's first proof —
+   the shards + the shard states on origin; if the commit step still
+   fails, read its log: `git diff --cached --name-only` assertion).
+2. **The workable API research** (236k jobs — the census-name slug
+   trap: the real XHR API shape needs a measured session).
+3. **The zero-count shells** (recruitee 8,105 boards / 0 jobs —
+   the fetcher now exists; the harvest will fill them; verify).
+4. **The codespace durable-worker host** (a fresh codespace with a
+   devcontainer on the pipeline repo — the wd worker surviving
+   sandboxes).
+5. **The harvest's downstream consumers** — the jobs store feeds the
+   role sweeps / the UI (wire `ingest/data/jobs/` into the mirror's
+   back-sync families + the UI's /roles aggregation).

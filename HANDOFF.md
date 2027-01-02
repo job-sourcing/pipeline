@@ -16,34 +16,31 @@
 > | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-wayback-cdx.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2027-01-02 mid-morning, S69 close):** all engines
-> green — cdx #393+ self-chaining, the techdir chain Jan-2 legs
-> grinding on the new site (b3985d74), the wd worker ACTIVE
-> (resurrection class: politico 26, polly 8), the drain complete
-> (live 99,150; pools saturate — new slugs need new platform fronts).
-> **A tier-targeted resolve chain (tiers 6-9) RUNS PAST THIS CLOSE —
-> its report.json/state.json writes are LOCAL-ONLY until the next
-> session commits them (snapshot-commit the report at arrival!).**
-> The tech-directory: ats_live 173, ~45.8k jobs (Amazon's FULL feed
-> cracked: 9,900 — an S58-era CUSTOM_ADAPTERS shadow had capped it at
-> 600 for a week). The cdx platform fronts added (freshteam/jobsoid/
-> softgarden/join/traffit/recruiterflow/jobvite — discovery, inert
-> until probe contracts).
+> **State one-liner (2027-01-02 midday, S70 close):** THE JOB-HARVEST
+> SCALE-OUT IS LIVE — 4 parallel self-chaining GHA shards over the
+> 99k live boards (the public repo's free minutes), harvesting the
+> 2.53M discovered postings into `ingest/data/jobs/<ats>/*.jsonl.gz`
+> (the first real leg measured: 8,946 boards / 81,823 jobs in 55
+> min). **The gitignore trap is FIXED on origin** (`!ingest/data/jobs/`
+> — every earlier leg's work was silently dropped). The wd worker
+> productive (usc 646, sky 295); the tier-resolve chain grinding (6-9);
+> cdx self-chaining + the new platform fronts discovering tenants
+> (traffit landed); DB live 99,150; report 715+ records.
 
-**⚠️ READ FIRST — the S69 audit finds:**
-1. **THE ADAPTER-SHADOW LAW:** CUSTOM_ADAPTERS (per-company) SHADOW the
-   platform adapters — when a fix "doesn't take", run the adapter
-   standalone + check CUSTOM_ADAPTERS first (the Amazon 600-cap
-   survived five fixes this way).
-2. **THE RESOLVE-COVERAGE GAP:** the tier 1-5 error retries eat the
-   resolve budget — expansion waves (tiers 6-13) sat UNRESOLVED. Run
-   tier-targeted passes (`resolve --tier N`) after every wave.
-3. **The tier chain's local-only state:** commit the in-flight
-   report.json at the next session's arrival (it runs past this
-   close).
-4. **The Wayback-front saturation:** pools grow by re-crawls (0 fresh
-   seeds) — new slug sources = new platform fronts (probe contracts
-   next).
+**⚠️ READ FIRST — the S70 audit finds:**
+1. **THE COVERAGE-ACCOUNTING LAW:** discovered (2.53M probe counts) ≠
+   collected (~2-4% had records). The harvest lane closes the gap —
+   VERIFY its commits land (the shard states + gz shards on origin).
+2. **THE GITIGNORE-STORE TRAP:** `ingest/data/*` silently dropped
+   every harvest leg's shards (8,946 boards/81k jobs per leg LOST)
+   until the `!ingest/data/jobs/` exception. New data families need
+   their exception in the SAME commit as the writer + a staged-path
+   assertion in commit steps.
+3. **THE PAGINATION-CAP LAW:** the smr/workday fetchers' 100/20 caps
+   silently truncated the biggest boards (Dominos 25k → 100) — paged
+   to the API totals now.
+4. **The tier chain's local-only state:** commit in-flight report
+   changes at arrival (the chain dies with the sandbox).
 
 **Pending live items (check FIRST):**
 (a) **The engines** — drain (self-chains while pending>0; re-light
@@ -112,38 +109,36 @@ C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S66 snapshot: …")
 git update-ref refs/heads/gl-s66 $C && git push gitlab gl-s66:main
 ```
 
-## 3. The S69 invariants (the newest — respect these)
+## 3. The S70 invariants (the newest — respect these)
 
-1. **The adapter-shadow law (§A33.1):** CUSTOM_ADAPTERS shadow the
-   platform adapters — check for shadows when fixes "don't take".
-2. **The resolve-coverage law (§A33.2):** tier-targeted passes after
-   every expansion wave (the waves sat unresolved otherwise).
-3. **The Amazon feed contract (§A33.3):** `offset` + `sort=recent`;
-   pace ~2.5s/page; the full feed ~9,900.
-4. **The Wayback-front saturation (§A33.4):** pool growth ≠ progress;
-   the seeder's "fresh=" is the signal.
-5. **The earlier laws stand** (§A16–§A32: single-writer DB,
-   code-residence, actual-leg-time billing, dispatch-key,
-   strict-sitemap-filter, union-merge, frozen-env cap,
-   sitemap-is-the-feed, silent-revert family, seeder read-path,
-   fetch-condition, mirror-cron starvation, fold-all-classes,
-   content=true enrichment, chain-launcher...).
+1. **The coverage-accounting law (§A34.1):** measure discovered-vs-
+   fetched per family; a probe count is metadata, not data.
+2. **The gitignore-store trap (§A34.2):** new data families ship
+   their .gitignore exception with the writer; commit steps ASSERT
+   staged paths.
+3. **The pagination-cap law (§A34.3):** page to the API's own total;
+   audit page-cap × the biggest board.
+4. **The YAML-block-scalar trap (§A34.4):** multi-line logic goes in
+   script files, not `run: |` blocks.
+5. **The GHA scale-out pattern (§A34.5):** self-chaining per-shard
+   workflows on the public repo = the free compute.
+6. **The earlier laws stand** (§A16–§A33).
 
 ## 4. Next session's first moves
 
-1. **COMMIT THE IN-FLIGHT TIER-CHAIN STATE FIRST** (report.json/
-   state.json — the chain runs past the S69 close; its writes are
-   local-only. Snapshot-commit them at arrival before anything else).
-2. The pending live items (a)-(e) — engines, the wd worker, the chain,
-   the harvest+seed.
-3. **Tiers 10-13 resolve passes** (the same tier-targeted pattern).
-4. **The probe contracts for the new cdx fronts** (freshteam/jobsoid/
-   softgarden/join/traffit/recruiterflow/jobvite) — measure ONE live
-   tenant's board shape per platform when the pools land them.
-5. **The remaining fold populations** (custom_unknown ~254 post-chain;
-   re-probe after the tier chain lands).
-6. **The js-app genuinely-custom class** (~30 boards) + the Amazon
-   enrichment (team/JD — the search.json records carry them).
+1. **VERIFY THE HARVEST COMMITS FIRST** — the shard states
+   (`ingest/data/jobs/_state/shard<k>of4.json`) + the gz shards on
+   origin; if the commit step failed, read its log (the staged-path
+   assertion) and fix. Then let the self-chain run to done.
+2. Commit the in-flight tier-chain report state at arrival.
+3. The pending live items (a)-(e) — engines, the wd worker, the
+   chain, the harvest+seed.
+4. **The workable API research** (236k jobs — the census-name slug
+   trap; measure the real XHR shape).
+5. **Wire the jobs store downstream** — the mirror back-sync family
+   for `ingest/data/jobs/` + the role-sweep/UI consumers.
+6. **The codespace durable-worker host** (a fresh codespace with a
+   devcontainer on the pipeline repo).
 
 **Env/hygiene notes:** `index.commoncrawl.org` and `web.archive.org`
 are TCP-refused from the sandbox (CDX runs on GHA); query.wikidata.org

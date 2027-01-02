@@ -20324,27 +20324,3945 @@
    "careers_final": "https://ortemtech.com/careers/",
    "custom_links": [],
    "status": "custom_unknown"
+  },
+  "Software Orca": {
+   "name": "Software Orca",
+   "homepage": "https://www.softwareorca.com/",
+   "tier": 6,
+   "final_home": "https://www.softwareorca.com/",
+   "careers_candidates": [
+    "https://www.softwareorca.com/workflow-automation"
+   ],
+   "careers_url": "https://www.softwareorca.com/workflow-automation",
+   "careers_http": 200,
+   "careers_final": "https://www.softwareorca.com/workflow-automation",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Alphyn.ai": {
+   "name": "Alphyn.ai",
+   "homepage": "https://alphyn.ai",
+   "tier": 6,
+   "final_home": "https://www.alphyn.ai/",
+   "careers_candidates": [
+    "https://www.alphyn.ai/assessment"
+   ],
+   "careers_url": "https://www.alphyn.ai/assessment",
+   "careers_http": 200,
+   "careers_final": "https://www.alphyn.ai/assessment",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "LigaData": {
+   "name": "LigaData",
+   "homepage": "https://ligadata.com",
+   "tier": 6,
+   "final_home": "https://www.ligadata.com/",
+   "careers_candidates": [
+    "https://www.ligadata.com/careers"
+   ],
+   "careers_url": "https://www.ligadata.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.ligadata.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "bamboohr",
+     "slug": "ligadata"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "bamboohr",
+     "slug": "ligadata",
+     "status": "live",
+     "jobs": 12
+    }
+   ],
+   "ats": "bamboohr",
+   "slug": "ligadata",
+   "jobs": 12,
+   "status": "ats_live"
+  },
+  "Nival": {
+   "name": "Nival",
+   "homepage": "http://nival.com/",
+   "tier": 6,
+   "final_home": "https://nival.com/games/blitzkrieg",
+   "careers_candidates": [
+    "https://nival.com/career/vacancies"
+   ],
+   "careers_url": "https://nival.com/career/vacancies",
+   "careers_http": 200,
+   "careers_final": "https://nival.com/career/vacancies",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Harmonix Music Systems": {
+   "name": "Harmonix Music Systems",
+   "homepage": "https://www.harmonixmusic.com/",
+   "tier": 6,
+   "final_home": "https://www.harmonixmusic.com/",
+   "careers_candidates": [
+    "https://www.harmonixmusic.com/about/jobs",
+    "http://www.harmonixmusic.com/about/jobs/"
+   ],
+   "careers_url": "https://www.harmonixmusic.com/about/jobs",
+   "careers_http": 200,
+   "careers_final": "https://www.harmonixmusic.com/about/jobs",
+   "custom_links": [
+    {
+     "title": "2008",
+     "url": "http://www.boston.com/jobs/topworkplaces/2008/topworkplaces_chart/"
+    },
+    {
+     "title": "2009",
+     "url": "http://www.boston.com/jobs/topworkplaces/2009/globe100_top_places_to_work/"
+    },
+    {
+     "title": "2011",
+     "url": "http://www.boston.com/jobs/topworkplaces/2011/top_places_to_work_small/"
+    },
+    {
+     "title": "2012",
+     "url": "http://www.boston.com/jobs/topworkplaces/2012/top_places_to_work_midsize"
+    }
+   ],
+   "status": "custom"
+  },
+  "Carbyne": {
+   "name": "Carbyne",
+   "homepage": "https://carbyne911.com",
+   "tier": 6,
+   "final_home": "https://carbyne911.com",
+   "careers_candidates": [
+    "https://careers.carbyne911.com/",
+    "https://jobs.carbyne911.com/",
+    "https://www.carbyne911.com/careers",
+    "https://carbyne911.com/careers",
+    "https://www.carbyne911.com/en/careers"
+   ],
+   "careers_url": "https://www.carbyne911.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.carbyne911.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "perfectial": {
+   "name": "perfectial",
+   "homepage": "https://perfectial.com",
+   "tier": 6,
+   "final_home": "https://perfectial.com",
+   "careers_candidates": [
+    "https://careers.perfectial.com/",
+    "https://jobs.perfectial.com/",
+    "https://www.perfectial.com/careers",
+    "https://perfectial.com/careers",
+    "https://www.perfectial.com/en/careers"
+   ],
+   "careers_url": "https://perfectial.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://perfectial.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Obsidian Entertainment": {
+   "name": "Obsidian Entertainment",
+   "homepage": "https://www.obsidian.net/",
+   "tier": 6,
+   "final_home": "https://www.obsidian.net/",
+   "careers_candidates": [
+    "https://www.obsidian.net/careers"
+   ],
+   "careers_url": "https://www.obsidian.net/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.obsidian.net/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Intelligent Systems": {
+   "name": "Intelligent Systems",
+   "homepage": "https://www.intsys.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.intsys.co.jp/",
+   "careers_candidates": [
+    "https://www.intsys.co.jp/recruit/workstyle/",
+    "https://www.intsys.co.jp/works/"
+   ],
+   "careers_url": "https://www.intsys.co.jp/recruit/workstyle/",
+   "careers_http": 200,
+   "careers_final": "https://www.intsys.co.jp/recruit/workstyle/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Silicon Knights": {
+   "name": "Silicon Knights",
+   "homepage": "http://www.siliconknights.com",
+   "tier": 6,
+   "homepage_http": 500,
+   "careers_candidates": [
+    "https://careers.siliconknights.com/",
+    "https://jobs.siliconknights.com/",
+    "https://www.siliconknights.com/careers",
+    "https://siliconknights.com/careers",
+    "https://www.siliconknights.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 500
+  },
+  "Nintendo Cube": {
+   "name": "Nintendo Cube",
+   "homepage": "https://www.nintendo-cube.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.nintendo-cube.co.jp/",
+   "careers_candidates": [
+    "https://www.nintendo-cube.co.jp/recruit/information/career/",
+    "https://www.nintendo-cube.co.jp/works/"
+   ],
+   "careers_url": "https://www.nintendo-cube.co.jp/recruit/information/career/",
+   "careers_http": 200,
+   "careers_final": "https://www.nintendo-cube.co.jp/recruit/information/career/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Quantic Dream": {
+   "name": "Quantic Dream",
+   "homepage": "https://www.quanticdream.com/",
+   "tier": 6,
+   "final_home": "https://www.quanticdream.com/en",
+   "careers_candidates": [
+    "https://www.quanticdream.com/en/careers"
+   ],
+   "careers_url": "https://www.quanticdream.com/en/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.quanticdream.com/en/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Playground Games": {
+   "name": "Playground Games",
+   "homepage": "http://www.playground-games.com/",
+   "tier": 6,
+   "final_home": "https://www.playground-games.com/",
+   "careers_candidates": [
+    "https://www.playground-games.com/careers"
+   ],
+   "careers_url": "https://www.playground-games.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.playground-games.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Mapbox": {
+   "name": "Mapbox",
+   "homepage": "https://www.mapbox.com/",
+   "tier": 6,
+   "final_home": "https://www.mapbox.com/",
+   "careers_candidates": [
+    "https://www.mapbox.com/careers",
+    "https://www.mapbox.com/telecom"
+   ],
+   "careers_url": "https://www.mapbox.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.mapbox.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Unikie": {
+   "name": "Unikie",
+   "homepage": "https://www.unikie.com/",
+   "tier": 6,
+   "final_home": "https://www.unikie.com/",
+   "careers_candidates": [
+    "https://www.unikie.com/careers/",
+    "https://www.unikie.com/industry/intelligent-devices/"
+   ],
+   "careers_url": "https://www.unikie.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.unikie.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Devolver Digital": {
+   "name": "Devolver Digital",
+   "homepage": "http://www.devolverdigital.com",
+   "tier": 6,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.devolverdigital.com/",
+    "https://jobs.devolverdigital.com/",
+    "https://www.devolverdigital.com/careers",
+    "https://devolverdigital.com/careers",
+    "https://www.devolverdigital.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "Digital Extremes": {
+   "name": "Digital Extremes",
+   "homepage": "http://www.digitalextremes.com/",
+   "tier": 6,
+   "final_home": "https://www.digitalextremes.com/",
+   "careers_candidates": [
+    "https://www.digitalextremes.com/careers",
+    "https://www.digitalextremes.com/careers/list"
+   ],
+   "careers_url": "https://www.digitalextremes.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.digitalextremes.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Adamo Software": {
+   "name": "Adamo Software",
+   "homepage": "https://adamosoft.com/",
+   "tier": 6,
+   "final_home": "https://adamosoft.com/",
+   "careers_candidates": [
+    "https://adamosoft.com/case-studies/",
+    "https://adamosoft.com/case-studies/ai-integrated-crm-system-for-restaurant-network/"
+   ],
+   "careers_url": "https://adamosoft.com/case-studies/",
+   "careers_http": 200,
+   "careers_final": "https://adamosoft.com/case-studies/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Kokku": {
+   "name": "Kokku",
+   "homepage": "https://kokkugames.com/",
+   "tier": 6,
+   "final_home": "https://kokkugames.com/",
+   "careers_candidates": [
+    "https://kokkugames.com/our-work/"
+   ],
+   "careers_url": "https://kokkugames.com/our-work/",
+   "careers_http": 200,
+   "careers_final": "https://kokkugames.com/our-work/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Capcom Vancouver": {
+   "name": "Capcom Vancouver",
+   "homepage": "http://www.capcomvancouver.com",
+   "tier": 6,
+   "final_home": "http://www.capcomvancouver.com",
+   "careers_candidates": [
+    "https://careers.capcomvancouver.com/",
+    "https://jobs.capcomvancouver.com/",
+    "https://www.capcomvancouver.com/careers",
+    "https://capcomvancouver.com/careers",
+    "https://www.capcomvancouver.com/en/careers"
+   ],
+   "careers_url": "https://www.capcomvancouver.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.capcomvancouver.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "HAL Laboratory": {
+   "name": "HAL Laboratory",
+   "homepage": "https://www.hallab.co.jp/",
+   "tier": 6,
+   "homepage_http": 503,
+   "careers_candidates": [
+    "https://careers.hallab.co.jp/",
+    "https://jobs.hallab.co.jp/",
+    "https://www.hallab.co.jp/careers",
+    "https://hallab.co.jp/careers",
+    "https://www.hallab.co.jp/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 503
+  },
+  "Nordeus": {
+   "name": "Nordeus",
+   "homepage": "http://www.nordeus.com/",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.nordeus.com/",
+    "https://jobs.nordeus.com/",
+    "https://www.nordeus.com/careers",
+    "https://nordeus.com/careers",
+    "https://www.nordeus.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "MediaWorks": {
+   "name": "MediaWorks",
+   "homepage": "http://www.mediaworks.co.jp",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.mediaworks.co.jp/",
+    "https://jobs.mediaworks.co.jp/",
+    "https://www.mediaworks.co.jp/careers",
+    "https://mediaworks.co.jp/careers",
+    "https://www.mediaworks.co.jp/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Workiz": {
+   "name": "Workiz",
+   "homepage": "https://www.workiz.com/",
+   "tier": 6,
+   "final_home": "https://www.workiz.com/",
+   "careers_candidates": [
+    "https://www.workiz.com/careers/",
+    "https://www.workiz.com/integrations/nicejob/"
+   ],
+   "careers_url": "https://www.workiz.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.workiz.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sega Studios San Francisco": {
+   "name": "Sega Studios San Francisco",
+   "homepage": "http://www.secretlevel.com/",
+   "tier": 6,
+   "final_home": "http://www.secretlevel.com/",
+   "careers_candidates": [
+    "https://careers.secretlevel.com/",
+    "https://jobs.secretlevel.com/",
+    "https://www.secretlevel.com/careers",
+    "https://secretlevel.com/careers",
+    "https://www.secretlevel.com/en/careers"
+   ],
+   "careers_url": "https://careers.secretlevel.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Tidio": {
+   "name": "Tidio",
+   "homepage": "https://www.tidio.com/about/",
+   "tier": 6,
+   "final_home": "https://www.tidio.com/about/",
+   "careers_candidates": [
+    "https://careers.tidio.com/"
+   ],
+   "careers_url": "https://careers.tidio.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.tidio.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Anysphere, Inc.": {
+   "name": "Anysphere, Inc.",
+   "homepage": "https://anysphere.inc/",
+   "tier": 6,
+   "final_home": "https://anysphere.inc/",
+   "careers_candidates": [
+    "https://careers.anysphere.inc/",
+    "https://jobs.anysphere.inc/",
+    "https://www.anysphere.inc/careers",
+    "https://anysphere.inc/careers",
+    "https://www.anysphere.inc/en/careers"
+   ],
+   "careers_url": "https://careers.anysphere.inc/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Codibly": {
+   "name": "Codibly",
+   "homepage": "https://codibly.com",
+   "tier": 6,
+   "final_home": "https://codibly.com",
+   "careers_candidates": [
+    "https://codibly.com/our-services/workshops",
+    "https://codibly.com/blog/articles/iso-15118-plug-and-charge-us"
+   ],
+   "careers_url": "https://codibly.com/our-services/workshops",
+   "careers_http": 200,
+   "careers_final": "https://codibly.com/our-services/workshops",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "4A Games": {
+   "name": "4A Games",
+   "homepage": "http://www.4a-games.com.mt/",
+   "tier": 6,
+   "final_home": "https://www.4a-games.com.mt/",
+   "careers_candidates": [
+    "https://www.4a-games.com.mt/careers"
+   ],
+   "careers_url": "https://www.4a-games.com.mt/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.4a-games.com.mt/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "CI Games S.A.": {
+   "name": "CI Games S.A.",
+   "homepage": "https://cigames.com",
+   "tier": 6,
+   "final_home": "https://cigames.com",
+   "careers_candidates": [
+    "https://careers.cigames.com/",
+    "https://jobs.cigames.com/",
+    "https://www.cigames.com/careers",
+    "https://cigames.com/careers",
+    "https://www.cigames.com/en/careers"
+   ],
+   "careers_url": "https://careers.cigames.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Wargaming Seattle": {
+   "name": "Wargaming Seattle",
+   "homepage": "https://wargaming.com/en/about/",
+   "tier": 6,
+   "final_home": "https://wargaming.com/en/about/",
+   "careers_candidates": [
+    "https://wargaming.com/en/careers/",
+    "https://wargaming.com/"
+   ],
+   "careers_url": "https://wargaming.com/en/careers/",
+   "careers_http": 200,
+   "careers_final": "https://wargaming.com/en/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Imagicle": {
+   "name": "Imagicle",
+   "homepage": "https://www.imagicle.com/en/",
+   "tier": 6,
+   "final_home": "https://www.imagicle.com/en/",
+   "careers_candidates": [
+    "https://careers.imagicle.com/",
+    "https://jobs.imagicle.com/",
+    "https://www.imagicle.com/careers",
+    "https://imagicle.com/careers",
+    "https://www.imagicle.com/en/careers"
+   ],
+   "careers_url": "https://www.imagicle.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.imagicle.com/careers",
+   "custom_links": [
+    {
+     "title": "Sales Account Manager \u2013 Centro/Sud Italia Roma , Lazio , Italia Sales Full-time | Fully remote",
+     "url": "https://www.imagicle.com/jobs/fk0zgmy/"
+    }
+   ],
+   "status": "custom"
+  },
+  "Caspio": {
+   "name": "Caspio",
+   "homepage": "https://www.caspio.com/",
+   "tier": 6,
+   "final_home": "https://www.caspio.com/",
+   "careers_candidates": [
+    "https://www.caspio.com/careers/",
+    "https://www.caspio.com/partner-directory/"
+   ],
+   "careers_url": "https://www.caspio.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.caspio.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Iron Galaxy Studios": {
+   "name": "Iron Galaxy Studios",
+   "homepage": "https://irongalaxystudios.com",
+   "tier": 6,
+   "final_home": "https://www.irongalaxystudios.com/",
+   "careers_candidates": [
+    "https://www.irongalaxystudios.com/careers"
+   ],
+   "careers_url": "https://www.irongalaxystudios.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.irongalaxystudios.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Bend Studio": {
+   "name": "Bend Studio",
+   "homepage": "https://www.bendstudio.com/",
+   "tier": 6,
+   "final_home": "https://www.bendstudio.com/",
+   "careers_candidates": [
+    "https://www.bendstudio.com/careers",
+    "https://www.bendstudio.com/careers/"
+   ],
+   "careers_url": "https://www.bendstudio.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.bendstudio.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "sonyinteractiveentertainmentglobal"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "sonyinteractiveentertainmentglobal",
+     "status": "live",
+     "jobs": 169
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "sonyinteractiveentertainmentglobal",
+   "jobs": 169,
+   "status": "ats_live"
+  },
+  "Infinity Ward": {
+   "name": "Infinity Ward",
+   "homepage": "http://infinityward.com",
+   "tier": 6,
+   "final_home": "https://www.infinityward.com/",
+   "careers_candidates": [
+    "https://www.infinityward.com/careers"
+   ],
+   "careers_url": "https://www.infinityward.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.infinityward.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Brights": {
+   "name": "Brights",
+   "homepage": "https://brights.io/",
+   "tier": 6,
+   "final_home": "https://brights.io/",
+   "careers_candidates": [
+    "https://jobs.dou.ua/companies/brights/"
+   ],
+   "careers_url": "https://jobs.dou.ua/companies/brights/",
+   "careers_http": 403,
+   "status": "careers_error"
+  },
+  "Empat": {
+   "name": "Empat",
+   "homepage": "https://empat.tech/",
+   "tier": 6,
+   "final_home": "https://www.empat.tech/",
+   "careers_candidates": [
+    "https://www.empat.tech/careers",
+    "https://www.empat.tech/ai-development/ai-agents"
+   ],
+   "careers_url": "https://www.empat.tech/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.empat.tech/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "altamira.ai": {
+   "name": "altamira.ai",
+   "homepage": "https://www.altamira.ai/",
+   "tier": 6,
+   "final_home": "https://www.altamira.ai/",
+   "careers_candidates": [
+    "https://www.altamira.ai/careers/",
+    "https://www.altamira.ai/cases/fitpool-sports-networking-app/"
+   ],
+   "careers_url": "https://www.altamira.ai/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.altamira.ai/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "embed"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "embed",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Bizarre Creations": {
+   "name": "Bizarre Creations",
+   "homepage": "https://www.bizarrecreations.com/",
+   "tier": 6,
+   "final_home": "https://www.bizarrecreations.com/",
+   "careers_candidates": [
+    "https://careers.bizarrecreations.com/",
+    "https://jobs.bizarrecreations.com/",
+    "https://www.bizarrecreations.com/careers",
+    "https://bizarrecreations.com/careers",
+    "https://www.bizarrecreations.com/en/careers"
+   ],
+   "careers_url": "https://www.bizarrecreations.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.bizarrecreations.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Rocket Science Games": {
+   "name": "Rocket Science Games",
+   "homepage": "http://www.rocketsci.com",
+   "tier": 6,
+   "final_home": "http://www.rocketsci.com",
+   "careers_candidates": [
+    "https://careers.rocketsci.com/",
+    "https://jobs.rocketsci.com/",
+    "https://www.rocketsci.com/careers",
+    "https://rocketsci.com/careers",
+    "https://www.rocketsci.com/en/careers"
+   ],
+   "careers_url": "https://www.rocketsci.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.rocketsci.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sega of America": {
+   "name": "Sega of America",
+   "homepage": "https://www.sega.com/",
+   "tier": 6,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.sega.com/",
+    "https://jobs.sega.com/",
+    "https://www.sega.com/careers",
+    "https://sega.com/careers",
+    "https://www.sega.com/en/careers"
+   ],
+   "careers_url": "https://careers.sega.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.paycomonline.net:443/v4/ats/web.php/portal/E743DEB45C5896F708643C7D7B581397/career-page",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "snapAddy GmbH": {
+   "name": "snapAddy GmbH",
+   "homepage": "https://www.snapaddy.com",
+   "tier": 6,
+   "final_home": "https://snapaddy.com/en/",
+   "careers_candidates": [
+    "https://snapaddy.com/en/company/career/",
+    "https://snapaddy.com/en/products/dataagents/workflow-library/"
+   ],
+   "careers_url": "https://snapaddy.com/en/company/career/",
+   "careers_http": 200,
+   "careers_final": "https://snapaddy.com/en/company/career/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Ganbarion": {
+   "name": "Ganbarion",
+   "homepage": "https://www.ganbarion.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.ganbarion.co.jp/",
+   "careers_candidates": [
+    "https://www.ganbarion.co.jp/works/",
+    "https://www.ganbarion.co.jp/recruit/work/"
+   ],
+   "careers_url": "https://www.ganbarion.co.jp/works/",
+   "careers_http": 200,
+   "careers_final": "https://www.ganbarion.co.jp/works/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Dear U": {
+   "name": "Dear U",
+   "homepage": "https://www.dear-u.co",
+   "tier": 6,
+   "final_home": "https://www.dear-u.co",
+   "careers_candidates": [
+    "https://careers.dear-u.co/",
+    "https://jobs.dear-u.co/",
+    "https://www.dear-u.co/careers",
+    "https://dear-u.co/careers",
+    "https://www.dear-u.co/en/careers"
+   ],
+   "careers_url": "https://careers.dear-u.co/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "AlternativaPlatform": {
+   "name": "AlternativaPlatform",
+   "homepage": "http://alternativaplatform.com",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.alternativaplatform.com/",
+    "https://jobs.alternativaplatform.com/",
+    "https://www.alternativaplatform.com/careers",
+    "https://alternativaplatform.com/careers",
+    "https://www.alternativaplatform.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Mightycause": {
+   "name": "Mightycause",
+   "homepage": "https://www.mightycause.com/",
+   "tier": 6,
+   "final_home": "https://www.mightycause.com/",
+   "careers_candidates": [
+    "https://www.mightycause.com/guide/integrations"
+   ],
+   "careers_url": "https://www.mightycause.com/guide/integrations",
+   "careers_http": 200,
+   "careers_final": "https://www.mightycause.com/guide/integrations",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "nomtek": {
+   "name": "nomtek",
+   "homepage": "https://www.nomtek.com/",
+   "tier": 6,
+   "final_home": "https://www.nomtek.com/",
+   "careers_candidates": [
+    "https://www.nomtek.com/careers",
+    "https://www.nomtek.com/services/tech-feasibility-workshop"
+   ],
+   "careers_url": "https://www.nomtek.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.nomtek.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Digitaleo": {
+   "name": "Digitaleo",
+   "homepage": "https://www.digitaleo.com/",
+   "tier": 6,
+   "final_home": "https://www.digitaleo.com/fr",
+   "careers_candidates": [
+    "https://careers.werecruit.io/fr/digitaleo"
+   ],
+   "careers_url": "https://careers.werecruit.io/fr/digitaleo",
+   "careers_http": 200,
+   "careers_final": "https://careers.werecruit.io/fr/digitaleo",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Samanage": {
+   "name": "Samanage",
+   "homepage": "https://www.samanage.com",
+   "tier": 6,
+   "final_home": "https://www.samanage.com",
+   "careers_candidates": [
+    "https://jobs.solarwinds.com/"
+   ],
+   "careers_url": "https://jobs.solarwinds.com/",
+   "careers_http": 200,
+   "careers_final": "https://jobs.solarwinds.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Spark Unlimited": {
+   "name": "Spark Unlimited",
+   "homepage": "http://www.sparkunlimited.com/",
+   "tier": 6,
+   "final_home": "http://www.sparkunlimited.com/",
+   "careers_candidates": [
+    "https://careers.sparkunlimited.com/",
+    "https://jobs.sparkunlimited.com/",
+    "https://www.sparkunlimited.com/careers",
+    "https://sparkunlimited.com/careers",
+    "https://www.sparkunlimited.com/en/careers"
+   ],
+   "careers_url": "https://sparkunlimited.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://sparkunlimited.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Argonaut Games": {
+   "name": "Argonaut Games",
+   "homepage": "https://www.argonautgames.com/",
+   "tier": 6,
+   "final_home": "https://www.argonautgames.com/",
+   "careers_candidates": [
+    "https://www.argonautgames.com/careers"
+   ],
+   "careers_url": "https://www.argonautgames.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.argonautgames.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Creat Studios": {
+   "name": "Creat Studios",
+   "homepage": "http://creatstudios.ru",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.creatstudios.ru/",
+    "https://jobs.creatstudios.ru/",
+    "https://www.creatstudios.ru/careers",
+    "https://creatstudios.ru/careers",
+    "https://www.creatstudios.ru/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Nevosoft": {
+   "name": "Nevosoft",
+   "homepage": "http://www.company.nevosoft.ru",
+   "tier": 6,
+   "homepage_http": 404,
+   "careers_candidates": [
+    "https://careers.company.nevosoft.ru/",
+    "https://jobs.company.nevosoft.ru/",
+    "https://www.company.nevosoft.ru/careers",
+    "https://company.nevosoft.ru/careers",
+    "https://www.company.nevosoft.ru/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 404
+  },
+  "Funcom": {
+   "name": "Funcom",
+   "homepage": "https://www.funcom.com",
+   "tier": 6,
+   "final_home": "https://www.funcom.com",
+   "careers_candidates": [
+    "https://www.funcom.com/careers-in-funcom/"
+   ],
+   "careers_url": "https://www.funcom.com/careers-in-funcom/",
+   "careers_http": 200,
+   "careers_final": "https://www.funcom.com/careers-in-funcom/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Daedalic Entertainment": {
+   "name": "Daedalic Entertainment",
+   "homepage": "https://daedalic.com",
+   "tier": 6,
+   "final_home": "https://daedalic.com",
+   "careers_candidates": [
+    "https://careers.daedalic.com/",
+    "https://jobs.daedalic.com/",
+    "https://www.daedalic.com/careers",
+    "https://daedalic.com/careers",
+    "https://www.daedalic.com/en/careers"
+   ],
+   "careers_url": "https://careers.daedalic.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "High Voltage Software": {
+   "name": "High Voltage Software",
+   "homepage": "https://www.high-voltage.com/",
+   "tier": 6,
+   "final_home": "https://www.high-voltage.com/",
+   "careers_candidates": [
+    "https://www.high-voltage.com/careers/"
+   ],
+   "careers_url": "https://www.high-voltage.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.high-voltage.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "bamboohr",
+     "slug": "highvoltagesoftware"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "bamboohr",
+     "slug": "highvoltagesoftware",
+     "status": "live",
+     "jobs": 0
+    }
+   ],
+   "ats": "bamboohr",
+   "slug": "highvoltagesoftware",
+   "jobs": 0,
+   "status": "ats_live"
+  },
+  "PKWARE": {
+   "name": "PKWARE",
+   "homepage": "https://www.pkware.com/",
+   "tier": 6,
+   "final_home": "https://www.pkware.com/",
+   "careers_candidates": [
+    "https://www.pkware.com/careers",
+    "https://www.pkware.com/products/pkencrypt"
+   ],
+   "careers_url": "https://www.pkware.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.pkware.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Jedox GmbH": {
+   "name": "Jedox GmbH",
+   "homepage": "https://www.jedox.com/",
+   "tier": 6,
+   "final_home": "https://www.jedox.com/",
+   "careers_candidates": [
+    "https://www.jedox.com/en/about/careers/",
+    "https://www.jedox.com/en/workforce-planning-software/"
+   ],
+   "careers_url": "https://www.jedox.com/en/about/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.jedox.com/en/about/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Criterion Games": {
+   "name": "Criterion Games",
+   "homepage": "http://www.criteriongames.com/",
+   "tier": 6,
+   "final_home": "https://www.criteriongames.com/",
+   "careers_candidates": [
+    "https://www.criteriongames.com/career",
+    "https://www.criteriongames.com/games"
+   ],
+   "careers_url": "https://www.criteriongames.com/career",
+   "careers_http": 200,
+   "careers_final": "https://www.criteriongames.com/career",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "SoftwarePlant": {
+   "name": "SoftwarePlant",
+   "homepage": "https://softwareplant.com/",
+   "tier": 6,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.softwareplant.com/",
+    "https://jobs.softwareplant.com/",
+    "https://www.softwareplant.com/careers",
+    "https://softwareplant.com/careers",
+    "https://www.softwareplant.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "Matrix Software": {
+   "name": "Matrix Software",
+   "homepage": "http://www.matrixsoft.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.matrixsoft.co.jp/",
+   "careers_candidates": [
+    "https://careers.matrixsoft.co.jp/",
+    "https://jobs.matrixsoft.co.jp/",
+    "https://www.matrixsoft.co.jp/careers",
+    "https://matrixsoft.co.jp/careers",
+    "https://www.matrixsoft.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.matrixsoft.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Compulsion Games": {
+   "name": "Compulsion Games",
+   "homepage": "https://compulsiongames.com/",
+   "tier": 6,
+   "final_home": "https://compulsiongames.com/",
+   "careers_candidates": [
+    "https://careers.compulsiongames.com/",
+    "https://jobs.compulsiongames.com/",
+    "https://www.compulsiongames.com/careers",
+    "https://compulsiongames.com/careers",
+    "https://www.compulsiongames.com/en/careers"
+   ],
+   "careers_url": "https://careers.compulsiongames.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "THQ Nordic": {
+   "name": "THQ Nordic",
+   "homepage": "https://www.thqnordic.com",
+   "tier": 6,
+   "final_home": "https://thqnordic.com/",
+   "careers_candidates": [
+    "https://thqnordic.com/company/careers"
+   ],
+   "careers_url": "https://thqnordic.com/company/careers",
+   "careers_http": 200,
+   "careers_final": "https://thqnordic.com/company/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Winning Entertainment Group": {
+   "name": "Winning Entertainment Group",
+   "homepage": "https://www.winning-ent.co.jp/",
+   "tier": 6,
+   "final_home": "https://winning-ent.co.jp/",
+   "careers_candidates": [
+    "https://winning-ent.co.jp/works/",
+    "https://winning-ent.co.jp/works/category/pachinko/"
+   ],
+   "careers_url": "https://winning-ent.co.jp/works/",
+   "careers_http": 200,
+   "careers_final": "https://winning-ent.co.jp/works/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Shanti Infosoft": {
+   "name": "Shanti Infosoft",
+   "homepage": "https://shantiinfosoft.com/",
+   "tier": 6,
+   "final_home": "https://shantiinfosoft.com/",
+   "careers_candidates": [
+    "https://shantiinfosoft.com/careers.php",
+    "https://shantiinfosoft.com/services/ai-integration/"
+   ],
+   "careers_url": "https://shantiinfosoft.com/careers.php",
+   "careers_http": 200,
+   "careers_final": "https://shantiinfosoft.com/careers.php",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Luxoflux": {
+   "name": "Luxoflux",
+   "homepage": "http://www.luxoflux.com",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.luxoflux.com/",
+    "https://jobs.luxoflux.com/",
+    "https://www.luxoflux.com/careers",
+    "https://luxoflux.com/careers",
+    "https://www.luxoflux.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Snowblind Studios": {
+   "name": "Snowblind Studios",
+   "homepage": "http://www.snowblind.com/",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.snowblind.com/",
+    "https://jobs.snowblind.com/",
+    "https://www.snowblind.com/careers",
+    "https://snowblind.com/careers",
+    "https://www.snowblind.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Inti Creates": {
+   "name": "Inti Creates",
+   "homepage": "http://www.inti.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.inti.co.jp/",
+   "careers_candidates": [
+    "https://careers.inti.co.jp/",
+    "https://jobs.inti.co.jp/",
+    "https://www.inti.co.jp/careers",
+    "https://inti.co.jp/careers",
+    "https://www.inti.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.inti.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Team17": {
+   "name": "Team17",
+   "homepage": "http://www.team17.com/",
+   "tier": 6,
+   "final_home": "https://www.team17.com/",
+   "careers_candidates": [
+    "https://yourworld-vrexperience.team17.com/"
+   ],
+   "careers_url": "https://yourworld-vrexperience.team17.com/",
+   "careers_http": 200,
+   "careers_final": "https://yourworld-vrexperience.team17.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "TurboTenant": {
+   "name": "TurboTenant",
+   "homepage": "https://www.turbotenant.com",
+   "tier": 6,
+   "final_home": "https://www.turbotenant.com",
+   "careers_candidates": [
+    "https://www.turbotenant.com/landlord-toolbox/fair-housing/"
+   ],
+   "careers_url": "https://www.turbotenant.com/landlord-toolbox/fair-housing/",
+   "careers_http": 200,
+   "careers_final": "https://www.turbotenant.com/landlord-toolbox/fair-housing/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "turbotenant"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "turbotenant",
+     "status": "live",
+     "jobs": 11
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "turbotenant",
+   "jobs": 11,
+   "status": "ats_live"
+  },
+  "Flying Wild Hog": {
+   "name": "Flying Wild Hog",
+   "homepage": "http://www.flyingwildhog.com/",
+   "tier": 6,
+   "final_home": "http://flyingwildhog.com/",
+   "careers_candidates": [
+    "http://flyingwildhog.com/careers/",
+    "https://flyingwildhog.com/careers/"
+   ],
+   "careers_url": "http://flyingwildhog.com/careers/",
+   "careers_http": 200,
+   "careers_final": "http://flyingwildhog.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Toys for Bob": {
+   "name": "Toys for Bob",
+   "homepage": "https://www.toysforbob.com",
+   "tier": 6,
+   "final_home": "https://www.toysforbob.com",
+   "careers_candidates": [
+    "https://careers.toysforbob.com/",
+    "https://jobs.toysforbob.com/",
+    "https://www.toysforbob.com/careers",
+    "https://toysforbob.com/careers",
+    "https://www.toysforbob.com/en/careers"
+   ],
+   "careers_url": "https://careers.toysforbob.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "CounterPath Corporation": {
+   "name": "CounterPath Corporation",
+   "homepage": "https://www.counterpath.com/",
+   "tier": 6,
+   "final_home": "https://www.counterpath.com/",
+   "careers_candidates": [
+    "https://www.counterpath.com/careers/"
+   ],
+   "careers_url": "https://www.counterpath.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.counterpath.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Callibri": {
+   "name": "Callibri",
+   "homepage": "https://callibri.ru/",
+   "tier": 6,
+   "final_home": "https://callibri.ru/",
+   "careers_candidates": [
+    "https://callibri.ru/jobs"
+   ],
+   "careers_url": "https://callibri.ru/jobs",
+   "careers_http": 200,
+   "careers_final": "https://callibri.ru/jobs",
+   "custom_links": [
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/development"
+    },
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/marketing"
+    },
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/product"
+    },
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/support"
+    },
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/sales"
+    },
+    {
+     "title": "\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435",
+     "url": "https://callibri.ru/jobs/vacancies"
+    }
+   ],
+   "status": "custom"
+  },
+  "Synergy Codes": {
+   "name": "Synergy Codes",
+   "homepage": "https://www.synergycodes.com/",
+   "tier": 6,
+   "final_home": "https://www.synergycodes.com/",
+   "careers_candidates": [
+    "https://www.synergycodes.com/careers",
+    "https://www.synergycodes.com/ai-agent-workflows-custom-diagramming"
+   ],
+   "careers_url": "https://www.synergycodes.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.synergycodes.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Elfo srl con socio unico": {
+   "name": "Elfo srl con socio unico",
+   "homepage": "https://www.elfo.net/",
+   "tier": 6,
+   "final_home": "https://www.elfo.net/",
+   "careers_candidates": [
+    "https://careers.elfo.net/",
+    "https://jobs.elfo.net/",
+    "https://www.elfo.net/careers",
+    "https://elfo.net/careers",
+    "https://www.elfo.net/en/careers"
+   ],
+   "careers_url": "https://careers.elfo.net/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "INC4": {
+   "name": "INC4",
+   "homepage": "https://inc4.net",
+   "tier": 6,
+   "final_home": "https://inc4.net",
+   "careers_candidates": [
+    "https://careers.inc4.net/",
+    "https://jobs.inc4.net/",
+    "https://www.inc4.net/careers",
+    "https://inc4.net/careers",
+    "https://www.inc4.net/en/careers"
+   ],
+   "careers_url": "https://inc4.net/careers",
+   "careers_http": 200,
+   "careers_final": "https://inc4.net/team",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Lumitech": {
+   "name": "Lumitech",
+   "homepage": "https://lumitech.co",
+   "tier": 6,
+   "final_home": "https://lumitech.co",
+   "careers_candidates": [
+    "https://lumitech.co/careers",
+    "https://lumitech.co/ai-product-engineering-approach"
+   ],
+   "careers_url": "https://lumitech.co/careers",
+   "careers_http": 200,
+   "careers_final": "https://lumitech.co/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Altays": {
+   "name": "Altays",
+   "homepage": "https://www.altays.com/",
+   "tier": 6,
+   "final_home": "https://www.altays.com/",
+   "careers_candidates": [
+    "https://www.altays.com/nous-rejoindre/"
+   ],
+   "careers_url": "https://www.altays.com/nous-rejoindre/",
+   "careers_http": 200,
+   "careers_final": "https://www.altays.com/nous-rejoindre/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Techlogix": {
+   "name": "Techlogix",
+   "homepage": "https://www.techlogix.com",
+   "tier": 6,
+   "final_home": "https://www.techlogix.com",
+   "careers_candidates": [
+    "https://www.techlogix.com/careers/",
+    "https://www.techlogix.com/a-robust-framework-for-enterprise-api-migration/"
+   ],
+   "careers_url": "https://www.techlogix.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.techlogix.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cyanide": {
+   "name": "Cyanide",
+   "homepage": "http://www.cyanide-studio.com",
+   "tier": 6,
+   "final_home": "http://www.cyanide-studio.com",
+   "careers_candidates": [
+    "https://careers.cyanide-studio.com/",
+    "https://jobs.cyanide-studio.com/",
+    "https://www.cyanide-studio.com/careers",
+    "https://cyanide-studio.com/careers",
+    "https://www.cyanide-studio.com/en/careers"
+   ],
+   "careers_url": "https://careers.cyanide-studio.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.cyanide-studio.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sports Interactive": {
+   "name": "Sports Interactive",
+   "homepage": "http://www.sigames.com",
+   "tier": 6,
+   "final_home": "https://www.sports-interactive.com/",
+   "careers_candidates": [
+    "https://www.sports-interactive.com/careers"
+   ],
+   "careers_url": "https://www.sports-interactive.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.sports-interactive.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Access Games": {
+   "name": "Access Games",
+   "homepage": "http://www.accessgames.co.jp",
+   "tier": 6,
+   "final_home": "http://www.accessgames.co.jp",
+   "careers_candidates": [
+    "https://careers.accessgames.co.jp/",
+    "https://jobs.accessgames.co.jp/",
+    "https://www.accessgames.co.jp/careers",
+    "https://accessgames.co.jp/careers",
+    "https://www.accessgames.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.accessgames.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Kaos Studios": {
+   "name": "Kaos Studios",
+   "homepage": "http://kaosstudios.com/",
+   "tier": 6,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.kaosstudios.com/",
+    "https://jobs.kaosstudios.com/",
+    "https://www.kaosstudios.com/careers",
+    "https://kaosstudios.com/careers",
+    "https://www.kaosstudios.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "1-Up Studio": {
+   "name": "1-Up Studio",
+   "homepage": "https://1-up-studio.jp",
+   "tier": 6,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.1-up-studio.jp/",
+    "https://jobs.1-up-studio.jp/",
+    "https://www.1-up-studio.jp/careers",
+    "https://1-up-studio.jp/careers",
+    "https://www.1-up-studio.jp/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Double Fine": {
+   "name": "Double Fine",
+   "homepage": "http://www.doublefine.com/",
+   "tier": 6,
+   "final_home": "http://www.doublefine.com/",
+   "careers_candidates": [
+    "http://www.doublefine.com/jobs",
+    "http://www.doublefine.com/jobs/working-here"
+   ],
+   "careers_url": "http://www.doublefine.com/jobs",
+   "careers_http": 200,
+   "careers_final": "http://www.doublefine.com/jobs",
+   "custom_links": [
+    {
+     "title": "Working at Double Fine",
+     "url": "http://www.doublefine.com/jobs/working-here"
+    },
+    {
+     "title": "Diversity",
+     "url": "http://www.doublefine.com/jobs/diversity"
+    },
+    {
+     "title": "working at Double Fine",
+     "url": "https://www.doublefine.com/jobs/working-here"
+    },
+    {
+     "title": "Diversity",
+     "url": "https://www.doublefine.com/jobs/diversity"
+    }
+   ],
+   "status": "custom"
+  },
+  "Restream": {
+   "name": "Restream",
+   "homepage": "https://restream.io/",
+   "tier": 6,
+   "final_home": "https://restream.io/",
+   "careers_candidates": [
+    "https://restream.io/multistreaming"
+   ],
+   "careers_url": "https://restream.io/multistreaming",
+   "careers_http": 200,
+   "careers_final": "https://restream.io/multistreaming",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Tango Gameworks": {
+   "name": "Tango Gameworks",
+   "homepage": "https://tangogameworks.com/",
+   "tier": 6,
+   "final_home": "https://tangogameworks.com/",
+   "careers_candidates": [
+    "https://tangogameworks.com/careers/",
+    "https://tangogameworks.com/works/"
+   ],
+   "careers_url": "https://tangogameworks.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://tangogameworks.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cauldron": {
+   "name": "Cauldron",
+   "homepage": "http://www.cauldron.sk",
+   "tier": 6,
+   "final_home": "https://cauldron.sk/",
+   "careers_candidates": [
+    "https://careers.cauldron.sk/",
+    "https://jobs.cauldron.sk/",
+    "https://www.cauldron.sk/careers",
+    "https://cauldron.sk/careers",
+    "https://www.cauldron.sk/en/careers"
+   ],
+   "careers_url": "https://careers.cauldron.sk/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Clover Studio": {
+   "name": "Clover Studio",
+   "homepage": "http://www.cloverstudio.co.jp",
+   "tier": 6,
+   "final_home": "https://www.cloverstudio.co.jp/",
+   "careers_candidates": [
+    "https://www.cloverstudio.co.jp/work.html"
+   ],
+   "careers_url": "https://www.cloverstudio.co.jp/work.html",
+   "careers_http": 200,
+   "careers_final": "https://www.cloverstudio.co.jp/work.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Media.Vision": {
+   "name": "Media.Vision",
+   "homepage": "http://www.media-vision.co.jp/",
+   "tier": 6,
+   "final_home": "http://www.media-vision.co.jp/",
+   "careers_candidates": [
+    "https://ssl.media-vision.co.jp/recruit/career/",
+    "https://ssl.media-vision.co.jp/recruit/jobtype/"
+   ],
+   "careers_url": "https://ssl.media-vision.co.jp/recruit/career/",
+   "careers_http": 200,
+   "careers_final": "https://ssl.media-vision.co.jp/recruit/career/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Good-Feel": {
+   "name": "Good-Feel",
+   "homepage": "https://www.good-feel.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.good-feel.co.jp/",
+   "careers_candidates": [
+    "https://www.good-feel.co.jp/recruit/career/",
+    "https://www.good-feel.co.jp/recruit/environment/"
+   ],
+   "careers_url": "https://www.good-feel.co.jp/recruit/career/",
+   "careers_http": 200,
+   "careers_final": "https://www.good-feel.co.jp/recruit/career/",
+   "custom_links": [
+    {
+     "title": "\u30c7\u30b6\u30a4\u30ca\u30fc \u4f01\u753b\u3084\u30c6\u30fc\u30de\u306b\u57fa\u3065\u3044\u305f\u4e16\u754c\u89b3\u306e\u4e2d\u3067\u3001\u30b2\u30fc\u30e0\u306e\u30d3\u30b8\u30e5\u30a2\u30eb\u5236\u4f5c\u3092\u62c5\u3044\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/designer/"
+    },
+    {
+     "title": "\u30d7\u30ed\u30b0\u30e9\u30de\u30fc \u30b2\u30fc\u30e0\u30b7\u30b9\u30c6\u30e0\u3084\u6a5f\u80fd\u3092\u5b9f\u88c5\u3057\u3001\u300c\u3042\u305d\u3073\u300d\u3092\u5f62\u306b\u3057\u3066\u30b2\u30fc\u30e0\u3092\u5b8c\u6210\u3078\u5c0e\u304d\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/programmer/"
+    },
+    {
+     "title": "\u30d7\u30ed\u30b0\u30e9\u30de\u30fc \uff08 \u30b5\u30a6\u30f3\u30c9\u30d7\u30ed\u30b0\u30e9\u30de\u30fc\uff09 \u30b5\u30a6\u30f3\u30c9\u6a5f\u80fd\u3084\u30c4\u30fc\u30eb\u958b\u767a\u3092\u901a\u3058\u3066\u3001\u30b2\u30fc\u30e0\u306e\u97f3\u97ff\u8868\u73fe\u3092\u652f\u3048\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/sound_programmer/"
+    },
+    {
+     "title": "\u30b5\u30a6\u30f3\u30c9\u30c7\u30b6\u30a4\u30ca\u30fc \u52b9\u679c\u97f3\u306e\u5236\u4f5c\u3084\u6f14\u51fa\u63d0\u6848\u3092\u884c\u3044\u3001\u30b2\u30fc\u30e0\u306e\u4e16\u754c\u89b3\u306b\u5408\u308f\u305b\u305f\u30b5\u30a6\u30f3\u30c9\u6f14\u51fa\u3092\u3082\u305f\u3089\u3057\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/sound_designer/"
+    },
+    {
+     "title": "\u5236\u4f5c\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8 \u30b2\u30fc\u30e0\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u306e\u9032\u884c\u7ba1\u7406\u3084\u5236\u4f5c\u30b5\u30dd\u30fc\u30c8\u3092\u62c5\u5f53\u3057\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/production_assistant/"
+    },
+    {
+     "title": "Web\u30a8\u30f3\u30b8\u30cb\u30a2 \u793e\u5185Web\u30b7\u30b9\u30c6\u30e0\u306e\u958b\u767a\u30fb\u904b\u7528\u3092\u901a\u3058\u3066\u3001\u696d\u52d9\u3092\u652f\u3048\u308b\u57fa\u76e4\u3065\u304f\u308a\u3092\u62c5\u3044\u307e\u3059\u3002 \u6771\u4eac \u5927\u962a -->",
+     "url": "https://www.good-feel.co.jp/recruit/career/job/webengineer/"
+    }
+   ],
+   "status": "custom"
+  },
+  "Madfinger Games": {
+   "name": "Madfinger Games",
+   "homepage": "http://www.madfingergames.com/",
+   "tier": 6,
+   "final_home": "https://www.madfingergames.com/",
+   "careers_candidates": [
+    "https://www.madfingergames.com/careers"
+   ],
+   "careers_url": "https://www.madfingergames.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.madfingergames.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Tribepad": {
+   "name": "Tribepad",
+   "homepage": "https://tribepad.com/?",
+   "tier": 6,
+   "final_home": "https://tribepad.com/?",
+   "careers_candidates": [
+    "https://tribepad.com/careers-site/",
+    "https://tribepad.com/job-board-integrations/"
+   ],
+   "careers_url": "https://tribepad.com/careers-site/",
+   "careers_http": 200,
+   "careers_final": "https://tribepad.com/careers-site/",
+   "ats_candidates": [
+    {
+     "ats": "tribepad",
+     "slug": "learn"
+    },
+    {
+     "ats": "tribepad",
+     "slug": "www"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "tribepad",
+     "slug": "learn",
+     "status": "dead",
+     "jobs": 0
+    },
+    {
+     "ats": "tribepad",
+     "slug": "www",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sonic Team": {
+   "name": "Sonic Team",
+   "homepage": "https://www.sonicteam.com",
+   "tier": 6,
+   "final_home": "https://www.sonicteam.com",
+   "careers_candidates": [
+    "https://careers.sonicteam.com/",
+    "https://jobs.sonicteam.com/",
+    "https://www.sonicteam.com/careers",
+    "https://sonicteam.com/careers",
+    "https://www.sonicteam.com/en/careers"
+   ],
+   "careers_url": "https://careers.sonicteam.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Sanzaru Games": {
+   "name": "Sanzaru Games",
+   "homepage": "http://www.sanzaru.com/",
+   "tier": 6,
+   "final_home": "https://www.sanzaru.com/",
+   "careers_candidates": [
+    "https://www.sanzaru.com/careers/"
+   ],
+   "careers_url": "https://www.sanzaru.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.sanzaru.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "n-Space": {
+   "name": "n-Space",
+   "homepage": "http://www.n-space.com/",
+   "tier": 6,
+   "final_home": "https://throwbackentertainment.com/",
+   "careers_candidates": [
+    "https://careers.n-space.com/",
+    "https://jobs.n-space.com/",
+    "https://www.n-space.com/careers",
+    "https://n-space.com/careers",
+    "https://www.n-space.com/en/careers"
+   ],
+   "careers_url": "https://www.n-space.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://throwbackentertainment.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Optaris": {
+   "name": "Optaris",
+   "homepage": "https://www.optaris.com",
+   "tier": 6,
+   "final_home": "https://www.optaris.com",
+   "careers_candidates": [
+    "https://careers.optaris.com/",
+    "https://jobs.optaris.com/",
+    "https://www.optaris.com/careers",
+    "https://optaris.com/careers",
+    "https://www.optaris.com/en/careers"
+   ],
+   "careers_url": "https://careers.optaris.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "makandra": {
+   "name": "makandra",
+   "homepage": "https://makandra.de",
+   "tier": 6,
+   "final_home": "https://makandra.de/en",
+   "careers_candidates": [
+    "https://makandra.de/en/career-5",
+    "https://makandra.de/en/studyflix-39"
+   ],
+   "careers_url": "https://makandra.de/en/career-5",
+   "careers_http": 200,
+   "careers_final": "https://makandra.de/en/career-5",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "The Chinese Room": {
+   "name": "The Chinese Room",
+   "homepage": "http://thechineseroom.co.uk/",
+   "tier": 6,
+   "final_home": "https://www.thechineseroom.co.uk/",
+   "careers_candidates": [
+    "https://www.thechineseroom.co.uk/vacancies"
+   ],
+   "careers_url": "https://www.thechineseroom.co.uk/vacancies",
+   "careers_http": 200,
+   "careers_final": "https://www.thechineseroom.co.uk/vacancies",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Fishlabs": {
+   "name": "Fishlabs",
+   "homepage": "https://www.dsfishlabs.com",
+   "tier": 6,
+   "final_home": "https://fishlabs.de/",
+   "careers_candidates": [
+    "https://careers.dsfishlabs.com/",
+    "https://jobs.dsfishlabs.com/",
+    "https://www.dsfishlabs.com/careers",
+    "https://dsfishlabs.com/careers",
+    "https://www.dsfishlabs.com/en/careers"
+   ],
+   "careers_url": "https://www.dsfishlabs.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://fishlabs.de/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Zeebo Interactive Studios": {
+   "name": "Zeebo Interactive Studios",
+   "homepage": "http://www.zeebo.com.br/",
+   "tier": 6,
+   "final_home": "http://www.zeebo.com.br/",
+   "careers_candidates": [
+    "https://careers.zeebo.com.br/",
+    "https://jobs.zeebo.com.br/",
+    "https://www.zeebo.com.br/careers",
+    "https://zeebo.com.br/careers",
+    "https://www.zeebo.com.br/en/careers"
+   ],
+   "careers_url": "https://careers.zeebo.com.br/",
+   "careers_http": 200,
+   "careers_final": "https://careers.zeebo.com.br/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Tech Arts Inc.": {
+   "name": "Tech Arts Inc.",
+   "homepage": "http://www.teck.co.jp/",
+   "tier": 6,
+   "final_home": "http://www.teck.co.jp/",
+   "careers_candidates": [
+    "https://careers.teck.co.jp/",
+    "https://jobs.teck.co.jp/",
+    "https://www.teck.co.jp/careers",
+    "https://teck.co.jp/careers",
+    "https://www.teck.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.teck.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Tripwire Interactive": {
+   "name": "Tripwire Interactive",
+   "homepage": "http://www.tripwireinteractive.com/",
+   "tier": 6,
+   "final_home": "https://tripwireinteractive.com/",
+   "careers_candidates": [
+    "https://tripwireinteractive.com/careers"
+   ],
+   "careers_url": "https://tripwireinteractive.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://tripwireinteractive.com/careers",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "tripwireinteractive"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "tripwireinteractive",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "ZWO Astrophotography": {
+   "name": "ZWO Astrophotography",
+   "homepage": "https://www.zwoastro.com/",
+   "tier": 6,
+   "final_home": "https://www.zwoastro.com/",
+   "careers_candidates": [
+    "https://careers.zwoastro.com/",
+    "https://jobs.zwoastro.com/",
+    "https://www.zwoastro.com/careers",
+    "https://zwoastro.com/careers",
+    "https://www.zwoastro.com/en/careers"
+   ],
+   "careers_url": "https://careers.zwoastro.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Wardn": {
+   "name": "Wardn",
+   "homepage": "https://www.wardn.com/",
+   "tier": 6,
+   "final_home": "https://www.wardn.com/",
+   "careers_candidates": [
+    "https://careers.wardn.com/",
+    "https://jobs.wardn.com/",
+    "https://www.wardn.com/careers",
+    "https://wardn.com/careers",
+    "https://www.wardn.com/en/careers"
+   ],
+   "careers_url": "https://careers.wardn.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Kentech": {
+   "name": "Kentech",
+   "homepage": "https://www.kentech.com.br",
+   "tier": 6,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.kentech.com.br/",
+    "https://jobs.kentech.com.br/",
+    "https://www.kentech.com.br/careers",
+    "https://kentech.com.br/careers",
+    "https://www.kentech.com.br/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Global Software Consulting": {
+   "name": "Global Software Consulting",
+   "homepage": "https://gsoftconsulting.com/",
+   "tier": 6,
+   "final_home": "https://xpguardcap.top/v?s=e37f3135-6680-44fe-a09c-49353ad8e446&ip=8.212.10.159&h=gsoftconsulting.com&k=fw&t=1798885369&sig=dIyNHw6UEeyroUVBNeYEdGNXUiY_44rprUSq8Sf0_-fR0-nRaCKogfFuKNLDU1rARK1rxFgtzVZ_qrCLblIlCw&u=/",
+   "careers_candidates": [
+    "https://careers.gsoftconsulting.com/",
+    "https://jobs.gsoftconsulting.com/",
+    "https://www.gsoftconsulting.com/careers",
+    "https://gsoftconsulting.com/careers",
+    "https://www.gsoftconsulting.com/en/careers"
+   ],
+   "careers_url": "https://www.gsoftconsulting.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.gsoftconsulting.com/en/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Baltic Technology Company": {
+   "name": "Baltic Technology Company",
+   "homepage": "https://btc-tech.ru",
+   "tier": 6,
+   "final_home": "https://btc-tech.ru/ru",
+   "careers_candidates": [
+    "https://careers.btc-tech.ru/",
+    "https://jobs.btc-tech.ru/",
+    "https://www.btc-tech.ru/careers",
+    "https://btc-tech.ru/careers",
+    "https://www.btc-tech.ru/en/careers"
+   ],
+   "careers_url": "https://careers.btc-tech.ru/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Fusionpact Technologies": {
+   "name": "Fusionpact Technologies",
+   "homepage": "https://www.fusionpact.com/",
+   "tier": 6,
+   "final_home": "https://www.fusionpact.com/",
+   "careers_candidates": [
+    "https://careers.fusionpact.com/",
+    "https://jobs.fusionpact.com/",
+    "https://www.fusionpact.com/careers",
+    "https://fusionpact.com/careers",
+    "https://www.fusionpact.com/en/careers"
+   ],
+   "careers_url": "https://careers.fusionpact.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "SimplifyLabs": {
+   "name": "SimplifyLabs",
+   "homepage": "https://simplifylabs.io",
+   "tier": 6,
+   "final_home": "https://simplifylabs.io",
+   "careers_candidates": [
+    "https://careers.simplifylabs.io/",
+    "https://jobs.simplifylabs.io/",
+    "https://www.simplifylabs.io/careers",
+    "https://simplifylabs.io/careers",
+    "https://www.simplifylabs.io/en/careers"
+   ],
+   "careers_url": "https://careers.simplifylabs.io/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "ZSolTech": {
+   "name": "ZSolTech",
+   "homepage": "https://www.zsoltech.com",
+   "tier": 6,
+   "final_home": "https://www.zsoltech.com",
+   "careers_candidates": [
+    "https://www.zsoltech.com/career"
+   ],
+   "careers_url": "https://www.zsoltech.com/career",
+   "careers_http": 200,
+   "careers_final": "https://www.zsoltech.com/career",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Alison.ai": {
+   "name": "Alison.ai",
+   "homepage": "https://alison.ai",
+   "tier": 6,
+   "final_home": "https://alison.ai",
+   "careers_candidates": [
+    "https://alison.ai/product/creative-analytics-insights",
+    "https://alison.ai/product/competitive-intelligence"
+   ],
+   "careers_url": "https://alison.ai/product/creative-analytics-insights",
+   "careers_http": 200,
+   "careers_final": "https://alison.ai/product/creative-analytics-insights",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Jellyvision": {
+   "name": "Jellyvision",
+   "homepage": "http://www.jellyvision.com",
+   "tier": 6,
+   "final_home": "http://www.jellyvision.com",
+   "careers_candidates": [
+    "https://www.jellyvision.com/careers/"
+   ],
+   "careers_url": "https://www.jellyvision.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.jellyvision.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Hothouse Creations": {
+   "name": "Hothouse Creations",
+   "homepage": "http://www.hothousecreations.com",
+   "tier": 6,
+   "final_home": "http://www.hothousecreations.com",
+   "careers_candidates": [
+    "https://careers.hothousecreations.com/",
+    "https://jobs.hothousecreations.com/",
+    "https://www.hothousecreations.com/careers",
+    "https://hothousecreations.com/careers",
+    "https://www.hothousecreations.com/en/careers"
+   ],
+   "careers_url": "https://careers.hothousecreations.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Stainless Games": {
+   "name": "Stainless Games",
+   "homepage": "http://www.stainlessgames.com/",
+   "tier": 6,
+   "final_home": "https://www.stainlessgames.com/",
+   "careers_candidates": [
+    "https://www.stainlessgames.com/join",
+    "https://www.stainlessgames.com/news/ben-gunstone-joins-tiga-board"
+   ],
+   "careers_url": "https://www.stainlessgames.com/join",
+   "careers_http": 200,
+   "careers_final": "https://www.stainlessgames.com/join",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Alawar Entertainment": {
+   "name": "Alawar Entertainment",
+   "homepage": "https://www.alawar.com/",
+   "tier": 6,
+   "final_home": "https://alawar.com/",
+   "careers_candidates": [
+    "https://careers.alawar.com/",
+    "https://jobs.alawar.com/",
+    "https://www.alawar.com/careers",
+    "https://alawar.com/careers",
+    "https://www.alawar.com/en/careers"
+   ],
+   "careers_url": "https://careers.alawar.com/",
+   "careers_http": 0,
+   "status": "careers_error"
+  },
+  "Rabbi Interactive": {
+   "name": "Rabbi Interactive",
+   "homepage": "https://rabbi.agency/",
+   "tier": 6,
+   "final_home": "https://rabbi.agency/",
+   "careers_candidates": [
+    "https://rabbi.agency/project/111/Rapidamente-Exito-App"
+   ],
+   "careers_url": "https://rabbi.agency/project/111/Rapidamente-Exito-App",
+   "careers_http": 200,
+   "careers_final": "https://rabbi.agency/project/111/Rapidamente-Exito-App",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Grasshopper Manufacture": {
+   "name": "Grasshopper Manufacture",
+   "homepage": "https://www.grasshopper.co.jp/",
+   "tier": 6,
+   "final_home": "https://www.grasshopper.co.jp/",
+   "careers_candidates": [
+    "https://www.grasshopper.co.jp/recruit/career/programmer/",
+    "https://www.grasshopper.co.jp/recruit/career/characterartist/"
+   ],
+   "careers_url": "https://www.grasshopper.co.jp/recruit/career/programmer/",
+   "careers_http": 200,
+   "careers_final": "https://www.grasshopper.co.jp/recruit/career/programmer/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Small Giant Games": {
+   "name": "Small Giant Games",
+   "homepage": "http://www.smallgiantgames.com/",
+   "tier": 6,
+   "final_home": "https://www.smallgiantgames.com/",
+   "careers_candidates": [
+    "https://www.smallgiantgames.com/careers/"
+   ],
+   "careers_url": "https://www.smallgiantgames.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.smallgiantgames.com/careers/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "sggcareers"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "sggcareers",
+     "status": "live",
+     "jobs": 2
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "sggcareers",
+   "jobs": 2,
+   "status": "ats_live"
+  },
+  "Media Molecule": {
+   "name": "Media Molecule",
+   "homepage": "https://www.mediamolecule.com",
+   "tier": 6,
+   "final_home": "https://www.mediamolecule.com",
+   "careers_candidates": [
+    "https://www.mediamolecule.com/careers"
+   ],
+   "careers_url": "https://www.mediamolecule.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.mediamolecule.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Agens": {
+   "name": "Agens",
+   "homepage": "https://agens.no",
+   "tier": 6,
+   "final_home": "https://agens.no",
+   "careers_candidates": [
+    "https://agens.no/careers",
+    "https://agens.no/work"
+   ],
+   "careers_url": "https://agens.no/careers",
+   "careers_http": 200,
+   "careers_final": "https://agens.no/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Feral Interactive": {
+   "name": "Feral Interactive",
+   "homepage": "https://www.feralinteractive.com/",
+   "tier": 6,
+   "final_home": "https://www.feralinteractive.com/en/",
+   "careers_candidates": [
+    "https://www.feralinteractive.com/en/about/careers/"
+   ],
+   "careers_url": "https://www.feralinteractive.com/en/about/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.feralinteractive.com/en/about/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Robot Entertainment": {
+   "name": "Robot Entertainment",
+   "homepage": "http://www.robotentertainment.com/",
+   "tier": 6,
+   "final_home": "https://robotentertainment.com/",
+   "careers_candidates": [
+    "https://robotentertainment.com/careers"
+   ],
+   "careers_url": "https://robotentertainment.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://robotentertainment.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "GAMED": {
+   "name": "GAMED",
+   "homepage": "https://www.gamed.com",
+   "tier": 6,
+   "final_home": "https://www.gamed.com",
+   "careers_candidates": [
+    "https://careers.gamed.com/",
+    "https://jobs.gamed.com/",
+    "https://www.gamed.com/careers",
+    "https://gamed.com/careers",
+    "https://www.gamed.com/en/careers"
+   ],
+   "careers_url": "https://www.gamed.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.gamed.com/en/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Nosotek": {
+   "name": "Nosotek",
+   "homepage": "http://nosotek.com/",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.nosotek.com/",
+    "https://jobs.nosotek.com/",
+    "https://www.nosotek.com/careers",
+    "https://nosotek.com/careers",
+    "https://www.nosotek.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Chunsoft": {
+   "name": "Chunsoft",
+   "homepage": "http://www.chunsoft.co.jp/",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.chunsoft.co.jp/",
+    "https://jobs.chunsoft.co.jp/",
+    "https://www.chunsoft.co.jp/careers",
+    "https://chunsoft.co.jp/careers",
+    "https://www.chunsoft.co.jp/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Reality Pump Studios": {
+   "name": "Reality Pump Studios",
+   "homepage": "http://www.realitypump.pl",
+   "tier": 6,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.realitypump.pl/",
+    "https://jobs.realitypump.pl/",
+    "https://www.realitypump.pl/careers",
+    "https://realitypump.pl/careers",
+    "https://www.realitypump.pl/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Nightdive Studios": {
+   "name": "Nightdive Studios",
+   "homepage": "https://www.nightdivestudios.com",
+   "tier": 6,
+   "final_home": "https://nightdivestudios.com/",
+   "careers_candidates": [
+    "https://careers.nightdivestudios.com/",
+    "https://jobs.nightdivestudios.com/",
+    "https://www.nightdivestudios.com/careers",
+    "https://nightdivestudios.com/careers",
+    "https://www.nightdivestudios.com/en/careers"
+   ],
+   "careers_url": "https://www.nightdivestudios.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://job-boards.greenhouse.io/nightdivestudios",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "nightdivestudios"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "nightdivestudios",
+     "status": "live",
+     "jobs": 0
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "nightdivestudios",
+   "jobs": 0,
+   "status": "ats_live"
+  },
+  "GrandMA Studios": {
+   "name": "GrandMA Studios",
+   "homepage": "https://grandmastudios.com",
+   "tier": 6,
+   "final_home": "https://grandmastudios.com",
+   "careers_candidates": [
+    "https://grandmastudios.com/careers/"
+   ],
+   "careers_url": "https://grandmastudios.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://grandmastudios.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cyan Worlds": {
+   "name": "Cyan Worlds",
+   "homepage": "https://cyan.com",
+   "tier": 6,
+   "final_home": "https://cyan.com",
+   "careers_candidates": [
+    "https://cyan.com/company/careers/"
+   ],
+   "careers_url": "https://cyan.com/company/careers/",
+   "careers_http": 200,
+   "careers_final": "https://cyan.com/company/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sky Castle Studios, LLC": {
+   "name": "Sky Castle Studios, LLC",
+   "homepage": "https://skycastlestudios.com",
+   "tier": 6,
+   "final_home": "https://skycastlestudios.com",
+   "careers_candidates": [
+    "https://careers.skycastlestudios.com/",
+    "https://jobs.skycastlestudios.com/",
+    "https://www.skycastlestudios.com/careers",
+    "https://skycastlestudios.com/careers",
+    "https://www.skycastlestudios.com/en/careers"
+   ],
+   "careers_url": "https://careers.skycastlestudios.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Avy": {
+   "name": "Avy",
+   "homepage": "https://www.avy.se",
+   "tier": 6,
+   "final_home": "https://www.avy.se/en",
+   "careers_candidates": [
+    "https://careers.avy.se/",
+    "https://jobs.avy.se/",
+    "https://www.avy.se/careers",
+    "https://avy.se/careers",
+    "https://www.avy.se/en/careers"
+   ],
+   "careers_url": "https://careers.avy.se/",
+   "careers_http": 200,
+   "careers_final": "https://careers.avy.se/",
+   "ats_candidates": [
+    {
+     "ats": "teamtailor",
+     "slug": "app"
+    },
+    {
+     "ats": "teamtailor",
+     "slug": "www"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "teamtailor",
+     "slug": "app",
+     "status": "dead",
+     "jobs": 0
+    },
+    {
+     "ats": "teamtailor",
+     "slug": "www",
+     "status": "dead",
+     "jobs": 0
+    }
+   ],
+   "custom_links": [
+    {
+     "title": "Visa jobbet",
+     "url": "https://careers.avy.se/jobs/8873940-engineering-manager"
+    },
+    {
+     "title": "Visa jobbet",
+     "url": "https://careers.avy.se/jobs/8871711-software-engineer-go"
+    },
+    {
+     "title": "Visa jobbet",
+     "url": "https://careers.avy.se/jobs/8871675-senior-product-manager-ai-platform-agent-os"
+    }
+   ],
+   "status": "custom"
+  },
+  "Flai": {
+   "name": "Flai",
+   "homepage": "https://www.useflai.com",
+   "tier": 6,
+   "final_home": "https://www.useflai.com",
+   "careers_candidates": [
+    "https://jobs.ashbyhq.com/flai"
+   ],
+   "careers_url": "https://jobs.ashbyhq.com/flai",
+   "careers_http": 200,
+   "careers_final": "https://jobs.ashbyhq.com/flai",
+   "ats_candidates": [
+    {
+     "ats": "ashby",
+     "slug": "flai"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "ashby",
+     "slug": "flai",
+     "status": "live",
+     "jobs": 21
+    }
+   ],
+   "ats": "ashby",
+   "slug": "flai",
+   "jobs": 21,
+   "status": "ats_live"
+  },
+  "\u0130leti\u015fim Yaz\u0131l\u0131m": {
+   "name": "\u0130leti\u015fim Yaz\u0131l\u0131m",
+   "homepage": "https://www.iletisimyazilim.com/",
+   "tier": 6,
+   "final_home": "https://www.iletisimyazilim.com/",
+   "careers_candidates": [
+    "https://www.iletisimyazilim.com/hakkimizda/haberler/great-place-workr-ile-turkiyenin-en-iyi-isverenleri-arasindayiz",
+    "https://www.iletisimyazilim.com/hakkimizda/haberler/great-place-work-sertifikasini-aldik"
+   ],
+   "careers_url": "https://www.iletisimyazilim.com/hakkimizda/haberler/great-place-workr-ile-turkiyenin-en-iyi-isverenleri-arasindayiz",
+   "careers_http": 200,
+   "careers_final": "https://www.iletisimyazilim.com/hakkimizda/haberler/great-place-workr-ile-turkiyenin-en-iyi-isverenleri-arasindayiz",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "High Impact Games": {
+   "name": "High Impact Games",
+   "homepage": "http://www.highimpactgames.com/",
+   "tier": 6,
+   "final_home": "http://www.highimpactgames.com/",
+   "careers_candidates": [
+    "http://www.highimpactgames.com/jobs.htm"
+   ],
+   "careers_url": "http://www.highimpactgames.com/jobs.htm",
+   "careers_http": 200,
+   "careers_final": "http://www.highimpactgames.com/jobs.htm",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Croteam": {
+   "name": "Croteam",
+   "homepage": "http://www.croteam.com",
+   "tier": 6,
+   "final_home": "http://www.croteam.com",
+   "careers_candidates": [
+    "https://careers.croteam.com/",
+    "https://jobs.croteam.com/",
+    "https://www.croteam.com/careers",
+    "https://croteam.com/careers",
+    "https://www.croteam.com/en/careers"
+   ],
+   "careers_url": "https://www.croteam.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.croteam.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Square Enix Montr\u00e9al": {
+   "name": "Square Enix Montr\u00e9al",
+   "homepage": "https://www.studio-onoma.com/en",
+   "tier": 6,
+   "final_home": "https://xoilac17.me/",
+   "careers_candidates": [
+    "https://careers.studio-onoma.com/",
+    "https://jobs.studio-onoma.com/",
+    "https://www.studio-onoma.com/careers",
+    "https://studio-onoma.com/careers",
+    "https://www.studio-onoma.com/en/careers"
+   ],
+   "careers_url": "https://www.studio-onoma.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://xoilac17.me/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Boss Game Studios": {
+   "name": "Boss Game Studios",
+   "homepage": "https://web.archive.org/web/20020531085240/http://www.bossgame.com/",
+   "tier": 6,
+   "final_home": "https://web.archive.org/web/20020531085240/http://www.bossgame.com/",
+   "careers_candidates": [
+    "https://careers.web.archive.org/",
+    "https://jobs.web.archive.org/",
+    "https://www.web.archive.org/careers",
+    "https://web.archive.org/careers",
+    "https://www.web.archive.org/en/careers"
+   ],
+   "careers_url": "https://careers.web.archive.org/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Iron Lore Entertainment": {
+   "name": "Iron Lore Entertainment",
+   "homepage": "http://www.ironlore.com/",
+   "tier": 6,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.ironlore.com/",
+    "https://jobs.ironlore.com/",
+    "https://www.ironlore.com/careers",
+    "https://ironlore.com/careers",
+    "https://www.ironlore.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Oasys Mobile": {
+   "name": "Oasys Mobile",
+   "homepage": "http://www.oasysmobile.com/",
+   "tier": 6,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.oasysmobile.com/",
+    "https://jobs.oasysmobile.com/",
+    "https://www.oasysmobile.com/careers",
+    "https://oasysmobile.com/careers",
+    "https://www.oasysmobile.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Polycon Oy Ab": {
+   "name": "Polycon Oy Ab",
+   "homepage": "https://www.polycon.fi/",
+   "tier": 6,
+   "final_home": "https://www.polycon.fi/",
+   "careers_candidates": [
+    "https://careers.polycon.fi/",
+    "https://jobs.polycon.fi/",
+    "https://www.polycon.fi/careers",
+    "https://polycon.fi/careers",
+    "https://www.polycon.fi/en/careers"
+   ],
+   "careers_url": "https://careers.polycon.fi/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Cyclone Zero": {
+   "name": "Cyclone Zero",
+   "homepage": "https://www.cyclone-zero.jp/",
+   "tier": 6,
+   "final_home": "https://www.cyclone-zero.jp/",
+   "careers_candidates": [
+    "https://www.cyclone-zero.jp/works.html"
+   ],
+   "careers_url": "https://www.cyclone-zero.jp/works.html",
+   "careers_http": 200,
+   "careers_final": "https://www.cyclone-zero.jp/works.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Vivaldi Technologies": {
+   "name": "Vivaldi Technologies",
+   "homepage": "https://vivaldi.com/ja/",
+   "tier": 6,
+   "final_home": "https://vivaldi.com/ja/",
+   "careers_candidates": [
+    "https://vivaldi.com/ja/features/workspaces/",
+    "https://vivaldi.com/ja/jobs/"
+   ],
+   "careers_url": "https://vivaldi.com/ja/features/workspaces/",
+   "careers_http": 200,
+   "careers_final": "https://vivaldi.com/ja/features/workspaces/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Claromentis": {
+   "name": "Claromentis",
+   "homepage": "https://www.claromentis.com/",
+   "tier": 6,
+   "final_home": "https://www.claromentis.com/",
+   "careers_candidates": [
+    "https://www.claromentis.com/company/careers/?hsLang=en",
+    "https://www.claromentis.com/franchise/?hsLang=en"
+   ],
+   "careers_url": "https://www.claromentis.com/company/careers/?hsLang=en",
+   "careers_http": 200,
+   "careers_final": "https://www.claromentis.com/company/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Dawiso": {
+   "name": "Dawiso",
+   "homepage": "https://www.dawiso.com",
+   "tier": 6,
+   "final_home": "https://www.dawiso.com",
+   "careers_candidates": [
+    "https://www.dawiso.com/careers",
+    "https://www.dawiso.com/product/ai-agent-studio"
+   ],
+   "careers_url": "https://www.dawiso.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.dawiso.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Visuality": {
+   "name": "Visuality",
+   "homepage": "https://www.visuality.pl",
+   "tier": 6,
+   "final_home": "https://www.visuality.pl",
+   "careers_candidates": [
+    "https://www.visuality.pl/career/senior-rails-full-stack-developer",
+    "https://www.visuality.pl/workshops"
+   ],
+   "careers_url": "https://www.visuality.pl/career/senior-rails-full-stack-developer",
+   "careers_http": 200,
+   "careers_final": "https://www.visuality.pl/career/senior-rails-full-stack-developer",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Calidad Infotech": {
+   "name": "Calidad Infotech",
+   "homepage": "https://calidadinfotech.com",
+   "tier": 6,
+   "final_home": "https://calidadinfotech.com",
+   "careers_candidates": [
+    "https://calidadinfotech.com/careers"
+   ],
+   "careers_url": "https://calidadinfotech.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://calidadinfotech.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Zynga Dallas": {
+   "name": "Zynga Dallas",
+   "homepage": "http://www.bonfire-studios.com",
+   "tier": 6,
+   "final_home": "https://rakhoitv.bot/",
+   "careers_candidates": [
+    "https://careers.bonfire-studios.com/",
+    "https://jobs.bonfire-studios.com/",
+    "https://www.bonfire-studios.com/careers",
+    "https://bonfire-studios.com/careers",
+    "https://www.bonfire-studios.com/en/careers"
+   ],
+   "careers_url": "https://www.bonfire-studios.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://rakhoitv.bot/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Klei Entertainment": {
+   "name": "Klei Entertainment",
+   "homepage": "https://klei.com/",
+   "tier": 6,
+   "final_home": "https://www.klei.com/",
+   "careers_candidates": [
+    "https://www.klei.com/careers/"
+   ],
+   "careers_url": "https://www.klei.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.klei.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Chimera Entertainment": {
+   "name": "Chimera Entertainment",
+   "homepage": "http://www.chimeraentertainment.de/en/",
+   "tier": 6,
+   "homepage_http": 404,
+   "careers_candidates": [
+    "https://careers.chimeraentertainment.de/",
+    "https://jobs.chimeraentertainment.de/",
+    "https://www.chimeraentertainment.de/careers",
+    "https://chimeraentertainment.de/careers",
+    "https://www.chimeraentertainment.de/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 404
+  },
+  "Kintsugiyama": {
+   "name": "Kintsugiyama",
+   "homepage": "https://kintsugiyama.com",
+   "tier": 6,
+   "final_home": "https://www.kintsugiyama.com/",
+   "careers_candidates": [
+    "https://www.kintsugiyama.com/careers"
+   ],
+   "careers_url": "https://www.kintsugiyama.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.kintsugiyama.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "skip Ltd.": {
+   "name": "skip Ltd.",
+   "homepage": "http://www.skiptokyo.com/",
+   "tier": 6,
+   "final_home": "http://www.skiptokyo.com/",
+   "careers_candidates": [
+    "https://careers.skiptokyo.com/",
+    "https://jobs.skiptokyo.com/",
+    "https://www.skiptokyo.com/careers",
+    "https://skiptokyo.com/careers",
+    "https://www.skiptokyo.com/en/careers"
+   ],
+   "careers_url": "https://careers.skiptokyo.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Game Arts": {
+   "name": "Game Arts",
+   "homepage": "https://www.gamearts.co.jp/en/",
+   "tier": 6,
+   "final_home": "https://www.gamearts.co.jp/en/",
+   "careers_candidates": [
+    "https://careers.gamearts.co.jp/",
+    "https://jobs.gamearts.co.jp/",
+    "https://www.gamearts.co.jp/careers",
+    "https://gamearts.co.jp/careers",
+    "https://www.gamearts.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.gamearts.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "ETH Zurich": {
+   "name": "ETH Zurich",
+   "homepage": "https://www.ethz.ch/",
+   "tier": 7,
+   "final_home": "https://ethz.ch/de.html",
+   "careers_candidates": [
+    "https://careers.ethz.ch/",
+    "https://jobs.ethz.ch/",
+    "https://www.ethz.ch/careers",
+    "https://ethz.ch/careers",
+    "https://www.ethz.ch/en/careers"
+   ],
+   "careers_url": "https://jobs.ethz.ch/",
+   "careers_http": 200,
+   "careers_final": "https://jobs.ethz.ch/",
+   "custom_links": [
+    {
+     "title": "Content Producer 60%, Zurich, fixed-term 25.12.2026 | ETH Student Project House",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_0Jp7zVcV5a1zYl2uqt"
+    },
+    {
+     "title": "CSCS 2027 internship positions 100%, Lugano, fixed-term 22.12.2026 | CSCS - Swiss National Supercomputing Centre",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_610MR0sjW8V74Editl"
+    },
+    {
+     "title": "Researcher, Security and Defence in Europe 80%-100%, Zurich, fixed-term 21.12.2026 | Center for Security Studies (CSS)",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_JpSXsuTjCq8q2qa1gf"
+    },
+    {
+     "title": "Creative Technologist 60%-80%, Zurich, fixed-term 21.12.2026 | Media & Methods Lab UTL",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_HkEmE9XMO8RbI4DvSK"
+    },
+    {
+     "title": "Applied AI Engineer: Pipelines & Automation 60%-100%, Zurich, fixed-term 21.12.2026 | Media & Methods Lab UTL",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QxgCT0xxMfOPWVErDU"
+    },
+    {
+     "title": "Procurement Excellence Manager (m/w/d) 80%-100%, Z\u00fcrich, unbefristet 18.12.2026 | Procurement Services VPIN",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QYknZwwPuK6BxEieIs"
+    },
+    {
+     "title": "Research Software Engineer 80%-100%, Zurich, fixed-term 18.12.2026 | Institute of Terrestrial Ecosystem Services",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jRhanvsZNW9NHL8bNA"
+    },
+    {
+     "title": "Programme Coordinator \u2013 EHA Impact Bridge 80%-100%, Zurich, fixed-term 18.12.2026 | ETH for Development (ETH4D)",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_5jMjrOkJzZpIf4T8HQ"
+    },
+    {
+     "title": "Senior Data Scientist 100%, Zurich, fixed-term 17.12.2026 | Swiss Data Science Center (SDSC)",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_RzJ8H7RxiYvvsUyHFa"
+    },
+    {
+     "title": "Doctoral Student in Smart Manufacturing 100%, Zurich, fixed-term 17.12.2026 | Production and Operations Management",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_NOTTLP53VK25tkl8Ej"
+    },
+    {
+     "title": "Geoinformatiker:in (m/w/d) f\u00fcr die Fachstelle GIS 40%-60%, Z\u00fcrich, befristet 16.12.2026 | Engineering und Systeme",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_07Wo0jUYQPoEG7I0BM"
+    },
+    {
+     "title": "ICT-System-Spezialist:in (m/w/d) 80%-100%, Z\u00fcrich, unbefristet 16.12.2026 | Informatikdienste CxS ETH Partners",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_S4aJn5uDrdQ0ngRnLp"
+    },
+    {
+     "title": "ICT-System-Spezialist:in (m/w/d) 80%-100%, Z\u00fcrich, unbefristet 15.12.2026 | Informatikdienste",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_eVQF4LOxVKaCAu0eZA"
+    },
+    {
+     "title": "AI Engineer 80%-100%, Zurich, fixed-term 14.12.2026 | Computational & Data Science Support, Scientific IT Services",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_1TLWElPdtagrsl0yNb"
+    },
+    {
+     "title": "Full-Stack Softwareentwickler:in (m/w/d) 80%-100%, Z\u00fcrich, unbefristet 07.12.2026 | KOF Institut",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_QCQmSaz5WKIZuRFwpc"
+    },
+    {
+     "title": "FIRST Lab \u2013 Electron-Beam Lithography & Cleanroom Technical Specialist 80%, Zurich, fixed-term 07.12.2026 | FIRST Lab",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_WriGXTAmr8fE8zDpMy"
+    },
+    {
+     "title": "Assistenz Abteilungsleitung (m/w/d) 60%-80%, Z\u00fcrich, unbefristet 07.12.2026 | Abteilung Campus Services",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_qmN2BMwiyIrmXVChyu"
+    },
+    {
+     "title": "Doctoral position: Methods for inferring dynamics on cell lineages 100%, Basel, fixed-term 01.12.2026 | D-BSSE",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_s5ydz2wwPi4CFytB3t"
+    },
+    {
+     "title": "Studentische Hilfsassistenz im Laborbetrieb 20%-30%, Z\u00fcrich, befristet 01.12.2026 | Environmental Microfluidics Group",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_ta86J6JwkKO8cuRZKE"
+    },
+    {
+     "title": "Senior Procurement Transformation Manager (m/w/d) 100%, Z\u00fcrich, befristet 30.11.2026 | Procurement & Export Services",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_qk1dpVdWfNbXawoo4R"
+    }
+   ],
+   "status": "custom"
+  },
+  "Sony Interactive Entertainment": {
+   "name": "Sony Interactive Entertainment",
+   "homepage": "https://sonyinteractive.com/",
+   "tier": 7,
+   "final_home": "https://sonyinteractive.com/en/",
+   "careers_candidates": [
+    "https://careers.playstation.com/?smcid=web:sie:us-en:home:primary-nav:careers",
+    "https://careers.playstation.com/?smcid=web:sie:us-en:home:quick-links:careers"
+   ],
+   "careers_url": "https://careers.playstation.com/?smcid=web:sie:us-en:home:primary-nav:careers",
+   "careers_http": 200,
+   "careers_final": "https://careers.playstation.com/?smcid=web:sie:us-en:home:primary-nav:careers",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "sonyinteractiveentertainmentglobal"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "usinternshipspubliccareerssite"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "pdi"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "havenenglish"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "haven"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei",
+     "status": "live",
+     "jobs": 46
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "siei",
+   "jobs": 46,
+   "status": "ats_live"
+  },
+  "Halo Studios": {
+   "name": "Halo Studios",
+   "homepage": "https://www.halowaypoint.com/halo-studios",
+   "tier": 7,
+   "final_home": "https://www.halowaypoint.com/halo-studios",
+   "careers_candidates": [
+    "https://careers.halowaypoint.com/",
+    "https://jobs.halowaypoint.com/",
+    "https://www.halowaypoint.com/careers",
+    "https://halowaypoint.com/careers",
+    "https://www.halowaypoint.com/en/careers"
+   ],
+   "careers_url": "https://halowaypoint.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.halowaypoint.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Kalypso Media": {
+   "name": "Kalypso Media",
+   "homepage": "https://www.kalypsomedia.com/",
+   "tier": 7,
+   "final_home": "https://www.kalypsomedia.com/",
+   "careers_candidates": [
+    "https://www.kalypsomedia.com/jobs",
+    "https://dev2.kalypsomedia.com/external?url=https://discord.gg/kalypsomedia"
+   ],
+   "careers_url": "https://www.kalypsomedia.com/jobs",
+   "careers_http": 200,
+   "careers_final": "https://www.kalypsomedia.com/jobs",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "2K Play": {
+   "name": "2K Play",
+   "homepage": "http://www.2kgames.com/2kplay/",
+   "tier": 7,
+   "final_home": "http://www.2kgames.com/2kplay/",
+   "careers_candidates": [
+    "http://www.2kgames.com/careers/",
+    "http://www.2kgames.com/careers/graduates/"
+   ],
+   "careers_url": "http://www.2kgames.com/careers/",
+   "careers_http": 200,
+   "careers_final": "http://www.2kgames.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Cryo Interactive": {
+   "name": "Cryo Interactive",
+   "homepage": "http://www.microids.com/",
+   "tier": 7,
+   "final_home": "https://www.microids.com/",
+   "careers_candidates": [
+    "https://www.microids.com/jobs/"
+   ],
+   "careers_url": "https://www.microids.com/jobs/",
+   "careers_http": 200,
+   "careers_final": "https://www.microids.com/jobs/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Xbox Game Studios": {
+   "name": "Xbox Game Studios",
+   "homepage": "https://www.xbox.com/xbox-game-studios",
+   "tier": 7,
+   "homepage_http": 301,
+   "careers_candidates": [
+    "https://careers.xbox.com/",
+    "https://jobs.xbox.com/",
+    "https://www.xbox.com/careers",
+    "https://xbox.com/careers",
+    "https://www.xbox.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 301
+  },
+  "Ex-One": {
+   "name": "Ex-One",
+   "homepage": "http://ex-one.cc/",
+   "tier": 7,
+   "final_home": "http://ex-one.cc/",
+   "careers_candidates": [
+    "https://careers.ex-one.cc/",
+    "https://jobs.ex-one.cc/",
+    "https://www.ex-one.cc/careers",
+    "https://ex-one.cc/careers",
+    "https://www.ex-one.cc/en/careers"
+   ],
+   "careers_url": "https://careers.ex-one.cc/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "2K": {
+   "name": "2K",
+   "homepage": "https://www.2k.com/en-US/",
+   "tier": 7,
+   "final_home": "https://www.2k.com/en-US/",
+   "careers_candidates": [
+    "https://www.2k.com/careers/",
+    "https://www.2k.com/careers/graduates/"
+   ],
+   "careers_url": "https://www.2k.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.2k.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Q-Games": {
+   "name": "Q-Games",
+   "homepage": "https://www.q-games.com/ja/",
+   "tier": 7,
+   "final_home": "https://www.q-games.com/ja/",
+   "careers_candidates": [
+    "https://careers.q-games.com/",
+    "https://jobs.q-games.com/",
+    "https://www.q-games.com/careers",
+    "https://q-games.com/careers",
+    "https://www.q-games.com/en/careers"
+   ],
+   "careers_url": "https://careers.q-games.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.q-games.com/en/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Silverball Studios": {
+   "name": "Silverball Studios",
+   "homepage": "http://www.silverballstudios.com",
+   "tier": 7,
+   "final_home": "http://www.silverballstudios.com",
+   "careers_candidates": [
+    "https://careers.silverballstudios.com/",
+    "https://jobs.silverballstudios.com/",
+    "https://www.silverballstudios.com/careers",
+    "https://silverballstudios.com/careers",
+    "https://www.silverballstudios.com/en/careers"
+   ],
+   "careers_url": "https://careers.silverballstudios.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Turn 10 Studios": {
+   "name": "Turn 10 Studios",
+   "homepage": "https://turn10studios.com",
+   "tier": 7,
+   "final_home": "https://www.turn10studios.com/",
+   "careers_candidates": [
+    "https://www.turn10studios.com/careers"
+   ],
+   "careers_url": "https://www.turn10studios.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.turn10studios.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Visual Concepts": {
+   "name": "Visual Concepts",
+   "homepage": "http://www.vcentertainment.com/us/",
+   "tier": 7,
+   "final_home": "http://www.vcentertainment.com/us/",
+   "careers_candidates": [
+    "http://www.vcentertainment.com/careers/"
+   ],
+   "careers_url": "http://www.vcentertainment.com/careers/",
+   "careers_http": 200,
+   "careers_final": "http://www.vcentertainment.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "07th Expansion": {
+   "name": "07th Expansion",
+   "homepage": "http://07th-expansion.net",
+   "tier": 7,
+   "final_home": "http://07th-expansion.net",
+   "careers_candidates": [
+    "https://careers.07th-expansion.net/",
+    "https://jobs.07th-expansion.net/",
+    "https://www.07th-expansion.net/careers",
+    "https://07th-expansion.net/careers",
+    "https://www.07th-expansion.net/en/careers"
+   ],
+   "careers_url": "https://careers.07th-expansion.net/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "RedLynx": {
+   "name": "RedLynx",
+   "homepage": "http://www.redlynx.com/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.redlynx.com/",
+    "https://jobs.redlynx.com/",
+    "https://www.redlynx.com/careers",
+    "https://redlynx.com/careers",
+    "https://www.redlynx.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Ubisoft Romania": {
+   "name": "Ubisoft Romania",
+   "homepage": "http://bucharest.ubisoft.com",
+   "tier": 7,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.bucharest.ubisoft.com/",
+    "https://jobs.bucharest.ubisoft.com/",
+    "https://www.bucharest.ubisoft.com/careers",
+    "https://bucharest.ubisoft.com/careers",
+    "https://www.bucharest.ubisoft.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Kemco": {
+   "name": "Kemco",
+   "homepage": "http://www.kemco-games.com",
+   "tier": 7,
+   "final_home": "https://www.kemco.jp/global/index.html",
+   "careers_candidates": [
+    "https://careers.kemco-games.com/",
+    "https://jobs.kemco-games.com/",
+    "https://www.kemco-games.com/careers",
+    "https://kemco-games.com/careers",
+    "https://www.kemco-games.com/en/careers"
+   ],
+   "careers_url": "https://careers.kemco-games.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "DTP entertainment": {
+   "name": "DTP entertainment",
+   "homepage": "http://www.dtp-entertainment.com",
+   "tier": 7,
+   "homepage_http": 0,
+   "careers_candidates": [
+    "https://careers.dtp-entertainment.com/",
+    "https://jobs.dtp-entertainment.com/",
+    "https://www.dtp-entertainment.com/careers",
+    "https://dtp-entertainment.com/careers",
+    "https://www.dtp-entertainment.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 0
+  },
+  "Grateful Days": {
+   "name": "Grateful Days",
+   "homepage": "http://www.gdays.jp/",
+   "tier": 7,
+   "final_home": "https://www.gdays.jp/",
+   "careers_candidates": [
+    "https://careers.gdays.jp/",
+    "https://jobs.gdays.jp/",
+    "https://www.gdays.jp/careers",
+    "https://gdays.jp/careers",
+    "https://www.gdays.jp/en/careers"
+   ],
+   "careers_url": "https://www.gdays.jp/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.gdays.jp/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "etoy": {
+   "name": "etoy",
+   "homepage": "http://www.etoy.com/",
+   "tier": 7,
+   "final_home": "http://www.etoy.com/",
+   "careers_candidates": [
+    "https://careers.etoy.com/",
+    "https://jobs.etoy.com/",
+    "https://www.etoy.com/careers",
+    "https://etoy.com/careers",
+    "https://www.etoy.com/en/careers"
+   ],
+   "careers_url": "https://careers.etoy.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Zipper Interactive": {
+   "name": "Zipper Interactive",
+   "homepage": "http://www.zipperint.com",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.zipperint.com/",
+    "https://jobs.zipperint.com/",
+    "https://www.zipperint.com/careers",
+    "https://zipperint.com/careers",
+    "https://www.zipperint.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Black Forest Games": {
+   "name": "Black Forest Games",
+   "homepage": "https://black-forest-games.com",
+   "tier": 7,
+   "final_home": "https://black-forest-games.com",
+   "careers_candidates": [
+    "https://black-forest-games.com/career/",
+    "https://black-forest-games.com/homepage/career/"
+   ],
+   "careers_url": "https://black-forest-games.com/career/",
+   "careers_http": 200,
+   "careers_final": "https://black-forest-games.com/career/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Lucasfilm Games": {
+   "name": "Lucasfilm Games",
+   "homepage": "https://www.lucasfilm.com/what-we-do/games/",
+   "tier": 7,
+   "final_home": "https://www.lucasfilm.com/what-we-do/games/",
+   "careers_candidates": [
+    "https://www.lucasfilm.com/careers/",
+    "https://www.lucasfilm.com/careers/life-at-lucasfilm/"
+   ],
+   "careers_url": "https://www.lucasfilm.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://www.lucasfilm.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "NEC": {
+   "name": "NEC",
+   "homepage": "https://www.nec.com/",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.nec.com/",
+    "https://jobs.nec.com/",
+    "https://www.nec.com/careers",
+    "https://nec.com/careers",
+    "https://www.nec.com/en/careers"
+   ],
+   "careers_url": "https://careers.nec.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.nec.com/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Maxis": {
+   "name": "Maxis",
+   "homepage": "https://www.ea.com/ea-studios/maxis",
+   "tier": 7,
+   "final_home": "https://www.ea.com/ea-studios/maxis",
+   "careers_candidates": [
+    "https://www.ea.com/ea-studios/maxis/careers",
+    "https://www.ea.com/maxis/careers"
+   ],
+   "careers_url": "https://www.ea.com/ea-studios/maxis/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.ea.com/ea-studios/maxis/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Snail": {
+   "name": "Snail",
+   "homepage": "http://www.snail.com",
+   "tier": 7,
+   "final_home": "https://snail.com/",
+   "careers_candidates": [
+    "https://snail.com/careers"
+   ],
+   "careers_url": "https://snail.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://snail.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "3D Realms": {
+   "name": "3D Realms",
+   "homepage": "https://3drealms.com/",
+   "tier": 7,
+   "final_home": "https://3drealms.com/",
+   "careers_candidates": [
+    "https://3drealms.com/community/"
+   ],
+   "careers_url": "https://3drealms.com/community/",
+   "careers_http": 200,
+   "careers_final": "https://3drealms.com/community/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "4J Studios": {
+   "name": "4J Studios",
+   "homepage": "https://4jstudios.com",
+   "tier": 7,
+   "final_home": "https://4jstudios.com",
+   "careers_candidates": [
+    "https://4jstudios.com/careers/"
+   ],
+   "careers_url": "https://4jstudios.com/careers/",
+   "careers_http": 200,
+   "careers_final": "https://4jstudios.com/careers/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Digital Reality": {
+   "name": "Digital Reality",
+   "homepage": "http://www.digitalreality.hu/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.digitalreality.hu/",
+    "https://jobs.digitalreality.hu/",
+    "https://www.digitalreality.hu/careers",
+    "https://digitalreality.hu/careers",
+    "https://www.digitalreality.hu/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "5th Cell": {
+   "name": "5th Cell",
+   "homepage": "http://www.5thcell.com/",
+   "tier": 7,
+   "final_home": "http://www.5thcell.com/",
+   "careers_candidates": [
+    "https://careers.5thcell.com/",
+    "https://jobs.5thcell.com/",
+    "https://www.5thcell.com/careers",
+    "https://5thcell.com/careers",
+    "https://www.5thcell.com/en/careers"
+   ],
+   "careers_url": "https://careers.5thcell.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Zylom": {
+   "name": "Zylom",
+   "homepage": "https://www.zylom.com/",
+   "tier": 7,
+   "final_home": "https://www.zylom.com/hk/",
+   "careers_candidates": [
+    "https://careers.zylom.com/",
+    "https://jobs.zylom.com/",
+    "https://www.zylom.com/careers",
+    "https://zylom.com/careers",
+    "https://www.zylom.com/en/careers"
+   ],
+   "careers_url": "https://www.zylom.com/en/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.zylom.com/eu/en/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "EA Mobile": {
+   "name": "EA Mobile",
+   "homepage": "http://www.ea.com/mobile",
+   "tier": 7,
+   "homepage_http": 404,
+   "careers_candidates": [
+    "https://careers.ea.com/",
+    "https://jobs.ea.com/",
+    "https://www.ea.com/careers",
+    "https://ea.com/careers",
+    "https://www.ea.com/en/careers"
+   ],
+   "careers_url": "https://careers.ea.com/",
+   "careers_http": 200,
+   "careers_final": "https://www.ea.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Artificial Studios": {
+   "name": "Artificial Studios",
+   "homepage": "http://artificialstudios.com/index.php",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.artificialstudios.com/",
+    "https://jobs.artificialstudios.com/",
+    "https://www.artificialstudios.com/careers",
+    "https://artificialstudios.com/careers",
+    "https://www.artificialstudios.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "\u00c9cole polytechnique f\u00e9d\u00e9rale de Lausanne": {
+   "name": "\u00c9cole polytechnique f\u00e9d\u00e9rale de Lausanne",
+   "homepage": "https://www.epfl.ch/",
+   "tier": 7,
+   "final_home": "https://www.epfl.ch/fr/",
+   "careers_candidates": [
+    "https://www.epfl.ch/about/working/fr/"
+   ],
+   "careers_url": "https://www.epfl.ch/about/working/fr/",
+   "careers_http": 200,
+   "careers_final": "https://www.epfl.ch/about/working/fr/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Sunflowers Interactive Entertainment Software": {
+   "name": "Sunflowers Interactive Entertainment Software",
+   "homepage": "http://www.sunflowers.de/",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.sunflowers.de/",
+    "https://jobs.sunflowers.de/",
+    "https://www.sunflowers.de/careers",
+    "https://sunflowers.de/careers",
+    "https://www.sunflowers.de/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "London Studio": {
+   "name": "London Studio",
+   "homepage": "https://playstationlondonstudio.com",
+   "tier": 7,
+   "final_home": "https://www.playstation.com:443/en-gb/corporate/playstation-studios/",
+   "careers_candidates": [
+    "https://www.playstation.com:443/en-gb/corporate/playstation-careers/"
+   ],
+   "careers_url": "https://www.playstation.com:443/en-gb/corporate/playstation-careers/",
+   "careers_http": 200,
+   "careers_final": "https://careers.playstation.com/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "sonyinteractiveentertainmentglobal"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "usinternshipspubliccareerssite"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "pdi"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "havenenglish"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "haven"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei",
+     "status": "live",
+     "jobs": 46
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "siei",
+   "jobs": 46,
+   "status": "ats_live"
+  },
+  "Humble Bundle, Inc.": {
+   "name": "Humble Bundle, Inc.",
+   "homepage": "https://www.humblebundle.com",
+   "tier": 7,
+   "final_home": "https://www.humblebundle.com",
+   "careers_candidates": [
+    "https://careers.humblebundle.com/",
+    "https://jobs.humblebundle.com/",
+    "https://www.humblebundle.com/careers",
+    "https://humblebundle.com/careers",
+    "https://www.humblebundle.com/en/careers"
+   ],
+   "careers_url": "https://www.humblebundle.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.ziffdavis.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Westwood Studios": {
+   "name": "Westwood Studios",
+   "homepage": "http://www.westwood.com/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.westwood.com/",
+    "https://jobs.westwood.com/",
+    "https://www.westwood.com/careers",
+    "https://westwood.com/careers",
+    "https://www.westwood.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "PopTop Software": {
+   "name": "PopTop Software",
+   "homepage": "http://www.poptop.com/",
+   "tier": 7,
+   "final_home": "http://www.poptop.com/",
+   "careers_candidates": [
+    "https://careers.poptop.com/",
+    "https://jobs.poptop.com/",
+    "https://www.poptop.com/careers",
+    "https://poptop.com/careers",
+    "https://www.poptop.com/en/careers"
+   ],
+   "careers_url": "https://careers.poptop.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "tri-Ace": {
+   "name": "tri-Ace",
+   "homepage": "https://www.tri-ace.co.jp/",
+   "tier": 7,
+   "final_home": "https://www.tri-ace.co.jp/",
+   "careers_candidates": [
+    "https://www.tri-ace.co.jp/recruit/career.html?tab=tab2",
+    "https://www.tri-ace.co.jp/recruit/career.html"
+   ],
+   "careers_url": "https://www.tri-ace.co.jp/recruit/career.html?tab=tab2",
+   "careers_http": 200,
+   "careers_final": "https://www.tri-ace.co.jp/recruit/career.html?tab=tab2",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "iQue": {
+   "name": "iQue",
+   "homepage": "https://www.ique.com/",
+   "tier": 7,
+   "final_home": "https://www.ique.com/",
+   "careers_candidates": [
+    "https://careers.ique.com/",
+    "https://jobs.ique.com/",
+    "https://www.ique.com/careers",
+    "https://ique.com/careers",
+    "https://www.ique.com/en/careers"
+   ],
+   "careers_url": "https://careers.ique.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Gameforge": {
+   "name": "Gameforge",
+   "homepage": "http://www.gameforge.de/",
+   "tier": 7,
+   "final_home": "http://www.gameforge.de/",
+   "careers_candidates": [
+    "https://careers.gameforge.de/",
+    "https://jobs.gameforge.de/",
+    "https://www.gameforge.de/careers",
+    "https://gameforge.de/careers",
+    "https://www.gameforge.de/en/careers"
+   ],
+   "careers_url": "https://careers.gameforge.de/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Sega AM2": {
+   "name": "Sega AM2",
+   "homepage": "http://www.sega-am2.co.jp:80/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.sega-am2.co.jp:80/",
+    "https://jobs.sega-am2.co.jp:80/",
+    "https://www.sega-am2.co.jp:80/careers",
+    "https://sega-am2.co.jp:80/careers",
+    "https://www.sega-am2.co.jp:80/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Nebula Device": {
+   "name": "Nebula Device",
+   "homepage": "http://www.radonlabs.de/",
+   "tier": 7,
+   "final_home": "https://www.radonlabs.de/",
+   "careers_candidates": [
+    "https://careers.radonlabs.de/",
+    "https://jobs.radonlabs.de/",
+    "https://www.radonlabs.de/careers",
+    "https://radonlabs.de/careers",
+    "https://www.radonlabs.de/en/careers"
+   ],
+   "careers_url": "https://www.radonlabs.de/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.radonlabs.de/",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Enterbrain": {
+   "name": "Enterbrain",
+   "homepage": "https://www.enterbrain.co.jp/",
+   "tier": 7,
+   "final_home": "https://www.kadokawa.co.jp/topics/6247",
+   "careers_candidates": [
+    "https://careers.enterbrain.co.jp/",
+    "https://jobs.enterbrain.co.jp/",
+    "https://www.enterbrain.co.jp/careers",
+    "https://enterbrain.co.jp/careers",
+    "https://www.enterbrain.co.jp/en/careers"
+   ],
+   "careers_url": "https://www.enterbrain.co.jp/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.kadokawa.co.jp/topics/6247",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "tri-Crescendo": {
+   "name": "tri-Crescendo",
+   "homepage": "http://www.tri-crescendo.co.jp/",
+   "tier": 7,
+   "final_home": "https://www.tri-crescendo.co.jp/",
+   "careers_candidates": [
+    "https://www.tri-crescendo.co.jp/works.html"
+   ],
+   "careers_url": "https://www.tri-crescendo.co.jp/works.html",
+   "careers_http": 200,
+   "careers_final": "https://www.tri-crescendo.co.jp/works.html",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Minori": {
+   "name": "Minori",
+   "homepage": "http://www.minori.ph/",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.minori.ph/",
+    "https://jobs.minori.ph/",
+    "https://www.minori.ph/careers",
+    "https://minori.ph/careers",
+    "https://www.minori.ph/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Namco": {
+   "name": "Namco",
+   "homepage": "https://bandainamco-am.co.jp",
+   "tier": 7,
+   "final_home": "https://bandainamco-am.co.jp",
+   "careers_candidates": [
+    "https://careers.bandainamco-am.co.jp/",
+    "https://jobs.bandainamco-am.co.jp/",
+    "https://www.bandainamco-am.co.jp/careers",
+    "https://bandainamco-am.co.jp/careers",
+    "https://www.bandainamco-am.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.bandainamco-am.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Japan Studio": {
+   "name": "Japan Studio",
+   "homepage": "https://www.playstation.com/en-gb/footer/about-us/world-wide-studios/sie-japan-studio",
+   "tier": 7,
+   "homepage_http": 404,
+   "careers_candidates": [
+    "https://careers.playstation.com/",
+    "https://jobs.playstation.com/",
+    "https://www.playstation.com/careers",
+    "https://playstation.com/careers",
+    "https://www.playstation.com/en/careers"
+   ],
+   "careers_url": "https://careers.playstation.com/",
+   "careers_http": 200,
+   "careers_final": "https://careers.playstation.com/",
+   "ats_candidates": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "sonyinteractiveentertainmentglobal"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "usinternshipspubliccareerssite"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "pdi"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "havenenglish"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "haven"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "greenhouse",
+     "slug": "siei",
+     "status": "live",
+     "jobs": 46
+    }
+   ],
+   "ats": "greenhouse",
+   "slug": "siei",
+   "jobs": 46,
+   "status": "ats_live"
+  },
+  "Sega Wow": {
+   "name": "Sega Wow",
+   "homepage": "http://www.segawow.com/",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.segawow.com/",
+    "https://jobs.segawow.com/",
+    "https://www.segawow.com/careers",
+    "https://segawow.com/careers",
+    "https://www.segawow.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "Shiny Entertainment": {
+   "name": "Shiny Entertainment",
+   "homepage": "http://www.shiny.com/",
+   "tier": 7,
+   "final_home": "http://www.shiny.com/",
+   "careers_candidates": [
+    "https://careers.shiny.com/",
+    "https://jobs.shiny.com/",
+    "https://www.shiny.com/careers",
+    "https://shiny.com/careers",
+    "https://www.shiny.com/en/careers"
+   ],
+   "careers_url": "https://careers.shiny.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Legend Entertainment": {
+   "name": "Legend Entertainment",
+   "homepage": "http://www.legendent.com/",
+   "tier": 7,
+   "final_home": "http://www.legendent.com/",
+   "careers_candidates": [
+    "https://careers.legendent.com/",
+    "https://jobs.legendent.com/",
+    "https://www.legendent.com/careers",
+    "https://legendent.com/careers",
+    "https://www.legendent.com/en/careers"
+   ],
+   "careers_url": "https://www.legendent.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.legendent.com/careers",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Google Arts & Culture": {
+   "name": "Google Arts & Culture",
+   "homepage": "https://artsandculture.google.com/",
+   "tier": 7,
+   "final_home": "https://artsandculture.google.com/",
+   "careers_candidates": [
+    "https://artsandculture.google.com/story/tgXh3Wgv1E_7xQ"
+   ],
+   "careers_url": "https://artsandculture.google.com/story/tgXh3Wgv1E_7xQ",
+   "careers_http": 200,
+   "careers_final": "https://artsandculture.google.com/story/tgXh3Wgv1E_7xQ",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Incognito Entertainment": {
+   "name": "Incognito Entertainment",
+   "homepage": "http://www.incognitostudio.com",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.incognitostudio.com/",
+    "https://jobs.incognitostudio.com/",
+    "https://www.incognitostudio.com/careers",
+    "https://incognitostudio.com/careers",
+    "https://www.incognitostudio.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Adventure Soft": {
+   "name": "Adventure Soft",
+   "homepage": "http://www.adventuresoft.com",
+   "tier": 7,
+   "final_home": "http://www.adventuresoft.com",
+   "careers_candidates": [
+    "https://careers.adventuresoft.com/",
+    "https://jobs.adventuresoft.com/",
+    "https://www.adventuresoft.com/careers",
+    "https://adventuresoft.com/careers",
+    "https://www.adventuresoft.com/en/careers"
+   ],
+   "careers_url": "https://careers.adventuresoft.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Creative Assembly Sofia": {
+   "name": "Creative Assembly Sofia",
+   "homepage": "http://www.creative-assembly.com/",
+   "tier": 7,
+   "homepage_http": 429,
+   "careers_candidates": [
+    "https://careers.creative-assembly.com/",
+    "https://jobs.creative-assembly.com/",
+    "https://www.creative-assembly.com/careers",
+    "https://creative-assembly.com/careers",
+    "https://www.creative-assembly.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 429
+  },
+  "Bloober Team": {
+   "name": "Bloober Team",
+   "homepage": "https://www.blooberteam.com",
+   "tier": 7,
+   "final_home": "https://www.blooberteam.com",
+   "careers_candidates": [
+    "https://careers.blooberteam.com/",
+    "https://jobs.blooberteam.com/",
+    "https://www.blooberteam.com/careers",
+    "https://blooberteam.com/careers",
+    "https://www.blooberteam.com/en/careers"
+   ],
+   "careers_url": "https://careers.blooberteam.com/",
+   "careers_http": 200,
+   "careers_final": "https://blooberteam.recruitee.com/",
+   "ats_candidates": [
+    {
+     "ats": "recruitee",
+     "slug": "blooberteam"
+    },
+    {
+     "ats": "recruitee",
+     "slug": "careers-analytics"
+    }
+   ],
+   "probes": [
+    {
+     "ats": "recruitee",
+     "slug": "blooberteam",
+     "status": "live",
+     "jobs": 0
+    }
+   ],
+   "ats": "recruitee",
+   "slug": "blooberteam",
+   "jobs": 0,
+   "status": "ats_live"
+  },
+  "Majesco Entertainment": {
+   "name": "Majesco Entertainment",
+   "homepage": "https://www.majescoent.com/",
+   "tier": 7,
+   "final_home": "https://www.majescoent.com/",
+   "careers_candidates": [
+    "https://careers.majescoent.com/",
+    "https://jobs.majescoent.com/",
+    "https://www.majescoent.com/careers",
+    "https://majescoent.com/careers",
+    "https://www.majescoent.com/en/careers"
+   ],
+   "careers_url": "https://careers.majescoent.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Akella": {
+   "name": "Akella",
+   "homepage": "http://en.akella.com/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.en.akella.com/",
+    "https://jobs.en.akella.com/",
+    "https://www.en.akella.com/careers",
+    "https://en.akella.com/careers",
+    "https://www.en.akella.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Cryptic Studios": {
+   "name": "Cryptic Studios",
+   "homepage": "http://www.crypticstudios.com",
+   "tier": 7,
+   "final_home": "https://www.crypticstudios.com/en/",
+   "careers_candidates": [
+    "https://careers.crypticstudios.com/",
+    "https://jobs.crypticstudios.com/",
+    "https://www.crypticstudios.com/careers",
+    "https://crypticstudios.com/careers",
+    "https://www.crypticstudios.com/en/careers"
+   ],
+   "careers_url": "https://www.crypticstudios.com/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.crypticstudios.com/en",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Acquire": {
+   "name": "Acquire",
+   "homepage": "https://www.acquire.co.jp/",
+   "tier": 7,
+   "final_home": "https://www.acquire.co.jp/",
+   "careers_candidates": [
+    "https://careers.acquire.co.jp/",
+    "https://jobs.acquire.co.jp/",
+    "https://www.acquire.co.jp/careers",
+    "https://acquire.co.jp/careers",
+    "https://www.acquire.co.jp/en/careers"
+   ],
+   "careers_url": "https://careers.acquire.co.jp/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "NC": {
+   "name": "NC",
+   "homepage": "https://kr.ncsoft.com/",
+   "tier": 7,
+   "homepage_http": 503,
+   "careers_candidates": [
+    "https://careers.kr.ncsoft.com/",
+    "https://jobs.kr.ncsoft.com/",
+    "https://www.kr.ncsoft.com/careers",
+    "https://kr.ncsoft.com/careers",
+    "https://www.kr.ncsoft.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 503
+  },
+  "Ntreev Soft": {
+   "name": "Ntreev Soft",
+   "homepage": "http://www.ntreev.com/",
+   "tier": 7,
+   "homepage_http": 502,
+   "careers_candidates": [
+    "https://careers.ntreev.com/",
+    "https://jobs.ntreev.com/",
+    "https://www.ntreev.com/careers",
+    "https://ntreev.com/careers",
+    "https://www.ntreev.com/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 502
+  },
+  "Hangame": {
+   "name": "Hangame",
+   "homepage": "http://www.hangame.com",
+   "tier": 7,
+   "final_home": "https://www.hangame.com/",
+   "careers_candidates": [
+    "https://careers.hangame.com/",
+    "https://jobs.hangame.com/",
+    "https://www.hangame.com/careers",
+    "https://hangame.com/careers",
+    "https://www.hangame.com/en/careers"
+   ],
+   "careers_url": "https://careers.hangame.com/",
+   "careers_http": 502,
+   "status": "careers_error"
+  },
+  "Gravity Corporation": {
+   "name": "Gravity Corporation",
+   "homepage": "http://www.gravity.co.kr/",
+   "tier": 7,
+   "homepage_http": 403,
+   "careers_candidates": [
+    "https://careers.gravity.co.kr/",
+    "https://jobs.gravity.co.kr/",
+    "https://www.gravity.co.kr/careers",
+    "https://gravity.co.kr/careers",
+    "https://www.gravity.co.kr/en/careers"
+   ],
+   "status": "homepage_error",
+   "http": 403
+  },
+  "WeMade Entertainment": {
+   "name": "WeMade Entertainment",
+   "homepage": "http://www.wemade.com",
+   "tier": 7,
+   "final_home": "https://www.wemade.com/",
+   "careers_candidates": [
+    "https://www.wemade.com/workwithus",
+    "https://www.wemade.com/workwithus/joinourteam"
+   ],
+   "careers_url": "https://www.wemade.com/workwithus",
+   "careers_http": 200,
+   "careers_final": "https://www.wemade.com/workwithus",
+   "custom_links": [],
+   "status": "custom_unknown"
+  },
+  "Pentavision": {
+   "name": "Pentavision",
+   "homepage": "http://www.pentavision.co.kr/",
+   "tier": 7,
+   "final_home": "https://www.djmaxrespect.com:443/",
+   "careers_candidates": [
+    "https://careers.pentavision.co.kr/",
+    "https://jobs.pentavision.co.kr/",
+    "https://www.pentavision.co.kr/careers",
+    "https://pentavision.co.kr/careers",
+    "https://www.pentavision.co.kr/en/careers"
+   ],
+   "careers_url": "https://www.pentavision.co.kr/careers",
+   "careers_http": 200,
+   "careers_final": "https://www.djmaxrespect.com:443/",
+   "custom_links": [],
+   "status": "custom_unknown"
   }
  },
  "_summary": {
-  "companies": 715,
+  "companies": 918,
   "statuses": {
-   "custom": 70,
-   "custom_unknown": 254,
-   "homepage_error": 152,
-   "ats_live": 173,
-   "careers_error": 66
+   "custom": 83,
+   "custom_unknown": 374,
+   "homepage_error": 175,
+   "ats_live": 187,
+   "careers_error": 99
   },
   "ats_live": {
-   "greenhouse": 77,
-   "ashby": 54,
+   "greenhouse": 84,
+   "ashby": 57,
    "workday": 4,
    "smartrecruiters": 14,
    "lever": 21,
    "personio": 1,
    "recruitee": 1,
-   "bamboohr": 1
+   "bamboohr": 3,
+   "jazzhr": 2
   },
-  "at": "2027-01-02T03:32:46Z"
+  "at": "2027-01-02T10:37:07Z"
  }
 }

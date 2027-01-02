@@ -447,59 +447,56 @@ Each law's one-line form (the full session narrative lives in the kb file):
 
 ## A30. The S66 laws — compressed
 
-1. **Dispatch-key law:** adapter registries dispatch BY THEIR KEY;
-   a fetch pass is proven end-to-end by the record's
-   `fetch.adapter` — never by direct-call validation.
-2. **Strict-sitemap filter:** job-URL heuristics over-match docs/blog/
-   info pages — exclude + require slug-like tails (31/43 survived).
-3. **Union-merge protocol:** two report writers = per-company union +
-   FIELD-level merge (cursor=max); the A28.4 re-run stays for the DB.
-4. **Frozen-env cap law:** caps live in code, never in the zip toml.
-5. **COUNT-budget trap:** qlever COUNTs blow the budget — paged
-   SELECT only.
-6. **Rendered-bracket mirage:** tool output can drop `[` — verify at
-   byte level first.
+1. **Dispatch-key law:** dispatch BY THE REGISTRY KEY; a fetch pass is
+   proven by the record's `fetch.adapter`, not by direct calls.
+2. **Strict-sitemap filter:** exclude docs/blog/info + require
+   slug-like tails.
+3. **Union-merge protocol:** per-company union + FIELD-level merge.
+4. **Frozen-env cap law:** caps live in code.
+5. **COUNT-budget trap:** paged SELECT only.
+6. **Rendered-bracket mirage:** verify code at byte level first.
 
 ## A31. The S67 laws — compressed
 
-1. **Fold-by-slug-probe** (pre-empt any custom-SPA research);
-   **fetch-condition** (queued adapters must be reachable);
-   **tripwire protocol** (org==archive before mirror rounds);
-   **mirror-cron starvation** (dispatch manually when rounds go
-   missing); **chain cap** (a capped chain needs the next-day
-   re-light); **QID-age notability proxy** (low QID = notable).
+Fold-by-slug-probe (pre-empt SPA research); fetch-condition (queued
+adapters must be reachable); tripwire protocol (org==archive before
+mirror); mirror-cron starvation (dispatch manually); chain cap
+(next-day re-light); QID-age notability proxy (low QID = notable).
 
-## A32. The S68 laws — the fold extension + role details
+## A32. The S68 laws — compressed
 
-1. **The fold-probe-ALL-classes law:** run the slug probe over EVERY
-   unresolved population — the known-ATS hiders concentrate there
-   (96 boards folded in three sessions for ~zero research cost).
-2. **The content=true enrichment law (role details):** board-level job
-   APIs return the FULL JD + team in the same request — never settle
-   for content=false.
-3. **The enumerator chain pattern:** a bash for-loop over class QIDs
-   with the patient enumerator (ABSOLUTE script paths — cwd-relative
-   ran a stale copy).
-4. **The chain-launcher law:** NEVER hand-build the chain zip —
-   `s63_chain_launcher.py --label <acct> --site-name <name>`.
-5. **The wd resurrection class:** dead/error triples contain live
-   boards (sjrmc 186) — early 0-yield is not exhaustion.
+1. **Fold-probe-ALL-classes** (96 boards/three sessions, ~zero cost);
+   **content=true enrichment** (never settle for content=false);
+   **enumerator chain** (bash for-loop over QIDs, ABSOLUTE paths);
+   **chain-launcher law** (`s63_chain_launcher.py` only);
+   **wd resurrection class** (early 0-yield is not exhaustion).
 
-## A33. The S69 laws — the shadow + the resolve gap
+## A33. The S69 laws — compressed
 
-1. **The adapter-shadow law:** a per-company CUSTOM_ADAPTERS entry
-   SHADOWS the platform adapters (dispatch checks it first) — an old
-   entry silently caps the board while every platform-adapter fix
-   reads as ignored. Run the adapter standalone when a fix "doesn't
-   take"; check CUSTOM_ADAPTERS for shadows first.
-2. **The resolve-coverage law:** the resolve loop iterates in tier
-   order — tier 1-5 error retries eat the budget before any NEW wave is
-   reached. After an expansion wave, run TIER-TARGETED passes
-   (`resolve --tier N`) or the wave sits unresolved (S69: ~3,000
-   companies never touched).
-3. **The Amazon feed contract:** paging = `offset` + `sort=recent`
-   (`result_offset`/`page` ignored); pace ~2.5s/page; full feed ~9,900.
-4. **The Wayback-front saturation:** cdx pools grow by RE-CRAWLS
-   (101k slugs → 0 fresh seeds) — new slug sources = NEW PLATFORM
-   FRONTS (S69: freshteam/jobsoid/softgarden/join/traffit/
-   recruiterflow/jobvite); re-crawl growth is not progress.
+1. **Adapter-shadow law:** CUSTOM_ADAPTERS shadow platform adapters —
+   run the adapter standalone when a fix "doesn't take".
+2. **Resolve-coverage law:** tier-targeted passes (`--tier N`) after
+   every expansion wave (tier 1-5 retries eat the budget otherwise).
+3. **Amazon contract:** `offset` + `sort=recent`; pace ~2.5s/page.
+4. **Wayback saturation:** pool growth by re-crawls ≠ progress; new
+   sources = new platform fronts.
+
+## A34. The S70 session laws — the coverage audit + the harvest scale-out (2027-01-02)
+
+1. **THE COVERAGE-ACCOUNTING LAW:** a discovery count (the drain's
+   job_counts: 2.53M on 99k boards) is NOT a collection — the S70
+   audit: only ~2-4% of discovered had records on disk. MEASURE
+   discovered-vs-fetched per family; a probe count is metadata.
+2. **THE GITIGNORE-STORE TRAP:** `ingest/data/*` silently dropped
+   EVERY harvest leg's shards (8,946 boards/81k jobs per leg LOST). A
+   new data family needs its `.gitignore` exception in the SAME
+   commit as the writer — and a commit-step assertion that the
+   intended paths are staged, never a quiet check.
+3. **THE PAGINATION-CAP LAW:** a fetcher must page to the API's own
+   total (smr `totalFound`; workday `total`) — the 100/20 caps
+   silently truncated the biggest boards (Dominos 25k → 100).
+4. **THE YAML-BLOCK-SCALAR TRAP:** multi-line inline python in a
+   `run: |` block breaks the YAML — use a script file.
+5. **THE GHA SCALE-OUT PATTERN:** the PUBLIC org repo's Actions
+   minutes are free — self-chaining workflows with per-shard
+   concurrency groups ARE the collection scale-out.
