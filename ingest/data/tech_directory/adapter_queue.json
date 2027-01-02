@@ -76,12 +76,12 @@
    "name": "Airtable",
    "url": "https://www.airtable.com/platform/ai-agents",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:44:47Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 14 strict job urls (of 3351)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/airtable (10 jobs)"
   },
   "Aiways": {
    "name": "Aiways",
@@ -185,12 +185,12 @@
    "name": "Asana",
    "url": "https://asana.com/product/ai",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:44:57Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 5 strict job urls (of 2930)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/asana (116 jobs)"
   },
   "Atlassian": {
    "name": "Atlassian",
@@ -235,12 +235,12 @@
    "name": "Bitwarden",
    "url": "https://bitwarden.com/careers/",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:44:59Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 19 strict job urls (of 1395)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/bitwarden (17 jobs)"
   },
   "Blackwall": {
    "name": "Blackwall",
@@ -651,12 +651,12 @@
    "name": "Deputy",
    "url": "https://www.deputy.com/careers",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "lever",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:lever",
    "fetched_at": "2026-12-26T07:45:39Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 15 strict job urls (of 2434)"
+   "queue_note": "[S67] FOLDED via direct slug probe: lever/deputy (1 jobs)"
   },
   "Deutsche Health": {
    "name": "Deutsche Health",
@@ -776,12 +776,12 @@
    "name": "Elastic",
    "url": "https://www.elastic.co/careers",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:45:53Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 23 strict job urls (of 14242)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/elastic (293 jobs)"
   },
   "ElevenLabs": {
    "name": "ElevenLabs",
@@ -1037,12 +1037,12 @@
    "name": "Hex",
    "url": "https://hex.tech/careers/",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:ashby",
    "fetched_at": "2026-12-26T07:46:10Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 41 strict job urls (of 736)"
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/hex (40 jobs)"
   },
   "Highspot": {
    "name": "Highspot",
@@ -1290,12 +1290,12 @@
    "name": "Lovable",
    "url": "https://lovable.dev/careers",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:46:37Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 72 strict job urls (of 1701)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/lovable (60 jobs)"
   },
   "Lucid Motors": {
    "name": "Lucid Motors",
@@ -2238,12 +2238,12 @@
    "name": "Supercell",
    "url": "https://supercell.com/en/careers/",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:ashby",
    "fetched_at": "2026-12-26T07:48:23Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 32 strict job urls (of 15004)"
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/supercell (32 jobs)"
   },
   "Symphony": {
    "name": "Symphony",
@@ -2289,12 +2289,12 @@
    "name": "Temporal",
    "url": "https://temporal.io/careers",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "ashby",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:ashby",
    "fetched_at": "2026-12-26T07:48:27Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 99 strict job urls (of 1204)"
+   "queue_note": "[S67] FOLDED via direct slug probe: ashby/temporal (97 jobs)"
   },
   "Tencent": {
    "name": "Tencent",
@@ -2710,12 +2710,12 @@
    "name": "Zscaler",
    "url": "https://www.zscaler.com/careers",
    "http": 200,
-   "platform": "sitemap-jobs",
+   "platform": "greenhouse",
    "status": "custom_unknown",
-   "adapter": "FETCHERS:sitemap-jobs",
+   "adapter": "FETCHERS:greenhouse",
    "fetched_at": "2026-12-26T07:49:02Z",
    "sitemap_path": "/sitemap.xml",
-   "queue_note": "[S66] sitemap-jobs generic adapter: /sitemap.xml carries 19 strict job urls (of 6410)"
+   "queue_note": "[S67] FOLDED via direct slug probe: greenhouse/zscaler (303 jobs)"
   },
   "Zuoyebang": {
    "name": "Zuoyebang",
