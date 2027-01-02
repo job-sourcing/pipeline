@@ -396,7 +396,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 242,
     "file": "ingest/data/tech_directory/jobs/gitlab.jsonl",
-    "at": "2027-01-02T01:09:40Z"
+    "at": "2027-01-02T02:40:26Z"
    }
   },
   "GitHub": {
@@ -457,7 +457,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 6,
     "file": "ingest/data/tech_directory/jobs/jetbrains.jsonl",
-    "at": "2027-01-02T01:09:41Z"
+    "at": "2027-01-02T02:40:26Z"
    }
   },
   "Postman": {
@@ -527,7 +527,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 80,
     "file": "ingest/data/tech_directory/jobs/vercel.jsonl",
-    "at": "2027-01-02T01:09:41Z"
+    "at": "2027-01-02T02:40:27Z"
    }
   },
   "Netlify": {
@@ -564,7 +564,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 3,
     "file": "ingest/data/tech_directory/jobs/netlify.jsonl",
-    "at": "2027-01-02T01:09:41Z"
+    "at": "2027-01-02T02:40:27Z"
    }
   },
   "Replit": {
@@ -683,7 +683,7 @@
     "adapter": "ats:ashby",
     "jobs": 31,
     "file": "ingest/data/tech_directory/jobs/replit.jsonl",
-    "at": "2027-01-02T01:09:41Z"
+    "at": "2027-01-02T02:40:27Z"
    }
   },
   "Supabase": {
@@ -720,7 +720,7 @@
     "adapter": "ats:ashby",
     "jobs": 76,
     "file": "ingest/data/tech_directory/jobs/supabase.jsonl",
-    "at": "2027-01-02T01:09:42Z"
+    "at": "2027-01-02T02:40:27Z"
    }
   },
   "MongoDB": {
@@ -795,7 +795,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 426,
     "file": "ingest/data/tech_directory/jobs/mongodb.jsonl",
-    "at": "2027-01-02T01:09:42Z"
+    "at": "2027-01-02T02:40:28Z"
    }
   },
   "Elastic": {
@@ -825,7 +825,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 293,
     "file": "ingest/data/tech_directory/jobs/elastic.jsonl",
-    "at": "2027-01-02T01:09:42Z"
+    "at": "2027-01-02T02:40:28Z"
    }
   },
   "Confluent": {
@@ -902,7 +902,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 93,
     "file": "ingest/data/tech_directory/jobs/grafana-labs.jsonl",
-    "at": "2027-01-02T01:09:43Z"
+    "at": "2027-01-02T02:40:28Z"
    }
   },
   "Sentry": {
@@ -1013,7 +1013,7 @@
     "adapter": "ats:ashby",
     "jobs": 32,
     "file": "ingest/data/tech_directory/jobs/sentry.jsonl",
-    "at": "2027-01-02T01:09:43Z"
+    "at": "2027-01-02T02:40:29Z"
    }
   },
   "Datadog": {
@@ -1127,7 +1127,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 373,
     "file": "ingest/data/tech_directory/jobs/datadog.jsonl",
-    "at": "2027-01-02T01:09:44Z"
+    "at": "2027-01-02T02:40:29Z"
    }
   },
   "Okta": {
@@ -1302,7 +1302,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 303,
     "file": "ingest/data/tech_directory/jobs/zscaler.jsonl",
-    "at": "2027-01-02T01:09:44Z"
+    "at": "2027-01-02T02:40:30Z"
    }
   },
   "SentinelOne": {
@@ -1490,7 +1490,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 26,
     "file": "ingest/data/tech_directory/jobs/discord.jsonl",
-    "at": "2027-01-02T01:09:44Z"
+    "at": "2027-01-02T02:40:30Z"
    }
   },
   "Reddit": {
@@ -1505,8 +1505,23 @@
     "https://reddit.com/careers",
     "https://www.reddit.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "status": "ats_live",
+   "http": 403,
+   "ats": "greenhouse",
+   "slug": "reddit",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "reddit",
+    "jobs": 167,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 167,
+    "file": "ingest/data/tech_directory/jobs/reddit.jsonl",
+    "at": "2027-01-02T02:40:30Z"
+   }
   },
   "Snap": {
    "name": "Snap",
@@ -1719,7 +1734,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 136,
     "file": "ingest/data/tech_directory/jobs/pinterest.jsonl",
-    "at": "2027-01-02T01:09:44Z"
+    "at": "2027-01-02T02:40:31Z"
    }
   },
   "Slack": {
@@ -1851,7 +1866,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 69,
     "file": "ingest/data/tech_directory/jobs/instacart.jsonl",
-    "at": "2027-01-02T01:09:45Z"
+    "at": "2027-01-02T02:40:31Z"
    }
   },
   "DoorDash": {
@@ -1917,7 +1932,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 155,
     "file": "ingest/data/tech_directory/jobs/lyft.jsonl",
-    "at": "2027-01-02T01:09:45Z"
+    "at": "2027-01-02T02:40:32Z"
    }
   },
   "Grab": {
@@ -1952,7 +1967,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 100,
     "file": "ingest/data/tech_directory/jobs/grab.jsonl",
-    "at": "2027-01-02T01:09:46Z"
+    "at": "2027-01-02T02:40:33Z"
    }
   },
   "Rivian": {
@@ -2080,7 +2095,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 617,
     "file": "ingest/data/tech_directory/jobs/lucid-motors.jsonl",
-    "at": "2027-01-02T01:09:47Z"
+    "at": "2027-01-02T02:40:33Z"
    }
   },
   "Waymo": {
@@ -2187,7 +2202,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 292,
     "file": "ingest/data/tech_directory/jobs/waymo.jsonl",
-    "at": "2027-01-02T01:09:47Z"
+    "at": "2027-01-02T02:40:34Z"
    }
   },
   "Robinhood": {
@@ -2237,7 +2252,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 201,
     "file": "ingest/data/tech_directory/jobs/robinhood.jsonl",
-    "at": "2027-01-02T01:09:47Z"
+    "at": "2027-01-02T02:40:34Z"
    }
   },
   "Klarna": {
@@ -2364,9 +2379,9 @@
    },
    "fetch": {
     "adapter": "ats:greenhouse",
-    "jobs": 190,
+    "jobs": 191,
     "file": "ingest/data/tech_directory/jobs/adyen.jsonl",
-    "at": "2027-01-02T01:09:48Z"
+    "at": "2027-01-02T02:40:34Z"
    }
   },
   "Revolut": {
@@ -2420,7 +2435,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 18,
     "file": "ingest/data/tech_directory/jobs/wise.jsonl",
-    "at": "2027-01-02T01:09:48Z"
+    "at": "2027-01-02T02:40:35Z"
    }
   },
   "Nubank": {
@@ -2460,7 +2475,7 @@
     "adapter": "ats:ashby",
     "jobs": 91,
     "file": "ingest/data/tech_directory/jobs/nubank.jsonl",
-    "at": "2027-01-02T01:09:48Z"
+    "at": "2027-01-02T02:40:35Z"
    }
   },
   "Plaid": {
@@ -2616,7 +2631,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 283,
     "file": "ingest/data/tech_directory/jobs/brex.jsonl",
-    "at": "2027-01-02T01:09:48Z"
+    "at": "2027-01-02T02:40:35Z"
    }
   },
   "Ramp": {
@@ -2652,7 +2667,7 @@
     "adapter": "ats:ashby",
     "jobs": 175,
     "file": "ingest/data/tech_directory/jobs/ramp.jsonl",
-    "at": "2027-01-02T01:09:49Z"
+    "at": "2027-01-02T02:40:36Z"
    }
   },
   "Figma": {
@@ -2689,7 +2704,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 152,
     "file": "ingest/data/tech_directory/jobs/figma.jsonl",
-    "at": "2027-01-02T01:09:49Z"
+    "at": "2027-01-02T02:40:36Z"
    }
   },
   "Canva": {
@@ -2727,7 +2742,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 30,
     "file": "ingest/data/tech_directory/jobs/canva.jsonl",
-    "at": "2027-01-02T01:09:49Z"
+    "at": "2027-01-02T02:40:36Z"
    }
   },
   "Notion": {
@@ -2764,7 +2779,7 @@
     "adapter": "ats:ashby",
     "jobs": 174,
     "file": "ingest/data/tech_directory/jobs/notion.jsonl",
-    "at": "2027-01-02T01:09:50Z"
+    "at": "2027-01-02T02:40:37Z"
    }
   },
   "Linear": {
@@ -2801,7 +2816,7 @@
     "adapter": "ats:ashby",
     "jobs": 31,
     "file": "ingest/data/tech_directory/jobs/linear.jsonl",
-    "at": "2027-01-02T01:09:50Z"
+    "at": "2027-01-02T02:40:37Z"
    }
   },
   "Miro": {
@@ -2838,7 +2853,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/miro.jsonl",
-    "at": "2027-01-02T01:09:50Z"
+    "at": "2027-01-02T02:40:37Z"
    }
   },
   "Docker": {
@@ -2893,7 +2908,7 @@
     "adapter": "ats:ashby",
     "jobs": 28,
     "file": "ingest/data/tech_directory/jobs/docker.jsonl",
-    "at": "2027-01-02T01:09:51Z"
+    "at": "2027-01-02T02:40:38Z"
    }
   },
   "HashiCorp": {
@@ -2987,7 +3002,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 49,
     "file": "ingest/data/tech_directory/jobs/fastly.jsonl",
-    "at": "2027-01-02T01:09:51Z"
+    "at": "2027-01-02T02:40:38Z"
    }
   },
   "Booking.com": {
@@ -3314,7 +3329,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 100,
     "file": "ingest/data/tech_directory/jobs/delivery-hero.jsonl",
-    "at": "2027-01-02T01:09:51Z"
+    "at": "2027-01-02T02:40:38Z"
    }
   },
   "Micron": {
@@ -3602,7 +3617,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/xiaomi.jsonl",
-    "at": "2027-01-02T01:09:51Z"
+    "at": "2027-01-02T02:40:39Z"
    }
   },
   "Lenovo": {
@@ -3780,7 +3795,22 @@
    ],
    "careers_url": "https://careers.baidu.com/",
    "careers_http": 502,
-   "status": "careers_error"
+   "status": "ats_live",
+   "ats": "greenhouse",
+   "slug": "baidu",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "baidu",
+    "jobs": 27,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 27,
+    "file": "ingest/data/tech_directory/jobs/baidu.jsonl",
+    "at": "2027-01-02T02:40:39Z"
+   }
   },
   "JD.com": {
    "name": "JD.com",
@@ -3859,7 +3889,7 @@
     "adapter": "ats:lever",
     "jobs": 6,
     "file": "ingest/data/tech_directory/jobs/nio.jsonl",
-    "at": "2027-01-02T01:09:54Z"
+    "at": "2027-01-02T02:40:40Z"
    }
   },
   "XPeng": {
@@ -3895,7 +3925,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 14,
     "file": "ingest/data/tech_directory/jobs/xpeng.jsonl",
-    "at": "2027-01-02T01:09:55Z"
+    "at": "2027-01-02T02:40:40Z"
    }
   },
   "Sony": {
@@ -3943,7 +3973,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 100,
     "file": "ingest/data/tech_directory/jobs/lg-electronics.jsonl",
-    "at": "2027-01-02T01:09:55Z"
+    "at": "2027-01-02T02:40:40Z"
    }
   },
   "Panasonic": {
@@ -3994,7 +4024,7 @@
     "adapter": "ats:ashby",
     "jobs": 293,
     "file": "ingest/data/tech_directory/jobs/mistral-ai.jsonl",
-    "at": "2027-01-02T01:09:55Z"
+    "at": "2027-01-02T02:40:41Z"
    }
   },
   "Hugging Face": {
@@ -4046,7 +4076,7 @@
     "adapter": "ats:ashby",
     "jobs": 155,
     "file": "ingest/data/tech_directory/jobs/perplexity.jsonl",
-    "at": "2027-01-02T01:09:56Z"
+    "at": "2027-01-02T02:40:41Z"
    }
   },
   "Scale AI": {
@@ -4089,7 +4119,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 152,
     "file": "ingest/data/tech_directory/jobs/scale-ai.jsonl",
-    "at": "2027-01-02T01:09:56Z"
+    "at": "2027-01-02T02:40:41Z"
    }
   },
   "Glean": {
@@ -4132,7 +4162,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/glean.jsonl",
-    "at": "2027-01-02T01:09:56Z"
+    "at": "2027-01-02T02:40:42Z"
    }
   },
   "Runway": {
@@ -4169,7 +4199,7 @@
     "adapter": "ats:ashby",
     "jobs": 22,
     "file": "ingest/data/tech_directory/jobs/runway.jsonl",
-    "at": "2027-01-02T01:09:57Z"
+    "at": "2027-01-02T02:40:42Z"
    }
   },
   "ElevenLabs": {
@@ -4236,7 +4266,7 @@
     "adapter": "ats:ashby",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/midjourney.jsonl",
-    "at": "2027-01-02T01:09:57Z"
+    "at": "2027-01-02T02:40:42Z"
    }
   },
   "Cohere": {
@@ -4273,7 +4303,7 @@
     "adapter": "ats:ashby",
     "jobs": 139,
     "file": "ingest/data/tech_directory/jobs/cohere.jsonl",
-    "at": "2027-01-02T01:09:57Z"
+    "at": "2027-01-02T02:40:43Z"
    }
   },
   "Groq": {
@@ -4326,7 +4356,7 @@
     "adapter": "ats:ashby",
     "jobs": 109,
     "file": "ingest/data/tech_directory/jobs/cerebras.jsonl",
-    "at": "2027-01-02T01:09:57Z"
+    "at": "2027-01-02T02:40:43Z"
    }
   },
   "Synopsys": {
@@ -4454,7 +4484,7 @@
     "adapter": "ats:workday",
     "jobs": 20,
     "file": "ingest/data/tech_directory/jobs/cadence.jsonl",
-    "at": "2027-01-01T01:27:07Z"
+    "at": "2027-01-02T02:40:44Z"
    }
   },
   "Freshworks": {
@@ -4564,7 +4594,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 100,
     "file": "ingest/data/tech_directory/jobs/freshworks.jsonl",
-    "at": "2027-01-02T01:09:58Z"
+    "at": "2027-01-02T02:40:44Z"
    }
   },
   "Zoho": {
@@ -4717,8 +4747,23 @@
     "https://fiverr.com/careers",
     "https://www.fiverr.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "status": "ats_live",
+   "http": 403,
+   "ats": "smartrecruiters",
+   "slug": "fiverr",
+   "probe_evidence": {
+    "ats": "smartrecruiters",
+    "slug": "fiverr",
+    "jobs": 3,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:smartrecruiters",
+    "jobs": 3,
+    "file": "ingest/data/tech_directory/jobs/fiverr.jsonl",
+    "at": "2027-01-02T02:40:45Z"
+   }
   },
   "UiPath": {
    "name": "UiPath",
@@ -4754,7 +4799,7 @@
     "adapter": "ats:ashby",
     "jobs": 104,
     "file": "ingest/data/tech_directory/jobs/uipath.jsonl",
-    "at": "2027-01-02T01:09:58Z"
+    "at": "2027-01-02T02:40:45Z"
    }
   },
   "Bolt": {
@@ -4961,7 +5006,7 @@
     "adapter": "ats:ashby",
     "jobs": 88,
     "file": "ingest/data/tech_directory/jobs/nord-security.jsonl",
-    "at": "2027-01-02T01:09:58Z"
+    "at": "2027-01-02T02:40:45Z"
    }
   },
   "Check Point": {
@@ -5043,7 +5088,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 50,
     "file": "ingest/data/tech_directory/jobs/tenable.jsonl",
-    "at": "2027-01-02T01:09:59Z"
+    "at": "2027-01-02T02:40:46Z"
    }
   },
   "Rocket Lab": {
@@ -5142,7 +5187,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 570,
     "file": "ingest/data/tech_directory/jobs/rocket-lab.jsonl",
-    "at": "2027-01-02T01:10:00Z"
+    "at": "2027-01-02T02:40:47Z"
    }
   },
   "Planet Labs": {
@@ -5179,7 +5224,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 113,
     "file": "ingest/data/tech_directory/jobs/planet-labs.jsonl",
-    "at": "2027-01-02T01:10:00Z"
+    "at": "2027-01-02T02:40:47Z"
    }
   },
   "Aurora": {
@@ -5991,7 +6036,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 197,
     "file": "ingest/data/tech_directory/jobs/airbnb.jsonl",
-    "at": "2027-01-02T01:09:30Z"
+    "at": "2027-01-02T02:40:12Z"
    }
   },
   "Stripe": {
@@ -6038,7 +6083,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 716,
     "file": "ingest/data/tech_directory/jobs/stripe.jsonl",
-    "at": "2027-01-02T01:09:31Z"
+    "at": "2027-01-02T02:40:13Z"
    }
   },
   "OpenAI": {
@@ -6077,7 +6122,7 @@
     "adapter": "ats:ashby",
     "jobs": 875,
     "file": "ingest/data/tech_directory/jobs/openai.jsonl",
-    "at": "2027-01-02T01:09:32Z"
+    "at": "2027-01-02T02:40:13Z"
    }
   },
   "Anthropic": {
@@ -6106,7 +6151,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 737,
     "file": "ingest/data/tech_directory/jobs/anthropic.jsonl",
-    "at": "2027-01-02T01:09:32Z"
+    "at": "2027-01-02T02:40:14Z"
    }
   },
   "ByteDance": {
@@ -6139,7 +6184,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 2,
     "file": "ingest/data/tech_directory/jobs/bytedance.jsonl",
-    "at": "2027-01-02T01:09:32Z"
+    "at": "2027-01-02T02:40:14Z"
    }
   },
   "Samsung": {
@@ -6162,9 +6207,8 @@
    "company_on_platform": "sec",
    "fetch": {
     "adapter": "ats:workday",
-    "jobs": 20,
-    "file": "ingest/data/tech_directory/jobs/samsung.jsonl",
-    "at": "2027-01-01T01:24:15Z"
+    "jobs": 0,
+    "error": "no jobs returned"
    }
   },
   "TSMC": {
@@ -6199,9 +6243,9 @@
    "status": "ats_live",
    "fetch": {
     "adapter": "ats:personio",
-    "jobs": 43,
+    "jobs": 42,
     "file": "ingest/data/tech_directory/jobs/tsmc.jsonl",
-    "at": "2026-12-24T01:57:51Z"
+    "at": "2027-01-02T02:40:17Z"
    }
   },
   "ASML": {
@@ -6549,7 +6593,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 88,
     "file": "ingest/data/tech_directory/jobs/dropbox.jsonl",
-    "at": "2027-01-02T01:09:33Z"
+    "at": "2027-01-02T02:40:18Z"
    }
   },
   "Snowflake": {
@@ -6643,7 +6687,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 531,
     "file": "ingest/data/tech_directory/jobs/cloudflare.jsonl",
-    "at": "2027-01-02T01:09:33Z"
+    "at": "2027-01-02T02:40:19Z"
    }
   },
   "Databricks": {
@@ -6784,7 +6828,7 @@
     "adapter": "ats:lever",
     "jobs": 315,
     "file": "ingest/data/tech_directory/jobs/palantir.jsonl",
-    "at": "2027-01-02T01:09:37Z"
+    "at": "2027-01-02T02:40:22Z"
    }
   },
   "Roblox": {
@@ -6842,7 +6886,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 247,
     "file": "ingest/data/tech_directory/jobs/roblox.jsonl",
-    "at": "2027-01-02T01:09:38Z"
+    "at": "2027-01-02T02:40:23Z"
    }
   },
   "Coinbase": {
@@ -6871,7 +6915,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 211,
     "file": "ingest/data/tech_directory/jobs/coinbase.jsonl",
-    "at": "2027-01-02T01:09:38Z"
+    "at": "2027-01-02T02:40:23Z"
    }
   },
   "Epic Games": {
@@ -6886,8 +6930,23 @@
     "https://epicgames.com/careers",
     "https://www.epicgames.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "greenhouse",
+   "slug": "epicgames",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "epicgames",
+    "jobs": 105,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 105,
+    "file": "ingest/data/tech_directory/jobs/epic-games.jsonl",
+    "at": "2027-01-02T02:40:23Z"
+   }
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -6919,7 +6978,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 3647,
     "file": "ingest/data/tech_directory/jobs/spacex.jsonl",
-    "at": "2027-01-02T01:09:40Z"
+    "at": "2027-01-02T02:40:26Z"
    }
   },
   "Alibaba": {
@@ -6991,7 +7050,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 189,
     "file": "ingest/data/tech_directory/jobs/riot-games.jsonl",
-    "at": "2027-01-02T01:10:00Z"
+    "at": "2027-01-02T02:40:48Z"
    }
   },
   "Supercell": {
@@ -7021,7 +7080,7 @@
     "adapter": "ats:ashby",
     "jobs": 32,
     "file": "ingest/data/tech_directory/jobs/supercell.jsonl",
-    "at": "2027-01-02T01:10:01Z"
+    "at": "2027-01-02T02:40:48Z"
    }
   },
   "Niantic": {
@@ -7158,7 +7217,7 @@
     "adapter": "ats:ashby",
     "jobs": 189,
     "file": "ingest/data/tech_directory/jobs/cognition.jsonl",
-    "at": "2027-01-02T01:10:01Z"
+    "at": "2027-01-02T02:40:48Z"
    }
   },
   "Lovable": {
@@ -7188,7 +7247,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 60,
     "file": "ingest/data/tech_directory/jobs/lovable.jsonl",
-    "at": "2027-01-02T01:10:01Z"
+    "at": "2027-01-02T02:40:49Z"
    }
   },
   "Suno": {
@@ -7224,7 +7283,7 @@
     "adapter": "ats:ashby",
     "jobs": 43,
     "file": "ingest/data/tech_directory/jobs/suno.jsonl",
-    "at": "2027-01-02T01:10:01Z"
+    "at": "2027-01-02T02:40:49Z"
    }
   },
   "Character.AI": {
@@ -7295,7 +7354,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 84,
     "file": "ingest/data/tech_directory/jobs/together-ai.jsonl",
-    "at": "2027-01-02T01:10:02Z"
+    "at": "2027-01-02T02:40:49Z"
    }
   },
   "LangChain": {
@@ -7332,7 +7391,7 @@
     "adapter": "ats:ashby",
     "jobs": 100,
     "file": "ingest/data/tech_directory/jobs/langchain.jsonl",
-    "at": "2027-01-02T01:10:02Z"
+    "at": "2027-01-02T02:40:50Z"
    }
   },
   "Weights & Biases": {
@@ -7385,7 +7444,7 @@
     "adapter": "ats:ashby",
     "jobs": 73,
     "file": "ingest/data/tech_directory/jobs/modal.jsonl",
-    "at": "2027-01-02T01:10:03Z"
+    "at": "2027-01-02T02:40:50Z"
    }
   },
   "Replicate": {
@@ -7434,7 +7493,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/airtable.jsonl",
-    "at": "2027-01-02T01:10:03Z"
+    "at": "2027-01-02T02:40:50Z"
    }
   },
   "Asana": {
@@ -7464,7 +7523,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 116,
     "file": "ingest/data/tech_directory/jobs/asana.jsonl",
-    "at": "2027-01-02T01:10:03Z"
+    "at": "2027-01-02T02:40:50Z"
    }
   },
   "Calendly": {
@@ -7494,7 +7553,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 2,
     "file": "ingest/data/tech_directory/jobs/calendly.jsonl",
-    "at": "2027-01-02T01:10:03Z"
+    "at": "2027-01-02T02:40:51Z"
    }
   },
   "Loom": {
@@ -7554,7 +7613,7 @@
     "adapter": "ats:ashby",
     "jobs": 65,
     "file": "ingest/data/tech_directory/jobs/1password.jsonl",
-    "at": "2027-01-02T01:10:04Z"
+    "at": "2027-01-02T02:40:51Z"
    }
   },
   "Bitwarden": {
@@ -7583,7 +7642,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 17,
     "file": "ingest/data/tech_directory/jobs/bitwarden.jsonl",
-    "at": "2027-01-02T01:10:04Z"
+    "at": "2027-01-02T02:40:51Z"
    }
   },
   "Tailscale": {
@@ -7613,7 +7672,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 103,
     "file": "ingest/data/tech_directory/jobs/tailscale.jsonl",
-    "at": "2027-01-02T01:10:04Z"
+    "at": "2027-01-02T02:40:52Z"
    }
   },
   "Fly.io": {
@@ -7670,7 +7729,7 @@
     "adapter": "ats:ashby",
     "jobs": 48,
     "file": "ingest/data/tech_directory/jobs/render.jsonl",
-    "at": "2027-01-02T01:10:04Z"
+    "at": "2027-01-02T02:40:52Z"
    }
   },
   "Railway": {
@@ -7700,7 +7759,7 @@
     "adapter": "ats:ashby",
     "jobs": 7,
     "file": "ingest/data/tech_directory/jobs/railway.jsonl",
-    "at": "2027-01-02T01:10:05Z"
+    "at": "2027-01-02T02:40:52Z"
    }
   },
   "Neon": {
@@ -7730,7 +7789,7 @@
     "adapter": "ats:lever",
     "jobs": 6,
     "file": "ingest/data/tech_directory/jobs/neon.jsonl",
-    "at": "2027-01-02T01:10:06Z"
+    "at": "2027-01-02T02:40:53Z"
    }
   },
   "PlanetScale": {
@@ -7767,7 +7826,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 6,
     "file": "ingest/data/tech_directory/jobs/planetscale.jsonl",
-    "at": "2027-01-02T01:10:06Z"
+    "at": "2027-01-02T02:40:54Z"
    }
   },
   "Cockroach Labs": {
@@ -7796,7 +7855,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 7,
     "file": "ingest/data/tech_directory/jobs/cockroach-labs.jsonl",
-    "at": "2027-01-02T01:10:06Z"
+    "at": "2027-01-02T02:40:54Z"
    }
   },
   "ClickHouse": {
@@ -7826,7 +7885,7 @@
     "adapter": "ats:ashby",
     "jobs": 230,
     "file": "ingest/data/tech_directory/jobs/clickhouse.jsonl",
-    "at": "2027-01-02T01:10:06Z"
+    "at": "2027-01-02T02:40:54Z"
    }
   },
   "Timescale": {
@@ -7877,7 +7936,7 @@
     "adapter": "ats:ashby",
     "jobs": 97,
     "file": "ingest/data/tech_directory/jobs/temporal.jsonl",
-    "at": "2027-01-02T01:10:07Z"
+    "at": "2027-01-02T02:40:54Z"
    }
   },
   "Airbyte": {
@@ -7907,7 +7966,7 @@
     "adapter": "ats:ashby",
     "jobs": 8,
     "file": "ingest/data/tech_directory/jobs/airbyte.jsonl",
-    "at": "2027-01-02T01:10:07Z"
+    "at": "2027-01-02T02:40:55Z"
    }
   },
   "Fivetran": {
@@ -7937,7 +7996,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 169,
     "file": "ingest/data/tech_directory/jobs/fivetran.jsonl",
-    "at": "2027-01-02T01:10:07Z"
+    "at": "2027-01-02T02:40:55Z"
    }
   },
   "dbt Labs": {
@@ -8010,7 +8069,7 @@
     "adapter": "ats:ashby",
     "jobs": 4,
     "file": "ingest/data/tech_directory/jobs/prefect.jsonl",
-    "at": "2027-01-02T01:10:07Z"
+    "at": "2027-01-02T02:40:55Z"
    }
   },
   "Metabase": {
@@ -8040,7 +8099,7 @@
     "adapter": "ats:lever",
     "jobs": 21,
     "file": "ingest/data/tech_directory/jobs/metabase.jsonl",
-    "at": "2027-01-02T01:10:11Z"
+    "at": "2027-01-02T02:40:57Z"
    }
   },
   "Looker": {
@@ -8090,7 +8149,7 @@
     "adapter": "ats:ashby",
     "jobs": 40,
     "file": "ingest/data/tech_directory/jobs/hex.jsonl",
-    "at": "2027-01-02T01:10:11Z"
+    "at": "2027-01-02T02:40:57Z"
    }
   },
   "Deepnote": {
@@ -8139,7 +8198,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 119,
     "file": "ingest/data/tech_directory/jobs/mozilla.jsonl",
-    "at": "2027-01-02T01:10:11Z"
+    "at": "2027-01-02T02:40:58Z"
    }
   },
   "Wikimedia": {
@@ -8182,7 +8241,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 17,
     "file": "ingest/data/tech_directory/jobs/wikimedia.jsonl",
-    "at": "2027-01-02T01:10:12Z"
+    "at": "2027-01-02T02:40:58Z"
    }
   },
   "Internet Archive": {
@@ -8250,7 +8309,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 43,
     "file": "ingest/data/tech_directory/jobs/proton.jsonl",
-    "at": "2027-01-02T01:10:12Z"
+    "at": "2027-01-02T02:40:59Z"
    }
   },
   "Brave": {
@@ -8292,7 +8351,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 5,
     "file": "ingest/data/tech_directory/jobs/brave.jsonl",
-    "at": "2027-01-02T01:10:12Z"
+    "at": "2027-01-02T02:40:59Z"
    }
   },
   "DuckDuckGo": {
@@ -8365,9 +8424,9 @@
    "status": "ats_live",
    "fetch": {
     "adapter": "ats:ashby",
-    "jobs": 67,
+    "jobs": 66,
     "file": "ingest/data/tech_directory/jobs/exa.jsonl",
-    "at": "2027-01-02T01:10:13Z"
+    "at": "2027-01-02T02:40:59Z"
    }
   },
   "Tavily": {
@@ -8397,7 +8456,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 13,
     "file": "ingest/data/tech_directory/jobs/tavily.jsonl",
-    "at": "2027-01-02T01:10:13Z"
+    "at": "2027-01-02T02:40:59Z"
    }
   },
   "Jina AI": {
@@ -8451,7 +8510,7 @@
     "adapter": "ats:ashby",
     "jobs": 15,
     "file": "ingest/data/tech_directory/jobs/firecrawl.jsonl",
-    "at": "2027-01-02T01:10:13Z"
+    "at": "2027-01-02T02:41:00Z"
    }
   },
   "Browserbase": {
@@ -8488,7 +8547,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 17,
     "file": "ingest/data/tech_directory/jobs/browserbase.jsonl",
-    "at": "2027-01-02T01:10:13Z"
+    "at": "2027-01-02T02:41:00Z"
    }
   },
   "E2B": {
@@ -8525,7 +8584,7 @@
     "adapter": "ats:ashby",
     "jobs": 19,
     "file": "ingest/data/tech_directory/jobs/e2b.jsonl",
-    "at": "2027-01-02T01:10:14Z"
+    "at": "2027-01-02T02:41:00Z"
    }
   },
   "Daytona": {
@@ -8628,7 +8687,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 116,
     "file": "ingest/data/tech_directory/jobs/figure-ai.jsonl",
-    "at": "2027-01-02T01:10:14Z"
+    "at": "2027-01-02T02:41:00Z"
    }
   },
   "Safe Superintelligence": {
@@ -8767,7 +8826,7 @@
     "adapter": "ats:ashby",
     "jobs": 55,
     "file": "ingest/data/tech_directory/jobs/helion-energy.jsonl",
-    "at": "2027-01-02T01:10:14Z"
+    "at": "2027-01-02T02:41:01Z"
    }
   },
   "Yuanfudao": {
@@ -8798,8 +8857,23 @@
     "https://gopuff.com/careers",
     "https://www.gopuff.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "status": "ats_live",
+   "http": 403,
+   "ats": "lever",
+   "slug": "gopuff",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "gopuff",
+    "jobs": 759,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 759,
+    "file": "ingest/data/tech_directory/jobs/gopuff.jsonl",
+    "at": "2027-01-02T02:41:08Z"
+   }
   },
   "Shield AI": {
    "name": "Shield AI",
@@ -8836,9 +8910,8 @@
    "company_on_platform": "devoted",
    "fetch": {
     "adapter": "ats:workday",
-    "jobs": 20,
-    "file": "ingest/data/tech_directory/jobs/devoted-health.jsonl",
-    "at": "2027-01-01T01:27:55Z"
+    "jobs": 0,
+    "error": "no jobs returned"
    }
   },
   "Labs Companies": {
@@ -8938,7 +9011,7 @@
     "adapter": "ats:lever",
     "jobs": 12,
     "file": "ingest/data/tech_directory/jobs/goodleap.jsonl",
-    "at": "2027-01-02T01:10:15Z"
+    "at": "2027-01-02T02:41:09Z"
    }
   },
   "ZongMu Technology": {
@@ -9042,7 +9115,22 @@
    ],
    "careers_url": "https://careers.kavak.com/",
    "careers_http": 502,
-   "status": "careers_error"
+   "status": "ats_live",
+   "ats": "lever",
+   "slug": "kavak",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "kavak",
+    "jobs": 5,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 5,
+    "file": "ingest/data/tech_directory/jobs/kavak.jsonl",
+    "at": "2027-01-02T02:41:10Z"
+   }
   },
   "Rapyd": {
    "name": "Rapyd",
@@ -9154,7 +9242,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 16,
     "file": "ingest/data/tech_directory/jobs/razorpay.jsonl",
-    "at": "2027-01-02T01:10:16Z"
+    "at": "2027-01-02T02:41:11Z"
    }
   },
   "Ola Consumer": {
@@ -9230,8 +9318,23 @@
     "https://cred.com/careers",
     "https://www.cred.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "lever",
+   "slug": "cred",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "cred",
+    "jobs": 12,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 12,
+    "file": "ingest/data/tech_directory/jobs/cred.jsonl",
+    "at": "2027-01-02T02:41:12Z"
+   }
   },
   "Personio": {
    "name": "Personio",
@@ -9508,7 +9611,7 @@
     "adapter": "ats:ashby",
     "jobs": 51,
     "file": "ingest/data/tech_directory/jobs/qonto.jsonl",
-    "at": "2027-01-02T01:10:16Z"
+    "at": "2027-01-02T02:41:13Z"
    }
   },
   "River AI": {
@@ -9544,7 +9647,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 24,
     "file": "ingest/data/tech_directory/jobs/river-ai.jsonl",
-    "at": "2027-01-02T01:10:16Z"
+    "at": "2027-01-02T02:41:13Z"
    }
   },
   "Wonderful": {
@@ -9574,7 +9677,7 @@
     "adapter": "ats:ashby",
     "jobs": 122,
     "file": "ingest/data/tech_directory/jobs/wonderful.jsonl",
-    "at": "2027-01-02T01:10:17Z"
+    "at": "2027-01-02T02:41:13Z"
    }
   },
   "Animoca Brands": {
@@ -9604,7 +9707,7 @@
     "adapter": "ats:lever",
     "jobs": 15,
     "file": "ingest/data/tech_directory/jobs/animoca-brands.jsonl",
-    "at": "2027-01-02T01:10:18Z"
+    "at": "2027-01-02T02:41:15Z"
    }
   },
   "Octopus Energy": {
@@ -9737,7 +9840,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 75,
     "file": "ingest/data/tech_directory/jobs/quintoandar.jsonl",
-    "at": "2027-01-02T01:10:18Z"
+    "at": "2027-01-02T02:41:15Z"
    }
   },
   "Articulate": {
@@ -9766,7 +9869,7 @@
     "adapter": "ats:lever",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/articulate.jsonl",
-    "at": "2027-01-02T01:10:20Z"
+    "at": "2027-01-02T02:41:16Z"
    }
   },
   "ShareChat": {
@@ -9819,8 +9922,23 @@
     "https://coalition.com/careers",
     "https://www.coalition.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "greenhouse",
+   "slug": "coalition",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "coalition",
+    "jobs": 31,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 31,
+    "file": "ingest/data/tech_directory/jobs/coalition.jsonl",
+    "at": "2027-01-02T02:41:17Z"
+   }
   },
   "Preferred Networks": {
    "name": "Preferred Networks",
@@ -9863,7 +9981,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/cars24.jsonl",
-    "at": "2027-01-02T01:10:20Z"
+    "at": "2027-01-02T02:41:17Z"
    }
   },
   "Kurly": {
@@ -9927,7 +10045,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/upstox.jsonl",
-    "at": "2027-01-02T01:10:20Z"
+    "at": "2027-01-02T02:41:17Z"
    }
   },
   "Plus.ai": {
@@ -10190,7 +10308,7 @@
     "adapter": "ats:lever",
     "jobs": 61,
     "file": "ingest/data/tech_directory/jobs/veepee.jsonl",
-    "at": "2027-01-02T01:10:22Z"
+    "at": "2027-01-02T02:41:20Z"
    }
   },
   "VIPKID": {
@@ -10223,7 +10341,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/vipkid.jsonl",
-    "at": "2027-01-02T01:10:22Z"
+    "at": "2027-01-02T02:41:20Z"
    }
   },
   "Wefox": {
@@ -10323,7 +10441,7 @@
     "adapter": "ats:ashby",
     "jobs": 34,
     "file": "ingest/data/tech_directory/jobs/oaknorth.jsonl",
-    "at": "2027-01-02T01:10:22Z"
+    "at": "2027-01-02T02:41:20Z"
    }
   },
   "Dream Games": {
@@ -10352,7 +10470,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/dream-games.jsonl",
-    "at": "2027-01-02T01:10:23Z"
+    "at": "2027-01-02T02:41:21Z"
    }
   },
   "Daangn Market": {
@@ -10572,7 +10690,7 @@
     "adapter": "ats:ashby",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/honeybook.jsonl",
-    "at": "2027-01-02T01:10:23Z"
+    "at": "2027-01-02T02:41:21Z"
    }
   },
   "Mozido": {
@@ -10861,7 +10979,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 2,
     "file": "ingest/data/tech_directory/jobs/calm.jsonl",
-    "at": "2027-01-02T01:10:23Z"
+    "at": "2027-01-02T02:41:21Z"
    }
   },
   "Clip": {
@@ -11076,7 +11194,7 @@
     "adapter": "ats:ashby",
     "jobs": 18,
     "file": "ingest/data/tech_directory/jobs/simile.jsonl",
-    "at": "2027-01-02T01:10:24Z"
+    "at": "2027-01-02T02:41:21Z"
    }
   },
   "Sword Health": {
@@ -11091,8 +11209,23 @@
     "https://swordhealth.com/careers",
     "https://www.swordhealth.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 429
+   "status": "ats_live",
+   "http": 429,
+   "ats": "greenhouse",
+   "slug": "swordhealth",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "swordhealth",
+    "jobs": 20,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 20,
+    "file": "ingest/data/tech_directory/jobs/sword-health.jsonl",
+    "at": "2027-01-02T02:41:22Z"
+   }
   },
   "Trendy International Group": {
    "name": "Trendy International Group",
@@ -11155,7 +11288,7 @@
     "adapter": "ats:ashby",
     "jobs": 20,
     "file": "ingest/data/tech_directory/jobs/zilch.jsonl",
-    "at": "2027-01-02T01:10:24Z"
+    "at": "2027-01-02T02:41:22Z"
    }
   },
   "Akulaku": {
@@ -11242,7 +11375,7 @@
     "adapter": "custom:html-links",
     "jobs": 21,
     "file": "ingest/data/tech_directory/jobs/bunq.jsonl",
-    "at": "2027-01-02T00:13:31Z"
+    "at": "2027-01-02T02:41:22Z"
    }
   },
   "CoinSwitch Kuber": {
@@ -11297,7 +11430,22 @@
    ],
    "careers_url": "https://careers.musinsa.com/",
    "careers_http": 502,
-   "status": "careers_error"
+   "status": "ats_live",
+   "ats": "ashby",
+   "slug": "musinsa",
+   "probe_evidence": {
+    "ats": "ashby",
+    "slug": "musinsa",
+    "jobs": 2,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 2,
+    "file": "ingest/data/tech_directory/jobs/musinsa.jsonl",
+    "at": "2027-01-02T02:41:23Z"
+   }
   },
   "Apus Group": {
    "name": "Apus Group",
@@ -11340,7 +11488,7 @@
     "adapter": "ats:ashby",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/megazone.jsonl",
-    "at": "2027-01-02T01:10:24Z"
+    "at": "2027-01-02T02:41:23Z"
    }
   },
   "Landa Digital Printing": {
@@ -11539,7 +11687,7 @@
     "adapter": "ats:lever",
     "jobs": 14,
     "file": "ingest/data/tech_directory/jobs/vestiaire-collective.jsonl",
-    "at": "2027-01-02T01:10:26Z"
+    "at": "2027-01-02T02:41:24Z"
    }
   },
   "Incredible Health": {
@@ -11603,7 +11751,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 14,
     "file": "ingest/data/tech_directory/jobs/solarisbank.jsonl",
-    "at": "2027-01-02T01:10:26Z"
+    "at": "2027-01-02T02:41:25Z"
    }
   },
   "Aiways": {
@@ -11967,7 +12115,7 @@
     "adapter": "ats:ashby",
     "jobs": 15,
     "file": "ingest/data/tech_directory/jobs/eka-robotics.jsonl",
-    "at": "2027-01-02T01:10:26Z"
+    "at": "2027-01-02T02:41:25Z"
    }
   },
   "Koudai Gouwu": {
@@ -11997,8 +12145,23 @@
     "https://zeta.com/careers",
     "https://www.zeta.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "lever",
+   "slug": "zeta",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "zeta",
+    "jobs": 31,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 31,
+    "file": "ingest/data/tech_directory/jobs/zeta.jsonl",
+    "at": "2027-01-02T02:41:27Z"
+   }
   },
   "Einride": {
    "name": "Einride",
@@ -12240,7 +12403,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/rebel-foods.jsonl",
-    "at": "2027-01-02T01:10:27Z"
+    "at": "2027-01-02T02:41:27Z"
    }
   },
   "Slash": {
@@ -12277,7 +12440,7 @@
     "adapter": "ats:ashby",
     "jobs": 16,
     "file": "ingest/data/tech_directory/jobs/slash.jsonl",
-    "at": "2027-01-02T01:10:27Z"
+    "at": "2027-01-02T02:41:27Z"
    }
   },
   "Symphony": {
@@ -12307,7 +12470,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 17,
     "file": "ingest/data/tech_directory/jobs/symphony.jsonl",
-    "at": "2027-01-02T01:10:27Z"
+    "at": "2027-01-02T02:41:28Z"
    }
   },
   "Voyager": {
@@ -12504,7 +12667,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 18,
     "file": "ingest/data/tech_directory/jobs/incode.jsonl",
-    "at": "2027-01-02T01:10:27Z"
+    "at": "2027-01-02T02:41:28Z"
    }
   },
   "ezCater": {
@@ -12571,8 +12734,23 @@
     "https://wabi.com/careers",
     "https://www.wabi.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "ashby",
+   "slug": "wabi",
+   "probe_evidence": {
+    "ats": "ashby",
+    "slug": "wabi",
+    "jobs": 1,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:ashby",
+    "jobs": 1,
+    "file": "ingest/data/tech_directory/jobs/wabi.jsonl",
+    "at": "2027-01-02T02:41:28Z"
+   }
   },
   "Spiber": {
    "name": "Spiber",
@@ -12616,7 +12794,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 8,
     "file": "ingest/data/tech_directory/jobs/insider.jsonl",
-    "at": "2027-01-02T01:10:28Z"
+    "at": "2027-01-02T02:41:28Z"
    }
   },
   "Merama": {
@@ -12753,8 +12931,23 @@
     "https://mindtickle.com/careers",
     "https://www.mindtickle.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 202
+   "status": "ats_live",
+   "http": 202,
+   "ats": "lever",
+   "slug": "mindtickle",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "mindtickle",
+    "jobs": 16,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 16,
+    "file": "ingest/data/tech_directory/jobs/mindtickle.jsonl",
+    "at": "2027-01-02T02:41:30Z"
+   }
   },
   "MyGlamm": {
    "name": "MyGlamm",
@@ -12865,7 +13058,7 @@
     "adapter": "ats:lever",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/deputy.jsonl",
-    "at": "2027-01-02T01:10:28Z"
+    "at": "2027-01-02T02:41:32Z"
    }
   },
   "3DOM Alliance, Inc.": {
@@ -13033,8 +13226,23 @@
     "https://younited.com/careers",
     "https://www.younited.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "status": "ats_live",
+   "http": 403,
+   "ats": "lever",
+   "slug": "younited",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "younited",
+    "jobs": 8,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 8,
+    "file": "ingest/data/tech_directory/jobs/younited.jsonl",
+    "at": "2027-01-02T02:41:33Z"
+   }
   },
   "Zego": {
    "name": "Zego",
@@ -13063,7 +13271,7 @@
     "adapter": "ats:ashby",
     "jobs": 10,
     "file": "ingest/data/tech_directory/jobs/zego.jsonl",
-    "at": "2027-01-02T01:10:29Z"
+    "at": "2027-01-02T02:41:33Z"
    }
   },
   "VALD": {
@@ -13118,7 +13326,7 @@
     "adapter": "ats:ashby",
     "jobs": 7,
     "file": "ingest/data/tech_directory/jobs/substrate.jsonl",
-    "at": "2027-01-02T01:10:29Z"
+    "at": "2027-01-02T02:41:33Z"
    }
   },
   "Pentera": {
@@ -13214,7 +13422,7 @@
     "adapter": "ats:lever",
     "jobs": 3,
     "file": "ingest/data/tech_directory/jobs/amber-group.jsonl",
-    "at": "2027-01-02T01:10:32Z"
+    "at": "2027-01-02T02:41:34Z"
    }
   },
   "Aqua Security": {
@@ -13604,8 +13812,23 @@
     "https://gousto.com/careers",
     "https://www.gousto.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 502
+   "status": "ats_live",
+   "http": 502,
+   "ats": "smartrecruiters",
+   "slug": "gousto",
+   "probe_evidence": {
+    "ats": "smartrecruiters",
+    "slug": "gousto",
+    "jobs": 7,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:smartrecruiters",
+    "jobs": 7,
+    "file": "ingest/data/tech_directory/jobs/gousto.jsonl",
+    "at": "2027-01-02T02:41:35Z"
+   }
   },
   "Hailo": {
    "name": "Hailo",
@@ -13998,7 +14221,7 @@
     "adapter": "ats:ashby",
     "jobs": 12,
     "file": "ingest/data/tech_directory/jobs/morning-consult.jsonl",
-    "at": "2027-01-02T01:10:32Z"
+    "at": "2027-01-02T02:41:35Z"
    }
   },
   "Ninja Van": {
@@ -14015,7 +14238,22 @@
    ],
    "careers_url": "https://careers.ninjavan.com/",
    "careers_http": 502,
-   "status": "careers_error"
+   "status": "ats_live",
+   "ats": "lever",
+   "slug": "ninjavan",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "ninjavan",
+    "jobs": 121,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 121,
+    "file": "ingest/data/tech_directory/jobs/ninja-van.jsonl",
+    "at": "2027-01-02T02:41:37Z"
+   }
   },
   "NoBroker": {
    "name": "NoBroker",
@@ -14044,7 +14282,7 @@
     "adapter": "ats:smartrecruiters",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/nobroker.jsonl",
-    "at": "2027-01-02T01:10:32Z"
+    "at": "2027-01-02T02:41:37Z"
    }
   },
   "Kredivo": {
@@ -14513,7 +14751,7 @@
     "adapter": "ats:ashby",
     "jobs": 17,
     "file": "ingest/data/tech_directory/jobs/town.jsonl",
-    "at": "2027-01-02T01:10:33Z"
+    "at": "2027-01-02T02:41:38Z"
    }
   },
   "Tresata": {
@@ -14573,7 +14811,7 @@
     "adapter": "ats:ashby",
     "jobs": 5,
     "file": "ingest/data/tech_directory/jobs/truelayer.jsonl",
-    "at": "2027-01-02T01:10:33Z"
+    "at": "2027-01-02T02:41:38Z"
    }
   },
   "Vagaro": {
@@ -14662,7 +14900,7 @@
     "adapter": "ats:ashby",
     "jobs": 1,
     "file": "ingest/data/tech_directory/jobs/visier.jsonl",
-    "at": "2027-01-02T01:10:33Z"
+    "at": "2027-01-02T02:41:38Z"
    }
   },
   "volocopter": {
@@ -14724,7 +14962,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 23,
     "file": "ingest/data/tech_directory/jobs/vox-media.jsonl",
-    "at": "2027-01-02T01:10:33Z"
+    "at": "2027-01-02T02:41:38Z"
    }
   },
   "Wacai.com": {
@@ -15558,7 +15796,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 192,
     "file": "ingest/data/tech_directory/jobs/wolt.jsonl",
-    "at": "2027-01-02T01:10:34Z"
+    "at": "2027-01-02T02:41:39Z"
    }
   },
   "Twitter": {
@@ -15594,7 +15832,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 3647,
     "file": "ingest/data/tech_directory/jobs/twitter.jsonl",
-    "at": "2027-01-02T01:10:36Z"
+    "at": "2027-01-02T02:41:41Z"
    }
   },
   "Argo AI": {
@@ -15764,8 +16002,23 @@
     "https://ginkgobioworks.com/careers",
     "https://www.ginkgobioworks.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 404
+   "status": "ats_live",
+   "http": 404,
+   "ats": "greenhouse",
+   "slug": "ginkgobioworks",
+   "probe_evidence": {
+    "ats": "greenhouse",
+    "slug": "ginkgobioworks",
+    "jobs": 16,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:greenhouse",
+    "jobs": 16,
+    "file": "ingest/data/tech_directory/jobs/ginkgo-bioworks.jsonl",
+    "at": "2027-01-02T02:41:42Z"
+   }
   },
   "Sea Limited": {
    "name": "Sea Limited",
@@ -15889,7 +16142,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 451,
     "file": "ingest/data/tech_directory/jobs/pure-storage.jsonl",
-    "at": "2027-01-02T01:10:37Z"
+    "at": "2027-01-02T02:41:42Z"
    }
   },
   "Maoyan": {
@@ -15999,7 +16252,7 @@
     "adapter": "ats:lever",
     "jobs": 40,
     "file": "ingest/data/tech_directory/jobs/pivotal.jsonl",
-    "at": "2027-01-02T01:10:39Z"
+    "at": "2027-01-02T02:41:45Z"
    }
   },
   "Cazoo": {
@@ -16091,7 +16344,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 81,
     "file": "ingest/data/tech_directory/jobs/the-hut-group.jsonl",
-    "at": "2027-01-02T01:10:39Z"
+    "at": "2027-01-02T02:41:46Z"
    }
   },
   "Postmates": {
@@ -16298,7 +16551,7 @@
     "adapter": "ats:greenhouse",
     "jobs": 236,
     "file": "ingest/data/tech_directory/jobs/deliverr.jsonl",
-    "at": "2027-01-02T01:10:40Z"
+    "at": "2027-01-02T02:41:46Z"
    }
   },
   "Auth0": {
@@ -16357,7 +16610,7 @@
     "adapter": "ats:lever",
     "jobs": 37,
     "file": "ingest/data/tech_directory/jobs/walkme.jsonl",
-    "at": "2027-01-02T01:10:41Z"
+    "at": "2027-01-02T02:41:48Z"
    }
   },
   "Avito.ru": {
@@ -16434,8 +16687,23 @@
     "https://farfetch.com/careers",
     "https://www.farfetch.com/en/careers"
    ],
-   "status": "homepage_error",
-   "http": 403
+   "status": "ats_live",
+   "http": 403,
+   "ats": "lever",
+   "slug": "farfetch",
+   "probe_evidence": {
+    "ats": "lever",
+    "slug": "farfetch",
+    "jobs": 49,
+    "at": "2027-01-01T09:20:00Z",
+    "by": "s67-slug-probe"
+   },
+   "fetch": {
+    "adapter": "ats:lever",
+    "jobs": 49,
+    "file": "ingest/data/tech_directory/jobs/farfetch.jsonl",
+    "at": "2027-01-02T02:41:53Z"
+   }
   },
   "Freshly": {
    "name": "Freshly",
@@ -16816,7 +17084,7 @@
     "adapter": "ats:ashby",
     "jobs": 16,
     "file": "ingest/data/tech_directory/jobs/solstice.jsonl",
-    "at": "2027-01-02T01:10:41Z"
+    "at": "2027-01-02T02:41:53Z"
    }
   },
   "Good Technology": {
@@ -17149,20 +17417,20 @@
   "statuses": {
    "custom": 62,
    "custom_unknown": 187,
-   "homepage_error": 156,
-   "ats_live": 153,
-   "careers_error": 59
+   "homepage_error": 142,
+   "ats_live": 171,
+   "careers_error": 55
   },
   "ats_live": {
-   "greenhouse": 70,
-   "ashby": 51,
+   "greenhouse": 76,
+   "ashby": 53,
    "workday": 4,
-   "smartrecruiters": 12,
-   "lever": 13,
+   "smartrecruiters": 14,
+   "lever": 21,
    "personio": 1,
    "recruitee": 1,
    "bamboohr": 1
   },
-  "at": "2027-01-02T02:38:40Z"
+  "at": "2027-01-02T02:41:55Z"
  }
 }
