@@ -91,6 +91,18 @@ QUERIES: list[tuple[str, str, str, str, str]] = [
     ("tribepad", "tribepad", "tribepad.com", "host", ".tribepad.com"),
     ("talentadore", "talentadore", "careers.talentadore.com", "host",
      ".careers.talentadore.com"),
+    # [S69] the platform-front expansion (the S68 candidates): discovery
+    # now, probe contracts when the first tenants land (RA16: non-probed
+    # platforms are inert pending — the drain's gate + claim are
+    # probe-filtered, so no spin).
+    ("freshteam", "freshteam", "freshteam.com", "host", ".freshteam.com"),
+    ("jobsoid", "jobsoid", "jobsoid.com", "host", ".jobsoid.com"),
+    ("softgarden", "softgarden", "softgarden.io", "host", ".softgarden.io"),
+    ("join", "join", "join.com", "host", ".join.com"),
+    ("traffit", "traffit", "traffit.com", "host", ".traffit.com"),
+    ("recruiterflow", "recruiterflow", "recruiterflow.com", "host",
+     ".recruiterflow.com"),
+    ("jobvite", "jobvite", "jobs.jobvite.com", "path", ""),
     # workday: host = pair, /wday/cxs/ path = resolved triple
     ("workday", "workday", "myworkdayjobs.com", "workday",
      ".myworkdayjobs.com"),
