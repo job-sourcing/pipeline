@@ -14,6 +14,10 @@ ingest/data/*
 !ingest/data/roles/
 !ingest/data/adhoc/
 !ingest/data/industry/
+# [S70] the mass job harvest's shards (ingest/data/jobs/<ats>/<slug>.jsonl.gz)
+# — THE PRODUCT of the harvest lane; must be committed (the ignore
+# silently dropped every leg's work until this exception).
+!ingest/data/jobs/
 # [S48-B] the smbSignal lookup sets (sha256 hex digests of public-record
 # company names — not reversible PII; the F16 industry-exception pattern)
 !ingest/data/census/
