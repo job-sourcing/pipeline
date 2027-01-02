@@ -4455,3 +4455,9 @@ REPOSTED System Verification Co-Design Engineer - Speed and Rel (label reset 16d
 REPOSTED … and 13 more (reposts.jsonl)
 (2027-01-01T18:33:16)
 
+board-watch nvidia_us_fulltime SOURCE-BLOCKED: source rate-walled (429: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite/jobs) — SOURCE-BLOCKED, state untouched; streak 1/14
+(2027-01-02T02:15:37)
+
+board-watch nvidia_us_fulltime CORROBORATION-BLOCKED: LinkedIn corroboration index blocked (linkedin index blocked at offset 0: HTTPError: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=NVIDIA&location=United+States&start=0&sortBy=DD) — signals degraded this pass (no numApplicants/linkedinUrl/matchMethod for unmatched rows), postings still collected; loud-but-not-red policy; next run retries
+(2027-01-02T02:19:21)
+
