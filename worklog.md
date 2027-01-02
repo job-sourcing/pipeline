@@ -5840,3 +5840,50 @@ used `bash netlify/build.sh` + `publish=netlify/publish` — the
 launcher's real layout is `bash build.sh` + `publish=dist` (exit-2
 build death). ALWAYS launch via s63_chain_launcher.py (it now also
 creates a fresh site per launch — b3985d74 this round).
+
+---
+
+## Session S69 — the Amazon shadow, the tier-resolve gap, 18 error folds (2027-01-02)
+
+**The arrival audit (~1h after S68 close):** all lanes green — cdx
+#393 self-chaining, drain complete (live 99,146), chain Jan-2 running
+(legs on the new site), slug/mirror/jd-refetch fine. The pools GREW to
+101,395 (+16.7k) but all re-crawls (seed: 0 fresh — the Wayback
+fronts saturate; genuinely-new slug sources are the need).
+
+**THE ERROR-CLASS FOLDS (18):** the slug-probe over homepage_error +
+careers_error records (215 probed): Reddit greenhouse 167, Epic Games
+105, GoPuff lever 759, Ninja Van lever 121, Farfetch 49, Coalition 31,
+Zeta lever 31, Baidu 27, Sword Health 20... → ats_live 171/173;
+jobs 35.9k. **Cumulative folds: 96 boards across three sessions.**
+
+**THE AMAZON SHADOW (the audit head-liner):** the full-feed fix
+(9,900 jobs) took FIVE attempts because an S58-era `_jobs_amazon` in
+CUSTOM_ADAPTERS (the "marquee custom board #1", 6-page/600-cap range)
+SHADOWED every fix to the newer PLATFORM_ADAPTERS entry — the dispatch
+checks CUSTOM_ADAPTERS FIRST. Found by running the exact function
+standalone (it crashed on a 3-tuple unpack the old code never hit).
+Fix: the ACTIVE adapter upgraded (range 9,900 + 2.5s pacing + page
+retry — rapid pages trip Amazon's rate limit), the broken new one
+deleted. Amazon: 600 → **9,900 jobs (99 pages, unique)**.
+ALSO measured: the real paging param is `offset` (with sort=recent);
+`result_offset` is IGNORED on the empty-query feed.
+
+**THE TIER-RESOLVE GAP (the second audit find):** the report covered
+ONLY tiers 1-5 (617 records) — the S66-S68 expansion waves (~3,000
+companies in tiers 6-13) were NEVER resolved: the resolve passes burn
+their budget on the tier 1-5 error retries and never reach the waves
+(iteration order = tier order). Fix: the tier-targeted resolve chain
+(`resolve --tier N`) launched over tiers 6-9 (S68's `--tier` flag,
+unused until now).
+
+**The cdx platform-front expansion (discovery live):** QUERIES +
+freshteam/jobsoid/softgarden/join/traffit/recruiterflow (host) +
+jobvite (path). RA16-safe: non-probed platforms are inert pending
+(the drain's gate + claim are probe-filtered — no spin). The probe
+contracts get measured when the first tenants land.
+
+**Engines:** the wd worker relaunched (immediately productive —
+politico 26, polly 8: the resurrection class). The chain Jan-2 legs
+grinding (its report writes ride the repo). Mirror dispatched after
+the residence push (the tripwire protocol).

@@ -16,35 +16,34 @@
 > | The discovery map | `audit/s57_discovery_audit/AUDIT-S57.md` + `.agents/kb/domain-wayback-cdx.md` |
 > | The UI | github.com/strbtwc/job-explorer (`/roles` — auto-shipped by mirror-ship) |
 
-> **State one-liner (2027-01-02 early, S68 close):** all engines
-> re-lit — drain completed (live 99,137, +7.8k; pools CONSUMED — 0
-> fresh slugs; the drain needs the cdx to find new ones), cdx #386+
-> self-chaining on the fresh-day cap, slug #123, mirror needs a round
-> for the S68 state, the techdir Netlify chain re-launched for Jan 2
-> (b3985d74 via the launcher — NEVER hand-build the zip), the wd
-> proxy worker ACTIVE (resurrection class: sjrmc 186, rockwool 26;
-> 889 live hits this session). The tech-directory: **3,645 companies
-> across 13 tiers, ats_live 153, 34.5k jobs (117MB JD-backed)** —
-> the 78-board fold day (SpaceX/OpenAI/Anthropic/Stripe/Rocket Lab/
-> Lucid/Waymo/Datadog... greenhouse+ashby via direct slug probes) +
-> the content=true role-details enrichment.
+> **State one-liner (2027-01-02 mid-morning, S69 close):** all engines
+> green — cdx #393+ self-chaining, the techdir chain Jan-2 legs
+> grinding on the new site (b3985d74), the wd worker ACTIVE
+> (resurrection class: politico 26, polly 8), the drain complete
+> (live 99,150; pools saturate — new slugs need new platform fronts).
+> **A tier-targeted resolve chain (tiers 6-9) RUNS PAST THIS CLOSE —
+> its report.json/state.json writes are LOCAL-ONLY until the next
+> session commits them (snapshot-commit the report at arrival!).**
+> The tech-directory: ats_live 173, ~45.8k jobs (Amazon's FULL feed
+> cracked: 9,900 — an S58-era CUSTOM_ADAPTERS shadow had capped it at
+> 600 for a week). The cdx platform fronts added (freshteam/jobsoid/
+> softgarden/join/traffit/recruiterflow/jobvite — discovery, inert
+> until probe contracts).
 
-**⚠️ READ FIRST — the S68 audit finds:**
-1. **THE FOLD-PROBE-ALL-CLASSES LAW:** run the slug probe (s67_ats_
-   slug_probe.py + s67_fold_slug_hits.py) over EVERY unresolved
-   population — js-app, static-html, fetch_error, custom_unknown,
-   and NEXT: the homepage_error/careers_error records (the board may
-   still be on a known ATS even when the careers page errored).
-2. **The chain-launcher law:** NEVER hand-build the chain zip —
-   `s63_chain_launcher.py --label <acct> --site-name <name>` (the
-   real toml: `bash build.sh` + publish=dist; a wrong toml = exit-2).
-3. **The tripwire protocol (still live):** residence-push ALL session
-   code BEFORE any mirror round (s61 + the s67 scripts were edited
-   this session).
-4. **The pools are CONSUMED:** the cdx is the only slug source
-   running — the platform-front expansion (freshteam/jobsoid/
-   softgarden/join/traffit/recruiterflow/jobvite/icims) needs measured
-   probe contracts (RA16) before seeding.
+**⚠️ READ FIRST — the S69 audit finds:**
+1. **THE ADAPTER-SHADOW LAW:** CUSTOM_ADAPTERS (per-company) SHADOW the
+   platform adapters — when a fix "doesn't take", run the adapter
+   standalone + check CUSTOM_ADAPTERS first (the Amazon 600-cap
+   survived five fixes this way).
+2. **THE RESOLVE-COVERAGE GAP:** the tier 1-5 error retries eat the
+   resolve budget — expansion waves (tiers 6-13) sat UNRESOLVED. Run
+   tier-targeted passes (`resolve --tier N`) after every wave.
+3. **The tier chain's local-only state:** commit the in-flight
+   report.json at the next session's arrival (it runs past this
+   close).
+4. **The Wayback-front saturation:** pools grow by re-crawls (0 fresh
+   seeds) — new slug sources = new platform fronts (probe contracts
+   next).
 
 **Pending live items (check FIRST):**
 (a) **The engines** — drain (self-chains while pending>0; re-light
@@ -113,41 +112,38 @@ C=$(git commit-tree $TREE -p $REMOTE_HEAD -m "S66 snapshot: …")
 git update-ref refs/heads/gl-s66 $C && git push gitlab gl-s66:main
 ```
 
-## 3. The S68 invariants (the newest — respect these)
+## 3. The S69 invariants (the newest — respect these)
 
-1. **The fold-probe-ALL-classes law (§A32.1):** run the slug probe over
-   every unresolved population (78 boards folded in two sessions).
-2. **The content=true enrichment (§A32.2):** board-level job APIs
-   return full JD + team in the same call — never settle for
-   content=false.
-3. **The chain-launcher law (§A32.4):** always
-   `s63_chain_launcher.py --label <acct> --site-name <name>`.
-4. **The tripwire protocol (§A31.3):** org==archive on all code before
-   a mirror round; read the drift line; fix both directions.
-5. **The earlier laws stand** (§A16–§A31: single-writer DB,
+1. **The adapter-shadow law (§A33.1):** CUSTOM_ADAPTERS shadow the
+   platform adapters — check for shadows when fixes "don't take".
+2. **The resolve-coverage law (§A33.2):** tier-targeted passes after
+   every expansion wave (the waves sat unresolved otherwise).
+3. **The Amazon feed contract (§A33.3):** `offset` + `sort=recent`;
+   pace ~2.5s/page; the full feed ~9,900.
+4. **The Wayback-front saturation (§A33.4):** pool growth ≠ progress;
+   the seeder's "fresh=" is the signal.
+5. **The earlier laws stand** (§A16–§A32: single-writer DB,
    code-residence, actual-leg-time billing, dispatch-key,
    strict-sitemap-filter, union-merge, frozen-env cap,
    sitemap-is-the-feed, silent-revert family, seeder read-path,
-   fetch-condition, mirror-cron starvation...).
+   fetch-condition, mirror-cron starvation, fold-all-classes,
+   content=true enrichment, chain-launcher...).
 
 ## 4. Next session's first moves
 
-1. The pending live items (a)-(e) — engines, the wd worker, the chain,
-   the harvest+seed (pools are CONSUMED — seed only after the cdx
-   finds fresh slugs).
-2. **The mirror round for the S68 state** — residence-push all
-   session code first (s61 + s67 scripts), then dispatch, then
-   re-count (A29.2).
-3. **The homepage_error/careers_error slug-probe** (the next fold
-   population — ~215 records whose boards may still be on known ATS).
-4. **The cdx platform-front expansion** (measure one live tenant per
-   platform: freshteam/jobsoid/softgarden/join/traffit/recruiterflow/
-   jobvite/icims; add probe contracts + QUERIES entries).
-5. **The deeper tier slices** (raw2 holds vgdev 6,500/aerospace 682/
-   dotcom 952 — only QID-age slices merged) + the Amazon deep
-   re-fetch + the sitemap-jobs 60-cap raise.
-6. **The js-app genuinely-custom class** (~30 boards: Klarna, Confluent,
-   Broadcom — XHR probes missed; network-inspection research needed).
+1. **COMMIT THE IN-FLIGHT TIER-CHAIN STATE FIRST** (report.json/
+   state.json — the chain runs past the S69 close; its writes are
+   local-only. Snapshot-commit them at arrival before anything else).
+2. The pending live items (a)-(e) — engines, the wd worker, the chain,
+   the harvest+seed.
+3. **Tiers 10-13 resolve passes** (the same tier-targeted pattern).
+4. **The probe contracts for the new cdx fronts** (freshteam/jobsoid/
+   softgarden/join/traffit/recruiterflow/jobvite) — measure ONE live
+   tenant's board shape per platform when the pools land them.
+5. **The remaining fold populations** (custom_unknown ~254 post-chain;
+   re-probe after the tier chain lands).
+6. **The js-app genuinely-custom class** (~30 boards) + the Amazon
+   enrichment (team/JD — the search.json records carry them).
 
 **Env/hygiene notes:** `index.commoncrawl.org` and `web.archive.org`
 are TCP-refused from the sandbox (CDX runs on GHA); query.wikidata.org

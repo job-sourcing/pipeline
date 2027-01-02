@@ -3335,3 +3335,51 @@ leg-1, wd worker); the mirror needs a round for the S68 state.
    research or accept loss.
 6. **Amazon deep re-fetch** (paging past 600) + sitemap-jobs cap
    raise (60/board).
+
+---
+
+## Session S69 (2027-01-02 mid-morning) — the Amazon shadow, the resolve-coverage gap
+
+**The audit finds (the session's headliners):**
+1. **THE ADAPTER-SHADOW LAW:** an S58-era `_jobs_amazon` in
+   CUSTOM_ADAPTERS shadowed every platform-path fix (the dispatch
+   checks CUSTOM_ADAPTERS first) — five attempts to raise the cap
+   read as ignored. Found by running the adapter standalone. Fix: the
+   ACTIVE adapter upgraded (range 9,900 + pacing + page retry); Amazon
+   600 → **9,900 jobs (the full feed, unique)**.
+2. **THE RESOLVE-COVERAGE GAP:** the report covered ONLY tiers 1-5 —
+   the ~3,000 expansion-wave companies (tiers 6-13) were never
+   resolved (the tier 1-5 error retries eat the pass budget first).
+   Fix: the tier-targeted resolve chain (tiers 6-9) launched; the
+   waves grind now.
+
+**The folds:** the error-class slug-probe (215 probed → 18 folded:
+Reddit 167, Epic Games 105, GoPuff lever 759, Ninja Van 121, Farfetch
+49...) → ats_live 173. **Cumulative: 96 boards across three
+sessions.** Jobs: 35.9k + Amazon's 9.9k ≈ 45.8k.
+
+**The cdx fronts:** +freshteam/jobsoid/softgarden/join/traffit/
+recruiterflow/jobvite (discovery; probe contracts when tenants land).
+The pools: +16.7k re-crawls, 0 fresh seeds — the Wayback fronts
+saturate; new sources = new platforms.
+
+**State at close:** report 715+ records (tier-6 chain grinding in
+background); ats_live 173; companies 3,645; DB live 99,150; the
+engines all green (cdx self-chaining, chain Jan-2 legs on the new
+site, wd worker resurrecting — politico 26/polly 8; the tier chain
+runs past this close — its records commit at the next session's
+snapshot).
+
+**The S69 open queue:**
+1. **The tier 6-9 resolve chain's results** — commit its report state
+   at the next session start (it runs past this close; its records
+   are local-only until committed!).
+2. **Tiers 10-13 resolve passes** (aerospace/dotcom/semiconductor/
+   internet waves — same tier-targeted pattern).
+3. **The probe contracts for the new cdx fronts** — when
+   freshteam/jobsoid/etc. tenants land, measure ONE live tenant's
+   board shape per platform, then add to build_ats_directory.PROBES.
+4. **The next fold populations:** the report's remaining
+   custom_unknown (~254 post-tier-resolve) — re-probe after the tier
+   chain lands new records.
+5. **The js-app genuinely-custom class** (~30 boards) — still parked.

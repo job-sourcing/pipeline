@@ -23,9 +23,10 @@
    end-to-end): phenom / icims / avature / successfactors / eightfold
    / teamtailor + the GENERIC sitemap-jobs + amazon one-off (S67) —
    34.5k jobs (117MB, JD-backed since the S68 content=true enrichment).
-   The fold-by-slug-probe (S67/S68): 89 boards folded via direct
+   The fold-by-slug-probe (S67-S69): 96 boards folded via direct
    board-API probes (js-app + static-html + fetch_error +
-   custom_unknown classes).
+   custom_unknown + error-class records). Amazon's full feed cracked
+   (S69: 9,900 jobs — a CUSTOM_ADAPTERS shadow had capped it at 600).
 3. **Collect the jobs** (the fetch passes → `jobs/*.jsonl`); keep the
    engines (5 GHA chains + the Netlify chain) running OPTIMALLY.
 4. **The Netlify fleet (91 tokens / ~87 accounts)** is shared with the
