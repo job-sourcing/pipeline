@@ -97,6 +97,17 @@ if [ -d "$DEST/ingest/data/tech_directory" ]; then
     git diff --cached --quiet || git commit -q -m "tech-directory state back-sync from org runtime (S65)")
 fi
 
+echo "== back-sync the mass JOB-HARVEST store into the private archive (S70) =="
+# S70: the harvest lane writes ingest/data/jobs/<ats>/*.jsonl.gz ORG-side
+# (the GHA legs commit there); the forward rsync --delete would wipe it
+# on the next round (the silent-revert family) — copy-back-first.
+if [ -d "$DEST/ingest/data/jobs" ]; then
+  mkdir -p "$SRC/ingest/data/jobs"
+  rsync -a "$DEST/ingest/data/jobs/" "$SRC/ingest/data/jobs/"
+  (cd "$SRC" && git add ingest/data/jobs 2>/dev/null && \
+    git diff --cached --quiet || git commit -q -m "job-harvest store back-sync from org runtime (S70)")
+fi
+
 echo "== back-sync GHA-produced H-1B LCA extracts into the private archive =="
 # The h1b-extract workflow commits {label}.h1b_lca.jsonl on the ORG repo
 # (US egress downloads the DOL xlsx; the HK sandbox + Netlify are
