@@ -6878,7 +6878,7 @@
    "name": "Epic Games",
    "homepage": "https://www.epicgames.com",
    "tier": 1,
-   "homepage_http": 502,
+   "homepage_http": 403,
    "careers_candidates": [
     "https://careers.epicgames.com/",
     "https://jobs.epicgames.com/",
@@ -6887,7 +6887,7 @@
     "https://www.epicgames.com/en/careers"
    ],
    "status": "homepage_error",
-   "http": 502
+   "http": 403
   },
   "SpaceX": {
    "name": "SpaceX",
@@ -17163,6 +17163,6 @@
    "recruitee": 1,
    "bamboohr": 1
   },
-  "at": "2027-01-02T02:10:59Z"
+  "at": "2027-01-02T02:17:49Z"
  }
 }
