@@ -1,8 +1,8 @@
 {
  "label": "anthropic_us_fulltime",
- "rows": 564,
+ "rows": 565,
  "kept": 564,
- "new": 0,
+ "new": 1,
  "ghosts_dropped": 0,
  "ghosts_in_state": 0,
  "pending": 0,
@@ -11,8 +11,8 @@
  "gate_dropped_survivors": 0,
  "gate_dropped_new": 0,
  "feed_excluded_state": 1,
- "state_rows": 565,
- "banded": 86,
+ "state_rows": 566,
+ "banded": 87,
  "lca_pools": 98,
  "snapshot": "2027-01-02"
 }
