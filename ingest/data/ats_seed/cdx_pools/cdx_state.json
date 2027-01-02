@@ -7,7 +7,7 @@
    "sampled": [
     389
    ],
-   "updated": "2027-01-02T01:16:20Z",
+   "updated": "2027-01-02T01:28:37Z",
    "resume": "eJxLztfJSS1LLdLJyk8q1tQvykxPLSnJtE_Oz83NLMlNzSuxVTAyMDIxMDE0NzQzNTQ2BAC4_Q_l",
    "batches": 55
   },
@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-02T01:18:47Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz85Mzi4uSSwqSS3Sz8pPKtY3MTYxtTQ2NzAwt0_PiM_KTLFFiCgYGRiZGJgaAYGBhaEJAJImGMM",
-   "batches": 25
+   "updated": "2027-01-02T01:28:52Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz8ksSy1KzC3Qz8pPKtY3MjUxMrYwUjAyMDI0MDeyNDA2NTQ2BwBdbxH5",
+   "batches": 26
   },
   "personio": {
    "done": true,
@@ -129,7 +129,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:21:07Z",
+   "updated": "2027-01-02T01:28:57Z",
    "resume": "eJxFyjkOwjAQAMCv0CLF-JQNBeIp0Wa9REZx1vEB36egoJ5BzlMnyB3SxnXCuE-ZYoKzTBlWarJZ-XdRKseBPfEu2zGg0mydEm_32_MoG0NskpaAIaAVJkYvXFCLuDrlhTKobwhgPILkmta0w3Z5FVofPHoZ_ck1Q79_aCkno4xVWmntnXbhC-TQORw",
    "batches": 14
   },
@@ -149,28 +149,28 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:22:35Z",
+   "updated": "2027-01-02T01:29:58Z",
    "resume": "eJxLzs_VSUrMTcrPzyjSyS0tAqLEksz8PE39rPykYv2yzNRyvYKMAvvMFFtDcwUjAyNDA1MDMwNzE0MTIwCgaROe",
    "batches": 20
   },
   "jazzhr": {
    "done": false,
-   "slugs": 1735,
+   "slugs": 2097,
    "pages_hint": 400,
    "sampled": [
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:25:21Z",
-   "resume": "eJxNyUEOQDAQQNGr2EqkrVKWjiKjGtoMU1OVuD0LC6ufvG9pqyBGvE8KNFVwAdJuiWMpQ5Ij-omBvUsyHNnxLSPmxe_pLVi3Es6OvyV-JEIaOlH3oi200loZrWpj-qZ7AEryJyM",
-   "batches": 8
+   "updated": "2027-01-02T01:34:34Z",
+   "resume": "eJxLzs_VSSwoyKksyc_KT9JJyszJychMzyhPrNTUB4vr56dUmGeaFeWVFOkXpRbkF5XopqSWpebkF6QWKRgZGBkZGBqZAgkDE2MAWI0amg",
+   "batches": 10
   },
   "breezy": {
    "done": false,
    "slugs": 0,
    "pages_hint": 194,
    "sampled": [],
-   "updated": "2027-01-02T00:23:08Z",
+   "updated": "2027-01-02T01:37:35Z",
    "resume": "eJzLKNJJKkpNrarUSStNzdHNTUxJ1dQv0DczTDE0TrM0TbFMNdZPLCjIqVQwMjAyNDA0sjAwMrE0NgYADYgQnQ",
    "batches": 8
   },
@@ -227,6 +227,6 @@
    "updated": "2027-01-01T17:52:17Z"
   }
  },
- "updated": "2027-01-02T01:25:21Z",
- "rounds": 51
+ "updated": "2027-01-02T01:37:35Z",
+ "rounds": 52
 }
