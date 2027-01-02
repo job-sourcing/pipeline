@@ -109,9 +109,9 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-02T10:14:59Z",
-   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy5ITE6t0M_KTyrWt7CwMDA1NzAwMLJPz4jPykyxRYgoGBkYmRkaGBoZmptYGloCAO0gFqM",
-   "batches": 38
+   "updated": "2027-01-02T10:24:33Z",
+   "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbULy4tSExKLE5VMDIwMjIwMTAzMDQwNjAFAHajDmY",
+   "batches": 39
   },
   "personio": {
    "done": true,
@@ -149,7 +149,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T10:15:23Z",
+   "updated": "2027-01-02T10:24:57Z",
    "resume": "eJxLzs_VSUrMTcrPzyjSKc4sLq3MLy3JyC9K19TPzE1MTy3Wz8lPTEktMtZLz0xTMDIwMjUwMjI0MDI2NzYCAKtDFBE",
    "batches": 28
   },
@@ -161,7 +161,7 @@
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-02T10:15:47Z",
+   "updated": "2027-01-02T10:25:21Z",
    "resume": "eJwdyFEKgCAMANCr9BsYTgnsOmorDN1GGtntAz_fi1yUF8lf44uDilwkY5_1OJ3C2w9BL7sOT02EtS6JGuacTqSIAzdNFswG1gDA6oz7AV4aHgQ",
    "batches": 19
   },
@@ -170,7 +170,7 @@
    "slugs": 6264,
    "pages_hint": 194,
    "sampled": [],
-   "updated": "2027-01-02T10:16:11Z",
+   "updated": "2027-01-02T10:28:03Z",
    "resume": "eJzLKNJJKkpNrarUyc9LLUgt0dQvSU3M1S_ILypJzFEwMjAyNTA3MjU0NTUwMAIAYWwN8w",
    "batches": 15
   },
@@ -200,7 +200,7 @@
    "pages_hint": 123,
    "resume": "eJwFwVEKgCAMANCr9BtIziWGx7EaaWmLzTp_723cTFGuH-25CJlGerGQ9vRKuvsh_D6jPXlVi7Nzccq91QHBRVjQQ_AI4QdzpBbO",
    "batches": 11,
-   "updated": "2027-01-02T10:19:22Z"
+   "updated": "2027-01-02T10:29:03Z"
   },
   "tribepad": {
    "done": true,
@@ -247,12 +247,12 @@
   },
   "softgarden": {
    "done": false,
-   "slugs": 1250,
+   "slugs": 2026,
    "pages_hint": 400,
-   "resume": "eJzLzNcpzk8rSU8sSknN08nIzc3Q1FcwMjA0NzA0NDKwMLU0sAQA1moKTQ",
-   "batches": 6,
+   "resume": "eJwNytEOgjAMBdBf8dWEZmUgmZ9T5QozozNto36-nudT--D9EZvYCh1UonaVhu_L4H5Oz35L47wUnq9T8kBrb1gYAvr_5PW-w3bU8ENUNhgd9KGVTplz5stYOE-Flx-MjSMS",
+   "batches": 9,
    "hint_unknown": true,
-   "updated": "2027-01-02T10:20:50Z"
+   "updated": "2027-01-02T10:31:52Z"
   },
   "join": {
    "done": false,
@@ -290,6 +290,6 @@
    "updated": "2027-01-02T10:12:16Z"
   }
  },
- "updated": "2027-01-02T10:22:17Z",
- "rounds": 82
+ "updated": "2027-01-02T10:31:52Z",
+ "rounds": 83
 }
