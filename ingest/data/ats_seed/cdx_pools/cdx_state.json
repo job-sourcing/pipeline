@@ -7,7 +7,7 @@
    "sampled": [
     389
    ],
-   "updated": "2027-01-02T01:54:02Z",
+   "updated": "2027-01-02T02:01:34Z",
    "resume": "eJwFwWEKgCAMBtCr9Ddw6DdL9DjTTaICI6Hz914b7rbPXneOOlc_j_FUaRexh2bLqkzCqrShC5UYC2nrkvoe2KQuHDghACFHAD_DUBZj",
    "batches": 57
   },
@@ -109,7 +109,7 @@
    "sampled": [
     336
    ],
-   "updated": "2027-01-02T01:56:13Z",
+   "updated": "2027-01-02T02:02:34Z",
    "resume": "eJzLzNdJL0pNzcvILy1O1UnKTyxKKdbUz02sKEotB7HtS2xNEpMNjFIS00xKixWMDIyMDCyNLA1MTYxMTQGwwBP3",
    "batches": 27
   },
@@ -129,7 +129,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:56:18Z",
+   "updated": "2027-01-02T02:02:59Z",
    "resume": "eJxFyjkOwjAQAMCv0CLF-JQNBeIp0Wa9REZx1vEB36egoJ5BzlMnyB3SxnXCuE-ZYoKzTBlWarJZ-XdRKseBPfEu2zGg0mydEm_32_MoG0NskpaAIaAVJkYvXFCLuDrlhTKobwhgPILkmta0w3Z5FVofPHoZ_ck1Q79_aCkno4xVWmntnXbhC-TQORw",
    "batches": 14
   },
@@ -149,30 +149,30 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:56:23Z",
+   "updated": "2027-01-02T02:03:23Z",
    "resume": "eJxLzs_VSUrMTcrPzyjSyU_MSCzW1E9OLEpNLSrWNzZWMDIwMjYwNTA2NDYxNjYEAGUNDZ4",
    "batches": 21
   },
   "jazzhr": {
    "done": false,
-   "slugs": 2260,
+   "slugs": 2379,
    "pages_hint": 400,
    "sampled": [
     143
    ],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:56:28Z",
-   "resume": "eJxLzs_VSSwoyKksyc_KT9JJyk8sSsnMK0ktykssyczPS8wpTtTUTy4u1i8zAlOZuelAIjk_T68gL13ByMDI1MDSyMLA0tjU0BwAVbEaPw",
-   "batches": 11
+   "updated": "2027-01-02T02:06:55Z",
+   "resume": "eJxLzs_VSSwoyKksyc_KT9JJKkosSyzW1M_MTdcvM9QHyuhnJufnxacUJabHl-kV5KUrGBkYmRoaGVgampuaG5kCAPbSFUM",
+   "batches": 12
   },
   "breezy": {
    "done": false,
-   "slugs": 4482,
+   "slugs": 5301,
    "pages_hint": 194,
    "sampled": [],
-   "updated": "2027-01-02T02:00:02Z",
-   "resume": "eJwVy1EKgCAMANCr9Bsk6SK04ywbJOQmawV1-uj9v12HVYneZyhspIxWhPFweJlUsXKTy1KbMLGd_dhGDJgTUp7jlHxwTWW78p-cNFI00Q48TCHA4gESxA8bviIF",
-   "batches": 11
+   "updated": "2027-01-02T02:08:59Z",
+   "resume": "eJzLKNJJKkpNrarUyU3MzMnJTCvRzcxL1tQvyk_KLynWK6koUTAyMDQ3NDAyN7QwMjMyAAC7gA_j",
+   "batches": 13
   },
   "pinpoint": {
    "done": false,
@@ -180,7 +180,7 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:45:52Z",
+   "updated": "2027-01-02T02:09:24Z",
    "resume": "eJxLzs_VKcjMK8jPzCvJKNRJSskvScxJzSvR1C_JSM1NLdY3NLPULyjKLEtMrowvyM_JTK5UMDIwMjGwMDQwNDc1MrEEADO9FlU",
    "batches": 1
   },
@@ -190,7 +190,9 @@
    "pages_hint": 400,
    "sampled": [],
    "hint_unknown": true,
-   "updated": "2027-01-02T01:46:16Z"
+   "updated": "2027-01-02T02:10:27Z",
+   "resume": "eJxLzs_VKSlKzC4uSSzSycgsStXJyC_KSy3R1E9MKdYrqShRMDIwMjEwNzQ2MDI1NTIBAKl2D2s",
+   "batches": 1
   },
   "isolved": {
    "done": false,
@@ -227,6 +229,6 @@
    "updated": "2027-01-01T17:52:17Z"
   }
  },
- "updated": "2027-01-02T02:00:02Z",
- "rounds": 54
+ "updated": "2027-01-02T02:10:27Z",
+ "rounds": 55
 }
