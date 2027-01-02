@@ -649,10 +649,18 @@ def _jobs_amazon() -> list[dict]:
     2026-12-26: /en/search.json answers 200 keyless from the sandbox,
     ~10k hits; POST-free; each page up to 100 jobs)."""
     out: list[dict] = []
-    for offset in range(0, 600, 100):
-        st, body, _ = _get(
-            "https://www.amazon.jobs/en/search.json?offset=%d"
-            "&result_limit=100&sort=recent" % offset)
+    # [S69] the FULL feed: the range cap was 600 (6 pages) — raised to
+    # ~9,900 (hits~10k) + 2.5s pacing (rapid pages trip the rate
+    # limit) + a page-level retry (a mid-feed blip must not truncate).
+    for offset in range(0, 9900, 100):
+        st, body, _ = 0, "", ""
+        for att in range(4):
+            st, body, _ = _get(
+                "https://www.amazon.jobs/en/search.json?offset=%d"
+                "&result_limit=100&sort=recent" % offset)
+            if st == 200 and body:
+                break
+            time.sleep(15 * (att + 1))
         if st != 200:
             break
         try:
@@ -671,7 +679,7 @@ def _jobs_amazon() -> list[dict]:
                         "id": j.get("id")})
         if len(jobs) < 100:
             break
-        time.sleep(0.4)
+        time.sleep(2.5)
     return out
 
 
@@ -969,39 +977,6 @@ def _job_from_page(html: str, url: str) -> dict:
             "source": "sitemap-title"}
 
 
-def _jobs_amazon_search() -> list[dict]:
-    """AMAZON's one-off (S67): the careers SPA (jobs.amazon.com) walls
-    even the CDN POP (502s), but www.amazon.jobs/en/search.json is the
-    SPA's own JSON feed — base_query + result_limit + result_offset
-    paging. Verified S67: 9,764 hits. The job records carry id_icims,
-    job_path, normalized_location, posted_date."""
-    out: list[dict] = []
-    offset = 0
-    while offset < 1200:                       # ~12 pages x 100
-        u = ("https://www.amazon.jobs/en/search.json?base_query="
-             f"&result_limit=100&result_offset={offset}")
-        st, body = _get(u)
-        if st != 200 or not body:
-            break
-        try:
-            d = json.loads(body)
-        except ValueError:
-            break
-        jobs = d.get("jobs", [])
-        if not jobs:
-            break
-        for j in jobs:
-            out.append({
-                "title": str(j.get("title") or "")[:150],
-                "url": "https://www.amazon.jobs" + str(j.get("job_path") or ""),
-                "location": str(j.get("normalized_location") or "")[:80],
-                "posted": str(j.get("posted_date") or "")[:10],
-                "id": str(j.get("id_icims") or j.get("id") or "")})
-        offset += 100
-        time.sleep(0.5)
-    return out
-
-
 def _jobs_sitemap_generic(rec: dict) -> list[dict]:
     """THE GENERIC sitemap-jobs adapter (S66): any board whose sitemap
     carries job URLs — discovered by the queue probe ('sitemap_path' on
@@ -1062,7 +1037,6 @@ PLATFORM_ADAPTERS = {
     "successfactors": _jobs_successfactors_rss,
     "eightfold": _jobs_eightfold_sitemap,
     "sitemap-jobs": _jobs_sitemap_generic,
-    "amazon": lambda rec: _jobs_amazon_search(),
 }
 
 
